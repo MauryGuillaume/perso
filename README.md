@@ -66,5 +66,6 @@ Sauvegarde : Réglages › Exporter (`pasapas-sauvegarde-AAAA-MM-JJ.json`, conti
 
 ## Historique
 
+- **1.0.2** (11/12/2026) : police chargée correctement sous le sous-chemin /perso/ de GitHub Pages ; nouvelle version du cache pour forcer la mise à jour.
 - **1.0.1** (11/12/2026) : le questionnaire de sécurité ne pose plus que les signes d'alerte de la région de la blessure (plus de « mollet gonflé » pour un coude) et les signes généraux ; test `tests/drapeaux.test.js`.
 - **1.0.0** (11/12/2026) : première version.
