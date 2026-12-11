@@ -162,7 +162,7 @@ const R = {
   'prevention-chutes-senior': [['impact']],
   'osteoporose': [['flexion_rachis']],
   'grossesse-post-partum': [['impact', 'ventre', 'charge_lourde'], ['impact', 'charge_lourde']],
-  // 1.1 : 36 blessures ajoutées
+  // 1.1 : 35 blessures ajoutées
   'lesion-triceps': [['appui_mains', 'charge_lourde', 'bras_haut', 'etirement:bras'], ['charge_lourde'], []],
   'lesion-biceps': [['prehension_forte', 'charge_lourde', 'etirement:bras'], ['charge_lourde'], []],
   'tendinopathie-biceps': [['bras_haut', 'charge_lourde', 'appui_mains'], ['charge_lourde']],
