@@ -97,8 +97,8 @@ const alertes = computed(() => semelles.value.map(s => ({ s, alerte: alerteSemel
 .alerte { font-size: var(--text-sm); color: var(--color-text); text-decoration: none; padding: 6px 10px; border-radius: var(--radius-sm); background: var(--color-surface-alt); }
 .alerte:hover { background: var(--color-primary-light); }
 .alerte-controle { border-left: 3px solid #2563eb; }
-.alerte-renouveler { border-left: 3px solid #16a34a; }
-.alerte-retard { border-left: 3px solid #dc2626; }
+.alerte-renouveler { border-left: 3px solid var(--color-success); }
+.alerte-retard { border-left: 3px solid var(--color-error); }
 .filtres { display: flex; flex-wrap: wrap; gap: var(--space-md); align-items: center; }
 .filtres .form-input { max-width: 280px; }
 .statuts { display: flex; flex-wrap: wrap; gap: 6px; }
@@ -114,8 +114,8 @@ const alertes = computed(() => semelles.value.map(s => ({ s, alerte: alerteSemel
 .gras { font-weight: 600; }
 .statut { display: inline-block; padding: 2px 10px; border-radius: var(--radius-full); font-size: var(--text-xs); font-weight: 700; }
 .st-prescrite { background: #e0e7ff; color: #3730a3; }
-.st-fabrication { background: #fef3c7; color: #92400e; }
-.st-livree { background: #dcfce7; color: #15803d; }
-.st-controlee { background: #e2e8f0; color: #334155; }
+.st-fabrication { background: var(--color-warning-light); color: var(--color-warning); }
+.st-livree { background: var(--color-success-light); color: var(--color-success); }
+.st-controlee { background: var(--color-border); color: var(--color-text); }
 @media (max-width: 700px) { .table th:nth-child(n+5), .table td:nth-child(n+5) { display: none; } }
 </style>

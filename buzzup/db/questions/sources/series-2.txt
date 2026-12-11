@@ -1,0 +1,100 @@
+M|Combien de saisons compte « Friends » ?|Dix|Huit|Neuf|Douze
+M|Comment s'appelle le singe de Ross dans « Friends » ?|Marcel|Bubbles|Chico|George
+M|Quelle chanson chante Phoebe à propos d'un chat dans « Friends » ?|Smelly Cat|Fuzzy Cat|Ugly Cat|Lazy Cat
+M|Dans « Friends », quelle réplique Joey utilise-t-il pour séduire ?|How you doin'?|Hey there!|What's up?|Hello beautiful
+M|Dans quelle ville se déroule « Breaking Bad » ?|Albuquerque|Phoenix|El Paso|Las Vegas
+M|Quel est le pseudonyme de Walter White dans le milieu de la drogue ?|Heisenberg|Gus|Le Chimiste|Blue Sky
+M|Quelle série dérivée de « Breaking Bad » suit l'avocat Jimmy McGill ?|Better Call Saul|El Camino|Ozark|Suits
+M|Combien de saisons compte « Game of Thrones » ?|Huit|Sept|Six|Dix
+M|Qui a écrit les romans dont est tirée « Game of Thrones » ?|George R. R. Martin|J. R. R. Tolkien|Robert Jordan|Patrick Rothfuss
+M|Comment s'appelle la devise des Stark ?|L'hiver vient|Le feu et le sang|Nous ne semons pas|Un Lannister paie toujours ses dettes
+M|Quelle est la devise de la maison Targaryen ?|Le feu et le sang|L'hiver vient|Entendez-moi rugir|Inflexible, insoumis, invaincu
+M|Quel acteur joue Tyrion Lannister ?|Peter Dinklage|Nikolaj Coster-Waldau|Charles Dance|Kit Harington
+M|Combien de dragons possède Daenerys ?|Trois|Deux|Quatre|Cinq
+M|Comment s'appelle le plus grand dragon de Daenerys ?|Drogon|Rhaegal|Viserion|Balerion
+M|Quel épisode de « Game of Thrones » est connu pour un massacre lors d'un mariage ?|Les Pluies de Castamere|La Bataille des bâtards|Hardhome|Les Cloches
+M|Dans « Squid Game », quel jeu ouvre la compétition ?|1, 2, 3, soleil|Le tir à la corde|Les billes|Le pont de verre
+M|Quel est le numéro du joueur Seong Gi-hun dans « Squid Game » ?|456|001|218|067
+M|En quelle année est sortie la saison 3, dernière saison de « Squid Game » ?|2025|2024|2023|2026||2025
+M|Dans « La casa de papel », quelle chanson italienne est l'hymne des braqueurs ?|Bella ciao|Volare|Il cielo in una stanza|Azzurro
+M|Dans « La casa de papel », quelle institution est braquée dans la première partie ?|La Fabrique nationale de la monnaie et du timbre|La Banque d'Espagne|Le Prado|La Bourse de Madrid
+M|Quels noms de code portent les braqueurs de « La casa de papel » ?|Des noms de villes|Des noms de couleurs|Des noms d'animaux|Des noms de planètes
+M|Dans « Stranger Things », comment s'appelle le monde parallèle ?|Le Monde à l'envers|L'Autre Côté|La Dimension X|Le Néant
+M|Quel jeu de rôle jouent les garçons de « Stranger Things » ?|Donjons et Dragons|Warhammer|L'Appel de Cthulhu|Pathfinder
+M|Comment s'appelle le monstre principal de la saison 4 de « Stranger Things » ?|Vecna|Le Démogorgon|Le Flagelleur mental|Le Démochien
+M|Quelle chanson de Kate Bush est revenue en tête des charts grâce à « Stranger Things » en 2022 ?|Running Up That Hill|Wuthering Heights|Babooshka|This Woman's Work||2022
+M|Quel acteur joue Lupin dans la série Netflix « Lupin » ?|Omar Sy|Vincent Cassel|Jean Dujardin|Tahar Rahim
+M|Quel est le nom du personnage joué par Omar Sy dans « Lupin » ?|Assane Diop|Arsène Lupin|Benjamin Ferel|Hubert Pellegrini
+M|Quelle actrice a joué la reine Élisabeth II dans les deux premières saisons de « The Crown » ?|Claire Foy|Olivia Colman|Imelda Staunton|Helena Bonham Carter
+M|Dans « Grey's Anatomy », quel surnom porte Derek Shepherd ?|McDreamy|McSteamy|McHottie|McCharming
+M|Quelle est la série médicale américaine en prime time la plus longue de l'histoire ?|Grey's Anatomy|Urgences|Chicago Med|Dr House
+M|Quel acteur britannique joue le Dr Gregory House ?|Hugh Laurie|Hugh Grant|Rowan Atkinson|Stephen Fry
+M|Quelle réplique revient souvent chez House : « Tout le monde… » ?|ment|souffre|meurt|a peur
+M|Dans « The Big Bang Theory », quel est le jeu préféré de Sheldon dérivé de pierre-feuille-ciseaux ?|Pierre-feuille-ciseaux-lézard-Spock|Pierre-feuille-ciseaux-Batman|Pierre-papier-dragon|Bazinga
+M|Quelle est l'expression fétiche de Sheldon Cooper ?|Bazinga|Cowabunga|Eurêka|Shazam
+M|Quelle série dérivée raconte l'enfance de Sheldon Cooper ?|Young Sheldon|Georgie et Mandy|Little Sheldon|Sheldon Junior
+M|Dans « How I Met Your Mother », quelle est la réplique fétiche de Barney ?|Legen… wait for it… dary|Bazinga|How you doin'?|D'oh!
+M|Dans « How I Met Your Mother », quel objet jaune est lié à la mère ?|Un parapluie|Un ciré|Un taxi|Un ballon
+M|Dans « The Office » américaine, quel acteur joue Michael Scott ?|Steve Carell|Ricky Gervais|John Krasinski|Rainn Wilson
+M|Quel humoriste britannique a créé la version originale de « The Office » ?|Ricky Gervais|Sacha Baron Cohen|Rowan Atkinson|Simon Pegg
+M|Dans « The Walking Dead », comment appelle-t-on les zombies ?|Les rôdeurs|Les infectés|Les morts-vivants|Les errants
+M|Dans « The Walking Dead », quel méchant manie une batte nommée Lucille ?|Negan|Le Gouverneur|Alpha|Shane
+M|Dans « Peaky Blinders », que cachent les membres du gang dans leur casquette ?|Des lames de rasoir|Des billets|Des cartes|Des balles
+M|Dans quelle ville se déroule « Peaky Blinders » ?|Birmingham|Londres|Manchester|Liverpool
+M|Dans « Prison Break », comment s'appelle le frère de Michael Scofield ?|Lincoln Burrows|T-Bag|Fernando Sucre|John Abruzzi
+M|Quelle série de David Lynch commence par la découverte du corps de Laura Palmer ?|Twin Peaks|True Detective|The Killing|Broadchurch
+M|Quelle série d'HBO suit le mafieux Tony Soprano chez son psychiatre ?|Les Soprano|Boardwalk Empire|Gomorra|Sur écoute
+M|Quelle série d'HBO se déroule à Baltimore et décortique le trafic de drogue ?|Sur écoute (The Wire)|Treme|Oz|The Deuce
+M|Quelle série suit des publicitaires new-yorkais des années 1960 avec Don Draper ?|Mad Men|Suits|Billions|The Americans
+M|Quelle série d'avocats a révélé Meghan Markle ?|Suits|Ally McBeal|The Good Wife|How to Get Away with Murder
+M|Quelle série d'HBO suit la famille Roy à la tête d'un empire médiatique ?|Succession|Billions|Dallas|Empire
+M|Quelle série d'HBO se déroule dans un hôtel de luxe à Hawaï, puis en Sicile, puis en Thaïlande ?|The White Lotus|The Resort|Hotel Portofino|Nine Perfect Strangers
+M|Quelle série d'Apple TV+ suit un entraîneur de football américain parti entraîner une équipe de football anglaise ?|Ted Lasso|Shrinking|The Morning Show|Severance
+M|Quelle série d'Apple TV+ suit des employés dont la mémoire est séparée entre travail et vie privée ?|Severance|Silo|Foundation|Black Mirror
+M|Quelle série d'anthologie britannique explore les dérives des technologies ?|Black Mirror|The Twilight Zone|Love, Death & Robots|Electric Dreams
+M|Quelle série a remporté l'Emmy de la meilleure série dramatique en 2025 ?|The Pitt|Severance|The White Lotus|Andor||2025
+M|Quelle série a remporté l'Emmy de la meilleure comédie en 2025 ?|The Studio|Hacks|The Bear|Only Murders in the Building||2025
+M|Quelle série de FX suit un jeune chef qui reprend le restaurant familial à Chicago ?|The Bear|Kitchen Confidential|Boiling Point|Chef's Table
+M|Quelle série de FX en japonais a remporté un record de 18 Emmy Awards en 2024 ?|Shōgun|Tokyo Vice|Giri/Haji|Pachinko||2024
+M|Quelle série de Netflix de 2025 suit l'enquête autour d'un garçon de 13 ans accusé de meurtre ?|Adolescence|Baby Reindeer|Toxic Town|Missing You||2025
+M|Quelle particularité de tournage caractérise chaque épisode d'« Adolescence » ?|Un seul plan-séquence|Un tournage en noir et blanc|Une caméra à l'épaule en vue subjective|Un tournage en temps réel sur une journée||2025
+M|Quelle série britannique suit Mr. Bean ?|Mr. Bean|Blackadder|Fawlty Towers|Only Fools and Horses
+M|Quel acteur joue Mr. Bean ?|Rowan Atkinson|Hugh Laurie|John Cleese|Ben Miller
+M|Quelle série française de France 2 suit une policière autiste ?|Astrid et Raphaëlle|HPI|Candice Renoir|Balthazar
+M|Quelle série de TF1 suit un médecin légiste séducteur ?|Balthazar|Section de recherches|Profilage|Alice Nevers
+M|Quelle série de M6 suit des employés autour d'une machine à café ?|Caméra Café|Kaamelott|Scènes de ménages|Vestiaires
+M|Quel humoriste joue Jean-Claude Convenant dans « Caméra Café » ?|Yvan Le Bolloc'h|Bruno Solo|Alexandre Astier|Thierry Lhermitte
+M|Quel film « Kaamelott » est sorti au cinéma en 2021 ?|Kaamelott : Premier Volet|Kaamelott : Le Retour d'Arthur|Kaamelott : Le Graal|Kaamelott : Livre VII||2021
+M|Dans « Kaamelott », quelle phrase de Perceval est devenue culte ?|C'est pas faux|Mais vous êtes pas mort ?|Le gras, c'est la vie|J'ai glissé chef
+M|Dans « Kaamelott », quel chevalier est accompagné de Karadoc ?|Perceval|Lancelot|Gauvain|Bohort
+M|Quelle série française de Canal+ suit un homme politique de gauche joué par Kad Merad ?|Baron noir|Marseille|Les Hommes de l'ombre|Le Bureau des légendes
+M|Quelle série de Netflix française suit un psychanalyste après les attentats du 13 novembre ?|En thérapie|Dix pour cent|Les Revenants|Paris Police 1900
+M|Sur quelle chaîne a été diffusée initialement « En thérapie » ?|Arte|Canal+|France 2|TF1
+M|Quelle série française de Canal+ suit des morts qui reviennent dans un village de montagne ?|Les Revenants|Zone blanche|Panthers|Le Chalet
+M|Quelle série de France 3 se déroulait dans le Marseille du « Mistral » de 2004 à 2022 ?|Plus belle la vie|Sous le soleil|Marseille|Le Miroir de l'eau
+M|Sur quelle chaîne « Plus belle la vie » est-elle revenue en 2024 ?|TF1|M6|France 2|W9||2024
+M|Quelle série de 1983 suit l'Agence tous risques composée de quatre anciens soldats ?|L'Agence tous risques|Supercopter|Tonnerre mécanique|Riptide
+M|Quel est le surnom du personnage joué par Mr. T dans « L'Agence tous risques » ?|Barracuda|Futé|Looping|Hannibal
+M|Dans « X-Files », quelle phrase est affichée dans le bureau de Mulder ?|I want to believe|The truth is out there|Trust no one|We are not alone
+M|Quelle série de Netflix est un spin-off de « La Famille Addams » réalisé en partie par Tim Burton ?|Mercredi|Sabrina|Locke & Key|Riverdale
+M|Quel est le nom du créateur de « Squid Game » ?|Hwang Dong-hyuk|Bong Joon-ho|Park Chan-wook|Yeon Sang-ho
+M|Quelle série d'animation de Netflix adapte le jeu vidéo « Cyberpunk 2077 » ?|Cyberpunk : Edgerunners|Arcane|Castlevania|Blue Eye Samurai
+M|Quelle série d'Amazon adapte un jeu vidéo post-apocalyptique avec des abris souterrains ?|Fallout|The Last of Us|Twisted Metal|Halo||2024
+M|Quelle série d'Amazon met en scène des super-héros corrompus, dont Le Protecteur ?|The Boys|Invincible|Gen V|Watchmen
+M|Quel personnage de Marvel est au centre de la série « WandaVision » ?|Wanda Maximoff|Natasha Romanoff|Carol Danvers|Jessica Jones
+M|Quelle série suit Andor, rebelle avant « Rogue One », terminée en 2025 ?|Andor|The Acolyte|Ahsoka|The Book of Boba Fett||2025
+M|Combien de saisons compte « Les Simpson » en 2025 ?|Plus de 35|Environ 20|Environ 25|Moins de 15||2025
+M|Quel est le nom du barman de la taverne de Moe dans « Les Simpson » ?|Moe Szyslak|Barney Gumble|Carl Carlson|Lenny Leonard
+M|Quel est le nom du propriétaire de la centrale nucléaire de Springfield ?|Monsieur Burns|Smithers|Krusty|Flanders
+M|Comment s'appelle la petite dernière de la famille Simpson ?|Maggie|Lisa|Marge|Patty
+M|Quelle série d'animation pour adultes se déroule dans une petite ville du Colorado ?|South Park|King of the Hill|Family Guy|Bob's Burgers
+M|Dans « South Park », quel personnage meurt dans presque chaque épisode des premières saisons ?|Kenny|Cartman|Kyle|Stan
+M|Quelle série d'animation se déroule en l'an 3000 avec Fry et Bender ?|Futurama|Rick et Morty|Les Jetson|Final Space
+M|Quel est le nom du robot alcoolique de « Futurama » ?|Bender|Marvin|Robby|Calculon
+M|Quelle série de Netflix suit l'histoire de Pablo Escobar ?|Narcos|El Chapo|Queen of the South|Sicario
+M|Quelle série met en scène une famille contrainte de blanchir l'argent d'un cartel dans les monts Ozark ?|Ozark|Breaking Bad|Bloodline|Yellowstone
+M|Quelle série suit la famille Dutton, propriétaire d'un ranch dans le Montana ?|Yellowstone|Longmire|Justified|Heartland
+M|Quel acteur joue John Dutton dans « Yellowstone » ?|Kevin Costner|Harrison Ford|Jeff Bridges|Tom Selleck
+M|Quelle série suit une famille anglaise et ses domestiques au début du XXe siècle ?|Downton Abbey|The Crown|Bridgerton|Belgravia
+M|Quelle série suit une infirmière de 1945 transportée dans l'Écosse du XVIIIe siècle ?|Outlander|Poldark|The Last Kingdom|Highlander
+M|Quelle série de Netflix suit Joe Goldberg, un libraire obsessionnel ?|You|Dexter|Mindhunter|Hannibal

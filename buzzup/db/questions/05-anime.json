@@ -1,0 +1,3633 @@
+{
+ "code": "anime",
+ "titre": "Animé et manga",
+ "theme": "Animé",
+ "icone": "anime",
+ "ordre": 5,
+ "description": "Mangas, animés japonais et studios d’animation.",
+ "questions": [
+  {
+   "cle": "anime-0001",
+   "texte": "Quel est le rêve de Luffy dans « One Piece » ?",
+   "choix": [
+    "Devenir le roi des pirates",
+    "Devenir Hokage",
+    "Devenir maître Pokémon",
+    "Devenir le plus grand sabreur"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0002",
+   "texte": "Quel fruit du démon a mangé Luffy ?",
+   "choix": [
+    "Un fruit qui rend son corps élastique",
+    "Un fruit qui donne le feu",
+    "Un fruit qui permet de voler",
+    "Un fruit qui rend invisible"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0003",
+   "texte": "Quel est le rêve de Naruto ?",
+   "choix": [
+    "Devenir roi des pirates",
+    "Devenir chasseur",
+    "Devenir Hokage",
+    "Devenir alchimiste"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0004",
+   "texte": "Quel démon est scellé en Naruto ?",
+   "choix": [
+    "Le dragon à trois têtes",
+    "Le loup blanc",
+    "Le tigre de feu",
+    "Le renard à neuf queues"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0005",
+   "texte": "Dans « Dragon Ball », comment s'appelle le héros aux cheveux en pétard ?",
+   "choix": [
+    "Vegeta",
+    "Krilin",
+    "Piccolo",
+    "Son Goku"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0006",
+   "texte": "Combien de boules de cristal faut-il réunir dans « Dragon Ball » ?",
+   "choix": [
+    "Cinq",
+    "Sept",
+    "Neuf",
+    "Douze"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0007",
+   "texte": "Comment s'appelle le dragon qui exauce les vœux dans « Dragon Ball » ?",
+   "choix": [
+    "Shenron",
+    "Smaug",
+    "Bahamut",
+    "Rayquaza"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0008",
+   "texte": "Quelle transformation rend les cheveux de Goku blonds ?",
+   "choix": [
+    "Kaioken",
+    "Ultra Instinct",
+    "Oozaru",
+    "Super Saiyan"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0009",
+   "texte": "Quel Pokémon jaune accompagne Sacha ?",
+   "choix": [
+    "Évoli",
+    "Rondoudou",
+    "Pikachu",
+    "Psykokwak"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0010",
+   "texte": "Comment s'appelle le Pokémon de départ de type Feu de la première génération ?",
+   "choix": [
+    "Bulbizarre",
+    "Carapuce",
+    "Salamèche",
+    "Goupix"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0011",
+   "texte": "Dans « Pokémon », quel est le cri de ralliement « Attrapez-les… » ?",
+   "choix": [
+    "… vite !",
+    "… un par un !",
+    "… tous !",
+    "… avant les autres !"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0012",
+   "texte": "Comment s'appelle le trio de méchants qui poursuit Pikachu ?",
+   "choix": [
+    "La Team Galaxie",
+    "La Team Rocket",
+    "La Team Aqua",
+    "La Team Plasma"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0013",
+   "texte": "Quel animé suit des titans mangeurs d'hommes ?",
+   "choix": [
+    "L'Attaque des Titans",
+    "Demon Slayer",
+    "Tokyo Ghoul",
+    "Parasyte"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0014",
+   "texte": "Comment s'appelle le héros de « L'Attaque des Titans » ?",
+   "choix": [
+    "Levi Ackerman",
+    "Armin Arlert",
+    "Eren Jäger",
+    "Reiner Braun"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0015",
+   "texte": "Quel animé suit un garçon qui devient pourfendeur de démons pour sauver sa sœur ?",
+   "choix": [
+    "Jujutsu Kaisen",
+    "Demon Slayer",
+    "Bleach",
+    "Chainsaw Man"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0016",
+   "texte": "Comment s'appelle la sœur de Tanjiro dans « Demon Slayer » ?",
+   "choix": [
+    "Kanao",
+    "Shinobu",
+    "Nezuko",
+    "Mitsuri"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0017",
+   "texte": "Que porte Nezuko dans sa bouche ?",
+   "choix": [
+    "Un masque",
+    "Un foulard",
+    "Une sucette",
+    "Un bambou"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0018",
+   "texte": "Dans « Death Note », que se passe-t-il quand on écrit un nom dans le cahier ?",
+   "choix": [
+    "La personne disparaît",
+    "La personne meurt",
+    "La personne obéit",
+    "La personne oublie tout"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0019",
+   "texte": "Comment s'appelle le héros de « Death Note » ?",
+   "choix": [
+    "Light Yagami",
+    "L Lawliet",
+    "Ryuk",
+    "Near"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0020",
+   "texte": "Quel fruit adore le dieu de la mort Ryuk ?",
+   "choix": [
+    "Les fraises",
+    "Les cerises",
+    "Les bananes",
+    "Les pommes"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0021",
+   "texte": "Quel animé suit des chasseurs de primes à bord du vaisseau Bebop ?",
+   "choix": [
+    "Space Dandy",
+    "Outlaw Star",
+    "Cowboy Bebop",
+    "Trigun"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0022",
+   "texte": "Quel animé suit Saitama, un héros qui bat tout le monde d'un seul coup de poing ?",
+   "choix": [
+    "One Punch Man",
+    "Mob Psycho 100",
+    "My Hero Academia",
+    "Hunter × Hunter"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0023",
+   "texte": "Pourquoi Saitama est-il chauve ?",
+   "choix": [
+    "Il est né ainsi",
+    "À cause d'un sort",
+    "À cause de son entraînement intensif",
+    "Il se rase pour un pari"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0024",
+   "texte": "Quel animé se déroule dans une école de héros où presque tout le monde a un « Alter » ?",
+   "choix": [
+    "One Punch Man",
+    "Black Clover",
+    "My Hero Academia",
+    "Fire Force"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0025",
+   "texte": "Comment s'appelle le héros sans pouvoir au départ de « My Hero Academia » ?",
+   "choix": [
+    "Katsuki Bakugo",
+    "Shoto Todoroki",
+    "Izuku Midoriya",
+    "All Might"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0026",
+   "texte": "Quel studio japonais a réalisé « Mon voisin Totoro » ?",
+   "choix": [
+    "Toei Animation",
+    "Studio Pierrot",
+    "Studio Ghibli",
+    "Madhouse"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0027",
+   "texte": "Quel étrange véhicule transporte les héroïnes dans « Mon voisin Totoro » ?",
+   "choix": [
+    "Le Chatbus",
+    "Le Hibou volant",
+    "Le Chientrain",
+    "Le Dragobus"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0028",
+   "texte": "Comment s'appelle la petite sorcière qui livre des colis dans un film de Miyazaki ?",
+   "choix": [
+    "Chihiro",
+    "Sophie",
+    "Kiki",
+    "Nausicaä"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0029",
+   "texte": "Quel est le nom du chat noir de Kiki ?",
+   "choix": [
+    "Luna",
+    "Jiji",
+    "Salem",
+    "Totoro"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0030",
+   "texte": "Quelle héroïne d'animé se transforme pour punir « au nom de la Lune » ?",
+   "choix": [
+    "Card Captor Sakura",
+    "Sailor Moon",
+    "Lady Oscar",
+    "Cutie Honey"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0031",
+   "texte": "Quel est le nom du chat noir de Sailor Moon ?",
+   "choix": [
+    "Artemis",
+    "Diana",
+    "Luna",
+    "Jiji"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0032",
+   "texte": "Quel animé suit des chevaliers protégeant la déesse Athéna ?",
+   "choix": [
+    "Les Chevaliers du Zodiaque",
+    "Saint Seiya Omega",
+    "Fullmetal Alchemist",
+    "Les Mystérieuses Cités d'or"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0033",
+   "texte": "Quel est le signe zodiacal de l'armure de Seiya ?",
+   "choix": [
+    "Dragon",
+    "Pégase",
+    "Cygne",
+    "Phénix"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0034",
+   "texte": "Quel animé suit des joueurs de football japonais, Olive et Tom ?",
+   "choix": [
+    "Haikyu!!",
+    "Olive et Tom",
+    "Slam Dunk",
+    "Kuroko's Basket"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0035",
+   "texte": "Comment s'appelle Olive dans la version japonaise ?",
+   "choix": [
+    "Tsubasa Ozora",
+    "Taro Misaki",
+    "Kojiro Hyuga",
+    "Genzo Wakabayashi"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0036",
+   "texte": "Quel animé suit une équipe de volley-ball de lycée avec Hinata ?",
+   "choix": [
+    "Haikyu!!",
+    "Kuroko's Basket",
+    "Slam Dunk",
+    "Blue Lock"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0037",
+   "texte": "Quel animé de 2022 suit des attaquants de football dans un centre d'entraînement spécial ?",
+   "choix": [
+    "Olive et Tom",
+    "Blue Lock",
+    "Ao Ashi",
+    "Inazuma Eleven"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0038",
+   "texte": "Comment s'appelle le premier fils de Goku ?",
+   "choix": [
+    "Goten",
+    "Gohan",
+    "Trunks",
+    "Pan"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0039",
+   "texte": "Comment s'appelle le prince des Saiyans, rival de Goku ?",
+   "choix": [
+    "Vegeta",
+    "Broly",
+    "Freezer",
+    "Cell"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0040",
+   "texte": "Quel méchant de « Dragon Ball Z » a détruit la planète des Saiyans ?",
+   "choix": [
+    "Freezer",
+    "Cell",
+    "Boo",
+    "Cooler"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0041",
+   "texte": "Quel est le mot japonais pour désigner une bande dessinée ?",
+   "choix": [
+    "Anime",
+    "Kawaii",
+    "Otaku",
+    "Manga"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0042",
+   "texte": "Comment appelle-t-on un dessin animé japonais ?",
+   "choix": [
+    "Un manhwa",
+    "Un animé",
+    "Un webtoon",
+    "Un cosplay"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0043",
+   "texte": "Comment appelle-t-on le fait de se déguiser en personnage de manga ?",
+   "choix": [
+    "Le kawaii",
+    "Le chibi",
+    "Le cosplay",
+    "Le fan art"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0044",
+   "texte": "Dans quel sens lit-on traditionnellement un manga ?",
+   "choix": [
+    "De droite à gauche",
+    "De gauche à droite",
+    "De bas en haut",
+    "En diagonale"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0045",
+   "texte": "Quel animé suit Edward et Alphonse Elric, deux frères alchimistes ?",
+   "choix": [
+    "D.Gray-man",
+    "Fullmetal Alchemist",
+    "Soul Eater",
+    "Blue Exorcist"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0046",
+   "texte": "Dans quoi l'âme d'Alphonse Elric est-elle attachée ?",
+   "choix": [
+    "Une poupée",
+    "Une épée",
+    "Un livre",
+    "Une armure"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0047",
+   "texte": "Quel animé suit Gon, qui veut retrouver son père chasseur ?",
+   "choix": [
+    "Naruto",
+    "Fairy Tail",
+    "Black Clover",
+    "Hunter × Hunter"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0048",
+   "texte": "Quel est le nom du meilleur ami de Naruto devenu son rival ?",
+   "choix": [
+    "Kakashi",
+    "Shikamaru",
+    "Rock Lee",
+    "Sasuke"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0049",
+   "texte": "Qui est le professeur de l'équipe 7 dans « Naruto » ?",
+   "choix": [
+    "Jiraiya",
+    "Kakashi",
+    "Iruka",
+    "Gai"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0050",
+   "texte": "Quel plat préfère Naruto ?",
+   "choix": [
+    "Les ramen",
+    "Les sushis",
+    "Les onigiri",
+    "Les gyozas"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0051",
+   "texte": "Quel personnage de « One Piece » est un épéiste qui manie trois sabres ?",
+   "choix": [
+    "Zoro",
+    "Sanji",
+    "Usopp",
+    "Brook"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0052",
+   "texte": "Quel est le métier de Sanji dans l'équipage de Luffy ?",
+   "choix": [
+    "Navigateur",
+    "Médecin",
+    "Cuisinier",
+    "Charpentier"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0053",
+   "texte": "Quel animal est Chopper, le médecin de « One Piece » ?",
+   "choix": [
+    "Un ours",
+    "Un chien",
+    "Un raton laveur",
+    "Un renne"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0054",
+   "texte": "Comment s'appelle l'équipage de Luffy ?",
+   "choix": [
+    "L'équipage de Barbe Blanche",
+    "L'équipage du Chapeau de paille",
+    "L'équipage du Roux",
+    "L'équipage de Barbe Noire"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0055",
+   "texte": "Quel est le nom du navire actuel de l'équipage de Luffy ?",
+   "choix": [
+    "Le Vogue Merry",
+    "Le Thousand Sunny",
+    "Le Moby Dick",
+    "Le Red Force"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0056",
+   "texte": "Quel animé met en scène Ichigo Kurosaki, un shinigami remplaçant ?",
+   "choix": [
+    "Bleach",
+    "Jujutsu Kaisen",
+    "Naruto",
+    "Soul Eater"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0057",
+   "texte": "Quel animé suit Yuji Itadori, qui avale un doigt de Sukuna ?",
+   "choix": [
+    "Chainsaw Man",
+    "Demon Slayer",
+    "Jujutsu Kaisen",
+    "Hell's Paradise"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0058",
+   "texte": "Quel enseignant aux yeux bandés est le plus puissant exorciste de « Jujutsu Kaisen » ?",
+   "choix": [
+    "Kento Nanami",
+    "Satoru Gojo",
+    "Suguru Geto",
+    "Megumi Fushiguro"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0059",
+   "texte": "Quel animé suit Denji, qui fusionne avec son chien-démon tronçonneuse ?",
+   "choix": [
+    "Jujutsu Kaisen",
+    "Chainsaw Man",
+    "Fire Force",
+    "Devilman"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0060",
+   "texte": "Quel animé met en scène la famille Forger, avec un espion, une tueuse et une télépathe ?",
+   "choix": [
+    "Mashle",
+    "Spy × Family",
+    "Kaguya-sama",
+    "Oshi no Ko"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0061",
+   "texte": "Comment s'appelle la petite fille télépathe de « Spy × Family » ?",
+   "choix": [
+    "Anya",
+    "Yor",
+    "Becky",
+    "Bond"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0062",
+   "texte": "Quel animal est Bond dans « Spy × Family » ?",
+   "choix": [
+    "Un chien",
+    "Un chat",
+    "Un hibou",
+    "Un hamster"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0063",
+   "texte": "Quel animé suit Frieren, une elfe magicienne après la victoire contre le roi démon ?",
+   "choix": [
+    "Mushoku Tensei",
+    "Frieren",
+    "Re:Zero",
+    "Made in Abyss"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0064",
+   "texte": "Quel animé suit un garçon réincarné en slime ?",
+   "choix": [
+    "Moi, quand je me réincarne en Slime",
+    "Re:Zero",
+    "Overlord",
+    "Konosuba"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0065",
+   "texte": "Quel animé suit Kirito, prisonnier d'un jeu en réalité virtuelle ?",
+   "choix": [
+    "Log Horizon",
+    ".hack//Sign",
+    "No Game No Life",
+    "Sword Art Online"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0066",
+   "texte": "Quel détective privé dragueur, « nettoyeur » de Tokyo, est un héros d'animé des années 1980 ?",
+   "choix": [
+    "Cobra",
+    "Kenshiro",
+    "Lupin",
+    "Nicky Larson"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0067",
+   "texte": "Comment s'appelle Nicky Larson dans la version japonaise ?",
+   "choix": [
+    "Ryu Saeba",
+    "Kenshiro",
+    "Cobra",
+    "Ryo Saeba"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0068",
+   "texte": "Quel animé suit trois sœurs cambrioleuses ?",
+   "choix": [
+    "Cat's Eye",
+    "Sailor Moon",
+    "Lupin III",
+    "Nicky Larson"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0069",
+   "texte": "Quel héros de « Ken le survivant » dit « Tu ne le sais pas encore, mais tu es déjà mort » ?",
+   "choix": [
+    "Raoh",
+    "Shin",
+    "Kenshiro",
+    "Rei"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0070",
+   "texte": "Quel animé des années 1970 suit un robot géant piloté par Actarus ?",
+   "choix": [
+    "Mazinger Z",
+    "Gundam",
+    "Goldorak",
+    "Voltron"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0071",
+   "texte": "Quel robot géant est piloté par Amuro Ray ?",
+   "choix": [
+    "Goldorak",
+    "Evangelion",
+    "Macross",
+    "Gundam"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0072",
+   "texte": "Quel animé suit Shinji Ikari, pilote d'un robot géant ?",
+   "choix": [
+    "Neon Genesis Evangelion",
+    "Gundam",
+    "Code Geass",
+    "Macross"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0073",
+   "texte": "Quel animé des années 1980 montre une orpheline japonaise aux tresses blondes, Candy ?",
+   "choix": [
+    "Heidi",
+    "Princesse Sarah",
+    "Candy",
+    "Lady Oscar"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0074",
+   "texte": "Quel animé se déroule dans les Alpes suisses avec une petite fille et son grand-père ?",
+   "choix": [
+    "Candy",
+    "Les Mystérieuses Cités d'or",
+    "Anne aux pignons verts",
+    "Heidi"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0075",
+   "texte": "Quel animé franco-japonais suit Esteban à la recherche des cités d'or ?",
+   "choix": [
+    "Ulysse 31",
+    "Il était une fois… l'Espace",
+    "Les Mystérieuses Cités d'or",
+    "Inspecteur Gadget"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0076",
+   "texte": "Quel animé franco-japonais revisite l'Odyssée dans l'espace ?",
+   "choix": [
+    "Ulysse 31",
+    "Albator",
+    "Capitaine Flam",
+    "Cobra"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0077",
+   "texte": "Quel pirate de l'espace commande l'Arcadia ?",
+   "choix": [
+    "Cobra",
+    "Albator",
+    "Capitaine Flam",
+    "Harlock Junior"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0078",
+   "texte": "Comment s'appelle le vieux maître de Goku qui vit sur une petite île ?",
+   "choix": [
+    "Kaïo",
+    "Dende",
+    "Tortue Géniale",
+    "Piccolo"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0079",
+   "texte": "Quel animé suit des enfants accompagnés de créatures numériques ?",
+   "choix": [
+    "Pokémon",
+    "Digimon Adventure",
+    "Monster Rancher",
+    "Yo-kai Watch"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0080",
+   "texte": "Quel animé suit des duellistes de cartes dont Yugi Muto ?",
+   "choix": [
+    "Yu-Gi-Oh!",
+    "Beyblade",
+    "Bakugan",
+    "Duel Masters"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0081",
+   "texte": "Quel animé met en scène des toupies de combat ?",
+   "choix": [
+    "Bakugan",
+    "Yu-Gi-Oh!",
+    "Beyblade",
+    "Battle B-Daman"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0082",
+   "texte": "Quel est le cri de guerre de « Beyblade » au lancement des toupies ?",
+   "choix": [
+    "Let it rip !",
+    "Go Beyblade !",
+    "À l'attaque !",
+    "Toupie, go !"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0083",
+   "texte": "Quel animé suit Inuyasha, mi-homme mi-démon chien ?",
+   "choix": [
+    "Inuyasha",
+    "Ranma ½",
+    "Kenshin",
+    "Yu Yu Hakusho"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0084",
+   "texte": "Quel animé suit Ranma, qui se transforme en fille au contact de l'eau froide ?",
+   "choix": [
+    "Inuyasha",
+    "Ranma ½",
+    "Urusei Yatsura",
+    "Maison Ikkoku"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0085",
+   "texte": "Quel animé de Ghibli suit une fille dont les parents sont transformés en cochons ?",
+   "choix": [
+    "Ponyo",
+    "Princesse Mononoké",
+    "Arrietty",
+    "Le Voyage de Chihiro"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0086",
+   "texte": "Quel film de Ghibli suit une petite fille-poisson qui veut devenir humaine ?",
+   "choix": [
+    "Le Château dans le ciel",
+    "Porco Rosso",
+    "Arrietty",
+    "Ponyo sur la falaise"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0087",
+   "texte": "Quel film de Ghibli met en scène un aviateur transformé en cochon ?",
+   "choix": [
+    "Porco Rosso",
+    "Le vent se lève",
+    "Nausicaä",
+    "Le Château dans le ciel"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0088",
+   "texte": "Quel film de Ghibli suit une jeune fille qui vit dans le monde des petits « chapardeurs » ?",
+   "choix": [
+    "Arrietty",
+    "Ponyo",
+    "Kiki",
+    "Totoro"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0089",
+   "texte": "Quel animé suit Kenshin, un ancien assassin devenu vagabond au sabre à lame inversée ?",
+   "choix": [
+    "Samurai Champloo",
+    "Kenshin le vagabond",
+    "Gintama",
+    "Inuyasha"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0090",
+   "texte": "Quel est le genre de manga destiné aux jeunes garçons ?",
+   "choix": [
+    "Le shōnen",
+    "Le shōjo",
+    "Le seinen",
+    "Le josei"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0091",
+   "texte": "Quel genre de manga s'adresse plutôt aux jeunes filles ?",
+   "choix": [
+    "Le shōjo",
+    "Le shōnen",
+    "Le seinen",
+    "Le kodomo"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0092",
+   "texte": "Quel magazine japonais publie « One Piece » ?",
+   "choix": [
+    "Weekly Shōnen Jump",
+    "Shōnen Magazine",
+    "Young Jump",
+    "Ribon"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0093",
+   "texte": "Quel mangaka a créé « Dragon Ball » ?",
+   "choix": [
+    "Akira Toriyama",
+    "Eiichirō Oda",
+    "Masashi Kishimoto",
+    "Rumiko Takahashi"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0094",
+   "texte": "Quel mangaka a créé « One Piece » ?",
+   "choix": [
+    "Eiichirō Oda",
+    "Akira Toriyama",
+    "Tite Kubo",
+    "Hajime Isayama"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0095",
+   "texte": "Quel mangaka a créé « Naruto » ?",
+   "choix": [
+    "Eiichirō Oda",
+    "Yoshihiro Togashi",
+    "Masashi Kishimoto",
+    "Kōhei Horikoshi"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0096",
+   "texte": "Comment s'appelle la forme la plus puissante de Luffy, révélée dans l'arc du pays des Wa ?",
+   "choix": [
+    "Gear 5",
+    "Gear 4",
+    "Gear 3",
+    "Gear 2"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0097",
+   "texte": "Quel voleur gentleman, petit-fils d'Arsène Lupin, est un héros d'animé ?",
+   "choix": [
+    "Nicky Larson",
+    "Cobra",
+    "Lupin III",
+    "Kaito Kid"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0098",
+   "texte": "Quel animé suit un jeune détective rajeuni en enfant, Conan ?",
+   "choix": [
+    "Death Note",
+    "Détective Conan",
+    "Moriarty",
+    "Psycho-Pass"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0099",
+   "texte": "Quel animé suit Doraemon, un chat-robot venu du futur ?",
+   "choix": [
+    "Astro Boy",
+    "Doraemon",
+    "Hamtaro",
+    "Chi"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0100",
+   "texte": "Quel robot garçon créé par Osamu Tezuka est un pionnier de l'animé ?",
+   "choix": [
+    "Goldorak",
+    "Gundam",
+    "Astro",
+    "Doraemon"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "anime-0101",
+   "texte": "En quelle année le manga « One Piece » a-t-il commencé ?",
+   "choix": [
+    "1997",
+    "1994",
+    "2000",
+    "2003"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0102",
+   "texte": "Comment s'appelle le trésor légendaire de « One Piece » ?",
+   "choix": [
+    "Le Grand Line",
+    "Le Rio Ponéglyphe",
+    "Le One Piece",
+    "Le trésor de Roger"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0103",
+   "texte": "Quel pirate a lancé la grande ère de la piraterie dans « One Piece » ?",
+   "choix": [
+    "Barbe Blanche",
+    "Shanks",
+    "Barbe Noire",
+    "Gol D. Roger"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0104",
+   "texte": "Qui a donné son chapeau de paille à Luffy ?",
+   "choix": [
+    "Gol D. Roger",
+    "Garp",
+    "Ace",
+    "Shanks"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0105",
+   "texte": "Quel est le lien entre Luffy et Ace ?",
+   "choix": [
+    "Ils sont cousins",
+    "Ace est son père",
+    "Ils sont rivaux",
+    "Ils sont frères adoptifs"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0106",
+   "texte": "Quel personnage de « One Piece » est la navigatrice de l'équipage ?",
+   "choix": [
+    "Robin",
+    "Nami",
+    "Vivi",
+    "Hancock"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0107",
+   "texte": "Quel personnage de « One Piece » peut faire pousser des bras sur n'importe quelle surface ?",
+   "choix": [
+    "Nami",
+    "Nico Robin",
+    "Boa Hancock",
+    "Perona"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0108",
+   "texte": "Quel squelette musicien rejoint l'équipage de Luffy ?",
+   "choix": [
+    "Brook",
+    "Franky",
+    "Jinbe",
+    "Laboon"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0109",
+   "texte": "Comment s'appelle la mer la plus dangereuse de « One Piece » ?",
+   "choix": [
+    "Grand Line",
+    "East Blue",
+    "Red Line",
+    "Calm Belt"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0110",
+   "texte": "Quel est le nom du village natal de Naruto ?",
+   "choix": [
+    "Suna",
+    "Kiri",
+    "Kumo",
+    "Konoha"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0111",
+   "texte": "Comment s'appelle l'organisation de ninjas criminels aux manteaux à nuages rouges ?",
+   "choix": [
+    "L'Anbu",
+    "L'Akatsuki",
+    "La Racine",
+    "Les Sept Épéistes"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0112",
+   "texte": "Quel est le frère aîné de Sasuke ?",
+   "choix": [
+    "Itachi",
+    "Obito",
+    "Madara",
+    "Shisui"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0113",
+   "texte": "Quel est le nom du fils de Naruto dans « Boruto » ?",
+   "choix": [
+    "Himawari",
+    "Boruto",
+    "Kawaki",
+    "Mitsuki"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0114",
+   "texte": "Quel pouvoir oculaire possède le clan Uchiwa ?",
+   "choix": [
+    "Le Byakugan",
+    "Le Sharingan",
+    "Le Rinnegan",
+    "Le Tenseigan"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0115",
+   "texte": "Quel est le nom de la technique de clonage favorite de Naruto ?",
+   "choix": [
+    "Le Rasengan",
+    "Le Chidori",
+    "Le multiclonage",
+    "L'Amaterasu"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0116",
+   "texte": "Quelle technique Naruto a-t-il apprise de Jiraiya ?",
+   "choix": [
+    "Le Chidori",
+    "Le Kamui",
+    "Le Susanoo",
+    "Le Rasengan"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0117",
+   "texte": "Quel méchant de « Dragon Ball Z » se transforme en absorbant des androïdes ?",
+   "choix": [
+    "Cell",
+    "Freezer",
+    "Boo",
+    "Broly"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0118",
+   "texte": "Comment s'appelle la technique la plus célèbre de Goku ?",
+   "choix": [
+    "Le Final Flash",
+    "Le Kamehameha",
+    "Le Makankosappo",
+    "Le Kienzan"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0119",
+   "texte": "Comment s'appelle la fusion de Goku et Vegeta avec les boucles d'oreilles Potara ?",
+   "choix": [
+    "Gogeta",
+    "Gotenks",
+    "Vegetto",
+    "Kefla"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0120",
+   "texte": "Quelle fusion naît de la danse de Goten et Trunks ?",
+   "choix": [
+    "Vegetto",
+    "Gotenks",
+    "Gogeta",
+    "Gohanks"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0121",
+   "texte": "Quel est le nom de la mère de Gohan ?",
+   "choix": [
+    "Bulma",
+    "Videl",
+    "Lunch",
+    "Chichi"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0122",
+   "texte": "Quelle entreprise dirige la famille de Bulma ?",
+   "choix": [
+    "Red Ribbon",
+    "Kame House",
+    "Saiyan Corp",
+    "Capsule Corporation"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0123",
+   "texte": "Quel mangaka de « Dragon Ball » est décédé en 2024 ?",
+   "choix": [
+    "Eiichirō Oda",
+    "Masashi Kishimoto",
+    "Takeshi Obata",
+    "Akira Toriyama"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "anime-0124",
+   "texte": "Quel animé « Dragon Ball » est sorti en 2024 pour les 40 ans de la saga ?",
+   "choix": [
+    "Dragon Ball Super Hero",
+    "Dragon Ball Heroes",
+    "Dragon Ball Kai",
+    "Dragon Ball Daima"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "anime-0125",
+   "texte": "Combien de types existait-il dans la première génération de Pokémon ?",
+   "choix": [
+    "15",
+    "18",
+    "12",
+    "17"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0126",
+   "texte": "Combien de Pokémon comptait la première génération ?",
+   "choix": [
+    "150",
+    "100",
+    "151",
+    "251"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0127",
+   "texte": "Quel Pokémon est le numéro 1 du Pokédex national ?",
+   "choix": [
+    "Bulbizarre",
+    "Pikachu",
+    "Mew",
+    "Arceus"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0128",
+   "texte": "Quel Pokémon légendaire est un clone créé à partir de Mew ?",
+   "choix": [
+    "Mew",
+    "Arceus",
+    "Mewtwo",
+    "Deoxys"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0129",
+   "texte": "En quelle année Sacha est-il devenu champion du monde Pokémon dans l'animé ?",
+   "choix": [
+    "2022",
+    "2019",
+    "2016",
+    "2024"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2022
+  },
+  {
+   "cle": "anime-0130",
+   "texte": "Comment s'appellent les nouveaux héros de l'animé Pokémon après Sacha ?",
+   "choix": [
+    "Max et Flora",
+    "Pierre et Ondine",
+    "Liko et Roy",
+    "Serena et Lem"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2023
+  },
+  {
+   "cle": "anime-0131",
+   "texte": "Quel est le nom du Pokémon que Sacha a eu en premier ?",
+   "choix": [
+    "Salamèche",
+    "Carapuce",
+    "Roucool",
+    "Pikachu"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0132",
+   "texte": "Quel est le nom du mur qui protège l'humanité en premier dans « L'Attaque des Titans » ?",
+   "choix": [
+    "Rose",
+    "Sina",
+    "Paradis",
+    "Maria"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0133",
+   "texte": "Quel titan Eren peut-il devenir au début de l'histoire ?",
+   "choix": [
+    "Le Titan Colossal",
+    "Le Titan Cuirassé",
+    "Le Titan Bestial",
+    "Le Titan Assaillant"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0134",
+   "texte": "Qui est le capitaine considéré comme le soldat le plus fort de l'humanité ?",
+   "choix": [
+    "Livaï",
+    "Erwin",
+    "Hansi",
+    "Mikasa"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0135",
+   "texte": "Quel équipement permet aux soldats de « L'Attaque des Titans » de voler ?",
+   "choix": [
+    "Le jetpack",
+    "Les ailes de liberté",
+    "L'équipement tridimensionnel",
+    "Le grappin simple"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0136",
+   "texte": "Quel est le symbole du Bataillon d'exploration ?",
+   "choix": [
+    "La rose",
+    "Les ailes de la liberté",
+    "La licorne",
+    "Le lion"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0137",
+   "texte": "Quel mangaka a créé « L'Attaque des Titans » ?",
+   "choix": [
+    "Tite Kubo",
+    "Hajime Isayama",
+    "Yoshihiro Togashi",
+    "Kentarō Miura"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0138",
+   "texte": "Quel film de « Demon Slayer » est devenu en 2020 le plus gros succès du cinéma japonais ?",
+   "choix": [
+    "La Forteresse infinie",
+    "Le Train de l'infini",
+    "Le Village des forgerons",
+    "Le Quartier des plaisirs"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2020
+  },
+  {
+   "cle": "anime-0139",
+   "texte": "Quel film « Demon Slayer » sorti en 2025 a battu des records mondiaux pour un animé ?",
+   "choix": [
+    "Le Train de l'infini",
+    "Le Village des forgerons",
+    "Hashira Training",
+    "La Forteresse infinie"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "anime-0140",
+   "texte": "Comment s'appellent les plus puissants pourfendeurs de démons ?",
+   "choix": [
+    "Les Lunes",
+    "Les Généraux",
+    "Les Piliers",
+    "Les Sabres"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0141",
+   "texte": "Comment s'appelle le premier démon, ennemi principal de « Demon Slayer » ?",
+   "choix": [
+    "Akaza",
+    "Muzan Kibutsuji",
+    "Doma",
+    "Kokushibo"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0142",
+   "texte": "Quel souffle utilise principalement Tanjiro ?",
+   "choix": [
+    "Le souffle de l'eau",
+    "Le souffle du tonnerre",
+    "Le souffle de la flamme",
+    "Le souffle de la bête"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0143",
+   "texte": "Quel personnage de « Demon Slayer » porte une tête de sanglier ?",
+   "choix": [
+    "Zenitsu",
+    "Genya",
+    "Murata",
+    "Inosuke"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0144",
+   "texte": "Comment s'appelle le détective génial qui traque Kira dans « Death Note » ?",
+   "choix": [
+    "Near",
+    "Mello",
+    "Matsuda",
+    "L"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0145",
+   "texte": "Combien de secondes après l'écriture d'un nom dans le Death Note survient la crise cardiaque, par défaut ?",
+   "choix": [
+    "10 secondes",
+    "40 secondes",
+    "60 secondes",
+    "6 minutes"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0146",
+   "texte": "Quel animé de Satoshi Kon met en scène une chanteuse pop devenue actrice harcelée ?",
+   "choix": [
+    "Paprika",
+    "Millennium Actress",
+    "Tokyo Godfathers",
+    "Perfect Blue"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0147",
+   "texte": "Quel film d'animation de 1988 se déroule dans un Néo-Tokyo post-apocalyptique ?",
+   "choix": [
+    "Akira",
+    "Ghost in the Shell",
+    "Patlabor",
+    "Metropolis"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0148",
+   "texte": "Quel est le nom du héros motard d'« Akira » ?",
+   "choix": [
+    "Tetsuo",
+    "Kei",
+    "Kaori",
+    "Kaneda"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0149",
+   "texte": "Quel film d'animation de 1995 suit la major Motoko Kusanagi ?",
+   "choix": [
+    "Akira",
+    "Appleseed",
+    "Ghost in the Shell",
+    "Psycho-Pass"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0150",
+   "texte": "Quel réalisateur a signé « Your Name » et « Suzume » ?",
+   "choix": [
+    "Mamoru Hosoda",
+    "Hayao Miyazaki",
+    "Naoko Yamada",
+    "Makoto Shinkai"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0151",
+   "texte": "Quel réalisateur a signé « Les Enfants loups, Ame et Yuki » et « Belle » ?",
+   "choix": [
+    "Makoto Shinkai",
+    "Satoshi Kon",
+    "Mamoru Hosoda",
+    "Hideaki Anno"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0152",
+   "texte": "Quel film de Miyazaki a remporté l'Oscar du meilleur film d'animation en 2024 ?",
+   "choix": [
+    "Le vent se lève",
+    "Ponyo",
+    "Le Château ambulant",
+    "Le Garçon et le Héron"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "anime-0153",
+   "texte": "Quel est le titre français du film « Hauru no ugoku shiro » de Miyazaki ?",
+   "choix": [
+    "Le Château dans le ciel",
+    "Le Château de Cagliostro",
+    "Le Château des secrets",
+    "Le Château ambulant"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0154",
+   "texte": "Quel personnage est un démon du feu dans « Le Château ambulant » ?",
+   "choix": [
+    "Calcifer",
+    "Hauru",
+    "Navet",
+    "Markl"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0155",
+   "texte": "Quel film de Ghibli met en scène la forêt, le dieu-cerf et une jeune fille élevée par des loups ?",
+   "choix": [
+    "Princesse Mononoké",
+    "Nausicaä",
+    "Le Voyage de Chihiro",
+    "Pompoko"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0156",
+   "texte": "Quel film de Ghibli d'Isao Takahata suit deux orphelins pendant la guerre ?",
+   "choix": [
+    "Souvenirs goutte à goutte",
+    "Le Conte de la princesse Kaguya",
+    "Pompoko",
+    "Le Tombeau des lucioles"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0157",
+   "texte": "Quel personnage sans visage suit Chihiro dans les bains ?",
+   "choix": [
+    "Kamaji",
+    "Yubaba",
+    "Bô",
+    "Le Sans-Visage"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0158",
+   "texte": "Quelle est la profession de Kiki dans « Kiki la petite sorcière » ?",
+   "choix": [
+    "Livreuse",
+    "Boulangère",
+    "Couturière",
+    "Fleuriste"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0159",
+   "texte": "Quel mangaka a créé « Hunter × Hunter » et « Yu Yu Hakusho » ?",
+   "choix": [
+    "Yoshihiro Togashi",
+    "Eiichirō Oda",
+    "Hiro Mashima",
+    "Akira Toriyama"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0160",
+   "texte": "Quel est le nom du meilleur ami de Gon dans « Hunter × Hunter » ?",
+   "choix": [
+    "Kurapika",
+    "Leorio",
+    "Killua",
+    "Hisoka"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0161",
+   "texte": "Quelle famille d'assassins est celle de Killua ?",
+   "choix": [
+    "Les Uchiwa",
+    "Les Elric",
+    "Les Zoldyck",
+    "Les Ackerman"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0162",
+   "texte": "Quel est le nom du capitaine de la 1re division du Gotei 13 dans « Bleach » ?",
+   "choix": [
+    "Yamamoto",
+    "Byakuya",
+    "Kenpachi",
+    "Aizen"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0163",
+   "texte": "Quel est le nom du sabre d'Ichigo Kurosaki ?",
+   "choix": [
+    "Zangetsu",
+    "Senbonzakura",
+    "Hyorinmaru",
+    "Ryujin Jakka"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0164",
+   "texte": "Quel est le nom de l'académie de « My Hero Academia » ?",
+   "choix": [
+    "U.A.",
+    "Shiketsu",
+    "Ketsubutsu",
+    "Hosu"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0165",
+   "texte": "Quel est l'Alter transmis à Izuku Midoriya ?",
+   "choix": [
+    "One For All",
+    "All For One",
+    "Explosion",
+    "Demi-froid demi-chaud"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0166",
+   "texte": "Quel est l'Alter de Katsuki Bakugo ?",
+   "choix": [
+    "Feu",
+    "Glace",
+    "Explosion",
+    "Durcissement"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0167",
+   "texte": "Quel est l'Alter du Héros n° 1 au début de « My Hero Academia » ?",
+   "choix": [
+    "All For One",
+    "Explosion",
+    "Hellflame",
+    "One For All"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0168",
+   "texte": "Quel est le nom de l'auteur de « Jujutsu Kaisen » ?",
+   "choix": [
+    "Gege Akutami",
+    "Tatsuki Fujimoto",
+    "Koyoharu Gotōge",
+    "Yūki Tabata"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0169",
+   "texte": "Quelle autrice a créé « Demon Slayer » ?",
+   "choix": [
+    "Koyoharu Gotōge",
+    "Rumiko Takahashi",
+    "Naoko Takeuchi",
+    "Hiromu Arakawa"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0170",
+   "texte": "Quelle autrice a créé « Fullmetal Alchemist » ?",
+   "choix": [
+    "Rumiko Takahashi",
+    "CLAMP",
+    "Hiromu Arakawa",
+    "Naoko Takeuchi"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0171",
+   "texte": "Quelle autrice a créé « Sailor Moon » ?",
+   "choix": [
+    "Rumiko Takahashi",
+    "Ai Yazawa",
+    "Naoko Takeuchi",
+    "Hiromu Arakawa"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0172",
+   "texte": "Quelle autrice a créé « Ranma ½ » et « Inuyasha » ?",
+   "choix": [
+    "Naoko Takeuchi",
+    "CLAMP",
+    "Ai Yazawa",
+    "Rumiko Takahashi"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0173",
+   "texte": "Quel principe d'alchimie gouverne « Fullmetal Alchemist » ?",
+   "choix": [
+    "La conservation de l'âme",
+    "La transmutation libre",
+    "L'échange équivalent",
+    "La pierre de vie"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0174",
+   "texte": "Quel est le surnom de Roy Mustang dans « Fullmetal Alchemist » ?",
+   "choix": [
+    "L'Alchimiste d'acier",
+    "L'Alchimiste écarlate",
+    "L'Alchimiste de flamme",
+    "L'Alchimiste de cristal"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0175",
+   "texte": "Quel est le prénom de Sailor Moon dans la version française d'origine ?",
+   "choix": [
+    "Usagi",
+    "Luna",
+    "Bunny",
+    "Rei"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0176",
+   "texte": "Quel animé de Netflix adapte « Sakamoto Days », un tueur à gages retraité devenu épicier ?",
+   "choix": [
+    "Spy × Family",
+    "Buddy Daddies",
+    "Sakamoto Days",
+    "Mission: Yozakura Family"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "anime-0177",
+   "texte": "Quel animé de 2024 suit Sung Jin-woo, un chasseur de rang E qui devient le plus fort ?",
+   "choix": [
+    "Kaiju n° 8",
+    "Solo Leveling",
+    "Wind Breaker",
+    "Dandadan"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "anime-0178",
+   "texte": "Quel animé de 2024 suit Momo et Okarun, entre fantômes et extraterrestres ?",
+   "choix": [
+    "Chainsaw Man",
+    "Mob Psycho 100",
+    "Dandadan",
+    "Kaiju n° 8"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "anime-0179",
+   "texte": "Quel animé suit Kafka Hibino, qui se transforme en monstre géant ?",
+   "choix": [
+    "Solo Leveling",
+    "Ultraman",
+    "Kaiju n° 8",
+    "Godzilla Singular Point"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "anime-0180",
+   "texte": "Quel animé de 2023 suit les jumeaux réincarnés d'une idole de la J-pop ?",
+   "choix": [
+    "Bocchi the Rock!",
+    "Oshi no Ko",
+    "Love Live!",
+    "Idolish7"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2023
+  },
+  {
+   "cle": "anime-0181",
+   "texte": "Quel est le titre de la chanson d'ouverture d'« Oshi no Ko » qui a cartonné en 2023 ?",
+   "choix": [
+    "Gurenge",
+    "Idol",
+    "Kick Back",
+    "Unravel"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2023
+  },
+  {
+   "cle": "anime-0182",
+   "texte": "Quel groupe a interprété « Idol », générique d'« Oshi no Ko » ?",
+   "choix": [
+    "LiSA",
+    "Kenshi Yonezu",
+    "Ado",
+    "YOASOBI"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2023
+  },
+  {
+   "cle": "anime-0183",
+   "texte": "Quelle chanteuse a interprété « Gurenge », générique de « Demon Slayer » ?",
+   "choix": [
+    "Aimer",
+    "LiSA",
+    "Ado",
+    "Eve"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0184",
+   "texte": "Quel chanteur a interprété « Kick Back », générique de « Chainsaw Man » ?",
+   "choix": [
+    "Kenshi Yonezu",
+    "Eve",
+    "King Gnu",
+    "Radwimps"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0185",
+   "texte": "Quel groupe a composé la musique de « Your Name » ?",
+   "choix": [
+    "One Ok Rock",
+    "Bump of Chicken",
+    "King Gnu",
+    "Radwimps"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0186",
+   "texte": "Quel compositeur signe la plupart des musiques de Miyazaki ?",
+   "choix": [
+    "Ryūichi Sakamoto",
+    "Yoko Kanno",
+    "Joe Hisaishi",
+    "Hiroyuki Sawano"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0187",
+   "texte": "Quelle compositrice a signé la musique de « Cowboy Bebop » ?",
+   "choix": [
+    "Yuki Kajiura",
+    "Joe Hisaishi",
+    "Kow Otani",
+    "Yoko Kanno"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0188",
+   "texte": "Quel animé suit Lelouch, un prince déchu qui obtient le pouvoir du Geass ?",
+   "choix": [
+    "Death Note",
+    "Gundam Wing",
+    "Aldnoah.Zero",
+    "Code Geass"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0189",
+   "texte": "Quel animé suit un groupe de voyageurs dans le temps grâce à un micro-ondes ?",
+   "choix": [
+    "Erased",
+    "Re:Zero",
+    "Steins;Gate",
+    "Tokyo Revengers"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0190",
+   "texte": "Quel animé suit Takemichi, qui remonte le temps pour sauver son ex-petite amie d'un gang ?",
+   "choix": [
+    "Tokyo Revengers",
+    "Erased",
+    "Steins;Gate",
+    "Re:Zero"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0191",
+   "texte": "Quel animé suit Kaneki, qui devient à moitié goule ?",
+   "choix": [
+    "Tokyo Ghoul",
+    "Parasyte",
+    "Devilman Crybaby",
+    "Hellsing"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0192",
+   "texte": "Quel animé suit Asta, un garçon sans magie dans un monde de mages ?",
+   "choix": [
+    "Black Clover",
+    "Fairy Tail",
+    "Mashle",
+    "Magi"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0193",
+   "texte": "Quelle guilde rejoint Lucy dans « Fairy Tail » ?",
+   "choix": [
+    "Sabertooth",
+    "Fairy Tail",
+    "Lamia Scale",
+    "Blue Pegasus"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0194",
+   "texte": "Quel animé suit Mash, un garçon sans magie qui règle tout par la force ?",
+   "choix": [
+    "Mashle",
+    "Black Clover",
+    "One Punch Man",
+    "Mob Psycho 100"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0195",
+   "texte": "Quel est le nom du festival français consacré à la culture japonaise, organisé près de Paris chaque été ?",
+   "choix": [
+    "Japan Expo",
+    "Paris Manga",
+    "Anime Paris",
+    "Comic Con Paris"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0196",
+   "texte": "Quel est le pays où l'on vend le plus de mangas après le Japon ?",
+   "choix": [
+    "Les États-Unis",
+    "La France",
+    "L'Italie",
+    "La Corée du Sud"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0197",
+   "texte": "Quelle chaîne française diffusait le « Club Dorothée » et de nombreux animés ?",
+   "choix": [
+    "Antenne 2",
+    "TF1",
+    "La Cinq",
+    "M6"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0198",
+   "texte": "Quel animé suit un groupe de lycéennes formant un groupe de rock, avec une guitariste très timide ?",
+   "choix": [
+    "Bocchi the Rock!",
+    "K-On!",
+    "Oshi no Ko",
+    "Nana"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2022
+  },
+  {
+   "cle": "anime-0199",
+   "texte": "Quel est le surnom de Monkey D. Luffy ?",
+   "choix": [
+    "Poing ardent",
+    "Chapeau de paille",
+    "Le Roux",
+    "Œil de faucon"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0200",
+   "texte": "Quel crapaud géant Jiraiya et Naruto invoquent-ils ?",
+   "choix": [
+    "Gamabunta",
+    "Katsuyu",
+    "Manda",
+    "Pakkun"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "anime-0201",
+   "texte": "Quel est le nom complet de Luffy ?",
+   "choix": [
+    "Monkey D. Luffy",
+    "Monkey G. Luffy",
+    "Gol D. Luffy",
+    "Portgas D. Luffy"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0202",
+   "texte": "Quel est le nom complet d'Ace, le frère adoptif de Luffy ?",
+   "choix": [
+    "Portgas D. Ace",
+    "Monkey D. Ace",
+    "Edward Ace",
+    "Marshall D. Ace"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0203",
+   "texte": "Qui est le grand-père de Luffy ?",
+   "choix": [
+    "Monkey D. Dragon",
+    "Monkey D. Garp",
+    "Silvers Rayleigh",
+    "Sengoku"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0204",
+   "texte": "Qui est le père de Luffy ?",
+   "choix": [
+    "Shanks",
+    "Gol D. Roger",
+    "Monkey D. Dragon",
+    "Garp"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0205",
+   "texte": "Quels sont les trois grands pouvoirs qui équilibrent le monde de « One Piece » ?",
+   "choix": [
+    "La Marine, le Gouvernement et les Révolutionnaires",
+    "Les Dragons célestes, la Marine et les Pirates",
+    "La Marine, les Sept Grands Corsaires et les Quatre Empereurs",
+    "Les Amiraux, les Corsaires et les Supernovas"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0206",
+   "texte": "Quel est le nom de la baleine qui attend l'équipage de Brook ?",
+   "choix": [
+    "Moby",
+    "Laboon",
+    "Lapin",
+    "Lovoon"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0207",
+   "texte": "Quel personnage de « One Piece » a mangé le fruit des Ténèbres ?",
+   "choix": [
+    "Crocodile",
+    "Kaido",
+    "Barbe Noire",
+    "Aokiji"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0208",
+   "texte": "Quel est le nom de l'épée de Zoro héritée de son amie d'enfance ?",
+   "choix": [
+    "Shûsui",
+    "Enma",
+    "Sandai Kitetsu",
+    "Wadô Ichimonji"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0209",
+   "texte": "Combien de volumes du manga « One Piece » ont été publiés à l'automne 2026 environ ?",
+   "choix": [
+    "Plus de 110",
+    "Environ 80",
+    "Environ 95",
+    "Plus de 150"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2026
+  },
+  {
+   "cle": "anime-0210",
+   "texte": "Quel est le record détenu par « One Piece » au Guinness ?",
+   "choix": [
+    "La bande dessinée d'un seul auteur la plus publiée",
+    "Le manga le plus long en nombre de pages",
+    "L'animé le plus long",
+    "Le plus grand nombre de personnages"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0211",
+   "texte": "Combien d'exemplaires de « One Piece » ont été vendus dans le monde ?",
+   "choix": [
+    "Environ 100 millions",
+    "Plus de 500 millions",
+    "Environ 250 millions",
+    "Plus d'un milliard"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "anime-0212",
+   "texte": "Quel est le nom du clan auquel appartient Kakashi ?",
+   "choix": [
+    "Sarutobi",
+    "Hyûga",
+    "Nara",
+    "Hatake"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0213",
+   "texte": "Qui est le quatrième Hokage de Konoha ?",
+   "choix": [
+    "Minato Namikaze",
+    "Hiruzen Sarutobi",
+    "Tsunade",
+    "Tobirama Senju"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0214",
+   "texte": "Qui est le premier Hokage de Konoha ?",
+   "choix": [
+    "Tobirama Senju",
+    "Madara Uchiwa",
+    "Hashirama Senju",
+    "Hiruzen Sarutobi"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0215",
+   "texte": "Quel est le vrai nom de Pain dans « Naruto » ?",
+   "choix": [
+    "Yahiko",
+    "Nagato",
+    "Konan",
+    "Obito"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0216",
+   "texte": "Qui se cachait derrière le masque de Tobi ?",
+   "choix": [
+    "Madara Uchiwa",
+    "Obito Uchiwa",
+    "Shisui Uchiwa",
+    "Kabuto"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0217",
+   "texte": "Quel est le nom de la bête à neuf queues ?",
+   "choix": [
+    "Shukaku",
+    "Gyûki",
+    "Kurama",
+    "Matatabi"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0218",
+   "texte": "Quel bijû est scellé en Gaara ?",
+   "choix": [
+    "Kurama",
+    "Shukaku",
+    "Son Gokû",
+    "Isobu"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0219",
+   "texte": "Combien de volumes compte le manga « Naruto » ?",
+   "choix": [
+    "72",
+    "60",
+    "85",
+    "100"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0220",
+   "texte": "Quel est le vrai nom de Son Goku dans son ethnie saiyan ?",
+   "choix": [
+    "Kakarotto",
+    "Bardock",
+    "Raditz",
+    "Tarble"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0221",
+   "texte": "Comment s'appelle le père de Goku ?",
+   "choix": [
+    "Bardock",
+    "Raditz",
+    "Paragus",
+    "Vegeta Roi"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0222",
+   "texte": "Quel est le frère aîné de Goku ?",
+   "choix": [
+    "Broly",
+    "Turles",
+    "Tarble",
+    "Raditz"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0223",
+   "texte": "Quel est le nom de la transformation divine aux cheveux bleus de Goku ?",
+   "choix": [
+    "Super Saiyan God",
+    "Ultra Instinct",
+    "Super Saiyan 4",
+    "Super Saiyan Blue"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0224",
+   "texte": "Quel est le nom du dieu de la destruction de l'univers 7 ?",
+   "choix": [
+    "Whis",
+    "Champa",
+    "Beerus",
+    "Zeno"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0225",
+   "texte": "Comment s'appelle l'ange qui accompagne Beerus ?",
+   "choix": [
+    "Vados",
+    "Whis",
+    "Kaïo Shin",
+    "Zeno"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0226",
+   "texte": "Comment s'appelle le tournoi multi-univers de « Dragon Ball Super » ?",
+   "choix": [
+    "Le Tenkaichi Budokai",
+    "Le Cell Game",
+    "Le Tournoi de l'Autre Monde",
+    "Le Tournoi du Pouvoir"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0227",
+   "texte": "Dans « Dragon Ball Z », de qui Vegeta dit-il que la puissance dépasse 8 000 ?",
+   "choix": [
+    "Gohan",
+    "Piccolo",
+    "Goku",
+    "Krilin"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0228",
+   "texte": "Quel animé de 1979 marque le début de la saga « Gundam » ?",
+   "choix": [
+    "Mobile Suit Gundam",
+    "Gundam Wing",
+    "Zeta Gundam",
+    "Gundam Seed"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0229",
+   "texte": "Quel réalisateur a créé « Neon Genesis Evangelion » ?",
+   "choix": [
+    "Hayao Miyazaki",
+    "Mamoru Oshii",
+    "Shōji Kawamori",
+    "Hideaki Anno"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0230",
+   "texte": "Comment s'appellent les ennemis de « Neon Genesis Evangelion » ?",
+   "choix": [
+    "Les Kaiju",
+    "Les Titans",
+    "Les Démons",
+    "Les Anges"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0231",
+   "texte": "Quelle organisation dirige les EVA dans « Evangelion » ?",
+   "choix": [
+    "La SEELE",
+    "Le WILLE",
+    "La NERV",
+    "Le CERN"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0232",
+   "texte": "Qui a réalisé « Ghost in the Shell » (1995) ?",
+   "choix": [
+    "Mamoru Oshii",
+    "Katsuhiro Ōtomo",
+    "Satoshi Kon",
+    "Hideaki Anno"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0233",
+   "texte": "Qui a créé le manga « Akira » ?",
+   "choix": [
+    "Katsuhiro Ōtomo",
+    "Masamune Shirow",
+    "Osamu Tezuka",
+    "Leiji Matsumoto"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0234",
+   "texte": "Quel mangaka est surnommé « le dieu du manga » ?",
+   "choix": [
+    "Akira Toriyama",
+    "Shigeru Mizuki",
+    "Leiji Matsumoto",
+    "Osamu Tezuka"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0235",
+   "texte": "Quel mangaka a créé « Albator » et « Galaxy Express 999 » ?",
+   "choix": [
+    "Go Nagai",
+    "Osamu Tezuka",
+    "Monkey Punch",
+    "Leiji Matsumoto"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0236",
+   "texte": "Quel mangaka a créé « Goldorak » et « Devilman » ?",
+   "choix": [
+    "Leiji Matsumoto",
+    "Shōtarō Ishinomori",
+    "Gō Nagai",
+    "Ken Ishikawa"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0237",
+   "texte": "Quel mangaka a créé « Berserk » ?",
+   "choix": [
+    "Kentarō Miura",
+    "Hajime Isayama",
+    "Hirohiko Araki",
+    "Takehiko Inoue"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0238",
+   "texte": "Quel mangaka a créé « JoJo's Bizarre Adventure » ?",
+   "choix": [
+    "Hirohiko Araki",
+    "Kentarō Miura",
+    "Tetsuo Hara",
+    "Yoshihiro Togashi"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0239",
+   "texte": "Comment s'appellent les pouvoirs incarnés à partir de la partie 3 de « JoJo » ?",
+   "choix": [
+    "Les Quirks",
+    "Les Nen",
+    "Les Personas",
+    "Les Stands"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0240",
+   "texte": "Quel est le nom de la célèbre réplique de Dio quand il arrête le temps ?",
+   "choix": [
+    "MUDA MUDA !",
+    "ORA ORA !",
+    "ZA WARUDO !",
+    "YARE YARE !"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0241",
+   "texte": "Quel mangaka a créé « Slam Dunk » et « Vagabond » ?",
+   "choix": [
+    "Mitsuru Adachi",
+    "Yoichi Takahashi",
+    "Takehiko Inoue",
+    "Kentarō Miura"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0242",
+   "texte": "Quel film « The First Slam Dunk » est sorti en quelle année ?",
+   "choix": [
+    "2022",
+    "2018",
+    "2020",
+    "2024"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2022
+  },
+  {
+   "cle": "anime-0243",
+   "texte": "Quel mangaka a créé « Olive et Tom » ?",
+   "choix": [
+    "Takehiko Inoue",
+    "Mitsuru Adachi",
+    "Yōichi Takahashi",
+    "Tetsuo Hara"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0244",
+   "texte": "Quel est le nom du système de pouvoir dans « Hunter × Hunter » ?",
+   "choix": [
+    "Le Nen",
+    "Le Chakra",
+    "Le Ki",
+    "Le Haki"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0245",
+   "texte": "Combien de catégories de Nen existe-t-il dans « Hunter × Hunter » ?",
+   "choix": [
+    "Six",
+    "Quatre",
+    "Cinq",
+    "Sept"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0246",
+   "texte": "Comment s'appelle le roi des fourmis-chimères dans « Hunter × Hunter » ?",
+   "choix": [
+    "Neferpitou",
+    "Meruem",
+    "Shaiapouf",
+    "Menthuthuyoupi"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0247",
+   "texte": "Combien de types de Haki existe-t-il dans « One Piece » ?",
+   "choix": [
+    "Deux",
+    "Trois",
+    "Quatre",
+    "Cinq"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0248",
+   "texte": "Combien de Lunes supérieures servent Muzan dans « Demon Slayer » ?",
+   "choix": [
+    "Douze",
+    "Quatre",
+    "Six",
+    "Huit"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0249",
+   "texte": "Quel est le nom du Pilier de la Flamme mort au combat contre Akaza ?",
+   "choix": [
+    "Kyôjurô Rengoku",
+    "Tengen Uzui",
+    "Giyû Tomioka",
+    "Gyômei Himejima"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0250",
+   "texte": "Quel est le Pilier de l'Eau dans « Demon Slayer » ?",
+   "choix": [
+    "Sanemi Shinazugawa",
+    "Obanai Iguro",
+    "Muichirô Tokitô",
+    "Giyû Tomioka"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0251",
+   "texte": "Quel studio a animé « Demon Slayer » ?",
+   "choix": [
+    "Ufotable",
+    "MAPPA",
+    "Wit Studio",
+    "Bones"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0252",
+   "texte": "Quel studio a animé la dernière saison de « L'Attaque des Titans » ?",
+   "choix": [
+    "MAPPA",
+    "Wit Studio",
+    "Production I.G",
+    "Ufotable"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0253",
+   "texte": "Quel studio a animé les trois premières saisons de « L'Attaque des Titans » ?",
+   "choix": [
+    "MAPPA",
+    "Bones",
+    "Wit Studio",
+    "Madhouse"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0254",
+   "texte": "Quel studio a animé « My Hero Academia » et « Fullmetal Alchemist : Brotherhood » ?",
+   "choix": [
+    "Madhouse",
+    "Pierrot",
+    "Sunrise",
+    "Bones"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0255",
+   "texte": "Quel studio a animé « Naruto » et « Bleach » ?",
+   "choix": [
+    "Toei Animation",
+    "Bones",
+    "Studio Pierrot",
+    "TMS"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0256",
+   "texte": "Quel studio anime « One Piece » depuis 1999 ?",
+   "choix": [
+    "Studio Pierrot",
+    "Sunrise",
+    "Toei Animation",
+    "TMS Entertainment"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0257",
+   "texte": "Quel studio a animé « Jujutsu Kaisen » et « Chainsaw Man » ?",
+   "choix": [
+    "Ufotable",
+    "Bones",
+    "MAPPA",
+    "CloverWorks"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0258",
+   "texte": "Quel studio a animé « Frieren » ?",
+   "choix": [
+    "MAPPA",
+    "Madhouse",
+    "Kyoto Animation",
+    "A-1 Pictures"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2023
+  },
+  {
+   "cle": "anime-0259",
+   "texte": "Quel studio japonais a été victime d'un incendie criminel meurtrier en 2019 ?",
+   "choix": [
+    "Kyoto Animation",
+    "Studio Ghibli",
+    "Madhouse",
+    "Gainax"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2019
+  },
+  {
+   "cle": "anime-0260",
+   "texte": "Quelle série de Kyoto Animation suit une ancienne soldate qui écrit des lettres pour les autres ?",
+   "choix": [
+    "Clannad",
+    "Violet Evergarden",
+    "Hyouka",
+    "A Silent Voice"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0261",
+   "texte": "Quel film de Kyoto Animation traite du harcèlement d'une jeune sourde ?",
+   "choix": [
+    "Your Name",
+    "A Silent Voice",
+    "Les Enfants du temps",
+    "Wolf Children"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0262",
+   "texte": "Quels insectes géants peuplent la forêt toxique de « Nausicaä de la Vallée du Vent » ?",
+   "choix": [
+    "Les Kodama",
+    "Les Noiraudes",
+    "Les Ohmu",
+    "Les Tanuki"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0263",
+   "texte": "En quelle année a été fondé le studio Ghibli ?",
+   "choix": [
+    "1979",
+    "1985",
+    "1991",
+    "1997"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0264",
+   "texte": "Quel est le premier long métrage officiellement produit par le studio Ghibli ?",
+   "choix": [
+    "Nausicaä de la Vallée du Vent",
+    "Le Château dans le ciel",
+    "Mon voisin Totoro",
+    "Kiki la petite sorcière"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0265",
+   "texte": "Quel personnage de Ghibli est le logo du studio ?",
+   "choix": [
+    "Calcifer",
+    "Jiji",
+    "Totoro",
+    "Le Sans-Visage"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0266",
+   "texte": "Quel film de Miyazaki raconte la vie de l'ingénieur aéronautique Jirō Horikoshi ?",
+   "choix": [
+    "Porco Rosso",
+    "Le Château dans le ciel",
+    "Le vent se lève",
+    "Nausicaä"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0267",
+   "texte": "Quel film de Miyazaki est le premier qu'il a réalisé au cinéma, en 1979 ?",
+   "choix": [
+    "Nausicaä",
+    "Panda petit panda",
+    "Le Château de Cagliostro",
+    "Conan, le fils du futur"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0268",
+   "texte": "Quel est le titre original japonais de « Mon voisin Totoro » ?",
+   "choix": [
+    "Totoro no mori",
+    "Totoro to Mei",
+    "Tonari no Totoro",
+    "Tonari no Yamada-kun"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0269",
+   "texte": "Quel est le nom des deux sœurs de « Mon voisin Totoro » ?",
+   "choix": [
+    "Chihiro et Lin",
+    "Satsuki et Mei",
+    "Kiki et Ursula",
+    "Sophie et Lettie"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0270",
+   "texte": "Quel est le nom de la ville flottante du « Château dans le ciel » ?",
+   "choix": [
+    "Cagliostro",
+    "Nausicaä",
+    "Gondor",
+    "Laputa"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0271",
+   "texte": "Qui a écrit le roman dont est tiré « Le Château ambulant » ?",
+   "choix": [
+    "Ursula K. Le Guin",
+    "Mary Norton",
+    "Diana Wynne Jones",
+    "Eiko Kadono"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0272",
+   "texte": "Quel roman de Mary Norton a inspiré « Arrietty » ?",
+   "choix": [
+    "Le Petit Prince",
+    "Mary Poppins",
+    "Les Chapardeurs",
+    "Les Borrowers de Londres"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0273",
+   "texte": "Quel film de Ghibli de 2013 adapte un conte populaire japonais de la princesse du bambou ?",
+   "choix": [
+    "Souvenirs de Marnie",
+    "Le Conte de la princesse Kaguya",
+    "La Colline aux coquelicots",
+    "Les Contes de Terremer"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0274",
+   "texte": "Quel est le nom de l'auteur de « Frieren » ?",
+   "choix": [
+    "Kanehito Yamada (scénario) et Tsukasa Abe (dessin)",
+    "Tatsuki Fujimoto",
+    "Ryōgo Narita",
+    "Kugane Maruyama"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0275",
+   "texte": "Quel est le nom du héros mort dix ans avant le début de « Frieren » ?",
+   "choix": [
+    "Heiter",
+    "Eisen",
+    "Himmel",
+    "Fern"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0276",
+   "texte": "Quel est le nom de la jeune apprentie de Frieren ?",
+   "choix": [
+    "Fern",
+    "Stark",
+    "Übel",
+    "Sein"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0277",
+   "texte": "Quel mangaka a créé « Chainsaw Man » ?",
+   "choix": [
+    "Gege Akutami",
+    "Tatsuki Fujimoto",
+    "ONE",
+    "Yūki Tabata"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0278",
+   "texte": "Quel est le pseudonyme de l'auteur de « One Punch Man » ?",
+   "choix": [
+    "ONE",
+    "Murata",
+    "Oda",
+    "Togashi"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0279",
+   "texte": "Quel est le nom du disciple cyborg de Saitama ?",
+   "choix": [
+    "Sonic",
+    "King",
+    "Garou",
+    "Genos"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0280",
+   "texte": "Quel est le classement héroïque de Saitama au départ dans « One Punch Man » ?",
+   "choix": [
+    "Classe S",
+    "Classe A",
+    "Classe B",
+    "Classe C"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0281",
+   "texte": "Quel est le métier caché de Yor Forger dans « Spy × Family » ?",
+   "choix": [
+    "Espionne",
+    "Policière secrète",
+    "Tueuse à gages",
+    "Voleuse"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0282",
+   "texte": "Quel est le nom de code de Loid Forger ?",
+   "choix": [
+    "Nightfall",
+    "Shadow",
+    "Twilight",
+    "Phantom"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0283",
+   "texte": "Quel prix le manga « Frieren » a-t-il remporté au Japon en 2021 ?",
+   "choix": [
+    "Le prix Manga Taishō",
+    "Le prix Tezuka",
+    "Le prix Eisner",
+    "Le Fauve d'or"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2021
+  },
+  {
+   "cle": "anime-0284",
+   "texte": "Qui a créé « Détective Conan » ?",
+   "choix": [
+    "Rumiko Takahashi",
+    "Yoshihiro Togashi",
+    "Tsugumi Ohba",
+    "Gōshō Aoyama"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0285",
+   "texte": "Quel animé détient le record du plus grand nombre d'épisodes ?",
+   "choix": [
+    "One Piece",
+    "Détective Conan",
+    "Doraemon",
+    "Sazae-san"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0286",
+   "texte": "Quel film a dépassé « Le Voyage de Chihiro » au box-office japonais en 2020 ?",
+   "choix": [
+    "Your Name",
+    "Suzume",
+    "Demon Slayer : Le Train de l'infini",
+    "One Piece Film Red"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile",
+   "annee": 2020
+  },
+  {
+   "cle": "anime-0287",
+   "texte": "Quel animé de 1997 d'Hideaki Anno est sorti au cinéma pour conclure « Evangelion » ?",
+   "choix": [
+    "Evangelion 3.0+1.0",
+    "Death & Rebirth",
+    "The End of Evangelion",
+    "Evangelion 2.0"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0288",
+   "texte": "En quelle année est sorti le film « Evangelion 3.0+1.0 », fin de la tétralogie Rebuild ?",
+   "choix": [
+    "2016",
+    "2019",
+    "2023",
+    "2021"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2021
+  },
+  {
+   "cle": "anime-0289",
+   "texte": "Qui a doublé Goku en japonais pendant plus de 35 ans ?",
+   "choix": [
+    "Mayumi Tanaka",
+    "Masako Nozawa",
+    "Megumi Hayashibara",
+    "Junko Takeuchi"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0290",
+   "texte": "Quelle voix française a doublé Goku dans « Dragon Ball Z » ?",
+   "choix": [
+    "Patrick Borg",
+    "Éric Legrand",
+    "Brigitte Lecordier",
+    "Philippe Ariotti"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0291",
+   "texte": "Quelle comédienne prête sa voix à Son Gohan enfant en version française ?",
+   "choix": [
+    "Dorothée",
+    "Sophie Arthuys",
+    "Brigitte Lecordier",
+    "Céline Monsarrat"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0292",
+   "texte": "En quelle année « Dragon Ball » a-t-il été diffusé pour la première fois à la télévision française ?",
+   "choix": [
+    "1985",
+    "1991",
+    "1994",
+    "1988"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0293",
+   "texte": "Quel manga a lancé l'essor du manga en France chez Glénat en 1990 ?",
+   "choix": [
+    "Dragon Ball",
+    "Ken le survivant",
+    "Sailor Moon",
+    "Akira"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0294",
+   "texte": "Quel éditeur français a publié « Dragon Ball » en premier ?",
+   "choix": [
+    "Kana",
+    "Glénat",
+    "Pika",
+    "Kurokawa"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0295",
+   "texte": "Quel est le nom du navire de Barbe Blanche dans « One Piece » ?",
+   "choix": [
+    "Le Moby Dick",
+    "Le Thousand Sunny",
+    "Le Red Force",
+    "Le Queen Mama Chanter"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0296",
+   "texte": "Quel est le nom de la technique du sabre à trois lames de Zoro ?",
+   "choix": [
+    "Ittôryû",
+    "Nitôryû",
+    "Santôryû",
+    "Kyûtôryû"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0297",
+   "texte": "Quel amiral de la Marine a mangé le fruit du magma dans « One Piece » ?",
+   "choix": [
+    "Akainu",
+    "Kizaru",
+    "Aokiji",
+    "Fujitora"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0298",
+   "texte": "Qui est l'auteur de « Fullmetal Alchemist » qui a aussi créé « Silver Spoon » ?",
+   "choix": [
+    "Naoko Takeuchi",
+    "Rumiko Takahashi",
+    "Ai Yazawa",
+    "Hiromu Arakawa"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0299",
+   "texte": "Quel animé de Shin'ichirō Watanabe mêle samouraïs et hip-hop ?",
+   "choix": [
+    "Afro Samurai",
+    "Samurai Champloo",
+    "Cowboy Bebop",
+    "Gintama"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "anime-0300",
+   "texte": "Comment s'appelle le chien de Spike dans « Cowboy Bebop » ?",
+   "choix": [
+    "Ed",
+    "Faye",
+    "Jet",
+    "Ein"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  }
+ ]
+}

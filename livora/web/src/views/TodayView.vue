@@ -278,22 +278,23 @@ async function onStatus(itemId, status) {
 <style scoped>
 .page { max-width: 640px; margin: 0 auto; padding: 0 var(--space-md) var(--space-2xl); }
 
-/* ── Héros — planche manga : encre, halftone, burst radial ──────────────── */
+/* ── Héros : carte sombre en fondu, halo vermillon derrière le personnage ── */
 .hero {
   position: relative;
-  margin: 0 calc(var(--space-md) * -1) var(--space-lg);
-  padding: var(--space-sm) var(--space-md) var(--space-lg);
+  margin: var(--space-sm) 0 var(--space-lg);
+  padding: var(--space-md) var(--space-md) var(--space-lg);
   display: flex; flex-direction: column; align-items: center;
-  background: var(--color-night);
-  clip-path: polygon(0 0, 100% 0, 100% 94%, 0 100%);
+  background: var(--gradient-night);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
   overflow: hidden;
 }
 .hero::before {
   content: '';
   position: absolute; inset: 0;
   background:
-    repeating-linear-gradient(115deg, transparent 0 18px, rgba(255,255,255,0.035) 18px 19px),
-    repeating-linear-gradient(65deg, transparent 0 24px, rgba(225,56,45,0.06) 24px 25px);
+    radial-gradient(90% 60% at 100% 0%, rgba(197, 48, 39, 0.28) 0%, transparent 60%),
+    radial-gradient(70% 50% at 0% 100%, rgba(194, 74, 18, 0.16) 0%, transparent 65%);
   pointer-events: none;
 }
 
@@ -304,12 +305,12 @@ async function onStatus(itemId, status) {
   margin-bottom: var(--space-md);
 }
 .day-label {
-  font-family: var(--font-display); font-weight: 400; letter-spacing: 0.03em;
+  font-family: var(--font-display); font-weight: 800; font-style: italic; letter-spacing: 0.03em;
   font-size: 0.72rem; color: #fff;
-  background: var(--color-accent);
-  padding: 5px 14px 4px;
-  transform: skewX(-8deg);
-  box-shadow: 3px 3px 0 rgba(0,0,0,0.4);
+  background: var(--gradient-accent);
+  padding: 5px 14px;
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow-game);
 }
 .day-nav-btn {
   width: 30px; height: 30px;
@@ -330,19 +331,19 @@ async function onStatus(itemId, status) {
   position: absolute; inset: 50% auto auto 50%;
   width: 200px; height: 200px;
   transform: translate(-50%, -50%);
-  background: repeating-conic-gradient(from 0deg, var(--color-accent) 0deg 6deg, transparent 6deg 20deg);
-  opacity: 0.7;
+  background: radial-gradient(circle, rgba(197, 48, 39, 0.75) 0%, rgba(194, 74, 18, 0.35) 45%, transparent 70%);
+  opacity: 0.9;
   border-radius: 50%;
-  animation: spin-orb 30s linear infinite;
+  animation: spin-orb 3.2s ease-in-out infinite;
   pointer-events: none;
 }
-@keyframes spin-orb { to { transform: translate(-50%, -50%) rotate(360deg); } }
+@keyframes spin-orb { 50% { transform: translate(-50%, -50%) scale(1.1); opacity: 1; } }
 .hero-avatar-link { position: relative; display: block; }
 .hero-companion-badge {
   position: absolute; bottom: 0; right: -8px;
-  border-radius: 50%; border: 3px solid var(--color-ink);
+  border-radius: 50%; border: 3px solid var(--color-surface);
   background: var(--color-bg); line-height: 0;
-  box-shadow: 2px 2px 0 rgba(0,0,0,0.4);
+  box-shadow: var(--shadow-sm);
   transition: transform var(--transition-bounce);
 }
 .hero-companion-badge:active { transform: scale(0.9); }
@@ -367,9 +368,9 @@ async function onStatus(itemId, status) {
   padding: 6px 13px;
   border-radius: var(--radius-md);
   background: #fff;
-  border: 2px solid var(--color-ink);
+  border: 1.5px solid var(--color-border);
   font-size: var(--text-sm); font-weight: 800; color: var(--color-night);
-  box-shadow: 2px 2px 0 rgba(0,0,0,0.35);
+  box-shadow: var(--shadow-sm);
 }
 .hero-chip--gold { background: var(--color-gold-soft); color: var(--color-gold-ink); }
 .hero-chip-icon { font-size: 1rem; }
@@ -379,7 +380,7 @@ async function onStatus(itemId, status) {
   font-size: var(--text-sm); color: var(--color-ink); font-weight: 500;
   padding: 12px var(--space-md);
   background: var(--color-surface);
-  border: 2px solid var(--color-ink);
+  border: 1.5px solid var(--color-border);
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-sm);
   margin-bottom: var(--space-md);
@@ -393,17 +394,17 @@ async function onStatus(itemId, status) {
 .block { margin-bottom: var(--space-lg); }
 .block-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: var(--space-sm); }
 .block-title {
-  font-family: var(--font-display); font-weight: 400; letter-spacing: 0.01em;
+  font-family: var(--font-display); font-weight: 800; font-style: italic; letter-spacing: 0.01em;
   font-size: var(--text-lg); margin-bottom: var(--space-sm);
   display: flex; align-items: center; gap: 8px;
 }
 .block-title::before { content: ''; width: 5px; height: 16px; background: var(--color-accent); display: inline-block; }
 .block-header .block-title { margin-bottom: 0; }
 .objectives-count { font-size: var(--text-sm); font-weight: 800; color: var(--color-accent-ink); }
-.objectives-track { height: 12px; border-radius: var(--radius-pill); background: var(--color-surface-sunken); border: 2px solid var(--color-ink); overflow: hidden; }
+.objectives-track { height: 12px; border-radius: var(--radius-pill); background: var(--color-surface-sunken); border: 1.5px solid var(--color-border); overflow: hidden; }
 .objectives-fill {
   height: 100%;
-  background: repeating-linear-gradient(115deg, var(--color-accent) 0 8px, var(--color-accent-strong) 8px 16px);
+  background: var(--gradient-accent);
   transition: width 600ms var(--transition-bounce);
 }
 
@@ -437,7 +438,7 @@ async function onStatus(itemId, status) {
 }
 .widget:active { transform: translate(2px, 2px); box-shadow: none; }
 .widget-icon { font-size: 1.3rem; }
-.widget-value { font-family: var(--font-display); font-weight: 400; font-size: var(--text-lg); color: var(--color-ink); }
+.widget-value { font-family: var(--font-display); font-weight: 800; font-style: italic; font-size: var(--text-lg); color: var(--color-ink); }
 .widget-label { font-size: 0.64rem; color: var(--color-ink-faint); line-height: 1.3; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; }
 
 @media (prefers-reduced-motion: reduce) {

@@ -1,0 +1,100 @@
+F|Qui chante « Thriller » ?|Michael Jackson|Prince|Stevie Wonder|Lionel Richie
+F|Quel groupe britannique chante « Yesterday » et « Let It Be » ?|Les Beatles|Les Rolling Stones|Queen|The Who
+F|Quel groupe a pour chanteur Freddie Mercury ?|Queen|Genesis|Aerosmith|Kiss
+F|Combien de cordes compte une guitare classique ?|Six|Quatre|Cinq|Huit
+F|Quel instrument de percussion est formé de lames en bois frappées avec des baguettes ?|Le xylophone|Le triangle|Le tambourin|La caisse claire
+F|Quel instrument joue un batteur ?|La batterie|La basse|Le clavier|Le violon
+F|Quelle chanteuse française interprète « La Vie en rose » ?|Édith Piaf|Dalida|Barbara|Mireille Mathieu
+F|Quel compositeur autrichien a écrit « La Flûte enchantée » ?|Mozart|Beethoven|Bach|Vivaldi
+F|Quel compositeur italien a écrit « Les Quatre Saisons » ?|Vivaldi|Verdi|Puccini|Rossini
+F|Quel compositeur est devenu sourd et a pourtant écrit la Neuvième Symphonie ?|Beethoven|Mozart|Chopin|Haydn
+F|Quel est le surnom d'Elvis Presley ?|Le King|Le Boss|Le Prince|Le Duc
+F|Qui est surnommée la « reine de la pop » ?|Madonna|Beyoncé|Britney Spears|Cher
+F|Quelle chanteuse a sorti l'album « 21 » avec « Rolling in the Deep » ?|Adele|Amy Winehouse|Duffy|Lana Del Rey
+F|Quelle chanteuse a pour fans les « Swifties » ?|Taylor Swift|Ariana Grande|Selena Gomez|Katy Perry
+F|Quel chanteur belge a sorti « Alors on danse » ?|Stromae|Angèle|Jacques Brel|Arno
+F|Quelle chanteuse belge a sorti « Balance ton quoi » ?|Angèle|Lous and the Yakuza|Lara Fabian|Selah Sue
+F|Quel duo français de musique électronique portait des casques de robots ?|Daft Punk|Justice|Air|Cassius
+F|Quel DJ français a sorti « Titanium » avec Sia ?|David Guetta|Bob Sinclar|Martin Solveig|DJ Snake
+F|Quel instrument à vent en bois utilise une anche simple et est très utilisé en jazz ?|Le saxophone|La trompette|Le trombone|Le tuba
+F|Quel instrument à vent est en cuivre et possède trois pistons ?|La trompette|La clarinette|Le hautbois|La flûte traversière
+F|Quel instrument est le plus grand de la famille des cordes frottées ?|La contrebasse|Le violoncelle|L'alto|Le violon
+F|Combien de notes compte la gamme de do majeur (sans répéter le do) ?|Sept|Cinq|Huit|Douze
+F|Quelle note vient après « sol » dans la gamme ?|La|Fa|Si|Do
+F|Quel chanteur a fait le « moonwalk » célèbre ?|Michael Jackson|Prince|James Brown|Usher
+F|Quel groupe suédois a remporté l'Eurovision 1974 avec « Waterloo » ?|ABBA|Roxette|Ace of Base|Europe
+F|Quelle comédie musicale française parle de la cathédrale de Paris et de Quasimodo ?|Notre-Dame de Paris|Les Misérables|Starmania|Mozart, l'opéra rock
+F|Quel rappeur américain s'appelle aussi Slim Shady ?|Eminem|Dr. Dre|Snoop Dogg|50 Cent
+F|Qui chante « Shape of You » ?|Ed Sheeran|Sam Smith|Shawn Mendes|Harry Styles
+F|Quel chanteur canadien a été découvert sur YouTube et chante « Baby » ?|Justin Bieber|Shawn Mendes|The Weeknd|Drake
+F|Qui chante « Bad Guy » ?|Billie Eilish|Olivia Rodrigo|Dua Lipa|Doja Cat
+F|Quel groupe de K-pop compte sept membres dont RM, Jin et Jungkook ?|BTS|BLACKPINK|EXO|Stray Kids
+F|Quel groupe féminin de K-pop compte Lisa, Jennie, Rosé et Jisoo ?|BLACKPINK|TWICE|Red Velvet|aespa
+F|Quelle chanson de Rosé et Bruno Mars a été un énorme tube en 2024 ?|APT.|Die With a Smile|Espresso|Flowers||2024
+F|Quelle chanteuse a sorti « Flowers » en 2023 ?|Miley Cyrus|Dua Lipa|Rihanna|Shakira||2023
+F|Quelle chanteuse colombienne chante « Waka Waka » ?|Shakira|Jennifer Lopez|Karol G|Camila Cabello
+F|Quel chanteur jamaïcain est la grande figure du reggae ?|Bob Marley|Jimmy Cliff|Peter Tosh|Shaggy
+F|Quel instrument de musique est associé à Jimi Hendrix ?|La guitare électrique|Le saxophone|Le piano|La batterie
+F|Quel instrument joue principalement Chopin ?|Le piano|Le violon|L'orgue|La harpe
+F|Quel chanteur français est surnommé « l'idole des jeunes » ?|Johnny Hallyday|Eddy Mitchell|Claude François|Michel Sardou
+F|Quel chanteur a créé « Alexandrie Alexandra » ?|Claude François|Mike Brant|Joe Dassin|Michel Delpech
+F|Qui chante « Les Champs-Élysées » ?|Joe Dassin|Charles Aznavour|Serge Gainsbourg|Yves Montand
+F|Quel chanteur a écrit « Ne me quitte pas » ?|Jacques Brel|Georges Brassens|Léo Ferré|Charles Aznavour
+F|Quel chanteur français joue de la guitare avec une pipe et chante « Les Copains d'abord » ?|Georges Brassens|Renaud|Maxime Le Forestier|Jean Ferrat
+F|Quelle chanteuse française chante « Je veux » ?|Zaz|Louane|Indila|Vianney
+F|Qui chante « Dernière danse » ?|Indila|Zaz|Louane|Jain
+F|Quel rappeur français a sorti l'album « Civilisation » ?|Orelsan|Nekfeu|Booba|PNL
+F|Quelle chanteuse française d'origine malienne chante « Djadja » ?|Aya Nakamura|Wejdene|Imen Es|Lartiste
+F|Quelle chanteuse a représenté la France à l'Eurovision 2021 avec « Voilà » ?|Barbara Pravi|La Zarra|Louane|Alma||2021
+F|Quel instrument à cordes est pincé et possède souvent 47 cordes dans un orchestre ?|La harpe|La guitare|La lyre|La mandoline
+F|Comment s'appelle la personne qui dirige un orchestre ?|Le chef d'orchestre|Le soliste|Le premier violon|Le compositeur
+F|Quel type de chanteuse a la voix la plus aiguë ?|Soprano|Alto|Mezzo-soprano|Contralto
+F|Quelle chanteuse américaine a lancé la tournée géante « The Eras Tour » ?|Taylor Swift|Beyoncé|Lady Gaga|Pink||2023
+F|Quel chanteur, ancien membre de One Direction, chante « As It Was » ?|Harry Styles|Niall Horan|Louis Tomlinson|Zayn Malik||2022
+F|Quel artiste chante « Blinding Lights » ?|The Weeknd|Drake|Post Malone|Bruno Mars
+F|Quel groupe britannique chante « Yellow » et « Viva la Vida » ?|Coldplay|Oasis|Muse|Radiohead
+F|Quel groupe des frères Gallagher chante « Wonderwall » ?|Oasis|Blur|Pulp|The Verve
+F|Quel groupe britannique s'est reformé pour une grande tournée mondiale en 2025 ?|Oasis|Blur|The Smiths|Pulp||2025
+F|Quel groupe américain chante « Smells Like Teen Spirit » ?|Nirvana|Pearl Jam|Green Day|Metallica
+F|Quel groupe de hard rock australien chante « Highway to Hell » ?|AC/DC|Guns N' Roses|Iron Maiden|Def Leppard
+F|Quel festival de musique français se tient chaque été à Carhaix en Bretagne ?|Les Vieilles Charrues|Les Eurockéennes|Rock en Seine|Solidays
+F|Quelle fête de la musique a lieu en France chaque 21 juin ?|La Fête de la musique|La Nuit blanche|Le Printemps de Bourges|Les Francofolies
+F|Qui chante « Mistral gagnant » ?|Renaud|Alain Souchon|Bénabar|Francis Cabrel
+F|Qui chante « Je l'aime à mourir » ?|Francis Cabrel|Jean-Jacques Goldman|Alain Souchon|Laurent Voulzy
+F|Quel chanteur a écrit « Envole-moi » et « Quand la musique est bonne » ?|Jean-Jacques Goldman|Michel Berger|Daniel Balavoine|Patrick Bruel
+F|Quelle chanteuse québécoise chante « My Heart Will Go On » ?|Céline Dion|Lara Fabian|Isabelle Boulay|Ginette Reno
+F|Pour quel film Céline Dion chante-t-elle « My Heart Will Go On » ?|Titanic|Bodyguard|Pocahontas|Armageddon
+F|Quelle chanteuse a interprété « I Will Always Love You » dans « Bodyguard » ?|Whitney Houston|Mariah Carey|Tina Turner|Céline Dion
+F|Quelle chanteuse est surnommée « Queen B » ?|Beyoncé|Britney Spears|Billie Eilish|Bebe Rexha
+F|Quel chanteur a sorti « Uptown Funk » avec Mark Ronson ?|Bruno Mars|Pharrell Williams|Justin Timberlake|Usher
+F|Qui chante « Happy » (2013) ?|Pharrell Williams|Bruno Mars|Robin Thicke|Will.i.am
+F|Quelle chanteuse a sorti « Hello » en 2015 ?|Adele|Sia|Rihanna|Sam Smith
+F|Quelle chanteuse barbadienne chante « Umbrella » ?|Rihanna|Nicki Minaj|Ciara|Beyoncé
+F|Quelle chanteuse chante « Poker Face » et « Bad Romance » ?|Lady Gaga|Katy Perry|Kesha|Christina Aguilera
+F|Quelle chanteuse chante « Levitating » et « Houdini » ?|Dua Lipa|Rita Ora|Ava Max|Bebe Rexha
+F|Quelle chanteuse a sorti « Espresso » en 2024 ?|Sabrina Carpenter|Olivia Rodrigo|Chappell Roan|Tate McRae||2024
+F|Quelle chanteuse américaine a eu un tube avec « drivers license » ?|Olivia Rodrigo|Billie Eilish|Ariana Grande|Halsey||2021
+F|Quelle danse vient d'Argentine ?|Le tango|La salsa|La samba|Le flamenco
+F|Quel style de musique est né en Jamaïque ?|Le reggae|Le blues|La country|Le zouk
+F|Quel style musical est né à La Nouvelle-Orléans au début du XXe siècle ?|Le jazz|Le rap|Le rock|Le disco
+F|Quel style de musique est associé au Brésil et au carnaval de Rio ?|La samba|Le tango|Le reggaeton|La cumbia
+F|Quelle danse andalouse se pratique avec des castagnettes ?|Le flamenco|La valse|Le fado|La polka
+F|Quel instrument souffle-t-on en Écosse avec un sac ?|La cornemuse|L'harmonica|Le cor|Le didgeridoo
+F|Quel instrument aborigène d'Australie est un long tube en bois ?|Le didgeridoo|Le cor des Alpes|Le sitar|Le cajón
+F|Comment s'appelle le symbole placé au début d'une portée pour indiquer comment lire les notes ?|La clé|Le dièse|Le bémol|Le soupir
+F|Combien de lignes compte une portée musicale ?|Cinq|Quatre|Six|Sept
+F|Quel rappeur marseillais chante « Tchikita » ?|Jul|SCH|Soprano|Naps
+F|Quel chanteur marseillais s'appelle de son vrai nom Saïd M'Roumbaba ?|Soprano|Jul|Alonzo|L'Algérino
+F|Quelle émission de M6 a révélé Amel Bent et Christophe Willem ?|Nouvelle Star|The Voice|Star Academy|Popstars
+F|Quelle émission de TF1 met des élèves chanteurs dans un château ?|Star Academy|The Voice|Nouvelle Star|Popstars
+F|Dans « The Voice », comment les coachs choisissent-ils un candidat lors des auditions à l'aveugle ?|En se retournant|En levant la main|En sonnant une cloche|En votant par SMS
+F|Quel chanteur britannique chante « Rocket Man » et « Your Song » ?|Elton John|Rod Stewart|George Michael|Phil Collins
+F|Quel groupe a chanté « We Will Rock You » ?|Queen|Kiss|U2|Def Leppard
+F|Quel est le groupe irlandais dont le chanteur est Bono ?|U2|The Cranberries|The Corrs|Westlife
+F|Quel chanteur est surnommé « The Boss » ?|Bruce Springsteen|Bon Jovi|Bob Dylan|Tom Petty
+F|Quel musicien anglais était un membre des Beatles avec Paul, George et Ringo ?|John Lennon|Mick Jagger|Eric Clapton|David Bowie
+F|Quel chanteur a incarné Ziggy Stardust ?|David Bowie|Elton John|Freddie Mercury|Iggy Pop
+F|Quel rappeur a fondé le label Death Row avec Suge Knight et a produit « The Chronic » ?|Dr. Dre|Ice Cube|Eazy-E|Snoop Dogg
+F|Quelle chanson de Noël commence par « Petit papa Noël » ?|Petit Papa Noël|Vive le vent|Douce nuit|Mon beau sapin
+F|Quel chanteur interprète « Petit Papa Noël » dans la version la plus célèbre ?|Tino Rossi|Charles Trenet|Henri Salvador|Bourvil
+F|Quel chanteur a gagné « The Voice » en 2014 et chante « Color Gitano » ?|Kendji Girac|Slimane|Vianney|Claudio Capéo

@@ -29,6 +29,15 @@
             <pre class="code">ANTHROPIC_API_KEY=sk-ant-… node serveur.js
 # puis ouvrir http://localhost:8787</pre>
             <div class="input-hint">La clé peut aussi être mise dans un fichier .env à côté de serveur.js. Elle n’est jamais envoyée au navigateur.</div>
+            <div class="bar info"><span class="mdi mdi-gift-outline"></span><div><b>IA gratuite avec Google Gemini</b> : crée une clé sur <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a> (compte Google, sans carte bancaire),
+              puis colle-la ci-dessous (« Enregistrer une clé IA »).
+              Limites de l’offre gratuite : quelques requêtes par minute et un quota par jour ; Google peut utiliser ces échanges pour améliorer ses produits (pas de données sensibles).
+              Avec une clé Claude (ANTHROPIC_API_KEY, payante) en plus, Claude est utilisé en priorité.</div></div>
+            <div class="input-group"><label class="input-label">Enregistrer une clé IA (Atelier ouvert sur http://localhost:8787)</label>
+              <div class="row"><select class="tv-select" id="rgFournisseur" style="max-width:200px"><option value="gemini">Google Gemini (gratuit)</option><option value="anthropic">Claude (payant)</option></select>
+                <input class="tv-input mono" id="rgCle" type="password" autocomplete="off" placeholder="Colle ta clé ici (AQ.…, AIza… ou sk-ant-…)" style="flex:1;min-width:220px">
+                <button class="btn btn-primary" id="rgCleOk"><span class="mdi mdi-key-plus"></span>Enregistrer</button></div>
+              <div class="input-hint">La clé est vérifiée puis gardée dans ton dossier personnel (~/.atelier-blocs/cles-ia.env), hors du dossier de l’Atelier : elle reste pour toutes les versions suivantes, et sert tout de suite, sans relancer.</div></div>
           </div></div>
       </div>
       <div class="panel"><div class="panel-head"><span class="panel-label"><span class="mdi mdi-alert-outline"></span>Zone sensible</span></div>
@@ -39,11 +48,24 @@
     const tester = async () => {
       const e = await AB.ia.etat();
       root.querySelector('#rgEtat').innerHTML = !e.joignable ? '<span class="chip chip-danger">Injoignable</span>'
-        : e.ia ? `<span class="chip chip-success">Prêt · IA ${esc(e.modele || '')}</span>` : '<span class="chip chip-warning">Joignable, sans clé IA</span>';
+        : e.ia ? `<span class="chip chip-success">Prêt · IA ${e.fournisseur === 'gemini' ? 'Gemini ' : ''}${esc(e.modele || '')}</span>` : '<span class="chip chip-warning">Joignable, sans clé IA</span>';
       AB.app.majPied();
     };
     root.querySelector('#rgUrl').onchange = async e => { await AB.db.setMeta('serveur_url', e.target.value.trim().replace(/\/$/, '')); tester(); };
     root.querySelector('#rgTest').onclick = tester;
+    root.querySelector('#rgCleOk').onclick = async () => {
+      const cle = root.querySelector('#rgCle').value.trim(), fournisseur = root.querySelector('#rgFournisseur').value;
+      if (!cle) return U.toast('warning', 'Clé vide', 'Colle d’abord ta clé.');
+      if (!/^https?:$/.test(location.protocol) || location.port !== '8787') return U.toast('warning', 'Ouvre l’Atelier depuis le serveur local', 'Double-clic sur lancer-atelier : l’Atelier s’ouvre sur http://localhost:8787, puis reviens dans Réglages.', 9000);
+      try {
+        const r = await fetch('/api/cle-ia', { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Atelier': '1' }, body: JSON.stringify({ fournisseur, cle }) });
+        const data = await r.json().catch(() => ({}));
+        if (!r.ok) throw new Error(data.erreur || `Erreur ${r.status}`);
+        root.querySelector('#rgCle').value = '';
+        U.toast('success', 'Clé enregistrée', `IA prête : ${data.fournisseur === 'gemini' ? 'Google Gemini' : 'Claude'} (${data.modele}). Gardée pour les prochaines versions.`);
+        tester();
+      } catch (e) { U.toast('error', 'Clé non enregistrée', e.message, 8000); }
+    };
     root.querySelector('#rgExport').onclick = async () => {
       U.download(`atelier-blocs-${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify(await AB.db.exportAll(), null, 2), 'application/json');
     };

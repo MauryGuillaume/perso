@@ -1,0 +1,132 @@
+{
+  "nom": "Urbanio",
+  "description": "Jeux de piste sur carte : éditeur d'étapes, énigmes et indices, jeu en équipes sans compte validé par GPS ou photo, classement en direct, parcours publics notés, mode anniversaire.",
+  "version": "1.0.1",
+  "kit": "app-complete",
+  "icone": "mdi-map-marker-path",
+  "stack": "HTML, CSS, JavaScript + Node.js + PostgreSQL",
+  "web": "public",
+  "schema": [
+    "noyau/migrations",
+    "db/migrations"
+  ],
+  "admin": {
+    "api": "/api/admin",
+    "cle": "ADMIN_API_KEY"
+  },
+  "env": [
+    {
+      "cle": "DATABASE_URL",
+      "role": "Connexion à la base PostgreSQL",
+      "secret": true
+    },
+    {
+      "cle": "ADMIN_API_KEY",
+      "role": "Clé de gestion depuis l'Atelier (générée par l'Atelier)",
+      "secret": true
+    },
+    {
+      "cle": "APP_URL",
+      "role": "Adresse publique de l'app",
+      "secret": false
+    },
+    {
+      "cle": "APP_ENV",
+      "role": "production en ligne",
+      "secret": false
+    },
+    {
+      "cle": "INSCRIPTION_OUVERTE",
+      "role": "1 : chacun crée son compte (conseillé pour Urbanio)",
+      "secret": false
+    },
+    {
+      "cle": "APPAREIL_PERMIS",
+      "role": "geolocation : le téléphone peut donner sa position pour valider les étapes",
+      "secret": false
+    },
+    {
+      "cle": "CSP_MEDIAS",
+      "role": "https://data.geopf.fr (carte) et l'adresse du stockage R2 des photos",
+      "secret": false
+    },
+    {
+      "cle": "TUILES_URL",
+      "role": "Tuiles de la carte (Plan IGN par défaut)",
+      "secret": false
+    },
+    {
+      "cle": "S3_ENDPOINT",
+      "role": "Stockage des photos (Cloudflare R2) ; vide = pas d'étape photo",
+      "secret": false
+    },
+    {
+      "cle": "S3_SEAU",
+      "role": "Nom du seau des photos",
+      "secret": false
+    },
+    {
+      "cle": "S3_CLE",
+      "role": "Identifiant de la clé d'accès R2",
+      "secret": true
+    },
+    {
+      "cle": "S3_SECRET",
+      "role": "Clé secrète R2",
+      "secret": true
+    },
+    {
+      "cle": "PUB_ACTIVE",
+      "role": "1 : bandeau de pub pour le palier Gratuit (0 par défaut)",
+      "secret": false
+    },
+    {
+      "cle": "PAIEMENT_ACTIF",
+      "role": "1 : abonnement Premium achetable (0 par défaut)",
+      "secret": false
+    }
+  ],
+  "fonctionnalites": [
+    [
+      "Comptes, rôles et question secrète",
+      "app-complete"
+    ],
+    [
+      "Offre Gratuit / Premium (charte commune)",
+      "app-complete"
+    ],
+    [
+      "Éditeur d'étapes sur carte",
+      ""
+    ],
+    [
+      "Énigmes et indices en points",
+      ""
+    ],
+    [
+      "Jeu en équipes sans compte",
+      ""
+    ],
+    [
+      "Validation GPS ou photo",
+      ""
+    ],
+    [
+      "Classement en direct",
+      ""
+    ],
+    [
+      "Parcours publics notés et modération (DSA)",
+      ""
+    ],
+    [
+      "Cercles",
+      ""
+    ],
+    [
+      "Mode anniversaire",
+      ""
+    ]
+  ],
+  "notes": "Liste complète des variables : .env.example. Rôles admin, vip et utilisateur du socle, plus « moderateur ». Offre commune : Gratuit (pub, 3 parcours de 6 étapes, 2 équipes) / Premium 5 €/mois ou 45 €/an. Routes /api/jeu/* publiques (équipes sans compte, jeton d'équipe) : voir README."
+}

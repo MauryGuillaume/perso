@@ -1,0 +1,100 @@
+D|Quel joueur détient le record de buts en une année civile, avec 91 buts en 2012 ?|Lionel Messi|Cristiano Ronaldo|Gerd Müller|Pelé
+D|Quel joueur a marqué le plus de buts en phases finales de Coupe du monde ?|Miroslav Klose|Ronaldo|Just Fontaine|Lionel Messi
+D|Quel Français détient le record de buts en une seule Coupe du monde, avec 13 buts en 1958 ?|Just Fontaine|Raymond Kopa|Michel Platini|Kylian Mbappé
+D|Quel est le surnom de Pelé, triple champion du monde ?|Le Roi Pelé|O Fenômeno|El Pibe de Oro|La Saeta Rubia
+D|Quel joueur argentin a marqué « la main de Dieu » en 1986 ?|Diego Maradona|Jorge Valdano|Mario Kempes|Gabriel Batistuta
+D|Contre quel pays Maradona a-t-il marqué « la main de Dieu » ?|L'Angleterre|La Belgique|L'Allemagne de l'Ouest|L'Italie
+D|Quel pays a remporté la première Coupe du monde de football en 1930 ?|L'Uruguay|Le Brésil|L'Argentine|L'Italie
+D|Quel Français est à l'origine de la création de la Coupe du monde de football ?|Jules Rimet|Henri Delaunay|Pierre de Coubertin|Gabriel Hanot
+D|Comment s'appelle la célèbre demi-finale France-RFA de 1982 à Séville ?|La nuit de Séville|Le drame de Séville|Le match du siècle|Le choc de Séville
+D|Quel gardien allemand a percuté Patrick Battiston lors de la demi-finale de 1982 ?|Harald Schumacher|Sepp Maier|Oliver Kahn|Bodo Illgner
+D|Quel club français a remporté la Coupe des coupes en 1996 ?|Le Paris Saint-Germain|L'Olympique de Marseille|Monaco|Bordeaux
+D|Quel joueur français a été le premier lauréat français du Ballon d'or, en 1958 ?|Raymond Kopa|Just Fontaine|Michel Platini|Jean-Pierre Papin
+D|Quel joueur de l'OM a remporté le Ballon d'or en 1991 ?|Jean-Pierre Papin|Chris Waddle|Abedi Pelé|Didier Deschamps
+D|Quel joueur a marqué le but de la victoire de l'OM en finale de la Ligue des champions 1993 ?|Basile Boli|Rudi Völler|Alen Bokšić|Didier Deschamps
+D|Contre quel club l'OM a-t-il remporté la Ligue des champions en 1993 ?|L'AC Milan|La Juventus|Le FC Barcelone|L'Étoile rouge de Belgrade
+D|Quel est le score de la finale de la Ligue des champions 2025 entre le PSG et l'Inter Milan ?|5-0|3-1|2-0|4-1||2025
+D|Quel entraîneur espagnol a mené le PSG au sacre européen de 2025 ?|Luis Enrique|Pep Guardiola|Unai Emery|Xabi Alonso||2025
+D|Quel club a remporté le plus de titres de champion de France de football ?|Le Paris Saint-Germain|L'AS Saint-Étienne|L'Olympique de Marseille|L'Olympique lyonnais||2025
+D|Quel club anglais a fini invaincu le championnat 2003-2004 ?|Arsenal|Manchester United|Chelsea|Liverpool
+D|Quel club de Premier League a remporté le championnat 2025 ?|Liverpool|Arsenal|Manchester City|Chelsea||2025
+D|Quel club a été champion d'Angleterre en 2016 à la surprise générale ?|Leicester City|Tottenham|West Ham|Everton||2016
+D|Quels joueurs détiennent le record de six Ligues des champions gagnées ?|Paco Gento, Modrić, Kroos, Carvajal et Nacho|Cristiano Ronaldo et Messi|Paolo Maldini et Clarence Seedorf|Iniesta, Xavi et Busquets
+D|Quel entraîneur a remporté le plus de Ligues des champions ?|Carlo Ancelotti|Pep Guardiola|Zinédine Zidane|Alex Ferguson||2024
+D|Combien de Ligues des champions consécutives Zinédine Zidane a-t-il remportées comme entraîneur du Real ?|Trois|Deux|Quatre|Cinq
+D|Quel tennisman australien a réussi deux Grands Chelems calendaires, en 1962 et 1969 ?|Rod Laver|Roy Emerson|Ken Rosewall|John Newcombe
+D|Quelle joueuse a réalisé le « Golden Slam » en 1988 (4 Grands Chelems et l'or olympique) ?|Steffi Graf|Martina Navrátilová|Chris Evert|Monica Seles
+D|Quelle joueuse détient le record de 24 titres du Grand Chelem en simple ?|Margaret Court|Serena Williams|Steffi Graf|Martina Navrátilová
+D|Combien de titres du Grand Chelem en simple Serena Williams a-t-elle remportés ?|23|24|22|21
+D|Quel joueur détient le record de dix Open d'Australie ?|Novak Djokovic|Roger Federer|Rafael Nadal|Andre Agassi
+D|Quel joueur détient le record de 8 titres à Wimbledon en simple messieurs ?|Roger Federer|Novak Djokovic|Pete Sampras|Björn Borg
+D|Quel est le nom du court central de Roland-Garros ?|Le court Philippe-Chatrier|Le court Suzanne-Lenglen|Le court Simonne-Mathieu|Le court des Mousquetaires
+D|Qui étaient les « Quatre Mousquetaires » du tennis français ?|Borotra, Brugnon, Cochet et Lacoste|Noah, Leconte, Forget et Pioline|Tsonga, Gasquet, Monfils et Simon|Lacoste, Lenglen, Borotra et Chatrier
+D|Quel joueur de tennis a donné son nom à une célèbre marque au crocodile ?|René Lacoste|Henri Cochet|Jean Borotra|Fred Perry
+D|Quelle épreuve a été remportée par la France en Coupe Davis en 2017 ?|La finale contre la Belgique|La finale contre la Croatie|La finale contre la Suisse|La finale contre l'Australie||2017
+D|Quel coureur a remporté le plus d'étapes du Tour de France ?|Mark Cavendish|Eddy Merckx|Bernard Hinault|André Darrigade||2024
+D|Combien d'étapes du Tour de France Mark Cavendish a-t-il gagnées ?|35|34|30|40||2024
+D|Quel coureur a perdu le Tour de France 1989 pour 8 secondes face à Greg LeMond ?|Laurent Fignon|Pedro Delgado|Bernard Hinault|Charly Mottet
+D|Quel coureur français surnommé « l'éternel second » n'a jamais porté le maillot jaune ?|Raymond Poulidor|Laurent Fignon|Jacques Anquetil|Richard Virenque
+D|Combien de maillots à pois Richard Virenque a-t-il remportés ?|Sept|Cinq|Six|Huit
+D|Quel coureur s'est vu retirer ses sept Tours de France pour dopage ?|Lance Armstrong|Jan Ullrich|Marco Pantani|Floyd Landis
+D|Quelle grande affaire de dopage a secoué le Tour de France en 1998 ?|L'affaire Festina|L'affaire Puerto|L'affaire Armstrong|L'affaire Cofidis
+D|Quel coureur belge est surnommé « le Cannibale » ?|Eddy Merckx|Tom Boonen|Roger De Vlaeminck|Rik Van Looy
+D|Quel athlète américain a remporté quatre médailles d'or aux JO de Berlin en 1936 ?|Jesse Owens|Carl Lewis|Ralph Metcalfe|Jim Thorpe
+D|Quel athlète a remporté neuf médailles d'or olympiques en athlétisme, dont quatre fois la longueur ?|Carl Lewis|Usain Bolt|Paavo Nurmi|Michael Johnson
+D|Quel est le record du monde du saut en longueur masculin de Mike Powell depuis 1991 ?|8,95 m|8,90 m|9,02 m|8,74 m
+D|Quel est le record du monde masculin du saut à la perche d'Armand Duplantis en septembre 2025 ?|6,30 m|6,20 m|6,25 m|6,15 m||2025
+D|Quel athlète kényan a couru le premier marathon sous les deux heures (hors homologation) en 2019 ?|Eliud Kipchoge|Kelvin Kiptum|Kenenisa Bekele|Geoffrey Mutai||2019
+D|Quelle gymnaste roumaine a obtenu sept 10 parfaits aux JO de 1976 ?|Nadia Comăneci|Ecaterina Szabo|Lavinia Miloșovici|Simona Amânar
+D|Quel Français a remporté le décathlon aux championnats du monde 2017 et détient le record du monde (9 126 points) ?|Kevin Mayer|Romain Barras|Christian Plaziat|Bastien Auzeil
+D|Quel nageur français a remporté l'or olympique du 50 m nage libre en 2012 ?|Florent Manaudou|Yannick Agnel|Fred Bousquet|Alain Bernard||2012
+D|Quel nageur français a remporté l'or olympique du 100 m nage libre en 2008 ?|Alain Bernard|Florent Manaudou|Frédérick Bousquet|Fabien Gilot||2008
+D|Combien de médailles Léon Marchand a-t-il remportées au total aux JO de Paris 2024 ?|Cinq|Quatre|Six|Trois||2024
+D|Quelles épreuves Léon Marchand a-t-il gagnées le même soir aux JO de Paris 2024 ?|Le 200 m papillon et le 200 m brasse|Le 200 m et le 400 m 4 nages|Le 200 m brasse et le 200 m 4 nages|Le 100 m et le 200 m papillon||2024
+D|Quelle judokate française a été championne olympique des -63 kg en 2021 ?|Clarisse Agbégnénou|Amandine Buchard|Romane Dicko|Madeleine Malonga||2021
+D|Quelle discipline a offert à la France sa première médaille d'or aux JO de Paris 2024 ?|Le rugby à 7|L'escrime|Le judo|La natation||2024
+D|Quelle sabreuse française a remporté l'or olympique en 2024 ?|Manon Apithy-Brunet|Sara Balzer|Cécilia Berder|Charlotte Lembach||2024
+D|Quel sport a fait son entrée aux Jeux olympiques à Paris en 2024 ?|Le breaking|Le surf|Le skateboard|L'escalade||2024
+D|Quel sport absent depuis 1900 fera son retour aux JO de Los Angeles 2028 ?|Le cricket|Le karaté|Le breaking|Le kitesurf||2028
+D|Quel est le pays qui a remporté le plus de médailles d'or aux JO d'hiver de 2022 ?|La Norvège|L'Allemagne|La Chine|Les États-Unis||2022
+D|Quel skieur suisse a remporté quatre gros globes de cristal d'affilée, de 2022 à 2025 ?|Marco Odermatt|Loïc Meillard|Beat Feuz|Justin Murisier||2025
+D|Quel skieur autrichien a remporté huit gros globes de cristal d'affilée ?|Marcel Hirscher|Hermann Maier|Benjamin Raich|Marc Girardelli
+D|Quelle skieuse américaine détient le record de victoires en Coupe du monde ?|Mikaela Shiffrin|Lindsey Vonn|Julia Mancuso|Bode Miller
+D|Quel cap de victoires en Coupe du monde Mikaela Shiffrin a-t-elle franchi en février 2025 ?|100|90|80|120||2025
+D|Quel patineur artistique français a remporté l'or olympique en danse sur glace en 2022 ?|Guillaume Cizeron, avec Gabriella Papadakis|Philippe Candeloro|Brian Joubert|Kevin Aymoz||2022
+D|Quel patineur français est célèbre pour son programme « D'Artagnan » aux JO de 1998 ?|Philippe Candeloro|Brian Joubert|Alain Calmat|Florent Amodio
+D|Combien de médailles d'or olympiques Martin Fourcade a-t-il gagnées ?|Cinq|Trois|Quatre|Six
+D|Quel pilote détient le record de victoires en Grand Prix de F1 ?|Lewis Hamilton|Michael Schumacher|Max Verstappen|Sebastian Vettel||2025
+D|Quel pilote a été le plus jeune champion du monde de F1 ?|Sebastian Vettel|Lewis Hamilton|Max Verstappen|Fernando Alonso
+D|Sur quel circuit se court le Grand Prix d'Italie de F1 ?|Monza|Imola|Mugello|Misano
+D|Quel circuit accueille le Grand Prix de Belgique de F1 ?|Spa-Francorchamps|Zolder|Nivelles|Zandvoort
+D|Quel est le circuit du Grand Prix de France de F1 au Castellet ?|Le circuit Paul-Ricard|Magny-Cours|Le circuit de Nevers|Le circuit Bugatti
+D|Quel virage du circuit de Spa est célèbre pour sa montée raide ?|L'Eau Rouge|La Source|Blanchimont|Pouhon
+D|Quelle écurie a remporté le championnat constructeurs de F1 en 2024 et 2025 ?|McLaren|Ferrari|Red Bull|Mercedes||2025
+D|Quel pilote français a remporté le Grand Prix de Monaco en 1996 ?|Olivier Panis|Jean Alesi|Alain Prost|Jacques Laffite
+D|Quel pilote français a remporté le Grand Prix d'Italie 2020 au volant d'une AlphaTauri ?|Pierre Gasly|Esteban Ocon|Romain Grosjean|Jean-Éric Vergne||2020
+D|Quel constructeur a remporté le plus de fois les 24 Heures du Mans ?|Porsche|Audi|Ferrari|Toyota
+D|Combien de pilotes partagent une voiture aux 24 Heures du Mans en catégorie Hypercar ?|Trois|Deux|Quatre|Un
+D|Quel nombre de points obtient-on au tir à l'arc en touchant le centre de la cible ?|10|5|12|100
+D|Combien de balles au maximum peut-on jouer dans un over au cricket (balles valides) ?|Six|Cinq|Huit|Dix
+D|Quel est le score maximum possible en une seule fois au billard snooker (break maximal) ?|147|155|100|180
+D|Quel est le score maximum avec trois fléchettes ?|180|150|160|200
+D|Combien de pierres chaque équipe lance-t-elle par manche au curling ?|Huit|Six|Dix|Quatre
+D|Comment appelle-t-on la zone où l'on marque un touchdown au football américain ?|L'end zone|Le home run|La touchline|Le pitch
+D|Combien de points vaut un touchdown au football américain ?|6|7|3|5
+D|Quel club de NFL a remporté le plus de Super Bowls (six) à égalité ?|Les New England Patriots et les Pittsburgh Steelers|Les Dallas Cowboys|Les San Francisco 49ers|Les Kansas City Chiefs
+D|Quel quarterback a remporté sept Super Bowls ?|Tom Brady|Patrick Mahomes|Joe Montana|Peyton Manning
+D|Quelle équipe a remporté le Super Bowl 2025 ?|Les Philadelphia Eagles|Les Kansas City Chiefs|Les Buffalo Bills|Les Detroit Lions||2025
+D|Quel joueur de baseball a frappé 762 coups de circuit, record de la MLB ?|Barry Bonds|Babe Ruth|Hank Aaron|Alex Rodriguez
+D|Quel joueur japonais excelle à la fois comme lanceur et frappeur en MLB ?|Shohei Ohtani|Ichiro Suzuki|Yu Darvish|Hideki Matsui
+D|Quelle équipe de NBA a remporté le titre 2025 ?|Le Thunder d'Oklahoma City|Les Indiana Pacers|Les Boston Celtics|Les Denver Nuggets||2025
+D|Quel joueur détient le record de points en carrière en NBA ?|LeBron James|Kareem Abdul-Jabbar|Karl Malone|Kobe Bryant
+D|Quel joueur a marqué 100 points en un match NBA en 1962 ?|Wilt Chamberlain|Bill Russell|Elgin Baylor|Jerry West
+D|Quel est le nom de la « Dream Team » de basket américaine ?|L'équipe olympique des États-Unis de 1992|L'équipe des Bulls de 1996|L'équipe des Lakers de 1987|L'équipe olympique de 2008
+D|Quel pays a battu la France en finale du tournoi olympique de basket 2024 ?|Les États-Unis|La Serbie|L'Allemagne|Le Canada||2024
+D|Quel est le surnom de Zinédine Zidane ?|Zizou|Zinzin|Le Kabyle|Yaz
+D|Quel ancien demi de mêlée est sélectionneur du XV de France depuis 2020 ?|Fabien Galthié|Bernard Laporte|Philippe Saint-André|Guy Novès||2025
+D|Quel stade a accueilli la finale de la Coupe du monde de rugby 2023 ?|Le Stade de France|Le Vélodrome|Le Groupama Stadium|Le stade Pierre-Mauroy||2023
+D|Quel pays a éliminé la France en quart de finale de la Coupe du monde de rugby 2023 ?|L'Afrique du Sud|La Nouvelle-Zélande|L'Irlande|L'Angleterre||2023
+D|Quel joueur de rugby détient le record de sélections avec le XV de France ?|Fabien Pelous|Philippe Sella|Serge Blanco|Thierry Dusautoir
+D|Quel trophée est remis au champion de France de rugby (Top 14) ?|Le bouclier de Brennus|La coupe Webb-Ellis|Le challenge Yves-du-Manoir|La coupe Gaudermen

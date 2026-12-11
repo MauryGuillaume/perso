@@ -1,0 +1,71 @@
+/* app.css — mise en page propre aux écrans de Doudouzzz. Uniquement les jetons d'univers.css (règle 24) :
+   aucune couleur, police ni ombre écrite en dur. Le mode lecture inverse les jetons (fond = --texte, texte = --fond). */
+
+/* Tuiles de thèmes et de soucis */
+.tuiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: var(--e2); margin: 0 0 var(--e4); }
+.tuile { min-height: 88px; padding: var(--e3); border: 0; border-radius: calc(var(--rayon) - 6px); background: var(--carte); box-shadow:var(--ombre);
+  display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; gap: var(--e1); text-align: left;
+  font: inherit; font-size: var(--t-petit); font-weight: 600; color: var(--texte); cursor: pointer; transition: transform var(--duree) var(--courbe), box-shadow var(--duree); }
+.tuile > span:first-child { font-size: 26px; line-height: 1; }
+.tuile:hover { box-shadow:var(--ombre-forte); transform: translateY(-2px); }
+.tuile[aria-pressed="true"] { background: var(--teinte); color: var(--accent); box-shadow:none; outline: 2px solid var(--accent); outline-offset: -2px; }
+.tuile .pastille { font-size: 12px; }
+
+/* Accueil : histoires à relire en tuiles (classe photos de la charte) */
+.photos-histoires { grid-auto-rows: 96px; margin-bottom: var(--e4); }
+.tuile-histoire { display: flex; flex-direction: column; justify-content: flex-end; gap: 2px; padding: var(--e3); color: var(--texte); text-decoration: none; font-size: var(--t-petit); line-height: 1.25; }
+.photos-histoires > .tuile-histoire:nth-child(2) { background: var(--couleur-2); }
+.photos-histoires > .tuile-histoire:nth-child(3) { background: var(--couleur-3); }
+.tuile-grande { background: var(--degrade-teinte); }
+.tuile-grande strong { font-size: var(--t-titre); }
+.tuile-emoji { font-size: 26px; margin-bottom: auto; }
+.tuile-histoire .doux { font-size: var(--t-petit); }
+
+/* Attente pendant l'écriture */
+.attente-bulle span { font-size: 40px; }
+.attente-bulle { background: var(--degrade-teinte); }
+
+.masque { position: absolute; width: 1px; height: 1px; opacity: 0; overflow: hidden; }
+label.btn { position: relative; cursor: pointer; }
+
+/* ---------- Lecture : écran sombre ---------- */
+body.mode-lecture { background: var(--texte); }
+body.mode-lecture .barre, body.mode-lecture .onglets { display: none; }
+body.mode-lecture .vue { padding-bottom: var(--e6); }
+.lecture { color: var(--fond); max-width: 680px; margin: 0 auto; padding-top: calc(var(--e3) + env(safe-area-inset-top)); }
+.lecture h1 { color: var(--fond); }
+.lecture-haut { display: flex; justify-content: space-between; align-items: center; gap: var(--e3); }
+.lien-lecture { color: var(--fond); min-height: 44px; display: inline-flex; align-items: center; }
+.lecture-meta { color: var(--bordure); font-size: var(--t-petit); }
+.btn-lecture { min-height: 44px; padding: 0 var(--e4); border: var(--trait) solid var(--doux); border-radius: var(--rayon-btn); background: transparent; color: var(--fond);
+  font: inherit; font-size: var(--t-petit); font-weight: 600; cursor: pointer; }
+.btn-lecture[aria-pressed="true"] { background: var(--fond); color: var(--texte); }
+.lecture-commandes { display: flex; gap: var(--e4); align-items: center; flex-wrap: wrap; margin: var(--e4) 0; }
+.lecture-jouer { width: 84px; height: 84px; flex: none; border-radius: 50%; border: 0; background: var(--btn-fond); color: var(--sur-accent); box-shadow:var(--btn-ombre);
+  font-size: 30px; cursor: pointer; display: grid; place-items: center; transition: transform var(--duree) var(--courbe); }
+.lecture-jouer:active { transform: scale(.94); }
+.lecture-options { flex: 1; min-width: 220px; }
+.segments-lecture { background: var(--doux); margin-bottom: var(--e2); }
+.segments-lecture > button { color: var(--fond); }
+.segments-lecture > [aria-pressed="true"] { color: var(--texte); }
+.lecture-texte p { font-size: 20px; line-height: 1.7; color: var(--bordure); transition: color var(--duree); }
+.lecture-texte p.lu { color: var(--fond); }
+.lecture-fin { text-align: center; color: var(--bordure); margin: var(--e6) 0; }
+
+/* Mode parent : je lis moi-même (texte en grand, commandes discrètes) */
+body.mode-parent .lecture-texte p { font-size: 24px; color: var(--fond); }
+body.mode-parent .lecture-jouer, body.mode-parent .segments-lecture, body.mode-parent #nuit-btn { display: none; }
+
+/* Écran nuit : noir total (la luminosité tombe à zéro, les pixels s'éteignent sur un écran OLED) */
+.nuit { position: fixed; inset: 0; z-index: 50; background: var(--texte); filter: brightness(0); display: grid; place-items: end center; padding-bottom: 20vh; cursor: pointer; outline: none; }
+.nuit-aide { color: var(--fond); font-size: var(--t-petit); opacity: 0; transition: opacity var(--duree); }
+.nuit-indice { filter: brightness(.35); }
+.nuit-indice .nuit-aide { opacity: 1; }
+body.mode-nuit { overflow: hidden; }
+
+/* Accueil : respiration et titres des tuiles sur 3 lignes au plus */
+.vue h2 { margin-top: var(--e5); }
+.photos-histoires { grid-auto-rows: 110px; }
+.tuile-histoire strong { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.tuile-grande strong { -webkit-line-clamp: 4; }
+.segments-lecture > button { white-space: nowrap; padding: 0 var(--e2); }

@@ -348,10 +348,10 @@ const doDeleteBilan = () => {
 .semelle-info { font-size: var(--text-xs); display: flex; flex-direction: column; gap: 4px; }
 .semelle-statut { display: inline-block; padding: 1px 8px; border-radius: var(--radius-full); font-weight: 700; margin-right: 6px; }
 .st-prescrite { background: #e0e7ff; color: #3730a3; }
-.st-fabrication { background: #fef3c7; color: #92400e; }
-.st-livree { background: #dcfce7; color: #15803d; }
-.st-controlee { background: #e2e8f0; color: #334155; }
-.semelle-alerte { color: #b45309; font-weight: 600; }
+.st-fabrication { background: var(--color-warning-light); color: var(--color-warning); }
+.st-livree { background: var(--color-success-light); color: var(--color-success); }
+.st-controlee { background: var(--color-border); color: var(--color-text); }
+.semelle-alerte { color: var(--color-warning); font-weight: 600; }
 
 .breadcrumb { display: flex; align-items: center; gap: var(--space-sm); margin-bottom: var(--space-xl); font-size: var(--text-sm); color: var(--color-text-muted); }
 .breadcrumb-link { color: var(--color-primary); font-weight: 500; display: flex; align-items: center; gap: 4px; }
@@ -385,7 +385,7 @@ const doDeleteBilan = () => {
   display: grid; grid-template-columns: repeat(4, 1fr);
   gap: var(--space-md); margin-bottom: var(--space-lg);
   padding: var(--space-md); background: var(--color-surface-alt);
-  border-radius: var(--radius-lg); border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg); border: 1px solid transparent;
 }
 .cs-item { text-align: center; }
 .cs-n { font-size: var(--text-xl); font-weight: 800; color: var(--color-primary); }
@@ -421,9 +421,9 @@ const doDeleteBilan = () => {
   font-size: 11px; font-weight: 600;
   background: var(--color-surface); border: 1px solid var(--color-border); color: var(--color-text-muted);
 }
-.chip-green { background: #dcfce7; color: #15803d; border-color: #86efac; }
-.chip-orange { background: #fef3c7; color: #92400e; border-color: #fcd34d; }
-.chip-red { background: #fee2e2; color: #991b1b; border-color: #fca5a5; }
+.chip-green { background: var(--color-success-light); color: var(--color-success); border-color: var(--color-success-border); }
+.chip-orange { background: var(--color-warning-light); color: var(--color-warning); border-color: var(--color-warning-border); }
+.chip-red { background: var(--color-error-light); color: var(--color-error); border-color: var(--color-error-border); }
 .tl-actions { flex-shrink: 0; }
 
 .empty-bilans { text-align: center; padding: var(--space-2xl); color: var(--color-text-muted); }

@@ -1,0 +1,356 @@
+{
+  "$kit": "Fiche des stores de l'app (KIT.md § 18). Claude la remplit avec l'app ; tu la relis. « node outils/store-app.js » génère tout le reste du dossier store/ et les pages publiques, « node outils/store-visuels.js postgres://…/postgres » les visuels.",
+  "langue": "fr-FR",
+  "identifiant": "fr.techview.baluchon",
+  "nom": "Baluchon",
+  "sousTitre": "Voyages entre amis, sans prise",
+  "descriptionCourte": "Préparez le départ à plusieurs : dates, votes des spots et dépenses partagées.",
+  "description": "Baluchon rassemble tout ce qu'il faut pour partir à plusieurs : un week-end entre amis, un enterrement de vie de jeune fille ou de garçon, des vacances en famille élargie.\n\nInvitez la bande par un simple lien, choisissez les dates ensemble, votez pour les logements et les activités, puis notez les dépenses : Baluchon calcule qui doit combien à qui.\n\nCE QUE VOUS POUVEZ FAIRE\n• Créer un voyage et inviter le groupe par un lien à coller dans votre discussion\n• Lancer un sondage de dates : chacun répond oui, si besoin ou non, et vous voyez qui a répondu quoi\n• Proposer des logements, activités et restos en collant un lien, ou en le partageant depuis l'app où vous l'avez trouvé\n• Voter d'un appui et voir qui a voté pour quoi, comme dans un sondage de discussion\n• Noter les dépenses, en parts égales ou en montants différents\n• Savoir en un coup d'œil qui doit combien à qui, avec le moins de virements possible\n• Ajouter un proche qui n'a pas l'app, et le relier plus tard à son compte\n• Exporter les dépenses en tableau\n\nGRATUIT OU PREMIUM\nTout Baluchon est gratuit, avec un bandeau publicitaire discret. Premium retire simplement la publicité.\n\nVOS DONNÉES\nVos données restent les vôtres : elles ne sont jamais revendues, et vous pouvez supprimer votre compte depuis l'app, à tout moment.",
+  "motsCles": [
+    "voyage",
+    "vacances",
+    "amis",
+    "evjf",
+    "evg",
+    "sondage",
+    "dates",
+    "depenses",
+    "partage",
+    "comptes",
+    "groupe",
+    "week-end"
+  ],
+  "textePromo": "Fini les discussions à rallonge : les dates se votent, les spots aussi, et les comptes se font tout seuls.",
+  "nouveautes": "Première version de Baluchon : voyages, invitations par lien, sondage de dates, propositions et votes, dépenses partagées.",
+  "categorie": "voyage",
+  "categorie2": "social",
+  "appareils": "iphone-ipad",
+  "prix": "gratuit",
+  "editeur": {
+    "nom": "⟦Ton nom ou ta société⟧",
+    "email": "⟦contact@ton-domaine.fr⟧",
+    "site": "",
+    "telephone": "",
+    "adresse": "⟦Adresse postale (obligatoire pour un compte organisation et pour vendre dans l'UE)⟧",
+    "pays": "France"
+  },
+  "copyright": "2026 ⟦Ton nom ou ta société⟧",
+  "urls": {
+    "app": "⟦https://baluchon.ton-domaine.fr⟧",
+    "marketing": ""
+  },
+  "soustraitants": [
+    {
+      "nom": "⟦Hébergeur (Scalingo, Render…)⟧",
+      "role": "hébergement de l'app et de sa base de données",
+      "pays": "⟦France (Union européenne)⟧"
+    }
+  ],
+  "public": {
+    "age": "13+",
+    "enfants": false
+  },
+  "contenu": {
+    "violence": false,
+    "peur": false,
+    "sexe": false,
+    "langage": false,
+    "drogues": false,
+    "jeuxArgent": false,
+    "medical": false,
+    "contenusPartages": true,
+    "messagerie": false,
+    "positionPartagee": false,
+    "navigateurWeb": false
+  },
+  "donnees": [
+    {
+      "type": "nom",
+      "pourquoi": "votre nom affiché dans chaque voyage, et celui des proches que vous ajoutez",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": false,
+      "conservation": "tant que le voyage existe ; remplacé par « anonyme » à la suppression du compte"
+    },
+    {
+      "type": "contenu",
+      "pourquoi": "les voyages, sondages de dates, propositions (titres, liens, prix) et votes",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": false,
+      "conservation": "tant que le voyage existe"
+    },
+    {
+      "type": "finances",
+      "pourquoi": "les dépenses partagées et les remboursements entre membres du voyage",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": true,
+      "conservation": "tant que le voyage existe"
+    },
+    {
+      "type": "interactions",
+      "pourquoi": "les votes et les réponses aux sondages, visibles par les membres du voyage",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": true,
+      "conservation": "tant que le voyage existe"
+    }
+  ],
+  "pub": {
+    "admob": false,
+    "personnalisee": false
+  },
+  "revue": {
+    "compteDemo": "demo@baluchon.fr",
+    "notes": "Baluchon aide un groupe (amis, famille) à préparer un voyage : invitations par lien, sondage de dates, propositions votées, dépenses partagées. Toute l'app demande un compte : utilisez le compte de démonstration ci-dessus, qui contient déjà un voyage avec des membres, un sondage, des propositions et des dépenses. Les liens des propositions s'ouvrent dans le navigateur ; l'app ne charge aucun contenu externe. Les paiements entre membres ne passent pas par l'app : elle calcule seulement qui doit combien.",
+    "contact": {
+      "prenom": "⟦Prénom⟧",
+      "nom": "⟦Nom⟧",
+      "telephone": "⟦+33 6 00 00 00 00⟧",
+      "email": "⟦contact@ton-domaine.fr⟧"
+    }
+  },
+  "captures": {
+    "offre": "premium",
+    "donnees": [
+      {
+        "garder": "v1",
+        "methode": "POST",
+        "chemin": "/api/voyages",
+        "corps": {
+          "titre": "Week-end entre amis",
+          "destination": "Lisbonne",
+          "description": "Trois jours de soleil, de pasteis et de fado. Votez vite !",
+          "nom": "Camille"
+        }
+      },
+      {
+        "garder": "m1",
+        "methode": "POST",
+        "chemin": "/api/voyages/{{v1.voyage.id}}/membres",
+        "corps": {
+          "nom": "Léa"
+        }
+      },
+      {
+        "garder": "m2",
+        "methode": "POST",
+        "chemin": "/api/voyages/{{v1.voyage.id}}/membres",
+        "corps": {
+          "nom": "Sam"
+        }
+      },
+      {
+        "garder": "m3",
+        "methode": "POST",
+        "chemin": "/api/voyages/{{v1.voyage.id}}/membres",
+        "corps": {
+          "nom": "Inès"
+        }
+      },
+      {
+        "garder": "m4",
+        "methode": "POST",
+        "chemin": "/api/voyages/{{v1.voyage.id}}/membres",
+        "corps": {
+          "nom": "Hugo"
+        }
+      },
+      {
+        "garder": "s1",
+        "methode": "POST",
+        "chemin": "/api/voyages/{{v1.voyage.id}}/sondages",
+        "corps": {
+          "options": [
+            {
+              "debut": "{{jour+38}}",
+              "fin": "{{jour+40}}"
+            },
+            {
+              "debut": "{{jour+45}}",
+              "fin": "{{jour+47}}"
+            },
+            {
+              "debut": "{{jour+59}}",
+              "fin": "{{jour+61}}"
+            }
+          ]
+        }
+      },
+      {
+        "methode": "PUT",
+        "chemin": "/api/sondages/{{s1.sondage.id}}/reponse",
+        "corps": {
+          "choix": {
+            "o1": "si_besoin",
+            "o2": "oui",
+            "o3": "non"
+          }
+        }
+      },
+      {
+        "garder": "p1",
+        "methode": "POST",
+        "chemin": "/api/voyages/{{v1.voyage.id}}/propositions",
+        "corps": {
+          "lien": "https://www.maisons-du-tage.example/alfama-terrasse",
+          "titre": "Appartement avec terrasse à Alfama",
+          "type": "logement",
+          "prix": "420",
+          "unite_prix": "total",
+          "description": "4 chambres, vue sur le fleuve, à 5 minutes du tram 28."
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/voyages/{{v1.voyage.id}}/propositions",
+        "corps": {
+          "lien": "https://www.balades-lisbonne.example/tuk-tuk",
+          "titre": "Tour de la ville en tuk-tuk",
+          "type": "activite",
+          "prix": "25",
+          "unite_prix": "personne"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/voyages/{{v1.voyage.id}}/propositions",
+        "corps": {
+          "titre": "Dîner fado dans le Bairro Alto",
+          "type": "restaurant",
+          "prix": "35",
+          "unite_prix": "personne",
+          "description": "Réserver pour le samedi soir."
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/voyages/{{v1.voyage.id}}/propositions",
+        "corps": {
+          "titre": "Maison avec piscine à Cascais",
+          "type": "logement",
+          "prix": "560",
+          "unite_prix": "total"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/propositions/{{p1.proposition.id}}/votes",
+        "corps": {}
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/voyages/{{v1.voyage.id}}/depenses",
+        "corps": {
+          "titre": "Acompte de l'appartement",
+          "montant": "210",
+          "date_le": "{{jour-6}}",
+          "categorie": "logement",
+          "payeur_id": "{{v1.voyage.membre_id}}",
+          "mode": "egal",
+          "membres": [
+            "{{v1.voyage.membre_id}}",
+            "{{m1.membre.id}}",
+            "{{m2.membre.id}}",
+            "{{m3.membre.id}}",
+            "{{m4.membre.id}}"
+          ]
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/voyages/{{v1.voyage.id}}/depenses",
+        "corps": {
+          "titre": "Billets de train pour l'aéroport",
+          "montant": "64,80",
+          "date_le": "{{jour-3}}",
+          "categorie": "transport",
+          "payeur_id": "{{m2.membre.id}}",
+          "mode": "egal",
+          "membres": [
+            "{{v1.voyage.membre_id}}",
+            "{{m1.membre.id}}",
+            "{{m2.membre.id}}",
+            "{{m3.membre.id}}"
+          ]
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/voyages/{{v1.voyage.id}}/depenses",
+        "corps": {
+          "titre": "Courses pour le premier soir",
+          "montant": "47,30",
+          "date_le": "{{jour-1}}",
+          "categorie": "courses",
+          "payeur_id": "{{m1.membre.id}}",
+          "mode": "egal",
+          "membres": [
+            "{{v1.voyage.membre_id}}",
+            "{{m1.membre.id}}",
+            "{{m2.membre.id}}",
+            "{{m3.membre.id}}",
+            "{{m4.membre.id}}"
+          ]
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/voyages",
+        "corps": {
+          "titre": "Vacances en famille",
+          "destination": "Gîte du Morvan",
+          "debut": "{{jour+20}}",
+          "fin": "{{jour+27}}",
+          "nom": "Camille"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/voyages",
+        "corps": {
+          "titre": "Anniversaire de Mamie",
+          "destination": "Annecy",
+          "nom": "Camille"
+        }
+      }
+    ],
+    "ecrans": [
+      {
+        "route": "#/voyages",
+        "legende": "Tous vos voyages, et le prochain départ"
+      },
+      {
+        "route": "#/voyages/{{v1.voyage.id}}/dates",
+        "legende": "Les dates se choisissent ensemble"
+      },
+      {
+        "route": "#/voyages/{{v1.voyage.id}}/votes",
+        "legende": "Proposez les spots, le groupe vote"
+      },
+      {
+        "route": "#/voyages/{{v1.voyage.id}}/depenses",
+        "legende": "Chaque dépense notée en un instant"
+      },
+      {
+        "route": "#/voyages/{{v1.voyage.id}}/equilibre",
+        "legende": "Qui doit combien à qui, sans calcul"
+      },
+      {
+        "route": "#/voyages/{{v1.voyage.id}}/groupe",
+        "legende": "Invitez la bande par un simple lien"
+      },
+      {
+        "route": "#/abonnement",
+        "legende": "Tout est gratuit, Premium retire la pub",
+        "compte": "gratuit"
+      }
+    ],
+    "$doc": "Compte de démo à l'offre la plus haute (offre), données créées par l'API comme dans l'app ({{garder.chemin}} reprend une réponse, {{jour-3}} une date) ; un écran avec \"compte\": \"gratuit\" est pris avec un compte vide à l'offre gratuite."
+  }
+}

@@ -4,6 +4,17 @@ Application web progressive (PWA) destinée aux podologues pour réaliser, gére
 
 ---
 
+## Nouveautés v1.3 : nouvelle charte graphique (ambiance Bien-être)
+
+- Charte commune des apps : police Inter intégrée (plus d'appel à Google Fonts), grand titre sans barre, ombres diffuses, cartes sans bordure, champs sur fond gris doux, boutons en pastille avec fondu bleu et halo.
+- Couleurs de la marque conservées (bleu #2B6CB0, vert du logo assombri en #2B7A3B pour rester lisible) ; fond de page en dégradé léger.
+- Mode sombre recalculé ; couleurs d'état (succès, alerte, erreur) en variables, donc lisibles aussi en sombre.
+- Toutes les couleurs sont dans `src/styles/global.css` (bloc `:root` et `[data-theme="dark"]`) : changer de couleurs = changer ce bloc.
+- L'adresse de l'API se règle avec `VITE_API_BASE_URL` (ex. `http://localhost:4517/api` dans `.env.local`).
+
+---
+
+
 ## Installation et lancement
 
 ### Prérequis

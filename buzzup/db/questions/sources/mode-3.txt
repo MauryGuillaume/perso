@@ -1,0 +1,100 @@
+D|Dans quel orphelinat Coco Chanel a-t-elle passé une partie de son enfance ?|L'abbaye d'Aubazine|Le couvent de Moulins|L'orphelinat de Saumur|L'abbaye de Fontevraud
+D|Dans quelle ville est née Gabrielle Chanel ?|Saumur|Moulins|Deauville|Paris
+D|Dans quelle station balnéaire Coco Chanel a-t-elle ouvert une boutique en 1913 ?|Deauville|Biarritz|Cannes|Dinard
+D|Quel est le nom de l'appartement-musée de Coco Chanel ?|Le 31 rue Cambon|Le 30 avenue Montaigne|Le 24 Faubourg|Le 5 place Vendôme
+D|Quel tissu, utilisé jusque-là pour les sous-vêtements masculins, Chanel a-t-elle rendu chic ?|Le jersey|Le tweed|La mousseline|Le satin
+D|Quel parfumeur a créé le N° 5 de Chanel en 1921 ?|Ernest Beaux|Jacques Guerlain|François Coty|Jacques Polge
+D|Quelle actrice a déclaré ne porter que « quelques gouttes de N° 5 » pour dormir ?|Marilyn Monroe|Catherine Deneuve|Grace Kelly|Audrey Hepburn
+D|Quel est le nom de la ligne de vêtements de Dior en 1947 qui révolutionna la mode d'après-guerre ?|Corolle (dite « New Look »)|Ligne H|Ligne A|Ligne Y
+D|Quel tailleur emblématique de Dior a été présenté en 1947 ?|Le tailleur Bar|Le tailleur Tweed|Le tailleur Smoking|Le tailleur Saharienne
+D|Dans quelle ville normande se trouve la maison d'enfance de Christian Dior, devenue musée ?|Granville|Deauville|Honfleur|Cherbourg
+D|Quelle adresse parisienne abrite le siège historique de Dior ?|30 avenue Montaigne|31 rue Cambon|24 rue du Faubourg-Saint-Honoré|22 rue de Grenelle
+D|Quelle adresse est celle du siège historique d'Hermès ?|24 rue du Faubourg-Saint-Honoré|30 avenue Montaigne|31 rue Cambon|5 avenue Marceau
+D|Quel était le métier d'origine de la maison Hermès en 1837 ?|Harnacheur-sellier|Malletier|Gantier|Bottier
+D|Quel était le métier d'origine de Louis Vuitton ?|Malletier|Sellier|Bottier|Chapelier
+D|Quelle toile à damier a créé la maison Louis Vuitton en 1888 ?|La toile Damier|La toile Monogram|La toile Épi|La toile Tressage
+D|En quelle année a été créée la toile Monogram de Louis Vuitton ?|1896|1854|1920|1958
+D|Quel est le nom de l'adresse du musée Yves Saint Laurent à Paris ?|5 avenue Marceau|30 avenue Montaigne|31 rue Cambon|24 Faubourg
+D|Quelle tenue de 1968 d'Yves Saint Laurent s'inspire des vêtements d'explorateurs ?|La saharienne|Le caban|Le trench|Le smoking
+D|Quel photographe a immortalisé le « Smoking » d'Yves Saint Laurent dans une rue parisienne en 1975 ?|Helmut Newton|Richard Avedon|Irving Penn|Guy Bourdin
+D|Quel photographe est célèbre pour ses portraits de mode surréalistes et ses images pour Charles Jourdan ?|Guy Bourdin|Helmut Newton|Peter Lindbergh|Jean-Baptiste Mondino
+D|Quel photographe allemand a photographié les supermodels en noir et blanc pour Vogue en 1990 ?|Peter Lindbergh|Helmut Newton|Juergen Teller|Steven Meisel
+D|Quel photographe américain a réalisé la célèbre photo « Dovima avec les éléphants » ?|Richard Avedon|Irving Penn|Cecil Beaton|Horst P. Horst
+D|Quelle rédactrice en chef de Vogue US a été en poste de 1988 à 2025 ?|Anna Wintour|Diana Vreeland|Grace Coddington|Carine Roitfeld||2025
+D|Quelle rédactrice en chef a dirigé Vogue Paris de 2001 à 2011 ?|Carine Roitfeld|Emmanuelle Alt|Anna Wintour|Franca Sozzani
+D|Quelle célèbre rédactrice de mode a dirigé Vogue US de 1963 à 1971 ?|Diana Vreeland|Anna Wintour|Carmel Snow|Grace Mirabella
+D|Quel magazine a été fondé en 1867 à New York ?|Harper's Bazaar|Vogue|Elle|Cosmopolitan
+D|En quelle année a été fondé le magazine Vogue ?|1892|1867|1920|1945
+D|Quelle créatrice a fondé le magazine « Elle » ?|Hélène Gordon-Lazareff|Marcelle Auclair|Anna Wintour|Edmonde Charles-Roux
+D|Quelle célèbre princesse a porté une robe de mariée créée par David et Elizabeth Emanuel ?|Diana|Kate|Grace Kelly|Meghan
+D|Quelle maison a dessiné la robe de mariée de Kate Middleton en 2011 ?|Alexander McQueen (Sarah Burton)|Jenny Packham|Vera Wang|Elie Saab||2011
+D|Quelle maison a dessiné la robe de mariée de Meghan Markle en 2018 ?|Givenchy (Clare Waight Keller)|Stella McCartney|Ralph & Russo|Erdem||2018
+D|Quelle costumière de la MGM a créé la robe de mariée de Grace Kelly ?|Helen Rose|Edith Head|Coco Chanel|Christian Dior
+D|Quel couturier espagnol est le père de la haute couture moderne selon Christian Dior, qui l'appelait « notre maître à tous » ?|Cristóbal Balenciaga|Paco Rabanne|Antonio del Castillo|Manuel Pertegaz
+D|Quel vêtement Balenciaga a lancé en 1957, avec une silhouette sans taille ?|La robe sac|La robe trapèze|La robe portefeuille|La robe bustier
+D|Quel créateur a lancé la robe portefeuille en 1974 ?|Diane von Fürstenberg|Halston|Calvin Klein|Donna Karan
+D|Quel créateur a lancé une silhouette trapèze chez Dior en 1958 ?|Yves Saint Laurent|Marc Bohan|Gianfranco Ferré|John Galliano
+D|Quel créateur britannique a dirigé Dior de 1996 à 2011 ?|John Galliano|Alexander McQueen|Raf Simons|Hedi Slimane
+D|Quel créateur belge a dirigé Dior femme de 2012 à 2015 ?|Raf Simons|Dries Van Noten|Kris Van Assche|Martin Margiela
+D|Quel créateur britannique a dirigé Dior Homme de 2018 à 2025 ?|Kim Jones|Hedi Slimane|Kris Van Assche|Jonathan Anderson||2025
+D|Quel créateur a dirigé Givenchy de 2005 à 2017 ?|Riccardo Tisci|Alexander McQueen|John Galliano|Clare Waight Keller
+D|Quel créateur italien a dirigé Gucci de 2015 à 2022 avec un style maximaliste ?|Alessandro Michele|Sabato De Sarno|Frida Giannini|Tom Ford||2022
+D|Quelle maison Alessandro Michele dirige-t-il depuis 2024 ?|Valentino|Versace|Fendi|Bottega Veneta||2024
+D|Quel créateur dirige Gucci depuis 2025 ?|Demna|Sabato De Sarno|Alessandro Michele|Tom Ford||2025
+D|Quel créateur français a dirigé Louis Vuitton femme depuis 2013 ?|Nicolas Ghesquière|Hedi Slimane|Olivier Rousteing|Julien Dossena||2025
+D|Quelle maison italienne a pour symbole une tresse de cuir appelée « intrecciato » ?|Bottega Veneta|Ferragamo|Tod's|Loro Piana
+D|Quelle maison italienne est célèbre pour son cachemire ultra-luxueux et appartient à LVMH ?|Loro Piana|Brunello Cucinelli|Zegna|Max Mara
+D|Quelle marque italienne est célèbre pour ses manteaux camel, dont le modèle 101801 ?|Max Mara|Loro Piana|Moncler|Burberry
+D|Quel créateur japonais a fondé une marque avec un logo de cœur à yeux dessiné par Filip Pagowski ?|Rei Kawakubo (Comme des Garçons PLAY)|Yohji Yamamoto|Issey Miyake|Kenzo Takada
+D|Quel créateur japonais a cofondé Adidas Y-3 ?|Yohji Yamamoto|Issey Miyake|Junya Watanabe|Nigo
+D|Quel créateur japonais a fondé A Bathing Ape (BAPE) ?|Nigo|Hiroshi Fujiwara|Jun Takahashi|Yohji Yamamoto
+D|Quel créateur britannique dirige Burberry depuis 2022 ?|Daniel Lee|Riccardo Tisci|Christopher Bailey|Jonathan Anderson||2022
+D|Quel est le nom de l'usine textile qui s'est effondrée au Bangladesh en 2013 ?|Le Rana Plaza|Tazreen Fashions|Le Dhaka Mill|Le Savar Center||2013
+D|Combien de personnes sont mortes dans l'effondrement du Rana Plaza en 2013 ?|Plus de 1 100|Environ 100|Environ 500|Plus de 3 000||2013
+D|Quel mouvement est né après le Rana Plaza pour demander « Who made my clothes? » ?|Fashion Revolution|Clean Clothes|Slow Fashion Day|Fair Wear||2013
+D|Quelle loi française de 2020 interdit la destruction des invendus non alimentaires, dont les vêtements ?|La loi AGEC|La loi Climat et résilience|La loi Egalim|La loi Pacte||2020
+D|Quel pays est le premier exportateur mondial de vêtements ?|La Chine|Le Bangladesh|Le Vietnam|L'Inde
+D|Combien de litres d'eau faut-il environ pour fabriquer un jean ?|Environ 7 500 litres|Environ 100 litres|Environ 750 litres|Environ 50 000 litres
+D|Quel est le nom de l'unité de mesure de la finesse des fibres de soie et nylon ?|Le denier|Le tex|Le carat|Le micron
+D|Que mesure le nombre de « deniers » d'un collant ?|L'épaisseur et l'opacité du fil|La taille|L'élasticité|La couleur
+D|Quelle fibre animale est la plus fine et la plus chère, issue d'un camélidé des Andes ?|La vigogne|L'alpaga|Le lama|Le mohair
+D|De quel animal vient le mohair ?|La chèvre angora|Le lapin angora|Le mouton mérinos|Le yak
+D|De quel animal vient la laine angora ?|Le lapin angora|La chèvre angora|Le mouton|L'alpaga
+D|Quelle race de mouton est célèbre pour sa laine très fine ?|Le mérinos|Le Suffolk|Le Texel|Le Lacaune
+D|Quel tissu est fabriqué à partir de fibres de bois de hêtre ?|Le modal|Le lin|Le polyester|L'élasthanne
+D|Quelle fibre naturelle est extraite de la tige d'une plante cultivée en Normandie, premier producteur mondial ?|Le lin|Le chanvre|Le coton|Le jute
+D|Quelle technique de tissage permet de créer des motifs complexes grâce à un métier inventé à Lyon en 1801 ?|Le jacquard|Le crochet|Le tricot|Le batik
+D|Qui a inventé le métier à tisser programmable par cartes perforées ?|Joseph Marie Jacquard|Jacques de Vaucanson|Basile Bouchon|Edmund Cartwright
+D|Quelle technique de teinture consiste à nouer le tissu avant de le teindre ?|Le tie-dye|Le batik|L'ikat|Le pochoir
+D|Quelle technique indonésienne de teinture utilise de la cire ?|Le batik|Le tie-dye|L'ikat|Le jacquard
+D|Quel est le nom de la teinture bleue naturelle utilisée pour le jean ?|L'indigo|Le pastel|La garance|La cochenille
+D|Quelle plante tinctoriale a fait la richesse de Toulouse au XVIe siècle ?|Le pastel|L'indigo|La garance|Le safran
+D|Quel insecte fournit une teinture rouge carmin ?|La cochenille|La coccinelle|Le ver à soie|Le bombyx
+D|Quel métier d'art consiste à travailler les plumes pour la mode ?|Plumassier|Modiste|Brodeur|Parurier
+D|Quelle maison de broderie, rachetée par Chanel, est célèbre dans la haute couture ?|Lesage|Lemarié|Massaro|Goossens
+D|Quelle maison, filiale de Chanel, est spécialisée dans les plumes et fleurs ?|Lemarié|Lesage|Massaro|Desrues
+D|Quel bottier, filiale de Chanel, fabrique les escarpins bicolores de la maison ?|Massaro|Lemarié|Lesage|Goossens
+D|Comment s'appellent les jeunes ouvrières de la haute couture parisienne, traditionnellement fêtées le 25 novembre ?|Les catherinettes|Les midinettes|Les petites mains|Les grisettes
+D|Comment appelle-t-on les couturières qui travaillent dans les ateliers de haute couture ?|Les petites mains|Les catherinettes|Les modistes|Les brodeuses
+D|À partir de quel âge une femme célibataire était-elle traditionnellement « catherinette » ?|25 ans|20 ans|30 ans|18 ans
+D|Quelle épouse du couturier Worth est considérée comme le premier mannequin de l'histoire ?|Marie Vernet Worth|Gabrielle Worth|Jeanne Paquin|Madeleine Worth
+D|Comment appelle-t-on la silhouette très cintrée obtenue grâce au corset au XIXe siècle ?|La taille de guêpe|Le panier|La crinoline|La tournure
+D|Comment s'appelle le jupon à cerceaux qui donnait du volume aux robes au XIXe siècle ?|La crinoline|La tournure|Le vertugadin|Le panier
+D|Comment s'appelaient les armatures de hanches des robes de cour au XVIIIe siècle ?|Les paniers|Les crinolines|Les tournures|Les faux-culs
+D|Quel couturier a inventé le prêt-à-porter de luxe avec sa boutique « Rive Gauche » en 1966 ?|Yves Saint Laurent|Pierre Cardin|Sonia Rykiel|Karl Lagerfeld
+D|Quel couturier français a été le premier à présenter une collection de prêt-à-porter dans un grand magasin, en 1959 ?|Pierre Cardin|Yves Saint Laurent|Jacques Esterel|Ted Lapidus
+D|Quel grand magasin parisien a été le premier, fondé par Aristide Boucicaut ?|Le Bon Marché|Les Galeries Lafayette|Le Printemps|La Samaritaine
+D|Quel grand magasin parisien a rouvert en 2021 après seize ans de fermeture ?|La Samaritaine|Le Printemps|Le Bon Marché|Le BHV||2021
+D|Quel roman d'Émile Zola se déroule dans un grand magasin ?|Au Bonheur des Dames|Nana|L'Assommoir|La Curée
+D|Quel est le sigle de l'école de la Chambre syndicale de la couture, fusionnée avec l'IFM en 2019 ?|ECSCP|Studio Berçot|Esmod|Duperré||2019
+D|Quelle célèbre école de stylisme française a été fondée en 1841, la plus ancienne du monde ?|Esmod|Studio Berçot|L'IFM|Duperré
+D|Quel prix récompense chaque année de jeunes créateurs, organisé par LVMH ?|Le prix LVMH|Le prix Andam|Le prix de Hyères|Le CFDA Award
+D|Dans quelle ville du Var se tient un célèbre festival international de mode et de photographie ?|Hyères|Toulon|Saint-Tropez|Fréjus
+D|Quel est le premier parfum lancé par la maison Dior, en 1947 ?|Miss Dior|J'adore|Poison|Diorissimo
+D|Quel parfum de Jean Paul Gaultier (1993) est vendu dans un flacon en forme de buste féminin ?|Classique|Le Mâle|Scandal|La Belle
+D|Quel parfum Guerlain de 1919 doit son nom à un roman de Claude Farrère ?|Mitsouko|Shalimar|L'Heure bleue|Jicky
+D|Quel parfum de Guerlain, lancé en 1889, est souvent considéré comme le premier parfum moderne ?|Jicky|Shalimar|Mitsouko|Vol de Nuit
+D|Quelle maison a créé le parfum « Opium » en 1977 ?|Yves Saint Laurent|Guerlain|Dior|Chanel
+D|Quel nez a créé de nombreux parfums pour Hermès, dont « Terre d'Hermès » ?|Jean-Claude Ellena|Jacques Polge|François Demachy|Thierry Wasser
+D|Quelle maison possède le parfum « Shalimar » ?|Guerlain|Chanel|Dior|Lancôme
+D|Quel couturier a créé la célèbre robe « Delphos » plissée, inspirée de la Grèce antique ?|Mariano Fortuny|Madeleine Vionnet|Paul Poiret|Issey Miyake

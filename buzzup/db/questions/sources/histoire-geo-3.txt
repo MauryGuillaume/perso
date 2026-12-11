@@ -1,0 +1,100 @@
+D|Quel traité de 843 a partagé l'empire de Charlemagne entre ses petits-fils ?|Le traité de Verdun|Le traité de Meersen|Le traité d'Aix-la-Chapelle|Le serment de Strasbourg
+D|Quel texte de 842 est considéré comme le plus ancien document en langue romane (ancêtre du français) ?|Les Serments de Strasbourg|La Chanson de Roland|La Séquence de sainte Eulalie|Le Roman de la Rose
+D|Quelle bataille de 1214 a vu Philippe Auguste vaincre une coalition anglo-germanique ?|Bouvines|Crécy|Azincourt|Castillon
+D|Quelle bataille de 1415 a été un désastre pour la chevalerie française face aux archers anglais ?|Azincourt|Crécy|Poitiers|Castillon
+D|Quelle bataille de 1453 marque la fin de la guerre de Cent Ans ?|Castillon|Formigny|Azincourt|Patay
+D|Quelle ville a été prise par les Ottomans en 1453, marquant la fin de l'Empire byzantin ?|Constantinople|Antioche|Jérusalem|Nicée
+D|Quel sultan ottoman a pris Constantinople ?|Mehmed II|Soliman le Magnifique|Bayezid Ier|Selim Ier
+D|Quelle charte anglaise de 1215 a limité le pouvoir du roi ?|La Magna Carta|L'Habeas Corpus|Le Bill of Rights|Les Provisions d'Oxford
+D|Quel roi d'Angleterre a rompu avec Rome et eu six épouses ?|Henri VIII|Édouard VI|Richard III|Jacques Ier
+D|Quelle reine d'Angleterre était surnommée « la reine vierge » ?|Élisabeth Ire|Marie Tudor|Victoria|Anne
+D|Quelle bataille navale de 1588 a vu la défaite de l'« Invincible Armada » espagnole ?|La bataille de Gravelines|La bataille de Lépante|La bataille de Trafalgar|La bataille de l'Écluse
+D|Quelle bataille navale de 1805 a vu la victoire de Nelson sur la flotte franco-espagnole ?|Trafalgar|Aboukir|Lépante|Navarin
+D|Quel moine allemand a lancé la Réforme protestante en 1517 ?|Martin Luther|Jean Calvin|Ulrich Zwingli|Jan Hus
+D|Dans quelle ville Jean Calvin a-t-il développé sa Réforme ?|Genève|Strasbourg|Zurich|Bâle
+D|Quel traité de 1648 a mis fin à la guerre de Trente Ans ?|Les traités de Westphalie|Le traité des Pyrénées|Le traité d'Utrecht|La paix d'Augsbourg
+D|Quel roi de France a révoqué l'édit de Nantes en 1685 ?|Louis XIV|Louis XIII|Louis XV|Henri IV
+D|Quelle guerre de 1756 à 1763 a fait perdre le Canada à la France ?|La guerre de Sept Ans|La guerre de Succession d'Espagne|La guerre de Succession d'Autriche|La guerre d'Indépendance américaine
+D|Quel traité de 1763 a cédé la Nouvelle-France aux Britanniques ?|Le traité de Paris|Le traité d'Utrecht|Le traité de Versailles|Le traité d'Aix-la-Chapelle
+D|Quel territoire Napoléon a-t-il vendu aux États-Unis en 1803 ?|La Louisiane|La Floride|Le Texas|Le Québec
+D|Quel marquis français a combattu pour l'indépendance américaine ?|La Fayette|Rochambeau|Montcalm|De Grasse
+D|En quelle année a été signée la Déclaration d'indépendance des États-Unis ?|1776|1783|1789|1774
+D|Quel était le calendrier adopté en France en 1793 ?|Le calendrier républicain|Le calendrier julien|Le calendrier grégorien réformé|Le calendrier napoléonien
+D|Quel mois du calendrier républicain correspond à la fin de l'été et au coup d'État de Napoléon ?|Brumaire|Thermidor|Fructidor|Vendémiaire
+D|Quel coup d'État a porté Bonaparte au pouvoir en 1799 ?|Le 18 Brumaire|Le 9 Thermidor|Le 2 Décembre|Le 18 Fructidor
+D|Quel coup d'État de Louis-Napoléon Bonaparte date du 2 décembre 1851 ?|Le coup d'État du 2 décembre|Le 18 Brumaire|Le coup de Prairial|Le coup d'État de Germinal
+D|Quelle bataille de 1870 a vu la capture de Napoléon III ?|Sedan|Gravelotte|Metz|Reichshoffen
+D|Quelles provinces la France a-t-elle perdues en 1871 ?|L'Alsace et la Moselle|La Lorraine et la Savoie|La Savoie et Nice|L'Alsace et la Franche-Comté
+D|Dans quelle galerie a été proclamé l'Empire allemand en 1871 ?|La galerie des Glaces de Versailles|Le palais de Sanssouci|La porte de Brandebourg|Le Reichstag
+D|Quel chancelier a unifié l'Allemagne au XIXe siècle ?|Otto von Bismarck|Guillaume II|Metternich|Frédéric II
+D|Quelle conférence de 1884-1885 a organisé le partage de l'Afrique entre Européens ?|La conférence de Berlin|Le congrès de Vienne|La conférence d'Algésiras|La conférence de Yalta
+D|Quel congrès de 1815 a redessiné l'Europe après Napoléon ?|Le congrès de Vienne|Le congrès de Berlin|Le traité de Paris|Le congrès d'Aix-la-Chapelle
+D|Quelle révolution russe a porté les bolcheviks au pouvoir ?|La révolution d'Octobre 1917|La révolution de 1905|La révolution de Février 1917|La révolution de 1825
+D|Quel tsar a été le dernier de Russie ?|Nicolas II|Alexandre III|Pierre le Grand|Alexandre II
+D|Quelle conférence de février 1945 a réuni Roosevelt, Churchill et Staline ?|Yalta|Potsdam|Téhéran|Munich
+D|Quels accords de 1938 ont livré les Sudètes à l'Allemagne ?|Les accords de Munich|Le pacte germano-soviétique|Les accords de Locarno|Le traité de Versailles
+D|Quel pacte de 1939 a lié l'Allemagne nazie et l'URSS ?|Le pacte germano-soviétique|Le pacte d'Acier|Le pacte anti-Komintern|Le pacte de Varsovie
+D|Quel nom de code portait le débarquement en Normandie ?|Overlord|Dragoon|Torch|Barbarossa
+D|Quel nom de code portait l'invasion de l'URSS par l'Allemagne en 1941 ?|Barbarossa|Overlord|Typhon|Citadelle
+D|Quelle bataille de 1942-1943 a marqué le tournant de la guerre à l'Est ?|Stalingrad|Koursk|Leningrad|Moscou
+D|Quel général a libéré Paris en août 1944 avec la 2e DB ?|Leclerc|De Lattre de Tassigny|Juin|Koenig
+D|Quel débarquement allié a eu lieu en Provence en août 1944 ?|L'opération Dragoon|L'opération Overlord|L'opération Torch|L'opération Husky
+D|Quel procès a jugé les dignitaires nazis à partir de 1945 ?|Le procès de Nuremberg|Le procès de Berlin|Le procès de Tokyo|Le procès de Riom
+D|En quelle année a été créée l'ONU ?|1945|1919|1948|1950
+D|Quelle bataille de 1954 a marqué la fin de l'Indochine française ?|Diên Biên Phu|Hanoï|Saïgon|Hué
+D|Quelle crise de 1962 a opposé les États-Unis et l'URSS à propos de missiles ?|La crise de Cuba|La crise de Berlin|La crise de Suez|La crise de Corée
+D|Quel dirigeant soviétique a lancé la perestroïka ?|Mikhaïl Gorbatchev|Leonid Brejnev|Boris Eltsine|Nikita Khrouchtchev
+D|En quelle année l'URSS a-t-elle été dissoute ?|1991|1989|1993|1985
+D|Quel traité de 1992 a créé l'Union européenne ?|Le traité de Maastricht|Le traité de Rome|Le traité de Lisbonne|Le traité d'Amsterdam
+D|En quelle année les pièces et billets en euros ont-ils été mis en circulation ?|2002|1999|2000|2004
+D|Quel génocide a eu lieu au Rwanda en 1994 ?|Le génocide des Tutsi|Le génocide arménien|Le génocide des Hutu|Le génocide cambodgien
+D|Quel régime a ravagé le Cambodge de 1975 à 1979 ?|Les Khmers rouges|Le Viêt-minh|Le Pathet Lao|Le Kuomintang
+D|Quelle dynastie chinoise a construit l'essentiel de la Grande Muraille visible aujourd'hui ?|Les Ming|Les Qin|Les Han|Les Tang
+D|Quel empereur chinois est célèbre pour son armée de terre cuite ?|Qin Shi Huang|Kubilai Khan|Wu Zetian|Yongle
+D|Quel conquérant mongol a fondé le plus grand empire continu de l'histoire ?|Gengis Khan|Tamerlan|Attila|Kubilai Khan
+D|Quel marchand vénitien a raconté son voyage en Chine au XIIIe siècle ?|Marco Polo|Ibn Battûta|Christophe Colomb|Niccolò Machiavel
+D|Quel roi macédonien a conquis un empire jusqu'à l'Indus ?|Alexandre le Grand|Philippe II|Darius III|Ptolémée Ier
+D|Quel général carthaginois a franchi les Alpes avec des éléphants ?|Hannibal|Hamilcar|Scipion|Hasdrubal
+D|Quel empereur romain a fait de Byzance sa capitale, renommée Constantinople ?|Constantin|Justinien|Théodose|Dioclétien
+D|En quelle année l'Empire romain d'Occident a-t-il pris fin ?|476|410|395|800
+D|Quelle reine d'Égypte s'est alliée à Jules César puis à Marc Antoine ?|Cléopâtre VII|Néfertiti|Hatchepsout|Bérénice
+D|Quel savant a déchiffré les hiéroglyphes en 1822 ?|Jean-François Champollion|Auguste Mariette|Howard Carter|Gaston Maspero
+D|Quelle pierre a permis de déchiffrer les hiéroglyphes ?|La pierre de Rosette|La pierre de Palerme|La stèle de Mesha|Le code d'Hammurabi
+D|Quel roi babylonien est connu pour un code de lois gravé sur une stèle ?|Hammurabi|Nabuchodonosor II|Sargon d'Akkad|Gilgamesh
+D|Quelle ville grecque était célèbre pour sa discipline militaire ?|Sparte|Athènes|Corinthe|Thèbes
+D|Quelle bataille de 480 av. J.-C. a vu 300 Spartiates résister aux Perses ?|Les Thermopyles|Marathon|Salamine|Platées
+D|Quel pays possède le plus grand nombre d'habitants en Amérique du Sud ?|Le Brésil|La Colombie|L'Argentine|Le Pérou
+D|Quel est le pays le plus vaste d'Afrique ?|L'Algérie|La République démocratique du Congo|Le Soudan|La Libye
+D|Quel est le plus petit pays d'Afrique continentale ?|La Gambie|Le Rwanda|Djibouti|Le Lesotho
+D|Quel est le lac le plus profond du monde ?|Le lac Baïkal|Le lac Tanganyika|La mer Caspienne|Le lac Supérieur
+D|Quelle est la plus grande étendue d'eau fermée du monde ?|La mer Caspienne|Le lac Supérieur|Le lac Victoria|La mer d'Aral
+D|Quelle mer intérieure d'Asie centrale s'est en grande partie asséchée ?|La mer d'Aral|La mer Caspienne|La mer Noire|Le lac Balkhach
+D|Quelle est la plus grande île du monde (hors continent) ?|Le Groenland|La Nouvelle-Guinée|Bornéo|Madagascar
+D|Quel pays possède le Groenland ?|Le Danemark|La Norvège|L'Islande|Le Canada
+D|Quel est le plus haut sommet d'Amérique du Sud ?|L'Aconcagua|Le Chimborazo|Le Huascarán|L'Illimani
+D|Quel est le plus haut sommet d'Amérique du Nord ?|Le Denali|Le mont Logan|Le mont Whitney|Le Pico de Orizaba
+D|Quel est le plus haut sommet d'Europe, si l'on inclut le Caucase ?|L'Elbrouz|Le mont Blanc|Le Kazbek|Le Mont-Rose
+D|Quelle est la profondeur approximative de la fosse des Mariannes ?|Environ 11 000 m|Environ 8 000 m|Environ 5 000 m|Environ 15 000 m
+D|Quelle est la ville la plus haute capitale du monde (siège du gouvernement) ?|La Paz|Quito|Bogota|Katmandou
+D|Quel pays a la plus longue côte du monde ?|Le Canada|La Russie|L'Indonésie|L'Australie
+D|Combien de pays traverse le Danube ?|Dix|Six|Huit|Douze
+D|Dans quel pays prend sa source le Rhin ?|La Suisse|L'Allemagne|L'Autriche|La France
+D|Quelle ville française est la préfecture de la Corse-du-Sud ?|Ajaccio|Bastia|Porto-Vecchio|Corte
+D|Quelle est la préfecture du département de l'Aveyron ?|Rodez|Millau|Villefranche-de-Rouergue|Aurillac
+D|Quel est le département français le plus étendu ?|La Guyane|La Gironde|Les Landes|La Dordogne
+D|Quel est le département métropolitain le plus étendu ?|La Gironde|Les Landes|La Dordogne|La Côte-d'Or
+D|Quelle ville est la préfecture du Lot ?|Cahors|Figeac|Gourdon|Souillac
+D|Quel fleuve forme la frontière entre la France et l'Allemagne sur une partie de son cours ?|Le Rhin|La Moselle|La Meuse|La Sarre
+D|Quel territoire français du Pacifique a voté trois fois contre l'indépendance (2018, 2020, 2021) ?|La Nouvelle-Calédonie|La Polynésie française|Wallis-et-Futuna|Clipperton
+D|Quelle île française est le département le plus récent, depuis 2011 ?|Mayotte|La Réunion|La Guadeloupe|Saint-Martin||2011
+D|Quel cyclone a dévasté Mayotte en décembre 2024 ?|Chido|Belal|Freddy|Batsirai||2024
+D|Quel pays a rejoint l'OTAN en 2024, après la Finlande en 2023 ?|La Suède|L'Autriche|L'Irlande|La Suisse||2024
+D|Quel pays a rejoint la zone euro en 2023 ?|La Croatie|La Bulgarie|La Roumanie|La Pologne||2023
+D|Quel pays a rejoint la zone euro le 1er janvier 2026 ?|La Bulgarie|La Roumanie|La Hongrie|La Tchéquie||2026
+D|Quel monarque britannique a été couronné en mai 2023 ?|Charles III|William V|George VII|Édouard IX||2023
+D|Quel édit de 313 a accordé la liberté de culte aux chrétiens dans l'Empire romain ?|L'édit de Milan|L'édit de Nantes|L'édit de Thessalonique|L'édit de Caracalla
+D|Quelle dynastie a succédé aux Mérovingiens en 751 ?|Les Carolingiens|Les Capétiens|Les Valois|Les Bourbons
+D|Quelle dynastie régnait en France lors de la Révolution ?|Les Bourbons|Les Valois|Les Capétiens directs|Les Orléans
+D|Quel président de la IIIe République a été assassiné à Lyon en 1894 ?|Sadi Carnot|Félix Faure|Paul Doumer|Jules Grévy
+D|Quel président de la République a été assassiné en 1932 ?|Paul Doumer|Sadi Carnot|Gaston Doumergue|Albert Lebrun
+D|Quel accord de 2015 sur le climat a été adopté lors de la COP21 ?|L'accord de Paris|Le protocole de Kyoto|L'accord de Glasgow|Le pacte de Copenhague||2015

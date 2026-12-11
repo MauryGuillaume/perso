@@ -1,0 +1,98 @@
+F|Combien de pattes a une araignée ?|8|6|10|12
+F|Quelle est la couleur obtenue en mélangeant du bleu et du jaune ?|Vert|Violet|Orange|Marron
+F|Combien y a-t-il de jours dans une année bissextile ?|366|365|364|360
+F|Quel animal est surnommé le roi de la jungle ?|Le lion|Le tigre|L'éléphant|Le gorille
+F|Quel est le continent le plus peuplé ?|L'Asie|L'Afrique|L'Europe|L'Amérique
+F|Quelle planète est surnommée la planète rouge ?|Mars|Vénus|Jupiter|Mercure
+F|Combien de côtés a un hexagone ?|6|5|7|8
+F|Quel est le plus grand océan du monde ?|Le Pacifique|L'Atlantique|L'Indien|L'Arctique
+F|Quel est l'organe qui pompe le sang dans le corps ?|Le cœur|Le foie|Les poumons|Les reins
+F|Combien de minutes y a-t-il dans une heure ?|60|100|30|90
+F|De quelle couleur est une émeraude ?|Verte|Rouge|Bleue|Jaune
+F|Quel animal produit le miel ?|L'abeille|La guêpe|Le bourdon|La fourmi
+F|Quel est le contraire de « chaud » ?|Froid|Tiède|Brûlant|Doux
+F|Combien de joueurs compte une équipe de football sur le terrain ?|11|10|12|9
+F|Quel fruit est traditionnellement associé à Isaac Newton et à la gravité ?|La pomme|La poire|L'orange|La banane
+F|Quel est le premier mois de l'année ?|Janvier|Février|Décembre|Mars
+F|Combien d'heures compte une journée ?|24|12|48|20
+F|Quel est le plus grand mammifère du monde ?|La baleine bleue|L'éléphant d'Afrique|La girafe|Le cachalot
+F|Dans quel pays se trouve la tour Eiffel ?|France|Italie|Belgique|Suisse
+F|Quel est le symbole chimique de l'eau ?|H2O|CO2|O2|NaCl
+F|Combien de couleurs compte un arc-en-ciel ?|7|5|6|8
+F|Quel animal est connu pour changer de couleur ?|Le caméléon|Le lézard vert|La grenouille|Le serpent
+F|Quelle est la capitale de l'Italie ?|Rome|Milan|Venise|Naples
+F|Combien de dents a un adulte en général (dents de sagesse comprises) ?|32|28|30|36
+F|Quel est le légume préféré des lapins dans les dessins animés ?|La carotte|Le poireau|Le navet|La salade
+F|Quelle saison suit l'été ?|L'automne|Le printemps|L'hiver|La mousson
+F|Combien font 7 × 8 ?|56|54|64|48
+F|Quel instrument a des touches noires et blanches ?|Le piano|La guitare|La flûte|Le violon
+F|Quel est le plus long fleuve de France ?|La Loire|La Seine|Le Rhône|La Garonne
+F|Quel gaz respirons-nous pour vivre ?|L'oxygène|L'azote|L'hélium|Le gaz carbonique
+F|Quel est l'animal le plus rapide sur terre ?|Le guépard|Le lion|L'antilope|Le cheval
+F|Combien de semaines y a-t-il dans une année ?|52|48|50|56
+F|Quel est le cri du chat ?|Il miaule|Il aboie|Il hennit|Il beugle
+F|Quelle est la monnaie utilisée en France ?|L'euro|Le franc|La livre|Le dollar
+F|Combien de faces a un cube ?|6|4|8|12
+F|Quelle est la capitale de l'Espagne ?|Madrid|Barcelone|Séville|Valence
+F|Quel est le nom du satellite naturel de la Terre ?|La Lune|Phobos|Titan|Europe
+F|Combien de roues a un tricycle ?|3|2|4|1
+F|Quel oiseau est le symbole de la paix ?|La colombe|L'aigle|Le corbeau|Le cygne
+F|À quelle température l'eau bout-elle au niveau de la mer ?|100 °C|90 °C|120 °C|80 °C
+F|Quel est le métal précieux de couleur jaune ?|L'or|L'argent|Le cuivre|Le platine
+F|Combien d'ailes a un papillon ?|4|2|6|8
+F|Quel est l'animal emblème de la France ?|Le coq|Le lion|L'aigle|L'ours
+F|Quelle est la forme d'un panneau « stop » ?|Un octogone|Un triangle|Un cercle|Un carré
+F|Combien de secondes y a-t-il dans une minute ?|60|100|30|120
+F|Quel est le plus haut sommet des Alpes ?|Le mont Blanc|Le Cervin|Le mont Rose|La Meije
+F|Quel est le féminin de « cheval » ?|Jument|Chevale|Chevrette|Pouliche
+F|Qui a écrit « Les Misérables » ?|Victor Hugo|Émile Zola|Alexandre Dumas|Gustave Flaubert
+F|Quel est le petit de la vache ?|Le veau|Le poulain|L'agneau|Le chevreau
+F|Combien d'yeux a une personne ?|2|1|3|4
+F|Quel fruit sert à faire le vin ?|Le raisin|La pomme|La cerise|La prune
+F|Quelle est la couleur du ciel par beau temps ?|Bleu|Vert|Gris|Violet
+F|Dans quel sport utilise-t-on une raquette et un volant ?|Le badminton|Le tennis|Le squash|Le ping-pong
+F|Combien de mois compte une année ?|12|10|11|13
+F|Quel est l'animal qui a une trompe ?|L'éléphant|Le rhinocéros|L'hippopotame|Le tapir
+F|Quel jour vient après le mercredi ?|Jeudi|Mardi|Vendredi|Samedi
+F|Quelle est la capitale du Royaume-Uni ?|Londres|Manchester|Liverpool|Édimbourg
+F|Quel est le contraire de « grand » ?|Petit|Haut|Large|Long
+F|Combien font 12 + 15 ?|27|25|28|37
+F|Quelle est la partie de la plante qui se trouve sous la terre ?|La racine|La tige|La feuille|La fleur
+F|Quel est le mammifère qui vole ?|La chauve-souris|L'écureuil volant|Le pingouin|Le colibri
+F|Quel est l'aliment principal du panda ?|Le bambou|L'eucalyptus|Les fruits|Le poisson
+F|Combien de cordes a une guitare classique ?|6|4|5|8
+F|Quel astre nous éclaire le jour ?|Le Soleil|La Lune|Vénus|L'étoile Polaire
+F|Combien de pattes a un insecte ?|6|8|4|10
+F|Quelle est la capitale de l'Allemagne ?|Berlin|Munich|Francfort|Hambourg
+F|Quel est le contraire de « jour » ?|Nuit|Soir|Matin|Midi
+F|Quel est le plus petit des nombres premiers ?|2|1|3|0
+F|Dans quelle ville se trouve le musée du Louvre ?|Paris|Lyon|Lille|Marseille
+F|Quel animal est réputé pour sa mémoire ?|L'éléphant|Le poisson rouge|La girafe|Le hibou
+F|Combien de doigts a une main ?|5|4|6|10
+F|Quel est le nom de la fête du 25 décembre ?|Noël|Pâques|La Toussaint|L'Épiphanie
+F|Quelle est la plus grande planète du système solaire ?|Jupiter|Saturne|La Terre|Neptune
+F|Quel est le métier de la personne qui soigne les animaux ?|Vétérinaire|Pédiatre|Dentiste|Pharmacien
+F|Quelle couleur obtient-on en mélangeant du rouge et du blanc ?|Rose|Orange|Violet|Beige
+F|Combien de zéros y a-t-il dans un million ?|6|5|7|9
+F|Quel animal pond des œufs et dit « cot cot » ?|La poule|La cane|L'oie|La dinde
+F|Quelle est la capitale de la Belgique ?|Bruxelles|Anvers|Liège|Bruges
+F|Que mesure un thermomètre ?|La température|La pression|Le poids|La vitesse
+F|Quel est le principal ingrédient du guacamole ?|L'avocat|La tomate|Le concombre|Le poivron
+F|Combien de joueurs y a-t-il dans une équipe de basket sur le terrain ?|5|6|7|4
+F|Quel est le plus grand désert chaud du monde ?|Le Sahara|Le Gobi|Le Kalahari|L'Atacama
+F|Quel est le nom du bonhomme fait de neige ?|Un bonhomme de neige|Un yéti|Un igloo|Un flocon
+F|Quel organe permet de respirer ?|Les poumons|L'estomac|Le cœur|Le foie
+F|Combien de pieds a un alexandrin ?|12|10|8|14
+F|Quelle est la couleur du sang ?|Rouge|Bleu|Vert|Noir
+F|Quel animal fait sa toile pour attraper ses proies ?|L'araignée|La chenille|Le scarabée|La mouche
+F|Quelle est la capitale du Portugal ?|Lisbonne|Porto|Faro|Coimbra
+F|Combien de faces a un dé classique ?|6|4|8|12
+F|Quel est le nom de l'étoile la plus proche de la Terre ?|Le Soleil|Proxima du Centaure|Sirius|Bételgeuse
+F|Quel légume fait pleurer quand on le coupe ?|L'oignon|La carotte|Le poireau|La courgette
+F|Quel est le métal liquide à température ambiante ?|Le mercure|Le plomb|L'étain|Le zinc
+F|Combien d'années y a-t-il dans un siècle ?|100|1000|50|10
+F|Qui vit dans une ruche ?|Les abeilles|Les fourmis|Les guêpes|Les termites
+F|Quel pays a la forme d'une botte ?|L'Italie|L'Espagne|La Grèce|Le Portugal
+F|Combien de temps dure un match de football (hors prolongations) ?|90 minutes|60 minutes|80 minutes|100 minutes
+F|Quel animal est surnommé « le meilleur ami de l'homme » ?|Le chien|Le chat|Le cheval|Le perroquet
+F|Combien de lettres compte l'alphabet français ?|26|24|25|28

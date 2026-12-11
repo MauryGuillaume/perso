@@ -267,7 +267,7 @@ const onImportFile = (e) => {
 }
 .stat-card {
   background: var(--color-surface);
-  border: 1px solid var(--color-border);
+  border: none; box-shadow: var(--shadow-sm);
   border-radius: var(--radius-lg);
   padding: var(--space-lg);
   display: flex; align-items: center; gap: var(--space-md);
@@ -279,8 +279,8 @@ const onImportFile = (e) => {
 }
 .stat-icon--patients { background: var(--color-primary-light); color: var(--color-primary); }
 .stat-icon--bilans { background: #ede9fe; color: #6d28d9; }
-.stat-icon--today { background: #fef3c7; color: #d97706; }
-.stat-icon--week { background: #fee2e2; color: #dc2626; }
+.stat-icon--today { background: var(--color-warning-light); color: var(--color-warning); }
+.stat-icon--week { background: var(--color-error-light); color: var(--color-error); }
 .stat-value { font-size: var(--text-2xl); font-weight: 700; line-height: 1; }
 .stat-label { font-size: var(--text-sm); color: var(--color-text-muted); margin-top: 4px; }
 
@@ -302,15 +302,15 @@ const onImportFile = (e) => {
 .quick-actions { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-sm); }
 .quick-action {
   display: flex; align-items: center; gap: var(--space-md);
-  padding: var(--space-md); border-radius: var(--radius-md);
-  background: var(--color-surface-alt); border: 1px solid var(--color-border);
+  padding: var(--space-md); border-radius: var(--radius-lg);
+  background: var(--color-surface-alt); border: 1px solid transparent;
   text-align: left; transition: all var(--transition-fast); cursor: pointer;
   color: inherit;
 }
-.quick-action:hover { border-color: var(--color-primary); box-shadow: var(--shadow-md); transform: translateY(-1px); }
+.quick-action:hover { background: var(--color-surface); border-color: transparent; box-shadow: var(--shadow-md); transform: translateY(-1px); }
 .qa-icon { width: 40px; height: 40px; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
 .qa-icon--green { background: var(--color-primary-light); color: var(--color-primary); }
-.qa-icon--blue { background: #dbeafe; color: #1d4ed8; }
+.qa-icon--blue { background: var(--color-primary-light); color: var(--color-primary); }
 .qa-icon--purple { background: #ede9fe; color: #6d28d9; }
 .qa-icon--orange { background: #ffedd5; color: #ea580c; }
 .qa-title { font-weight: 600; font-size: var(--text-sm); }

@@ -1,0 +1,98 @@
+/* univers.css — couleurs et ambiance de Garanto : ambiance « Gestion », couleurs #309266 et #246E4D.
+   Généré par l'Atelier de Blocs (charte commune v2). PROPRE À L'APP : les valeurs se changent, les noms restent (verifier-app.js, règle 24).
+   Pour changer les couleurs : Atelier › l'app › Nom, logo et charte (2 couleurs), tout le reste est recalculé. Voir UNIVERS.md. */
+:root {
+  --univers: gestion;
+  /* Couleurs, calculées depuis les 2 couleurs de l’app (contraste 4,5:1 contrôlé, règle 24) */
+  --primaire: #309266;
+  --sur-primaire: #09140F;
+  --accent: #246E4D;
+  --sur-accent: #FFFFFF;
+  --fond: #F1F9F4;
+  --carte: #FBFEFD;
+  --texte: #121E17;
+  --doux: #5D6D64;
+  --bordure: #D4E2DA;
+  --teinte: #DDF6E7;
+  --couleur-2: #CFF2DE;
+  --couleur-3: #D0F3F5;
+  --danger: #C13C36;
+  --succes: #187A3B;
+  --alerte: #985B0C;
+  --champ-fond: #E9F3ED;
+  /* Dégradés et fonds */
+  --degrade-primaire: linear-gradient(135deg, #309266 0%, #21A49C 100%);
+  --degrade-accent: linear-gradient(135deg, #246E4D 0%, #0A7D77 100%);
+  --degrade-teinte: linear-gradient(160deg, #DDF6E7 0%, #FBFEFD 85%);
+  --degrade-fond: radial-gradient(120% 60% at 100% 0%, #DDF6E7 0%, transparent 60%), radial-gradient(90% 50% at 0% 100%, #CFF2DE 0%, transparent 65%), #F1F9F4;
+  --barre-fond: linear-gradient(135deg, #309266 0%, #21A49C 100%);
+  --btn-fond: #246E4D;
+  --fond-page: #F1F9F4;
+  /* Relief (ombres diffuses communes) et illustration des écrans vides */
+  --ombre: 0 6px 20px -6px rgba(18, 30, 23, 0.12);
+  --ombre-forte: 0 14px 30px -8px rgba(18, 30, 23, 0.18);
+  --btn-ombre: 0 6px 14px -6px rgba(36, 110, 77, 0.9);
+  --motif: none;
+  --motif-taille: 32px;
+  --fond-motif: none;
+  --illustration: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20240%20180%27%3E%3Crect%20x%3D%2762%27%20y%3D%2730%27%20width%3D%27100%27%20height%3D%27128%27%20rx%3D%2710%27%20fill%3D%27%23CFF2DE%27%2F%3E%3Crect%20x%3D%2772%27%20y%3D%2730%27%20width%3D%2790%27%20height%3D%27128%27%20rx%3D%2710%27%20fill%3D%27%23FBFEFD%27%20stroke%3D%27%23309266%27%20stroke-width%3D%273%27%2F%3E%3Cpath%20d%3D%27M88%2064%20H146%20M88%2084%20H146%20M88%20104%20H126%27%20stroke%3D%27%23D0F3F5%27%20stroke-width%3D%276%27%20stroke-linecap%3D%27round%27%2F%3E%3Cpath%20d%3D%27M150%20128%20L186%2092%20L196%20102%20L160%20138%20L146%20142%20Z%27%20fill%3D%27%23246E4D%27%2F%3E%3C%2Fsvg%3E");
+  /* Typographie (Inter, fichier public/polices/inter.woff2 ; jamais de CDN : la CSP les bloque) */
+  --police: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --police-titres: var(--police);
+  --graisse-titres: 700;
+  --casse-titres: none;
+  --lettrage-titres: -0.02em;
+  --style-titres: normal;
+  --t-petit: 14px;
+  --t-normal: 16px;
+  --t-titre: 18px;
+  --t-grand-titre: 26px;
+  --t-chiffre: 26px;
+  /* Formes, mouvement et rythme (base commune, réglée par l’ambiance) */
+  --rayon: 12px;
+  --rayon-btn: 10px;
+  --rayon-champ: 10px;
+  --rayon-pastille: 6px;
+  --trait: 1px;
+  --duree: 180ms;
+  --courbe: cubic-bezier(.2, .7, .2, 1);
+  --e1: 4px;
+  --e2: 8px;
+  --e3: 12px;
+  --e4: 16px;
+  --e5: 24px;
+  --e6: 32px;
+}
+/* Mode sombre : suit le réglage de l'appareil */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primaire: #023822;
+    --sur-primaire: #FFFFFF;
+    --accent: #6FB692;
+    --sur-accent: #0A110D;
+    --fond: #0A110D;
+    --carte: #131C17;
+    --texte: #EAF0ED;
+    --doux: #9DA8A1;
+    --bordure: #27342D;
+    --teinte: #173224;
+    --couleur-2: #0D3624;
+    --couleur-3: #093537;
+    --danger: #F47C70;
+    --succes: #6CC581;
+    --alerte: #EEB154;
+    --champ-fond: #1A241F;
+    --degrade-primaire: linear-gradient(135deg, #023822 0%, #043F3B 100%);
+    --degrade-accent: linear-gradient(135deg, #6FB692 0%, #66C3BC 100%);
+    --degrade-teinte: linear-gradient(160deg, #173224 0%, #131C17 85%);
+    --degrade-fond: radial-gradient(120% 60% at 100% 0%, #173224 0%, transparent 60%), radial-gradient(90% 50% at 0% 100%, #0D3624 0%, transparent 65%), #0A110D;
+    --barre-fond: linear-gradient(135deg, #023822 0%, #043F3B 100%);
+    --btn-fond: #6FB692;
+    --fond-page: #0A110D;
+    --ombre: 0 6px 20px -6px rgba(0, 0, 0, 0.36);
+    --ombre-forte: 0 14px 30px -8px rgba(0, 0, 0, 0.54);
+    --btn-ombre: 0 6px 14px -6px rgba(111, 182, 146, 0.6);
+    --illustration: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20240%20180%27%3E%3Crect%20x%3D%2762%27%20y%3D%2730%27%20width%3D%27100%27%20height%3D%27128%27%20rx%3D%2710%27%20fill%3D%27%230D3624%27%2F%3E%3Crect%20x%3D%2772%27%20y%3D%2730%27%20width%3D%2790%27%20height%3D%27128%27%20rx%3D%2710%27%20fill%3D%27%23131C17%27%20stroke%3D%27%23023822%27%20stroke-width%3D%273%27%2F%3E%3Cpath%20d%3D%27M88%2064%20H146%20M88%2084%20H146%20M88%20104%20H126%27%20stroke%3D%27%23093537%27%20stroke-width%3D%276%27%20stroke-linecap%3D%27round%27%2F%3E%3Cpath%20d%3D%27M150%20128%20L186%2092%20L196%20102%20L160%20138%20L146%20142%20Z%27%20fill%3D%27%236FB692%27%2F%3E%3C%2Fsvg%3E");
+    color-scheme: dark;
+  }
+}

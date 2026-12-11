@@ -1,0 +1,58 @@
+Recette de Cairn 1.0.0 — 08/12/2026
+
+1. Outil du kit : node outils/verifier-pwa.js .
+
+  Recette PWA — /home/user/cairn
+  
+    ✓ 01 index.html à la racine
+    ✓ 02 Langue française (<html lang="fr">)
+    ✓ 03 Balise viewport pour mobile
+    ✓ 04 Titre et description
+    ✓ 05 Couleur du thème (theme-color)
+    ✓ 06 Manifeste lié et valide
+    ✓ 07 Manifeste : name, short_name, start_url, display standalone
+    ✓ 08 Icônes 192 et 512 (ou SVG « any »)
+    ✓ 09 Les fichiers d’icônes existent
+    ✓ 10 Manifeste en français (lang)
+    ✓ 11 Service worker enregistré
+    ✓ 12 Le fichier du service worker existe
+    ✓ 13 Service worker versionné (cache nommé avec une version)
+    ✓ 14 Le service worker ne met pas l’API en cache
+    ✓ 15 Tous les fichiers liés existent
+    ✓ 16 Vanilla : pas de framework ni de build
+    ✓ 17 Pas de gestionnaire d’événement dans le HTML (onclick=…), compatible CSP
+    ✓ 18 CSP déclarée (meta ou en-têtes de l’hébergeur)
+    ✓ 19 Chemins d’API relatifs (/api/…), pas d’adresse de serveur en dur
+    ✓ 20 Valeurs échappées avant innerHTML (fonction esc)
+    ✓ 21 Scripts externes en version fixe
+  
+  Conforme (teste ensuite sur téléphone, hors ligne et dans la console : KIT.md § 7).
+
+2. Tests à la main (KIT.md § 7.2), faits par script dans Chrome (moteur de Chrome Android) à 390 × 844, écran tactile,
+   Europe/Paris. Les services IGN sont simulés (le réseau de test ne joint pas data.geopf.fr) ; le format de réponse de
+   l'API altimétrie a été vérifié sur le vrai service ({"elevations": [4388.57, 4425.68]} au mont Blanc). 46 contrôles, tous verts :
+  ✓ Accueil vide : « Salut ! », 4 onglets, invitation à importer ou tracer ; prénom saisi → « Salut Guillaume ! »
+  ✓ Import de 3 GPX d'un coup : 2 itinéraires créés, le fichier illisible est signalé ; altitudes demandées à l'IGN
+    pour le GPX sans altitude (2 appels de 120 points au plus)
+  ✓ Profil et détails : 9,9 km, D+ 441 m, durée 2 h 43 = Naismith exact (5 km/h + 1 h / 600 m) ; curseur sur le profil
+    (distance et altitude, point sur la mini-carte) ; export GPX 1.1 ; renommer avec « <img src=x onerror=…> » : affiché
+    tel quel, rien d'injecté
+  ✓ Accueil : semaine de 7 jours, aujourd'hui marqué, prochaine rando épinglée, barre km / objectif, Démarrer
+  ✓ Carte : itinéraire, « © IGN · Licence Ouverte », bascule Plan IGN / Photos aériennes, tuiles WMTS demandées
+  ✓ Tracé point par point : 4 points, Annuler, Boucler, Enregistrer → profil calculé, « Modifier le tracé » proposé
+  ✓ Zone hors ligne : estimation (134 tuiles, ≈ 2,7 Mo, 34 s), barre de progression, 134 tuiles en cache, pastille « Hors ligne »
+  ✓ En randonnée : rappel de sécurité (112) avant la 1re sortie ; position simulée le long de la trace : fait / reste,
+    position sur le profil ; à ≈ 100 m de la trace pendant plus de 20 s → bandeau « Tu t'écartes de la trace : 99 m. Elle
+    est vers le nord-est. » ; retour sur la trace → bandeau retiré ; mode économie ; pause / reprise ; sortie en cours
+    enregistrée ; Terminer → sortie enregistrée (altitudes IGN), accueil : jour « fait », série « 1 semaine d'affilée »
+  ✓ Sortie libre ; Réglages : rythme Famille → durée 163 → 245 min ; objectif 0 refusé
+  ✓ Suppression d'un itinéraire puis « Annuler »
+  ✓ Hors ligne après une première visite : service worker actif, l'app se rouvre en mode avion, la carte affiche les
+    tuiles de la zone téléchargée depuis le cache
+  ✓ Nouvelle livraison : VERSION = cairn-v1.0.0 dans sw.js (anciens caches supprimés, sauf cairn-tuiles)
+  ✓ Console sans erreur sur tous les écrans ; pas de défilement horizontal à 390 px (accueil, itinéraires, profil, zones, réglages)
+
+3. À faire sur vrais téléphones (impossible ici) :
+  ○ Android (Chrome) et iPhone (Safari) : installation sur l'écran d'accueil, accord de la position, vraie carte IGN
+  ○ Une vraie sortie dehors : précision du GPS, écran gardé allumé, alerte hors trace (son, vibration sur Android)
+  ○ Téléchargement d'une vraie zone IGN (vitesse, taille réelle des tuiles), puis mode avion en montagne

@@ -1,0 +1,100 @@
+F|Quel prince britannique a épousé Kate Middleton en 2011 ?|Le prince William|Le prince Harry|Le prince Edward|Le prince Andrew||2011
+F|Quelle actrice américaine a épousé le prince Harry en 2018 ?|Meghan Markle|Kate Middleton|Emma Watson|Jennifer Lawrence||2018
+F|Qui est le roi du Royaume-Uni depuis septembre 2022 ?|Charles III|William V|Édouard VIII|George VII||2022
+F|Quelle reine a régné 70 ans sur le Royaume-Uni ?|Élisabeth II|Victoria|Élisabeth Ire|Anne
+F|Quelle chanteuse américaine est en couple avec le joueur de football américain Travis Kelce ?|Taylor Swift|Selena Gomez|Ariana Grande|Dua Lipa||2025
+F|Quel footballeur anglais est marié à l'ancienne Spice Girl Victoria ?|David Beckham|Wayne Rooney|Steven Gerrard|Frank Lampard
+F|Quel était le surnom de Victoria Beckham dans les Spice Girls ?|Posh Spice|Baby Spice|Scary Spice|Sporty Spice
+F|Quelle famille de téléréalité américaine est célèbre grâce à Kim, Khloé et Kourtney ?|Les Kardashian|Les Hilton|Les Osbourne|Les Beckham
+F|Quel milliardaire dirige Tesla et SpaceX ?|Elon Musk|Jeff Bezos|Bill Gates|Mark Zuckerberg
+F|Quel milliardaire a fondé Amazon ?|Jeff Bezos|Elon Musk|Bill Gates|Larry Page
+F|Quel entrepreneur a fondé Facebook ?|Mark Zuckerberg|Jack Dorsey|Evan Spiegel|Larry Page
+F|Quel cofondateur de Microsoft est devenu un grand philanthrope ?|Bill Gates|Steve Jobs|Paul Allen|Larry Ellison
+F|Quel cofondateur d'Apple présentait les produits en col roulé noir ?|Steve Jobs|Tim Cook|Steve Wozniak|Jony Ive
+F|Quel youtubeur français est connu pour ses vidéos de musculation et son physique ?|Tibo InShape|Squeezie|Michou|Inoxtag
+F|Quel youtubeur belge est connu pour ses vidéos de défis avec ses amis et son équipe ?|Michou|Squeezie|Amixem|Joyca
+F|Quel humoriste français a présenté des spectacles comme « Tout est possible » et joué dans « Intouchables » ?|Omar Sy|Jamel Debbouze|Gad Elmaleh|Kev Adams
+F|Quel humoriste français a fondé le Marrakech du rire ?|Jamel Debbouze|Gad Elmaleh|Malik Bentalha|Djamel Bouras
+F|Quelle actrice française est l'épouse de Jamel Debbouze ?|Mélissa Theuriau|Louane|Alice Taglioni|Élodie Bouchez
+F|Quel animateur de TF1 a présenté le « Journal de 13 heures » pendant plus de 30 ans ?|Jean-Pierre Pernaut|Patrick Poivre d'Arvor|Gilles Bouleau|Claire Chazal
+F|Quel animateur présente « Touche pas à mon poste ! » ?|Cyril Hanouna|Arthur|Nagui|Christophe Dechavanne
+F|Quel animateur présente « N'oubliez pas les paroles ! » ?|Nagui|Cyril Hanouna|Jean-Luc Reichmann|Arthur
+F|Quel animateur présente « Les 12 coups de midi » ?|Jean-Luc Reichmann|Nagui|Cyril Féraud|Laurence Boccolini
+F|Quel animateur présente « Quotidien » sur TMC ?|Yann Barthès|Cyril Hanouna|Laurent Ruquier|Thierry Ardisson
+F|Quel animateur présente « Koh-Lanta » ?|Denis Brogniart|Christophe Beaugrand|Stéphane Rotenberg|Jean-Luc Reichmann
+F|Quel animateur présente « Fort Boyard » depuis 2003 ?|Olivier Minne|Patrice Laffont|Cyril Féraud|Denis Brogniart
+F|Quelle émission de M6 suit des agriculteurs qui cherchent l'amour ?|L'amour est dans le pré|Mariés au premier regard|Qui veut épouser mon fils ?|Bachelor
+F|Quelle animatrice présente « L'amour est dans le pré » ?|Karine Le Marchand|Laurence Boccolini|Sophie Davant|Faustine Bollaert
+F|Quelle chanteuse américaine est surnommée « Queen B » et est mariée à Jay-Z ?|Beyoncé|Rihanna|Nicki Minaj|Alicia Keys
+F|Quel couple d'acteurs était surnommé « Brangelina » ?|Brad Pitt et Angelina Jolie|Ben Affleck et Jennifer Lopez|Tom Cruise et Katie Holmes|Johnny Depp et Amber Heard
+F|Quel footballeur portugais a la plus grande communauté sur Instagram ?|Cristiano Ronaldo|Bruno Fernandes|João Félix|Pepe||2025
+F|Quelle chanteuse a le prénom de famille Germanotta ?|Lady Gaga|Madonna|Pink|Cher
+F|Quelle chanteuse française d'origine malienne est la plus écoutée dans le monde parmi les artistes francophones ?|Aya Nakamura|Angèle|Louane|Indila||2024
+F|Quel chanteur et acteur français était surnommé « Johnny » ?|Johnny Hallyday|Eddy Mitchell|Michel Polnareff|Dick Rivers
+F|Quel acteur français, star du « Samouraï » et de « Plein soleil », est mort en 2024 ?|Alain Delon|Jean-Paul Belmondo|Michel Piccoli|Philippe Noiret||2024
+F|Quel acteur français surnommé « Bébel » est mort en 2021 ?|Jean-Paul Belmondo|Alain Delon|Jean Rochefort|Pierre Richard||2021
+F|Quel chanteur français est surnommé « Calo » ?|Calogero|Christophe Maé|M. Pokora|Marc Lavoine
+F|Quel chanteur français est surnommé « Matt » et a été révélé par Popstars avec le groupe Linkup ?|M. Pokora|Christophe Willem|Kendji Girac|Slimane
+F|Quelle chanteuse est l'épouse de M. Pokora ?|Christina Milian|Tal|Jenifer|Nabilla
+F|Quelle star de téléréalité française a dit « Allô, non mais allô, quoi ! » ?|Nabilla|Zahia|Loana|Kim Glow
+F|Quelle candidate a remporté la première saison du « Loft Story » en 2001 ?|Loana|Jenifer|Nabilla|Kenza||2001
+F|Quelle émission de télé-réalité a lancé la mode en France en 2001 ?|Loft Story|Star Academy|Secret Story|Koh-Lanta
+F|Quelle chanteuse québécoise est née à Charlemagne, près de Montréal ?|Céline Dion|Lara Fabian|Isabelle Boulay|Ginette Reno
+F|Quelle chanteuse s'est fiancée avec le producteur Benny Blanco fin 2024 ?|Selena Gomez|Ariana Grande|Billie Eilish|Dua Lipa||2024
+F|Quel acteur de « Twilight » a joué Batman en 2022 ?|Robert Pattinson|Taylor Lautner|Kristen Stewart|Kellan Lutz||2022
+F|Quelle actrice a incarné Bella dans « Twilight » ?|Kristen Stewart|Emma Stone|Dakota Johnson|Anne Hathaway
+F|Quel acteur incarne Spider-Man dans le MCU et est en couple avec Zendaya ?|Tom Holland|Andrew Garfield|Tobey Maguire|Jacob Batalon||2025
+F|Quelle actrice et chanteuse a joué Rue dans « Euphoria » ?|Zendaya|Sydney Sweeney|Hunter Schafer|Alexa Demie
+F|Quel acteur incarne Wolverine et est un ami proche de Ryan Reynolds ?|Hugh Jackman|Chris Hemsworth|Mark Ruffalo|Jake Gyllenhaal
+F|Quel acteur canadien incarne Deadpool ?|Ryan Reynolds|Ryan Gosling|Keanu Reeves|Seth Rogen
+F|Quelle actrice est l'épouse de Ryan Reynolds ?|Blake Lively|Scarlett Johansson|Margot Robbie|Anna Kendrick
+F|Quel acteur australien joue Thor et a deux frères acteurs ?|Chris Hemsworth|Chris Pratt|Chris Pine|Chris Evans
+F|Quelle actrice australienne incarne Barbie (2023) et Harley Quinn ?|Margot Robbie|Nicole Kidman|Cate Blanchett|Naomi Watts||2023
+F|Quel acteur américain d'origine française joue Paul Atréides dans « Dune » ?|Timothée Chalamet|Louis Garrel|Pierre Niney|Tahar Rahim
+F|Quel chanteur a incarné Bob Dylan dans « Un parfait inconnu » (2024) ?|Timothée Chalamet|Austin Butler|Harry Styles|Rami Malek||2024
+F|Quelle actrice française a joué dans « Amélie Poulain » et « Da Vinci Code » ?|Audrey Tautou|Marion Cotillard|Léa Seydoux|Eva Green
+F|Quelle actrice française a été James Bond girl dans « Spectre » et « Mourir peut attendre » ?|Léa Seydoux|Eva Green|Sophie Marceau|Bérénice Marlohe
+F|Quelle actrice française a été révélée par « La Boum » en 1980 ?|Sophie Marceau|Isabelle Adjani|Emmanuelle Béart|Charlotte Gainsbourg
+F|Quelle actrice est la fille de Jane Birkin et de Serge Gainsbourg ?|Charlotte Gainsbourg|Lou Doillon|Kate Barry|Vanessa Paradis
+F|Quel acteur américain a partagé la vie de Vanessa Paradis pendant quatorze ans ?|Johnny Depp|Lenny Kravitz|Brad Pitt|Benjamin Biolay
+F|Quel réalisateur Vanessa Paradis a-t-elle épousé en 2018 ?|Samuel Benchetrit|Guillaume Canet|Benjamin Biolay|Cédric Klapisch||2018
+F|Quel acteur et réalisateur est en couple avec Marion Cotillard depuis 2007 ?|Guillaume Canet|Jean Dujardin|Gilles Lellouche|Romain Duris||2007
+F|Quel ancien footballeur français, champion du monde en 1998, est surnommé « Titi » ?|Thierry Henry|Thierry Lhermitte|Thierry Omeyer|Thierry Dusautoir
+F|Quel footballeur français a été surnommé « Zizou » ?|Zinédine Zidane|Youri Djorkaeff|Robert Pirès|Christophe Dugarry
+F|Quel footballeur français joue au Real Madrid et a la plus grosse communauté française sur Instagram ?|Kylian Mbappé|Antoine Griezmann|Karim Benzema|Paul Pogba||2025
+F|Quel joueur de tennis suisse a pris sa retraite en 2022 après 20 titres du Grand Chelem ?|Roger Federer|Stan Wawrinka|Novak Djokovic|Andy Murray||2022
+F|Quel joueur espagnol a pris sa retraite en novembre 2024 ?|Rafael Nadal|Carlos Alcaraz|David Ferrer|Feliciano López||2024
+F|Quelle championne de gymnastique a fait son retour aux JO de Paris 2024 en gagnant trois titres ?|Simone Biles|Gabby Douglas|Suni Lee|Rebeca Andrade||2024
+F|Quelle célèbre première dame américaine a publié le livre « Devenir » ?|Michelle Obama|Hillary Clinton|Melania Trump|Jill Biden
+F|Quelle personnalité est l'épouse du président Emmanuel Macron ?|Brigitte Macron|Carla Bruni|Valérie Trierweiler|Julie Gayet
+F|Quelle chanteuse et mannequin a été l'épouse de Nicolas Sarkozy ?|Carla Bruni|Laetitia Casta|Inès de La Fressange|Vanessa Paradis
+F|Quel prince monégasque règne sur Monaco depuis 2005 ?|Albert II|Rainier III|Pierre Casiraghi|Andrea Casiraghi||2005
+F|Quelle actrice américaine est devenue princesse de Monaco en 1956 ?|Grace Kelly|Audrey Hepburn|Marilyn Monroe|Elizabeth Taylor
+F|Quelle princesse de Monaco est l'épouse du prince Albert II ?|Charlène|Caroline|Stéphanie|Charlotte
+F|Quelle princesse britannique est morte dans un accident à Paris en 1997 ?|Diana|Anne|Margaret|Sarah Ferguson||1997
+F|Comment s'appelle le fils aîné du prince William ?|George|Louis|Archie|Charles
+F|Quel est le titre de Kate Middleton depuis 2022 ?|Princesse de Galles|Duchesse de Sussex|Reine consort|Duchesse d'York||2022
+F|Quel titre porte Camilla depuis le couronnement de Charles III ?|Reine|Princesse de Galles|Duchesse de Cornouailles|Lady Camilla||2023
+F|Comment s'appellent les enfants du prince Harry ?|Archie et Lilibet|George et Charlotte|Louis et Lilibet|Archie et Charlotte
+F|Quelle chanteuse est surnommée « RiRi » ?|Rihanna|Rita Ora|Rosalía|Rachel Platten
+F|Quelle marque de cosmétiques a fondée Rihanna ?|Fenty Beauty|Rare Beauty|Kylie Cosmetics|Haus Labs
+F|Quelle marque de maquillage a fondée Selena Gomez ?|Rare Beauty|Fenty Beauty|r.e.m. beauty|Kylie Cosmetics
+F|Quel rappeur américain a fondé la marque Yeezy ?|Kanye West|Jay-Z|Drake|Travis Scott
+F|Quelle chanteuse a été la première artiste milliardaire grâce à sa musique uniquement, selon Forbes ?|Taylor Swift|Beyoncé|Rihanna|Madonna||2023
+F|Quel acteur a reçu l'Oscar en 2016 après de nombreuses nominations ?|Leonardo DiCaprio|Brad Pitt|Johnny Depp|Tom Cruise||2016
+F|Quel acteur de « Fast and Furious » est surnommé « The Rock » ?|Dwayne Johnson|Vin Diesel|Jason Statham|John Cena
+F|Quel chanteur britannique a fait partie de One Direction avant une carrière solo et joué dans « Dunkerque » ?|Harry Styles|Niall Horan|Louis Tomlinson|Zayn Malik
+F|Quel youtubeur français a fait connaître la chaîne « Norman fait des vidéos » ?|Norman|Cyprien|Squeezie|Mister V
+F|Quel footballeur espagnol a partagé la vie de Shakira de 2011 à 2022 ?|Gerard Piqué|Sergio Ramos|Andrés Iniesta|Xavi||2022
+F|Quelle chanteuse américaine a joué dans « A Star Is Born » avec Bradley Cooper ?|Lady Gaga|Beyoncé|Ariana Grande|Taylor Swift
+F|Quelle chanteuse joue Glinda dans le film « Wicked » ?|Ariana Grande|Cynthia Erivo|Sabrina Carpenter|Dove Cameron||2024
+F|Quel acteur incarne Edward aux mains d'argent et Willy Wonka chez Tim Burton ?|Johnny Depp|Timothée Chalamet|Christopher Walken|Michael Keaton
+F|Quel chanteur français a chanté « Je te promets », « Que je t'aime » et « Allumer le feu » ?|Johnny Hallyday|Florent Pagny|Garou|Patrick Fiori
+F|Quel chanteur français a sorti « Ma liberté de penser » en 2003 ?|Florent Pagny|Garou|Pascal Obispo|Patrick Fiori
+F|Quel chanteur britannique d'origine libanaise a été coach de « The Voice » en France ?|Mika|Sting|Robbie Williams|James Blunt
+F|Quel chef cuisinier est juré de « Top Chef » depuis plusieurs saisons et a un restaurant étoilé à Paris ?|Hélène Darroze|Paul Bocuse|Joël Robuchon|Gordon Ramsay
+F|Quel chef britannique est célèbre pour ses colères dans « Cauchemar en cuisine » ?|Gordon Ramsay|Jamie Oliver|Heston Blumenthal|Nigella Lawson
+F|Quel chef français a présenté la version française de « Cauchemar en cuisine » ?|Philippe Etchebest|Cyril Lignac|Thierry Marx|Christian Constant
+F|Quel chef est juré du « Meilleur Pâtissier » aux côtés de Mercotte ?|Cyril Lignac|Philippe Etchebest|Christophe Michalak|Pierre Hermé
+F|Quelle animatrice a présenté « Le Meilleur Pâtissier » sur M6 ?|Faustine Bollaert|Karine Le Marchand|Sophie Davant|Laurence Boccolini
+F|Quel ancien président américain était acteur à Hollywood ?|Ronald Reagan|Richard Nixon|Gerald Ford|Jimmy Carter

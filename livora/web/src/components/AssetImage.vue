@@ -45,7 +45,7 @@ const placeholderStyle = computed(() => {
   flex-shrink: 0;
 }
 .asset-img { object-fit: contain; }
-.asset-placeholder { line-height: 1; border: 2px solid var(--color-ink); }
+.asset-placeholder { line-height: 1; border: 1.5px solid var(--color-border); }
 
 .size-xs { width: 24px; height: 24px; }
 .size-xs .asset-placeholder-emoji, .size-xs { font-size: 0.9rem; }

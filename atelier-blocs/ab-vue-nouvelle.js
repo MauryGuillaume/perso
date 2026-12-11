@@ -6,7 +6,8 @@
    - ⟦?Libellé : aide⟧ : champ facultatif ; vide, sa ligne disparaît du prompt ; rempli, il s'écrit « Libellé : valeur ».
    Le même libellé à plusieurs endroits n'est demandé qu'une fois. « Code » se déduit du nom tant qu'il n'est pas saisi.
    Le panneau « Nom et logo » (ab-identite.js) propose des noms et des logos ; le choix ajoute une section
-   « Identité » au prompt et les icônes au ZIP du kit.
+   « Identité » au prompt et, à la fin, l'annexe « Identité de l'app » (logo, univers.css et UNIVERS.md recopiés en
+   entier) : le prompt suffit même collé seul. Le « kit de démarrage » (.zip) réunit le prompt rempli, le kit et identite/.
    Le brouillon est gardé (réglage « brouillonNouvelleApp »).
    ========================================================================== */
 (function () {
@@ -19,7 +20,7 @@
     const vus = new Map();
     for (const m of modele.matchAll(RE)) {
       let brut = m[1].trim();
-      if (!brut) continue;
+      if (!/[\p{L}\d]/u.test(brut)) continue;   // « ⟦…⟧ » dans le texte du kit : exemple, pas un champ
       const facultatif = brut.startsWith('?');
       if (facultatif) brut = brut.slice(1).trim();
       const i = brut.indexOf(' : ');
@@ -52,8 +53,8 @@
       for (const m of ligne.matchAll(RE)) {
         morceaux.push(html ? esc(ligne.slice(dernier, m.index)) : ligne.slice(dernier, m.index));
         dernier = m.index + m[0].length;
-        if (!m[1].trim()) { morceaux.push(html ? esc(m[0]) : m[0]); continue; }
         const c = liste.find(x => x.cle === cleDe(m[1]));
+        if (!c) { morceaux.push(html ? esc(m[0]) : m[0]); continue; }
         const v = valeur(c, valeurs, liste);
         if (!v && c.facultatif) { vide = true; continue; }
         const texte = v ? (c.facultatif ? `${c.libelle} : ${v}` : v) : `⟦${c.libelle}⟧`;
@@ -103,7 +104,7 @@
           <div class="panel-body stack">
             <div class="grid grid-2">
               <div class="input-group"><label class="input-label">Package joint</label><select class="tv-select" id="npKit">${kitsUniques.map(c => `<option value="${esc(c.k.id)}">${esc(c.k.nom)}</option>`).join('')}</select>
-                <div class="small muted">À joindre à la conversation : <a href="#" id="npZip">télécharger le kit (.zip)</a>, avec le logo choisi</div></div>
+                <div class="small muted">Le prompt contient déjà le logo et la charte. Pour tout joindre d’un coup : <a href="#" id="npZip">kit de démarrage (.zip)</a> = prompt rempli + kit + logo et univers (<code>identite/</code>)</div></div>
               <div class="input-group"><label class="input-label">Version du prompt</label><select class="tv-select" id="npVersion"></select></div>
             </div>
             <div id="npChamps" class="stack"></div>
@@ -111,6 +112,7 @@
           <div id="npIdentite"></div></div>
         <div class="panel"><div class="panel-head"><span class="panel-label"><span class="mdi mdi-text-box-check-outline"></span>Prompt prêt à coller</span><div class="spacer"></div>
           <button class="btn btn-primary btn-sm" id="npCopier"><span class="mdi mdi-content-copy"></span>Copier</button>
+          <button class="btn btn-outline btn-sm" id="npDemarrage" title="Prompt rempli (PROMPT.md) + kit + logo et univers (identite/), dans un seul ZIP à joindre à Claude"><span class="mdi mdi-folder-zip-outline"></span>Kit de démarrage</button>
           <button class="btn btn-outline btn-sm" id="npMd"><span class="mdi mdi-download"></span>.md</button>
           <button class="btn btn-outline btn-sm" id="npProjet"><span class="mdi mdi-rocket-launch-outline"></span>Enregistrer comme projet</button></div>
           <div class="panel-body"><div class="np-prompt" id="npPrompt"></div></div></div>
@@ -142,36 +144,50 @@
       return { nom: nomApp(), accroche: etat.identite.accroche || '', description: l.filter(c => c.long && !/^(rôles|offre)/.test(c.cle)).map(c => valeur(c, etat.valeurs, l)).filter(Boolean).join('\n') };
     };
     const section = () => AB.identite.section(etat.identite, nomApp(), 'identite/');
+    const annexe = () => AB.identite.annexe(etat.identite, nomApp());
     function apercu() {
       const liste = champs(etat.choix.modele);
       const code = liste.find(c => /^code/.test(c.cle));
       if (code) { const el = root.querySelector(`[data-champ="${CSS.escape(code.cle)}"]`); if (el) el.placeholder = valeur(code, etat.valeurs, liste) || ''; }
       const reste = liste.filter(c => !c.facultatif && !valeur(c, etat.valeurs, liste)).length;
       $('#npReste').innerHTML = reste ? `<span class="chip chip-warning">${reste} à renseigner</span>` : '<span class="chip chip-success"><span class="mdi mdi-check"></span>Complet</span>';
-      const s = section();
-      $('#npPrompt').innerHTML = AB.identite.inserer(rendre(etat.choix.modele, liste, etat.valeurs, true), s ? `<mark class="np-champ rempli" data-identite="1">${esc(s)}</mark>` : '');
-      const mi = root.querySelector('mark[data-identite]');
-      if (mi) mi.onclick = () => $('#npIdentite').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      const s = section(), a = annexe();
+      $('#npPrompt').innerHTML = AB.identite.inserer(rendre(etat.choix.modele, liste, etat.valeurs, true), s ? `<mark class="np-champ rempli" data-identite="1">${esc(s)}</mark>` : '',
+        a ? `<mark class="np-champ rempli" data-identite="1">${esc(a)}</mark>` : '');
+      root.querySelectorAll('mark[data-identite]').forEach(mi => { mi.onclick = () => $('#npIdentite').scrollIntoView({ behavior: 'smooth', block: 'start' }); });
       root.querySelectorAll('mark[data-va]').forEach(m => m.onclick = () => { const el = root.querySelector(`[data-champ="${CSS.escape(m.dataset.va)}"]`); if (el) el.focus(); });
     }
-    const texte = () => AB.identite.inserer(rendre(etat.choix.modele, champs(etat.choix.modele), etat.valeurs, false), section());
+    const texte = () => AB.identite.inserer(rendre(etat.choix.modele, champs(etat.choix.modele), etat.valeurs, false), section(), annexe());
     const manquants = () => { const l = champs(etat.choix.modele); return l.filter(c => !c.facultatif && !valeur(c, etat.valeurs, l)).map(c => c.libelle); };
     const nomApp = () => { const l = champs(etat.choix.modele); const n = l.find(c => /^nom/.test(c.cle)); return n ? valeur(n, etat.valeurs, l) : ''; };
 
     $('#npKit').onchange = () => { etat.choix = candidats.find(c => c.k.id === $('#npKit').value && c.courante) || candidats.find(c => c.k.id === $('#npKit').value); versions(); formulaire(); garder(); };
     $('#npVersion').onchange = () => { etat.choix = candidats.find(c => c.k.id === etat.choix.k.id && c.k.version === $('#npVersion').value); formulaire(); garder(); };
-    // Le kit, avec le logo choisi dans identite/
-    $('#npZip').onclick = async ev => {
-      ev.preventDefault();
-      const k = etat.choix.k, contenu = await AB.kits.contenuZip(k, `${k.id}/`, true);
-      if (etat.identite.logo) Object.assign(contenu, await AB.identite.fichiers(etat.identite.logo, `${k.id}/identite/`));
-      U.download(`${k.id}-v${k.version}${etat.identite.logo ? '-' + (slug(nomApp()) || 'app') : ''}.zip`, AB.zip(contenu));
+    /** Kit de démarrage : le prompt rempli (PROMPT.md, à la place du modèle à trous), le kit et identite/ (logo, univers). */
+    const demarrage = async () => {
+      const k = etat.choix.k, contenu = await AB.kits.contenuZip(k, `${k.id}/`, false);
+      if (contenu[`${k.id}/PROMPT.md`]) { contenu[`${k.id}/PROMPT-MODELE.md`] = contenu[`${k.id}/PROMPT.md`]; }
+      contenu[`${k.id}/PROMPT.md`] = texte();
+      Object.assign(contenu, await AB.identite.fichiersIdentite(etat.identite, `${k.id}/identite/`, nomApp()));
+      return { nom: `demarrage-${slug(nomApp()) || k.id}.zip`, contenu };
     };
+    AB.vues.nouvelleApp.demarrage = demarrage;   // pour les tests
+    const telechargerDemarrage = async () => {
+      try {
+        if (etat.identite.logo && etat.identite.logo.image && !etat.identite.logo.legere) await AB.identite.preparerLogo(etat.identite.logo).catch(() => {});
+        const d = await demarrage();
+        U.download(d.nom, AB.zip(d.contenu));
+        const m = manquants();
+        U.toast(m.length ? 'warning' : 'success', 'Kit de démarrage prêt', `${d.nom} : joins ce ZIP à la conversation avec Claude et colle-lui PROMPT.md (ou le prompt copié).${m.length ? ' À renseigner encore : ' + m.join(', ') : ''}`, 7000);
+      } catch (e) { U.toast('error', 'Kit de démarrage impossible', e.message, 8000); }
+    };
+    $('#npZip').onclick = ev => { ev.preventDefault(); telechargerDemarrage(); };
+    $('#npDemarrage').onclick = telechargerDemarrage;
     $('#npCopier').onclick = async () => {
       const m = manquants();
       try { await navigator.clipboard.writeText(texte()); } catch (e) { U.download('prompt.md', texte(), 'text/markdown;charset=utf-8'); }
       if (m.length) U.toast('warning', 'Copié, mais incomplet', 'À renseigner : ' + m.join(', '), 6000);
-      else U.toast('success', 'Prompt copié', 'Colle-le dans Claude et joins le kit ' + etat.choix.k.nom + '.');
+      else U.toast('success', 'Prompt copié', (annexe() ? 'Logo et charte graphique inclus dans le texte. ' : '') + 'Colle-le dans Claude et joins le kit ' + etat.choix.k.nom + ' (ou le kit de démarrage, qui contient tout).', 6000);
     };
     $('#npMd').onclick = () => U.download(`prompt-${slug(nomApp()) || 'app'}.md`, texte(), 'text/markdown;charset=utf-8');
     $('#npProjet').onclick = async () => {
@@ -186,7 +202,7 @@
         kitApp: etat.choix.k.id, prompt: { kit: etat.choix.k.id, version: etat.choix.k.version, valeurs: Object.assign({}, etat.valeurs), texte: texte(), date: U.now() },
         journal: [{ date: U.now(), texte: `Projet créé : prompt du kit ${etat.choix.k.nom} v${etat.choix.k.version}` }]
       };
-      try { await AB.identite.enregistrerDansApp(app, etat.identite); } catch (e) { U.toast('warning', 'Logo non enregistré', e.message); }
+      try { await AB.identite.enregistrerDansApp(app, etat.identite); } catch (e) { U.toast('warning', 'Logo ou univers non enregistré', e.message); }
       await AB.apps.enregistrer(app);
       await AB.fichiers.ajouter('app:' + app.id, 'prompt/PROMPT.md', new TextEncoder().encode(app.prompt.texte), []);
       await AB.db.setMeta('brouillonNouvelleApp', null);
@@ -212,6 +228,7 @@
     versions();
     formulaire();
     panneau = AB.identite.panneau($('#npIdentite'), { identite: etat.identite, contexte, choisirNom, changer: () => { apercu(); garder(); } });
+    apercu();   // le panneau vient de déduire l'univers : l'aperçu du prompt le montre tout de suite
     // Depuis « Créer cette app » de la veille : Claude propose tout de suite des noms et des logos
     if (etat.identite.auto) { delete etat.identite.auto; garder(); panneau.demanderClaude(true); }
     return { destroy() { clearTimeout(minuteur); } };

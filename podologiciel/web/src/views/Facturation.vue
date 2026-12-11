@@ -948,18 +948,18 @@ watch(() => route.query.patientId, (pid) => {
   display: inline-block; padding: 3px 10px; border-radius: var(--radius-full);
   font-size: var(--text-xs); font-weight: 700;
 }
-.statut-paye    { background: #dcfce7; color: #15803d; }
-.statut-brouillon { background: #e2e8f0; color: #475569; }
-.statut-annulee { background: #fee2e2; color: #b91c1c; }
+.statut-paye    { background: var(--color-success-light); color: var(--color-success); }
+.statut-brouillon { background: var(--color-border); color: var(--color-text-muted); }
+.statut-annulee { background: var(--color-error-light); color: var(--color-error); }
 .statut-avoir   { background: #ede9fe; color: #6d28d9; }
 .td-numero { white-space: nowrap; }
 .numero { font-family: ui-monospace, monospace; font-weight: 700; font-size: var(--text-xs); }
-.lock-banner { background: #fef9c3; border: 1px solid #fde047; color: #713f12; border-radius: var(--radius-md, 8px); padding: 10px 12px; font-size: var(--text-sm); margin-bottom: var(--space-md); line-height: 1.5; }
+.lock-banner { background: var(--color-warning-light); border: 1px solid var(--color-warning-border); color: var(--color-warning); border-radius: var(--radius-md, 8px); padding: 10px 12px; font-size: var(--text-sm); margin-bottom: var(--space-md); line-height: 1.5; }
 .total-value { font-size: var(--text-lg, 1.1rem); }
-.statut-attente { background: #fef3c7; color: #92400e; }
+.statut-attente { background: var(--color-warning-light); color: var(--color-warning); }
 .pl-chip { display: inline-block; margin-left: 6px; padding: 2px 8px; border-radius: var(--radius-full); font-size: 10px; font-weight: 700; white-space: nowrap; }
 .pl-ok { background: #e0f2fe; color: #0369a1; }
-.pl-ko { background: #fee2e2; color: #b91c1c; cursor: help; }
+.pl-ko { background: var(--color-error-light); color: var(--color-error); cursor: help; }
 .pl-body { display: flex; flex-direction: column; gap: var(--space-md); }
 .pl-body p { margin: 0; line-height: 1.5; }
 .pl-etapes { margin: 0; padding-left: 20px; line-height: 1.7; font-size: var(--text-sm); }
@@ -1094,7 +1094,7 @@ watch(() => route.query.patientId, (pid) => {
   font-size: var(--text-sm); font-weight: 600; cursor: pointer;
   transition: all var(--transition-fast); color: var(--color-text-muted);
 }
-.statut-btn--paye.active   { background: #dcfce7; border-color: #16a34a; color: #15803d; }
+.statut-btn--paye.active   { background: var(--color-success-light); border-color: var(--color-success); color: var(--color-success); }
 .statut-btn--attente.active { background: #fff7ed; border-color: #f97316; color: #c2410c; }
 .statut-btn:not(.active):hover { border-color: var(--color-primary); color: var(--color-primary); }
 
@@ -1122,8 +1122,8 @@ watch(() => route.query.patientId, (pid) => {
 .days-label { font-size: var(--text-sm); color: var(--color-text-muted); }
 .rappel-info-box {
   display: flex; align-items: flex-start; gap: 8px;
-  padding: 10px 14px; background: #eff6ff; border-radius: var(--radius-md);
-  border: 1px solid #bfdbfe; font-size: var(--text-xs); color: #1e40af; line-height: 1.5;
+  padding: 10px 14px; background: var(--color-primary-light); border-radius: var(--radius-md);
+  border: 1px solid var(--color-primary-light); font-size: var(--text-xs); color: #1e40af; line-height: 1.5;
 }
 
 /* Signature pick */

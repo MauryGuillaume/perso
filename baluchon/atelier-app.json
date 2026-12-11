@@ -1,0 +1,103 @@
+{
+  "nom": "Baluchon",
+  "description": "Préparer un voyage à plusieurs : invitations par lien, sondage de dates, propositions votées (liens Airbnb, Booking…), dépenses partagées et équilibrage.",
+  "version": "1.0.0",
+  "kit": "app-complete",
+  "icone": "mdi-bag-personal",
+  "stack": "HTML, CSS, JavaScript + Node.js + PostgreSQL",
+  "web": "public",
+  "schema": [
+    "noyau/migrations",
+    "db/migrations"
+  ],
+  "admin": {
+    "api": "/api/admin",
+    "cle": "ADMIN_API_KEY"
+  },
+  "env": [
+    {
+      "cle": "DATABASE_URL",
+      "role": "Connexion à la base PostgreSQL",
+      "secret": true
+    },
+    {
+      "cle": "ADMIN_API_KEY",
+      "role": "Clé de gestion depuis l'Atelier (générée par l'Atelier)",
+      "secret": true
+    },
+    {
+      "cle": "APP_URL",
+      "role": "Adresse publique de l'app",
+      "secret": false
+    },
+    {
+      "cle": "APP_ENV",
+      "role": "production en ligne",
+      "secret": false
+    },
+    {
+      "cle": "PUB_ACTIVE",
+      "role": "1 : bandeau de pub pour le palier Gratuit (0 par défaut)",
+      "secret": false
+    },
+    {
+      "cle": "PAIEMENT_ACTIF",
+      "role": "1 : abonnement Premium achetable (0 par défaut)",
+      "secret": false
+    },
+    {
+      "cle": "INSCRIPTION_OUVERTE",
+      "role": "1 : les invités créent leur compte eux-mêmes (indispensable pour Baluchon)",
+      "secret": false
+    },
+    {
+      "cle": "FUSEAU",
+      "role": "Fuseau horaire (Europe/Paris)",
+      "secret": false
+    },
+    {
+      "cle": "MEMBRES_MAX",
+      "role": "Membres au plus par voyage (50)",
+      "secret": false
+    }
+  ],
+  "fonctionnalites": [
+    [
+      "Comptes et rôles",
+      "app-complete"
+    ],
+    [
+      "Offre Gratuit avec pub / Premium sans pub",
+      "app-complete"
+    ],
+    [
+      "Voyages et invitations par lien",
+      ""
+    ],
+    [
+      "Participants sans compte, reliables à un compte",
+      ""
+    ],
+    [
+      "Sondage de dates",
+      ""
+    ],
+    [
+      "Propositions et votes (qui a voté quoi)",
+      ""
+    ],
+    [
+      "Liens partagés depuis d’autres apps (Airbnb, Booking…)",
+      ""
+    ],
+    [
+      "Dépenses partagées et équilibrage",
+      ""
+    ],
+    [
+      "Export CSV des dépenses",
+      ""
+    ]
+  ],
+  "notes": "Liste complète des variables : .env.example. INSCRIPTION_OUVERTE=1 indispensable (les invités créent leur compte). Rôles admin, vip et utilisateur du socle ; organisateur / participant sont propres à chaque voyage (table membres). Offre : Gratuit avec pub, Premium sans pub (0,99 €/mois, 7,99 €/an), aucune autre limite."
+}

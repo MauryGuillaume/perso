@@ -146,12 +146,12 @@ function onOnboardingClose() {
   padding-top: calc(var(--header-height) + var(--banner-h, 0px));
 }
 .app-main {
-  flex: 1; min-width: 0; padding: var(--space-lg); overflow-x: hidden;
+  flex: 1; min-width: 0; padding: var(--space-lg) var(--space-xl) var(--space-2xl); overflow-x: hidden;
   /* Espace pour la sidebar fixe sur desktop */
   margin-left: var(--sidebar-width);
 }
 
-.page-enter-active, .page-leave-active { transition: all 180ms ease; }
+.page-enter-active, .page-leave-active { transition: all 280ms var(--ease); }
 .page-enter-from { opacity: 0; transform: translateY(6px); }
 .page-leave-to   { opacity: 0; transform: translateY(-6px); }
 
@@ -192,7 +192,7 @@ function onOnboardingClose() {
 /* ── Contact FAB ── */
 .contact-fab {
   position: fixed; bottom: 24px; left: 24px; z-index: 490;
-  background: var(--color-surface); border: 1px solid var(--color-border);
+  background: var(--color-surface); border: none;
   border-radius: var(--radius-full); width: 42px; height: 42px;
   display: flex; align-items: center; justify-content: center;
   color: var(--color-text-muted); box-shadow: var(--shadow-md);
@@ -209,7 +209,7 @@ function onOnboardingClose() {
 
 @media (max-width: 768px) {
   .app-main {
-    padding: var(--space-md) var(--space-sm);
+    padding: var(--space-md) var(--space-md);
     /* Espace pour la bottom nav */
     padding-bottom: calc(var(--bottom-nav-height, 60px) + var(--space-md));
   }

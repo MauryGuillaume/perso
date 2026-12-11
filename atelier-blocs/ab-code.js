@@ -34,7 +34,7 @@
   C.analyser = function (fichiers, nomZip) {
     const chemins = Object.keys(fichiers).filter(c => !IGNORE.test(c));
     const lire = c => fichiers[c] ? F.decoder(fichiers[c]) : '';
-    const a = { nom: '', description: '', stack: '', icone: 'mdi-cellphone', env: [], schemas: [], web: '', fonctionnalites: [], notes: '', manifeste: null, nbFichiers: chemins.length, alertes: [] };
+    const a = { nom: '', accroche: '', description: '', stack: '', icone: 'mdi-cellphone', env: [], schemas: [], web: '', fonctionnalites: [], notes: '', manifeste: null, nbFichiers: chemins.length, alertes: [] };
 
     // 1) atelier-app.json (à la racine ou dans un sous-dossier)
     const cm = chemins.find(c => c === C.MANIFESTE) || chemins.find(c => c.endsWith('/' + C.MANIFESTE));
@@ -42,7 +42,7 @@
       try {
         const m = a.manifeste = JSON.parse(lire(cm));
         Object.assign(a, {
-          nom: String(m.nom || m.name || ''), description: String(m.description || ''), stack: String(m.stack || m.technologies || ''),
+          nom: String(m.nom || m.name || ''), accroche: String(m.accroche || m.slogan || ''), description: String(m.description || ''), stack: String(m.stack || m.technologies || ''),
           icone: /^mdi-[\w-]+$/.test(m.icone || '') ? m.icone : a.icone, notes: String(m.notes || ''),
           web: String(m.web || '').replace(/^\.?\/+|\/+$/g, ''),
           fonctionnalites: Array.isArray(m.fonctionnalites) ? m.fonctionnalites.map(f => Array.isArray(f) ? [String(f[0]), String(f[1] || '')] : [String(f.nom || f), String(f.bloc || '')]) : []
@@ -67,6 +67,14 @@
     const titreReadme = ((/^#\s+(.+)$/m.exec(texteReadme) || [])[1] || '').replace(/[*_`]/g, '').trim();
     if (!a.nom) a.nom = titreReadme || titreHtml || (pkg && pkg.name && String(pkg.name).replace(/[-_]+/g, ' ')) || String(nomZip || 'App').replace(/\.zip$/i, '').replace(/[-_]+/g, ' ');
     if (!a.description) a.description = (pkg && pkg.description) || texteReadme.replace(/^#.*$/gm, '').split(/\n\s*\n/).map(x => x.trim()).find(x => x && !/^[>|`!\-*[<]/.test(x)) || '';
+    // Phrase d'accroche : celle de atelier-app.json, sinon le début en gras ou entre guillemets du README
+    // (« **Lancez la roue, tranchez sans hésiter.** … », « « Vos proches sont votre meilleur entraîneur. » … »)
+    if (!a.accroche) {
+      const para = texteReadme.replace(/^#.*$/gm, '').split(/\n\s*\n/).map(x => x.trim()).find(x => x && !/^[|`!\-*[<]/.test(x) || /^(>\s*)?\*\*/.test(x)) || '';
+      const m = /^(?:>\s*)?(?:\*\*\s*«?\s*([^*»\n]{6,160}?)\s*»?\s*\*\*|«\s*([^»\n]{6,160}?)\s*»)/.exec(para);
+      if (m) a.accroche = m[1] || m[2];
+    }
+    a.accroche = a.accroche.replace(/[«»"*_`]/g, '').replace(/\s+/g, ' ').trim().replace(/[.\s]+$/, '').slice(0, 160);
     a.description = a.description.replace(/[*`_]{1,2}([^*`_]+)[*`_]{1,2}/g, '$1').replace(/\s+/g, ' ').trim().slice(0, 500);
 
     if (!a.stack) {
@@ -152,6 +160,8 @@
       app.env = (app.env || []).concat(analyse.env.filter(v => !connues.has(v.cle)));
       if (analyse.fonctionnalites.length) app.fonctionnalites = analyse.fonctionnalites;
     }
+    // Identité : celle choisie dans l'Atelier pour ce nom (logo, accroche), sinon le logo et l'accroche du code
+    try { await AB.identite.completerDepuisCode(app, fichiers, analyse.accroche, 0); } catch (e) { /* on garde l'icône */ }
     if (analyse.manifeste && analyse.manifeste.kit) app.kitApp = String(analyse.manifeste.kit);
     app.code = app.code || { versions: [], courante: 0 };
     const numero = app.code.versions.reduce((m, v) => Math.max(m, v.numero), 0) + 1;
@@ -160,6 +170,7 @@
     const version = { numero, date: U.now(), chemin, nom: String(nomFichier || 'app.zip'), taille: blob.size, nbFichiers: analyse.nbFichiers, stack: analyse.stack, web: analyse.web, note: opts.note || (nouvelle ? 'Import du ZIP créé par Claude' : 'Nouvelle version') };
     app.code.versions.push(version);
     app.code.courante = numero;
+    app.identite = Object.assign({}, app.identite, { logoCherche: numero, logoVersion: AB.identite.VERSION_LOGO });
     let tables = 0;
     if (opts.schema !== false) tables = C.appliquerSchema(app, analyse);
     app.journal = app.journal || [];

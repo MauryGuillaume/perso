@@ -247,6 +247,83 @@ function lancer(variables, attendreFin) {
     regle('33', 'Webhooks de paiement : signature Stripe et clé RevenueCat vérifiées, abonnement ouvert puis fermé', haut === paliers[0] || (sFaux === 400 && sBon < 300 && su4.offre.palier === haut && su4.offre.gere
       && su5.offre.palier === paliers[0] && rFaux === 401 && rBon < 300 && su6.offre.palier === haut && su6.offre.source === 'google' && su7.offre.palier === paliers[0]),
       `stripe faux ${sFaux} bon ${sBon} → ${su4.offre && su4.offre.palier}, résilié → ${su5.offre && su5.offre.palier} ; revenuecat faux ${rFaux} bon ${rBon} → ${su6.offre && su6.offre.palier}, expiré → ${su7.offre && su7.offre.palier}`);
+
+    // 34 Suppression de son propre compte (App Store 5.1.1(v), Google Play) : mot de passe, données effacées, abonnement Stripe d'abord résilié
+    const partant = await compte('partant@recette.test', 'utilisateur'), abonne = await compte('abonne@recette.test', 'utilisateur');
+    const evAbonne = JSON.stringify({ type: 'customer.subscription.updated', data: { object: { id: 'sub_abonne', customer: 'cus_abonne', status: 'active', cancel_at_period_end: false,
+      current_period_end: t + 30 * 86400, metadata: { utilisateur_id: abonne.id, palier: haut, periode: 'mois' } } } });
+    if (haut !== paliers[0]) await brut('/api/offre/stripe', evAbonne, { 'Stripe-Signature': signe(evAbonne, STRIPE_WH) });
+    const delMauvais = await avecCookie(partant.cookie, 'POST', '/api/moi/supprimer', { mdp: 'pas-le-bon-mdp' });
+    const delSans = await appel('POST', '/api/moi/supprimer', { mdp: MDP }, { sansCookie: true, garder: false });
+    const delBon = await avecCookie(partant.cookie, 'POST', '/api/moi/supprimer', { mdp: MDP });
+    const apres = await appel('POST', '/api/connexion', { email: 'partant@recette.test', mdp: MDP }, { garder: false });
+    const sApres = await sess(partant.cookie);
+    const delAbonne = haut === paliers[0] ? { statut: 409 } : await avecCookie(abonne.cookie, 'POST', '/api/moi/supprimer', { mdp: MDP });
+    const jx34 = await appel('GET', '/api/admin/journal?action=compte_supprime_par_soi', undefined, { cle: CLE });
+    const traces = JSON.stringify(jx34.json);
+    regle('34', 'Suppression de son compte depuis l’app : mot de passe exigé, compte et données effacés, session fermée, abonnement Stripe à résilier d’abord, journalisé sans mot de passe',
+      delMauvais.statut === 400 && delSans.statut === 401 && delBon.statut < 300 && /Max-Age=0/.test(delBon.setCookie || '') && apres.statut === 401 && !sApres.utilisateur
+        && delAbonne.statut === 409 && traces.includes('partant@recette.test') && !traces.includes(MDP),
+      `mauvais mdp ${delMauvais.statut}, sans session ${delSans.statut}, bon ${delBon.statut}, reconnexion ${apres.statut}, abonné Stripe ${delAbonne.statut}, journal ${jx34.statut}`);
+
+    // 36 Question secrète (kit 1.6.1) : mot de passe oublié sans email
+    const oubli = await compte('oubli@recette.test', 'utilisateur');
+    const qPut = await avecCookie(oubli.cookie, 'PUT', '/api/moi/question', { question: 'Nom de mon premier chien ?', reponse: 'Médor' });
+    const sQ = await sess(oubli.cookie);
+    const qLue = await appel('POST', '/api/mdp-oublie/question', { email: 'oubli@recette.test' }, { sansCookie: true, garder: false });
+    const qInconnu = await appel('POST', '/api/mdp-oublie/question', { email: 'personne@recette.test' }, { sansCookie: true, garder: false });
+    const NOUVEAU = 'Nouveau-' + crypto.randomBytes(6).toString('hex');
+    const oFaux = await appel('POST', '/api/mdp-oublie', { email: 'oubli@recette.test', reponse: 'Rex', nouveau: NOUVEAU }, { sansCookie: true, garder: false });
+    const oBon = await appel('POST', '/api/mdp-oublie', { email: 'oubli@recette.test', reponse: ' medor ', nouveau: NOUVEAU, confirmation: NOUVEAU }, { sansCookie: true, garder: false });
+    const ancienSess = await sess(oubli.cookie);
+    const reAncien = await appel('POST', '/api/connexion', { email: 'oubli@recette.test', mdp: MDP }, { garder: false });
+    const reNouveau = await appel('POST', '/api/connexion', { email: 'oubli@recette.test', mdp: NOUVEAU }, { garder: false });
+    const jx36 = await appel('GET', '/api/admin/journal?action=mdp_reinitialise_par_question', undefined, { cle: CLE });
+    const tr36 = JSON.stringify(jx36.json) + JSON.stringify((await appel('GET', '/api/admin/tables/utilisateurs?q=oubli', undefined, { cle: CLE })).json);
+    regle('36', 'Question secrète : choisie par le compte, réponse jamais lisible, mot de passe changé avec la bonne réponse (majuscules et accents ignorés), sessions fermées, journalisé',
+      qPut.statut < 300 && sQ.question === true && qLue.json.question === 'Nom de mon premier chien ?' && qInconnu.statut < 300 && !!qInconnu.json.question
+        && oFaux.statut === 400 && oBon.statut < 300 && /sid=/.test(oBon.setCookie || '') && !ancienSess.utilisateur && reAncien.statut === 401 && reNouveau.statut < 300
+        && tr36.includes('oubli@recette.test') && !/m[ée]dor/i.test(tr36) && !tr36.includes(NOUVEAU),
+      `session.question ${sQ.question}, journal ${tr36.includes('oubli@recette.test')}, choix ${qPut.statut}, question ${qLue.statut} (inconnu ${qInconnu.statut}), mauvaise réponse ${oFaux.statut}, bonne ${oBon.statut}, ancienne session ${!!ancienSess.utilisateur}, ancien mdp ${reAncien.statut}, nouveau ${reNouveau.statut}`);
+
+    // 37 Tarifs modifiés depuis l'Atelier (kit 1.7.0) : prix, périodes (semaine… an) et essai changés à chaud, sans redéployer
+    if (haut !== paliers[0]) {
+      const o0 = await appel('GET', '/api/admin/offre', undefined, { cle: CLE });
+      const oSans = await appel('PUT', '/api/admin/offre', { paliers: { [haut]: { prix: { semaine: 4 } } } }, { sansCookie: true, garder: false });
+      const oPeriode = await appel('PUT', '/api/admin/offre', { paliers: { [haut]: { prix: { decennie: 3 } } } }, { cle: CLE });
+      const oGratuit = await appel('PUT', '/api/admin/offre', { paliers: { [paliers[0]]: { prix: { mois: 3 } } } }, { cle: CLE });
+      const oVide = await appel('PUT', '/api/admin/offre', { paliers: { [haut]: { prix: {} } } }, { cle: CLE });
+      const oBon = await appel('PUT', '/api/admin/offre', { paliers: { [haut]: { prix: { semaine: 4, an: 99.9 }, essaiJours: 7 } } }, { cle: CLE });
+      const cat = ((await appel('GET', '/api/offre', undefined, { sansCookie: true, garder: false })).json.paliers || []).find(p => p.id === haut) || {};
+      const evSem = JSON.stringify({ type: 'customer.subscription.updated', data: { object: { id: 'sub_semaine', customer: 'cus_semaine', status: 'active', cancel_at_period_end: false,
+        current_period_end: t + 7 * 86400, metadata: { utilisateur_id: oubli.id, palier: haut, periode: 'semaine' } } } });
+      const sSem = await brut('/api/offre/stripe', evSem, { 'Stripe-Signature': signe(evSem, STRIPE_WH) });
+      const aboSem = ((await appel('GET', '/api/admin/tables/abonnements?par=50', undefined, { cle: CLE })).json.lignes || []).find(l => l.id_externe === 'sub_semaine') || {};
+      const jx37 = await appel('GET', '/api/admin/journal?action=offre_modifiee', undefined, { cle: CLE });
+      const oRetour = await appel('PUT', '/api/admin/offre', { paliers: null }, { cle: CLE });
+      const catCode = ((await appel('GET', '/api/offre', undefined, { sansCookie: true, garder: false })).json.paliers || []).find(p => p.id === haut) || {};
+      const code37 = (o0.json.code || []).find(p => p.id === haut) || {};
+      const rcSem = require(path.join(racine, 'noyau/offre.js')).periodeProduit;
+      regle('37', 'Tarifs modifiés depuis l’Atelier : prix, périodes (semaine à an) et essai appliqués à chaud et contrôlés, abonnement à la semaine enregistré, retour aux prix du code, journalisé',
+        o0.statut === 200 && (o0.json.periodes || []).length === 5 && oSans.statut === 401 && oPeriode.statut === 400 && oGratuit.statut === 400 && oVide.statut === 400 && oBon.statut === 200
+          && cat.prix && cat.prix.semaine === 4 && cat.prix.an === 99.9 && !cat.prix.mois && cat.essaiJours === 7 && JSON.stringify(cat.periodes) === '["semaine","an"]'
+          && sSem < 300 && aboSem.periode === 'semaine' && (jx37.json.lignes || []).length > 0
+          && oRetour.statut === 200 && oRetour.json.modifie === false && JSON.stringify(catCode.prix) === JSON.stringify(code37.prix)
+          && rcSem('premium_hebdo') === 'semaine' && rcSem('fr.app.premium.trimestriel') === 'trimestre' && rcSem('premium_annuel') === 'an' && rcSem('premium_mensuel') === 'mois' && rcSem('premium_semestriel') === 'semestre',
+        `lecture ${o0.statut}, sans clé ${oSans.statut}, période inconnue ${oPeriode.statut}, gratuit ${oGratuit.statut}, sans prix ${oVide.statut}, bon ${oBon.statut} → ${JSON.stringify(cat.prix)} essai ${cat.essaiJours}, `
+          + `${(o0.json.periodes || []).length} périodes, proposées ${JSON.stringify(cat.periodes)}, webhook semaine ${sSem} → ${aboSem.periode}, journal ${jx37.statut} (${(jx37.json.lignes || []).length}), `
+          + `retour ${oRetour.statut} (modifié ${oRetour.json.modifie}) → ${JSON.stringify(catCode.prix)} (code ${JSON.stringify(code37.prix)})`);
+    }
+
+    // 35 Capteurs du téléphone (kit 1.6.1) : fermés par défaut, ouverts un à un par APPAREIL_PERMIS
+    const pp1 = (await appel('GET', '/api/sante')).entetes.get('permissions-policy') || '';
+    serveur.p.kill('SIGTERM'); await new Promise(ok => serveur.p.once('exit', ok)); serveur = null;
+    serveur = await lancer(Object.assign({}, ENV, { ADMIN_DEFAUT: '1', DATABASE_URL: urlBase.replace('/' + nomBase, '/' + nomBase2), APPAREIL_PERMIS: 'geolocation,payment' }));
+    if (serveur.fini || serveur.delai) throw new Error('arrêt : le serveur ne redémarre pas avec APPAREIL_PERMIS');
+    const pp2 = (await appel('GET', '/api/sante')).entetes.get('permissions-policy') || '';
+    regle('35', 'Capteurs du téléphone : tous fermés par défaut ; APPAREIL_PERMIS n’ouvre que la position, la caméra ou le micro demandés, à l’app seule',
+      /geolocation=\(\)/.test(pp1) && /camera=\(\)/.test(pp1) && /microphone=\(\)/.test(pp1) && /geolocation=\(self\)/.test(pp2) && /camera=\(\)/.test(pp2) && /payment=\(\)/.test(pp2),
+      `défaut « ${pp1} », avec geolocation « ${pp2} »`);
   } catch (e) {
     regle('00', 'Recette menée jusqu’au bout', false, e.message);
   } finally {

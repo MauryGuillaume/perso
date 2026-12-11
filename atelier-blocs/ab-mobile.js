@@ -18,6 +18,8 @@
   M.CAPACITOR = '8.5.3';
   M.PLUGINS = { '@capacitor/app': '8.1.2', '@capacitor/filesystem': '8.1.5', '@capacitor/share': '8.0.3', '@capacitor/splash-screen': '8.0.2', '@capacitor/status-bar': '8.0.4' };
   M.ASSETS = '3.0.5';
+  /** Lecture vocale native (window.Capacitor.Plugins.TextToSpeech : speak, stop), option « voix ». */
+  M.VOIX = '8.0.2';
   /** Origines de l'app embarquée, à autoriser côté serveur en mode « navigateur ». */
   M.ORIGINES = ['capacitor://localhost', 'https://localhost'];
 
@@ -38,7 +40,7 @@
       prefixes: [], remplacer: [], reseau: 'natif',
       couleur: t.primaire, fondSplash: t.primaire, fondSombre: '#111318', icone: id ? AB.identite.url(AB.identite.svg(id.logo, { carre: true })) : '', iconeRemplir: !!id,
       orientation: 'portrait', appareils: 'iphone-ipad',
-      impression: false, telechargements: true, photos: false, camera: false, localisation: false, sauvegardeAndroid: true,
+      impression: false, telechargements: true, photos: false, camera: false, localisation: false, voix: false, sauvegardeAndroid: true,
       etapes: {}, exports: []
     };
   };
@@ -231,6 +233,10 @@
         if (!cfg.photos) ajouter('warn', 'L’app choisit des photos ou des fichiers', 'iOS ferme l’app si le texte d’autorisation manque. Coche « Photos et appareil photo ».', 'photos');
       }
       if (cherche(/getUserMedia/) && !cfg.camera) ajouter('warn', 'L’app utilise la caméra ou le micro', 'Coche « Caméra » pour ajouter le texte d’autorisation demandé par iOS.', 'camera');
+      if (cherche(/speechSynthesis|SpeechSynthesisUtterance|TextToSpeech/)) {
+        if (cfg.voix) ajouter('ok', 'Lecture vocale native', 'L’extension text-to-speech donne la voix du téléphone, qui continue écran verrouillé (iOS : mode audio en arrière-plan ajouté).');
+        else ajouter('warn', 'L’app lit à voix haute', 'La vue web Android n’a pas de synthèse vocale, et la voix du navigateur se coupe écran verrouillé. Coche « Lecture vocale » pour ajouter l’extension text-to-speech.', 'voix');
+      }
       if (cherche(/geolocation\./) && !cfg.localisation) ajouter('warn', 'L’app utilise la localisation', 'Coche « Localisation » pour ajouter le texte d’autorisation demandé par iOS.', 'localisation');
       // Cookies et en-têtes propres à l'API
       for (const [, t] of textes) { const r = t.match(/["'](X-[A-Za-z0-9-]+)["']\s*:/g); if (r) r.forEach(x => sugg.entetes.add(x.replace(/["':\s]/g, ''))); }
@@ -545,6 +551,23 @@ button{font:inherit;font-weight:600;margin-top:16px;padding:12px 22px;border:0;b
 `;
   }
 
+  /* ======================= Dossier des stores (kit App complète 1.4) ======================= */
+
+  /** Le dossier store/ d'une app du kit (fiche, documents générés, visuels) trouvé dans la source, ou null. */
+  M.dossierStore = function (source) {
+    const tous = source && (source.tous || source.fichiers);
+    if (!tous) return null;
+    const fiche = Object.keys(tous).filter(c => /(^|\/)store\/store\.json$/.test(c)).sort((a, b) => a.length - b.length)[0];
+    if (!fiche) return null;
+    const prefixe = fiche.slice(0, -'store.json'.length);
+    const fichiers = {};
+    Object.keys(tous).forEach(c => { if (c.startsWith(prefixe) && /^(store\.json|[A-Z-]+\.md|visuels\/.+\.png)$/.test(c.slice(prefixe.length))) fichiers[c.slice(prefixe.length)] = tous[c]; });
+    let json = null;
+    try { json = JSON.parse(M.texte(tous[fiche])); } catch (e) { /* fiche illisible : signalée par l'écran */ }
+    const pages = ['confidentialite', 'support', 'suppression-compte', 'conditions'].filter(n => Object.keys(tous).some(c => c.endsWith('public/' + n + '.html') || c === n + '.html'));
+    return { fiche: json, fichiers, pages, visuels: Object.keys(fichiers).filter(c => c.startsWith('visuels/')).length };
+  };
+
   /* ======================= Fichiers du projet ======================= */
 
   /** Le projet Capacitor complet : { chemin: texte | octets }. images = M.images(...). */
@@ -554,6 +577,7 @@ button{font:inherit;font-weight:600;margin-top:16px;padding:12px 22px;border:0;b
     const distant = cfg.mode === 'distant';
     const reseauNatif = cfg.reseau !== 'webview';
     const plugins = Object.assign({}, M.PLUGINS);
+    if (cfg.voix) plugins['@capacitor-community/text-to-speech'] = M.VOIX;
 
     // ---------- www ----------
     if (distant) {
@@ -583,7 +607,7 @@ button{font:inherit;font-weight:600;margin-top:16px;padding:12px 22px;border:0;b
     // ---------- réglages natifs, appliqués par outils/preparer.js ----------
     f['mobile.json'] = JSON.stringify({
       nom: cfg.nom, appId: cfg.appId, version: cfg.version, build: cfg.build,
-      orientation: cfg.orientation, appareils: cfg.appareils, sauvegardeAndroid: !!cfg.sauvegardeAndroid,
+      orientation: cfg.orientation, appareils: cfg.appareils, sauvegardeAndroid: !!cfg.sauvegardeAndroid, voix: !!cfg.voix,
       permissions: {
         photos: cfg.photos ? `${cfg.nom} a besoin de tes photos pour joindre une image.` : '',
         camera: cfg.photos || cfg.camera ? `${cfg.nom} utilise l’appareil photo pour prendre une photo.` : '',
@@ -621,7 +645,10 @@ button{font:inherit;font-weight:600;margin-top:16px;padding:12px 22px;border:0;b
     f['.gitignore'] = 'node_modules/\nandroid/app/build/\nandroid/.gradle/\nandroid/build/\nios/App/build/\nios/DerivedData/\n*.keystore\n*.jks\n.env\n';
     f['.github/workflows/android.yml'] = workflowAndroid();
     f['README.md'] = readme(app, cfg, diag);
-    f['GUIDE-STORES.md'] = guideStores(cfg, diag);
+    // Dossier des stores de l'app (kit App complète 1.4) : joint tel quel, à côté du guide
+    const dossier = M.dossierStore(source);
+    if (dossier) Object.keys(dossier.fichiers).forEach(c => { f['store/' + c] = dossier.fichiers[c]; });
+    f['GUIDE-STORES.md'] = guideStores(cfg, diag, dossier);
     f['SERVEUR.md'] = serveurMd(cfg, diag);
     return f;
   };
@@ -721,6 +748,7 @@ android {
       poser('NSPhotoLibraryUsageDescription', m.permissions.photos ? '<string>' + echapper(m.permissions.photos) + '</string>' : '');
       poser('NSCameraUsageDescription', m.permissions.camera ? '<string>' + echapper(m.permissions.camera) + '</string>' : '');
       poser('NSMicrophoneUsageDescription', m.permissions.micro ? '<string>' + echapper(m.permissions.micro) + '</string>' : '');
+      poser('UIBackgroundModes', m.voix ? '<array>\n\t\t<string>audio</string>\n\t</array>' : '');   // la voix continue écran verrouillé
       poser('NSLocationWhenInUseUsageDescription', m.permissions.localisation ? '<string>' + echapper(m.permissions.localisation) + '</string>' : '');
       ecrire(plist, p);
     }
@@ -998,7 +1026,7 @@ ${distant ? '' : `Le serveur ne change pas. Si seule l’app web change, une nou
 | \`capacitor.config.json\` | Identifiant, nom, ${distant ? 'adresse du site' : 'réseau natif (CapacitorHttp, cookies)'}, écran de démarrage, barre d’état |
 | \`mobile.json\` | Version, build, orientation, appareils, textes d’autorisation (appliqués par \`outils/preparer.js\`) |
 | \`assets/\` | Icône et écran de démarrage d’origine, déclinés en toutes tailles par \`@capacitor/assets\` |
-${cfg.impression && !distant ? '| `plugins/impression/` | Plugin natif pour `window.print()` (AirPrint, impression Android) |\n' : ''}| \`.github/workflows/android.yml\` | Construction Android sur GitHub (APK de test, ou .aab signé avec les secrets) |
+${cfg.impression && !distant ? '| `plugins/impression/` | Plugin natif pour `window.print()` (AirPrint, impression Android) |\n' : ''}${cfg.voix ? '| `@capacitor-community/text-to-speech` | Voix native du téléphone (`Capacitor.Plugins.TextToSpeech`), qui continue écran verrouillé ; iOS : mode audio en arrière-plan (`UIBackgroundModes`) |\n' : ''}| \`.github/workflows/android.yml\` | Construction Android sur GitHub (APK de test, ou .aab signé avec les secrets) |
 | \`GUIDE-STORES.md\` | Comptes, signature, fiches des stores, revue : ce que toi seul peux faire |
 | \`SERVEUR.md\` | Ce qui change (ou pas) côté serveur : CORS, cookies, origine |
 
@@ -1008,12 +1036,18 @@ ${liste(diag.constats, ['crit', 'warn', 'info', 'ok']) || '- Rien à signaler.'}
 `;
   }
 
-  function guideStores(cfg, diag) {
+  function guideStores(cfg, diag, dossier) {
+    const fiche = dossier && dossier.fiche;
     return `# Publier ${cfg.nom} sur l’App Store et Google Play
 
 Ce que l’Atelier ne peut pas faire à ta place : les comptes, la signature, les fiches et l’envoi.
 Identifiant de l’app : \`${cfg.appId}\` (le même sur les deux stores ; il ne change plus une fois publié).
-
+${dossier ? `
+**Le dossier \`store/\` de l’app est joint** (kit « App complète » 1.4) : \`store/PUBLIER.md\` (la liste complète),
+\`store/GOOGLE-PLAY.md\` et \`store/APP-STORE.md\` (chaque champ des deux consoles, prêt à copier)${dossier.visuels ? ', et \`store/visuels/\` (icônes, bannière, captures)' : ''}.
+Ils remplacent l’étape 5 ci-dessous.${fiche && fiche.identifiant && fiche.identifiant !== cfg.appId ? `
+⚠️ La fiche des stores annonce l’identifiant \`${fiche.identifiant}\`, différent de celui du projet : mets le même des deux côtés.` : ''}
+` : ''}
 ## 1. Les comptes (une seule fois)
 
 - **Apple Developer Program** : 99 $ par an, sur developer.apple.com/programs. Compte personnel (ton nom affiché)

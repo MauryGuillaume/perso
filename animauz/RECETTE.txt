@@ -1,0 +1,144 @@
+Animauz v1.0.0 — recette du 2026-11-11 (Node v22.23.4, PostgreSQL 16)
+
+$ node outils/verifier-app.js
+Contrôle de l’app — animauz
+
+  ✓ 01 Fichiers du kit présents
+  ✓ 02 Noyau intact (noyau/, serveur.js, public/noyau.js, public/socle.css, public/charte.css non modifiés)
+  ✓ 03 package.json : script start, kitAppComplete, pg déclaré
+  ✓ 04 Pas de dépendance en plus de pg (chaque ajout se justifie)
+  ✓ 05 process.env lu uniquement par noyau/env.js (sinon : déclarer dans app/app.js → variables, puis env.get)
+  ✓ 06 app/app.js se charge
+  ✓ 07 Variables de l’app déclarées : CLE_EN_MAJUSCULES, type connu, rôle écrit, pas de doublon avec le noyau
+  ✓ 08 .env.example à jour (node noyau/env.js --exemple) et sans valeur secrète
+  ✓ 09 .gitignore exclut .env et node_modules
+  ✓ 10 Aucun secret écrit dans le code (mot de passe de base, clé privée, clé d’API)
+  ✓ 11 app/app.js : nom, version, tables et rgpd qui existent dans les migrations
+  ✓ 12 Routes de l’app sous /api/, sans prendre les adresses du noyau (admin, session, moi…)
+  ! 13 Aucune route de l’app ouverte sans compte (role public) sans raison écrite dans KIT/README : GET /api/partages/:jeton, GET /api/partages/:jeton/documents/:doc, POST /api/rappels/arret (recommandé)
+  ✓ 14 Migrations de l’app numérotées sans doublon, distinctes du socle
+  ✓ 15 Base optimisée : clés, index des liens, timestamptz, numeric, descriptions (schema-doc.js)
+  ✓ 16 Pas de suppression ni de changement de type sans « -- accord » écrit dans la migration
+  ✓ 17 Front compatible CSP : aucun script, style ou onclick en ligne, ni eval
+  ✓ 18 Données de la base échappées dans les écrans : ${esc(…)} et non ${x.champ}
+  ✓ 19 Service worker : l’API n’est jamais mise en cache
+  ✓ 20 atelier-app.json : kit app-complete, même version que app/app.js, admin /api/admin
+  ✓ 21 Rôles : admin, vip et utilisateur viennent du socle ; chaque rôle métier a un id, un libellé et une description de ses droits
+  ✓ 22 Offre au format commun : gratuit d’abord, 3 paliers au plus, prix TTC mois/an et avantages des paliers payants, le plus haut sans pub
+  ✓ 23 Pub, paiement et droits passent par le socle (aucun SDK de pub ou de paiement, aucun test du rôle vip dans le code de l’app)
+  ✓ 24 Univers graphique propre à l’app, socle commun : tous les jetons présents, textes à 4,5:1, app colorée, texte à 16 px, animations ≤ 400 ms, rien en dur dans les écrans
+  ✓ 25 theme-color de index.html = --primaire d’univers.css
+  ✓ 26 Couleurs douces par défaut (vives seulement si --intensite: vive), fond et cartes très clairs
+  ✓ 27 Fiche des stores complète (store/store.json) : textes dans les limites de Google Play et de l’App Store, catégorie, éditeur, adresse https, compte de démo
+  ✓ 28 Déclarations des stores cohérentes avec l’app : contenu, données collectées (dont app.rgpd), publicité, captures
+  ✓ 29 Dossier des stores et pages publiques à jour (confidentialité, aide, suppression du compte, conditions) : node outils/store-app.js
+  ! 30 Prêt à publier : plus aucun ⟦…⟧ dans store.json, icônes, bannière et captures aux tailles des stores (node outils/store-visuels.js) : à remplir avant de publier, encore des ⟦…⟧ : editeur.nom, editeur.email, editeur.adresse, copyright, urls.app, soustraitants.0.nom … (+5) (recommandé)
+
+Conforme (lance ensuite la recette de bout en bout : node outils/recette-app.js).
+
+$ node outils/recette-app.js postgres://…/postgres
+Recette de bout en bout — animauz (base jetable recette_b88045, supprimée)
+
+  ✓ 01 Refuse de démarrer si une variable obligatoire manque, en le disant
+  ✓ 02 Démarre sur une base neuve : base créée, migrations du socle et de l’app appliquées
+  ✓ 03 Santé et en-têtes de sécurité (CSP sans unsafe-inline, nosniff, DENY)
+  ✓ 04 Première installation : code exigé, compte admin créé, cookie HttpOnly
+  ✓ 05 Installation impossible une seconde fois
+  ✓ 06 Écriture refusée sans en-tête X-Appli, jeton ni corps JSON (CSRF)
+  ✓ 07 Connexion : même message pour compte inconnu et mauvais mot de passe, bonne connexion acceptée
+  ✓ 08 Mot de passe trop court refusé
+  ✓ 09 Clé de l’Atelier : acceptée sur l’admin, refusée si fausse et hors admin
+  ✓ 10 Aucun secret renvoyé par l’état (clé, code, mot de passe de base)
+  ✓ 11 Toutes les variables obligatoires définies
+  ✓ 12 Base optimisée sur la vraie base (clés, index des liens, fuseaux, montants)
+  ✓ 13 Tables décrites et datées (cree_le)
+  ✓ 14 Chaque table se lit dans le tableur de l’Atelier
+  ✓ 15 Colonnes sensibles masquées (mots de passe, jetons)
+  ✓ 16 Ajout incomplet refusé avec un message clair (colonnes obligatoires)
+  ✓ 17 Le tableur exige une session admin ou la clé
+  ✓ 18 Compte créé par l’admin : mot de passe provisoire, changement imposé, pas d’accès admin
+  ✓ 19 Routes de l’app fermées sans connexion
+  ✓ 20 Journal : installation, connexions refusées, comptes ; jamais de mot de passe
+  ✓ 21 RGPD : export des données d’une personne, suppression avec confirmation
+  ✓ 22 Sauvegarde lisible sans mot de passe ni session
+  ✓ 23 Réglages partagés modifiables depuis l’Atelier
+  ✓ 24 Le dernier admin ne peut pas être retiré
+  ✓ 25 Redémarrage sur la même base sans rien réappliquer
+  ✓ 26 Compte admin par défaut (admin / adminadmin) : créé, changement imposé (confirmation vérifiée), alerte dans l’Atelier jusqu’au changement
+  ✓ 27 Connexion par jetons : accès par jeton, renouvellement à usage unique, jeton falsifié refusé, déconnexion
+  ✓ 28 Offre commune éteinte par défaut : pas de pub, paiement fermé, webhooks non configurés refusés
+  ✓ 29 Rôles : admin, vip et utilisateur toujours présents, plus les rôles métier de l’app
+  ✓ 30 VIP : tous les avantages du palier le plus haut sans payer, sans pub, sans droit d’administration ; utilisateur au palier gratuit
+  ✓ 31 Publicité : un seul bandeau, seulement pour les paliers avec pub (PUB_ACTIVE=1)
+  ✓ 32 Abonnement offert depuis l’Atelier : palier donné tout de suite, retiré à l’expiration
+  ✓ 33 Webhooks de paiement : signature Stripe et clé RevenueCat vérifiées, abonnement ouvert puis fermé
+  ✓ 34 Suppression de son compte depuis l’app : mot de passe exigé, compte et données effacés, session fermée, abonnement Stripe à résilier d’abord, journalisé sans mot de passe
+
+Conforme.
+
+$ tests métier (API sur une vraie base)
+  ✓ inscription A
+Animaux
+  ✓ création animal
+  ✓ nom obligatoire
+  ✓ espèce inconnue refusée
+  ✓ naissance future refusée
+  ✓ Gratuit : 3e animal refusé (402 → premium)
+  ✓ liste et limite
+  ✓ B ne voit pas l’animal de A
+  ✓ B ne modifie pas l’animal de A
+  ✓ modification partielle
+Soins
+  ✓ prochain soin calculé (date + 365 j)
+  ✓ soin en retard, rappel par défaut 3 j
+  ✓ prochain avant la date refusé
+  ✓ prochain soin saisi à la main
+  ✓ B ne peut pas ajouter un soin à l’animal de A
+  ✓ À venir : 3 soins, le retard en premier
+  ✓ soin refait : nouveau prochain soin
+  ✓ l’ancien rappel est clos
+  ✓ « ne plus rappeler »
+  ✓ lecture d’un soin
+Pesées
+  ✓ une pesée par jour (remplacée)
+  ✓ poids invalide refusé
+  ✓ Gratuit : courbe sur 6 mois (1 pesée masquée)
+Documents
+  ✓ envoi PDF
+  ✓ contenu ≠ format refusé
+  ✓ Gratuit : 4e document refusé
+  ✓ fichier relu à l’identique
+  ✓ B ne lit pas le document de A
+  ✓ document fermé sans compte
+  ✓ liste sans le contenu
+  ✓ Atelier : contenu masqué
+Partage
+  ✓ Gratuit : partage refusé (402)
+  ✓ A passe VIP (Atelier)
+  ✓ VIP : animaux illimités
+  ✓ VIP : historique complet
+  ✓ durée > 30 j refusée
+  ✓ lien créé
+  ✓ fiche du gardien sans compte (documents cochés seulement)
+  ✓ document partagé lisible
+  ✓ document non coché : 404
+  ✓ jeton faux : 404
+  ✓ vues comptées
+  ✓ B ne coupe pas le lien de A
+  ✓ lien coupé : 404
+Préférences, notifications
+  ✓ préférences par défaut, push disponible
+  ✓ abonnement push invalide refusé
+  ✓ préférence modifiée
+  ✓ désinscription : jeton faux refusé
+Archivage et suppression
+  ✓ effacement définitif seulement après archivage
+  ✓ animal archivé : plus de rappel
+  ✓ effacement définitif
+  ✓ API fermée sans compte
+
+52 réussis, 0 en échec
+
+$ notifications web push (chiffrement aes128gcm déchiffré, signature VAPID vérifiée par un faux service push)
+  ✓ notification déchiffrée à l’identique (aes128gcm)
+  ✓ clés VAPID au bon format

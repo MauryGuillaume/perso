@@ -1,0 +1,99 @@
+/* univers.css — couleurs et ambiance de Dozo : ambiance « Bien-être », couleurs #0B53B9 et #1678E7.
+   Généré par l'Atelier de Blocs (charte commune v2). PROPRE À L'APP : les valeurs se changent, les noms restent (verifier-app.js, règle 24).
+   Retouches à la main (12/11/2026) : --couleur-3 et --teinte en jaune doux du logo (gélule), boutons et dégradés en bleus du logo.
+   Pour changer les couleurs : Atelier › l'app › Nom, logo et charte (2 couleurs), tout le reste est recalculé. Voir UNIVERS.md. */
+:root {
+  --univers: bienetre;
+  /* Couleurs, calculées depuis les 2 couleurs de l’app (contraste 4,5:1 contrôlé, règle 24) */
+  --primaire: #0B53B9;
+  --sur-primaire: #FFFFFF;
+  --accent: #0A69D0;
+  --sur-accent: #FFFFFF;
+  --fond: #F3F7FE;
+  --carte: #FCFDFF;
+  --texte: #151B24;
+  --doux: #616A77;
+  --bordure: #D7DFEA;
+  --teinte: #FFF3D1;
+  --couleur-2: #DBE9FE;
+  --couleur-3: #FFEFC2;
+  --danger: #BD3933;
+  --succes: #187A3B;
+  --alerte: #985B0C;
+  --champ-fond: #EBF1F9;
+  /* Dégradés et fonds */
+  --degrade-primaire: linear-gradient(135deg, #0B53B9 0%, #0A63CC 100%);
+  --degrade-accent: linear-gradient(135deg, #0A69D0 0%, #0B53B9 100%);
+  --degrade-teinte: linear-gradient(160deg, #E4F0FF 0%, #FCFDFF 85%);
+  --degrade-fond: radial-gradient(120% 60% at 100% 0%, #FFF3D1 0%, transparent 60%), radial-gradient(90% 50% at 0% 100%, #DBE9FE 0%, transparent 65%), #F3F7FE;
+  --barre-fond: linear-gradient(135deg, #0B53B9 0%, #0A63CC 100%);
+  --btn-fond: linear-gradient(135deg, #0A69D0 0%, #0B53B9 100%);
+  --fond-page: radial-gradient(120% 60% at 100% 0%, #FFF3D1 0%, transparent 60%), radial-gradient(90% 50% at 0% 100%, #DBE9FE 0%, transparent 65%), #F3F7FE;
+  /* Relief (ombres diffuses communes) et illustration des écrans vides */
+  --ombre: 0 6px 20px -6px rgba(21, 27, 36, 0.12);
+  --ombre-forte: 0 14px 30px -8px rgba(21, 27, 36, 0.18);
+  --btn-ombre: 0 6px 14px -6px rgba(10, 105, 208, 0.9);
+  --motif: none;
+  --motif-taille: 32px;
+  --fond-motif: none;
+  --illustration: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20240%20180%27%3E%3Ccircle%20cx%3D%27164%27%20cy%3D%2754%27%20r%3D%2720%27%20fill%3D%27%23EDE7FF%27%2F%3E%3Cpath%20d%3D%27M20%20150%20L88%2070%20L130%20118%20L154%2092%20L220%20150%20Z%27%20fill%3D%27%230B53B9%27%2F%3E%3Cpath%20d%3D%27M76%2084%20L88%2070%20L100%2084%20Z%27%20fill%3D%27%23FCFDFF%27%2F%3E%3Crect%20x%3D%2720%27%20y%3D%27148%27%20width%3D%27200%27%20height%3D%2712%27%20rx%3D%276%27%20fill%3D%27%23DBE9FE%27%2F%3E%3C%2Fsvg%3E");
+  /* Typographie (Inter, fichier public/polices/inter.woff2 ; jamais de CDN : la CSP les bloque) */
+  --police: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --police-titres: var(--police);
+  --graisse-titres: 600;
+  --casse-titres: none;
+  --lettrage-titres: -0.01em;
+  --style-titres: normal;
+  --t-petit: 14px;
+  --t-normal: 16px;
+  --t-titre: 18px;
+  --t-grand-titre: 30px;
+  --t-chiffre: 26px;
+  /* Formes, mouvement et rythme (base commune, réglée par l’ambiance) */
+  --rayon: 24px;
+  --rayon-btn: 999px;
+  --rayon-champ: 18px;
+  --rayon-pastille: 999px;
+  --trait: 1px;
+  --duree: 380ms;
+  --courbe: cubic-bezier(.4, 0, .2, 1);
+  --e1: 4px;
+  --e2: 8px;
+  --e3: 14px;
+  --e4: 22px;
+  --e5: 28px;
+  --e6: 32px;
+}
+/* Mode sombre : suit le réglage de l'appareil */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primaire: #0F2C5A;
+    --sur-primaire: #FFFFFF;
+    --accent: #63A6FF;
+    --sur-accent: #0C1016;
+    --fond: #0C1016;
+    --carte: #151A21;
+    --texte: #EBEFF4;
+    --doux: #9FA5AE;
+    --bordure: #2A313B;
+    --teinte: #3A2E0E;
+    --couleur-2: #172D50;
+    --couleur-3: #3D3010;
+    --danger: #F47C70;
+    --succes: #6CC581;
+    --alerte: #EEB154;
+    --champ-fond: #1C222A;
+    --degrade-primaire: linear-gradient(135deg, #0F2C5A 0%, #12386F 100%);
+    --degrade-accent: linear-gradient(135deg, #63A6FF 0%, #8FC0FF 100%);
+    --degrade-teinte: linear-gradient(160deg, #162C49 0%, #151A21 85%);
+    --degrade-fond: radial-gradient(120% 60% at 100% 0%, #162C49 0%, transparent 60%), radial-gradient(90% 50% at 0% 100%, #172D50 0%, transparent 65%), #0C1016;
+    --barre-fond: linear-gradient(135deg, #0F2C5A 0%, #12386F 100%);
+    --btn-fond: linear-gradient(135deg, #63A6FF 0%, #8FC0FF 100%);
+    --fond-page: radial-gradient(120% 60% at 100% 0%, #162C49 0%, transparent 60%), radial-gradient(90% 50% at 0% 100%, #172D50 0%, transparent 65%), #0C1016;
+    --ombre: 0 6px 20px -6px rgba(0, 0, 0, 0.36);
+    --ombre-forte: 0 14px 30px -8px rgba(0, 0, 0, 0.54);
+    --btn-ombre: 0 6px 14px -6px rgba(99, 166, 255, 0.6);
+    --illustration: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20240%20180%27%3E%3Ccircle%20cx%3D%27164%27%20cy%3D%2754%27%20r%3D%2720%27%20fill%3D%27%2331254D%27%2F%3E%3Cpath%20d%3D%27M20%20150%20L88%2070%20L130%20118%20L154%2092%20L220%20150%20Z%27%20fill%3D%27%230F2C5A%27%2F%3E%3Cpath%20d%3D%27M76%2084%20L88%2070%20L100%2084%20Z%27%20fill%3D%27%23151A21%27%2F%3E%3Crect%20x%3D%2720%27%20y%3D%27148%27%20width%3D%27200%27%20height%3D%2712%27%20rx%3D%276%27%20fill%3D%27%23172D50%27%2F%3E%3C%2Fsvg%3E");
+    color-scheme: dark;
+  }
+}

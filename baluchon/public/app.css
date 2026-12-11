@@ -1,0 +1,80 @@
+/* app.css — mise en page des écrans de Baluchon. Uniquement les jetons d'univers.css : aucune couleur, police ni
+   ombre écrite en dur (règle 24). */
+
+/* Listes de cartes : chaque élément est une carte */
+.liste-cartes > li { padding: 0; border: 0; }
+.liste-cartes > li.carte { padding: var(--e4); }
+.infos-voyage { margin: var(--e2) 0 0; }
+
+/* Pastille ronde aux initiales (voyages, membres) */
+.rond { display: grid; place-items: center; flex: none; width: 44px; height: 44px; border-radius: 50%; background: var(--degrade-teinte, var(--teinte));
+  color: var(--accent); font-weight: 700; font-size: var(--t-petit); }
+
+/* Grande carte « Prochain départ » : dégradé de la couleur principale */
+a.carte-depart, .carte-depart { display: flex; flex-direction: column; gap: 2px; background: var(--degrade-primaire); color: var(--sur-primaire); text-decoration: none;
+  box-shadow:var(--ombre-forte); padding: var(--e5) var(--e4); }
+.carte-depart:hover { color: var(--sur-primaire); }
+.carte-depart > span { display: block; }
+.depart-etiquette { font-size: var(--t-petit); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; }
+.depart-lieu { font-size: var(--t-grand-titre); font-weight: var(--graisse-titres); line-height: 1.1; letter-spacing: var(--lettrage-titres); }
+.depart-quand { font-size: var(--t-titre); font-weight: 600; }
+.depart-dates { font-size: var(--t-petit); font-weight: 500; }
+.vide-voyage { text-align: center; }
+
+/* Rubriques d'un voyage : 5 segments qui tiennent sur un téléphone */
+.segments-voyage { overflow-x: auto; scrollbar-width: none; }
+.segments-voyage > a { min-width: max-content; padding: 0 var(--e1); }
+.filtres { margin-bottom: var(--e3); }
+.chiffres .pastille { white-space: normal; }
+
+/* Formulaires */
+.deux-colonnes { display: grid; grid-template-columns: 1fr 1fr; gap: var(--e3); }
+.champ-groupe { border: 0; padding: 0; margin: 0 0 var(--e3); }
+.champ-groupe legend { font-weight: 650; padding: 0; margin-bottom: var(--e2); }
+.case { display: inline-flex; align-items: center; gap: var(--e2); min-height: 44px; cursor: pointer; }
+.case input { width: 22px; height: 22px; accent-color: var(--accent); }
+details.carte > summary { cursor: pointer; min-height: 32px; display: flex; align-items: center; }
+details.carte[open] > summary { margin-bottom: var(--e3); }
+
+/* Sondage de dates */
+.options-dates > li { display: grid; gap: var(--e2); }
+.option-date.meilleure, .option-date.retenue { background: var(--degrade-teinte, var(--teinte)); border-radius: calc(var(--rayon) - 8px); padding-left: var(--e3); padding-right: var(--e3); }
+.avis { margin: 0; }
+.avis > [aria-pressed="true"][data-avis="oui"] { color: var(--succes); }
+.avis > [aria-pressed="true"][data-avis="non"] { color: var(--danger); }
+.avis > [aria-pressed="true"][data-avis="si_besoin"] { color: var(--alerte); }
+.votants { display: flex; flex-wrap: wrap; gap: var(--e1) var(--e3); margin: 0; font-size: var(--t-petit); }
+.avis-oui { color: var(--succes); font-weight: 600; }
+.avis-si { color: var(--alerte); font-weight: 600; }
+.avis-non { color: var(--danger); font-weight: 600; }
+
+/* Propositions */
+.proposition h3 { font-size: var(--t-titre); margin: var(--e2) 0; }
+.proposition.ecartee { opacity: 0.7; }
+.prix-proposition { text-align: left; font-size: var(--t-titre); margin: 0 0 var(--e2); }
+.vote { margin-top: var(--e3); }
+
+/* Dépenses */
+.jour { font-size: var(--t-normal); color: var(--doux); margin: var(--e4) 0 var(--e2); }
+.ligne-depense { flex-wrap: nowrap; }
+.categories { display: flex; flex-wrap: wrap; gap: var(--e1); }
+.parts > li { flex-wrap: nowrap; padding: var(--e1) 0; }
+.part-saisie { display: none; width: 104px; min-height: 44px; font: inherit; padding: 8px var(--e2); border: 1.5px solid transparent; border-radius: var(--rayon-champ);
+  background: var(--champ-fond); color: var(--texte); text-align: right; }
+.part-saisie:focus { outline: none; border-color: var(--accent); background: var(--carte); }
+.mode-montants .part-saisie { display: block; }
+.mode-montants .part-calculee { display: none; }
+.virement .btn { margin-top: var(--e1); padding-left: 0; }
+
+/* Groupe */
+.lien-invitation { word-break: break-all; font-size: var(--t-petit); background: var(--carte); border-radius: var(--rayon-champ); padding: var(--e2) var(--e3); }
+.membres .actions { margin-top: var(--e2); }
+.relier { flex: 1 1 100%; margin-bottom: 0; }
+.ajout-membre { margin-top: var(--e4); }
+.ajout-membre .ligne { align-items: flex-end; flex-wrap: nowrap; }
+.ajout-membre .champ { margin-bottom: 0; }
+#mon-nom { align-items: flex-end; flex-wrap: nowrap; margin-bottom: var(--e3); }
+#mon-nom .champ { margin-bottom: 0; }
+
+@media (max-width: 380px) { .deux-colonnes { grid-template-columns: 1fr; } }
+.liste a.ligne { display: flex; }

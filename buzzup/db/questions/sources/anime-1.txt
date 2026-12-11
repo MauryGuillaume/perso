@@ -1,0 +1,100 @@
+F|Quel est le rêve de Luffy dans « One Piece » ?|Devenir le roi des pirates|Devenir Hokage|Devenir maître Pokémon|Devenir le plus grand sabreur
+F|Quel fruit du démon a mangé Luffy ?|Un fruit qui rend son corps élastique|Un fruit qui donne le feu|Un fruit qui permet de voler|Un fruit qui rend invisible
+F|Quel est le rêve de Naruto ?|Devenir Hokage|Devenir roi des pirates|Devenir chasseur|Devenir alchimiste
+F|Quel démon est scellé en Naruto ?|Le renard à neuf queues|Le dragon à trois têtes|Le loup blanc|Le tigre de feu
+F|Dans « Dragon Ball », comment s'appelle le héros aux cheveux en pétard ?|Son Goku|Vegeta|Krilin|Piccolo
+F|Combien de boules de cristal faut-il réunir dans « Dragon Ball » ?|Sept|Cinq|Neuf|Douze
+F|Comment s'appelle le dragon qui exauce les vœux dans « Dragon Ball » ?|Shenron|Smaug|Bahamut|Rayquaza
+F|Quelle transformation rend les cheveux de Goku blonds ?|Super Saiyan|Kaioken|Ultra Instinct|Oozaru
+F|Quel Pokémon jaune accompagne Sacha ?|Pikachu|Évoli|Rondoudou|Psykokwak
+F|Comment s'appelle le Pokémon de départ de type Feu de la première génération ?|Salamèche|Bulbizarre|Carapuce|Goupix
+F|Dans « Pokémon », quel est le cri de ralliement « Attrapez-les… » ?|… tous !|… vite !|… un par un !|… avant les autres !
+F|Comment s'appelle le trio de méchants qui poursuit Pikachu ?|La Team Rocket|La Team Galaxie|La Team Aqua|La Team Plasma
+F|Quel animé suit des titans mangeurs d'hommes ?|L'Attaque des Titans|Demon Slayer|Tokyo Ghoul|Parasyte
+F|Comment s'appelle le héros de « L'Attaque des Titans » ?|Eren Jäger|Levi Ackerman|Armin Arlert|Reiner Braun
+F|Quel animé suit un garçon qui devient pourfendeur de démons pour sauver sa sœur ?|Demon Slayer|Jujutsu Kaisen|Bleach|Chainsaw Man
+F|Comment s'appelle la sœur de Tanjiro dans « Demon Slayer » ?|Nezuko|Kanao|Shinobu|Mitsuri
+F|Que porte Nezuko dans sa bouche ?|Un bambou|Un masque|Un foulard|Une sucette
+F|Dans « Death Note », que se passe-t-il quand on écrit un nom dans le cahier ?|La personne meurt|La personne disparaît|La personne obéit|La personne oublie tout
+F|Comment s'appelle le héros de « Death Note » ?|Light Yagami|L Lawliet|Ryuk|Near
+F|Quel fruit adore le dieu de la mort Ryuk ?|Les pommes|Les fraises|Les cerises|Les bananes
+F|Quel animé suit des chasseurs de primes à bord du vaisseau Bebop ?|Cowboy Bebop|Space Dandy|Outlaw Star|Trigun
+F|Quel animé suit Saitama, un héros qui bat tout le monde d'un seul coup de poing ?|One Punch Man|Mob Psycho 100|My Hero Academia|Hunter × Hunter
+F|Pourquoi Saitama est-il chauve ?|À cause de son entraînement intensif|Il est né ainsi|À cause d'un sort|Il se rase pour un pari
+F|Quel animé se déroule dans une école de héros où presque tout le monde a un « Alter » ?|My Hero Academia|One Punch Man|Black Clover|Fire Force
+F|Comment s'appelle le héros sans pouvoir au départ de « My Hero Academia » ?|Izuku Midoriya|Katsuki Bakugo|Shoto Todoroki|All Might
+F|Quel studio japonais a réalisé « Mon voisin Totoro » ?|Studio Ghibli|Toei Animation|Studio Pierrot|Madhouse
+F|Quel étrange véhicule transporte les héroïnes dans « Mon voisin Totoro » ?|Le Chatbus|Le Hibou volant|Le Chientrain|Le Dragobus
+F|Comment s'appelle la petite sorcière qui livre des colis dans un film de Miyazaki ?|Kiki|Chihiro|Sophie|Nausicaä
+F|Quel est le nom du chat noir de Kiki ?|Jiji|Luna|Salem|Totoro
+F|Quelle héroïne d'animé se transforme pour punir « au nom de la Lune » ?|Sailor Moon|Card Captor Sakura|Lady Oscar|Cutie Honey
+F|Quel est le nom du chat noir de Sailor Moon ?|Luna|Artemis|Diana|Jiji
+F|Quel animé suit des chevaliers protégeant la déesse Athéna ?|Les Chevaliers du Zodiaque|Saint Seiya Omega|Fullmetal Alchemist|Les Mystérieuses Cités d'or
+F|Quel est le signe zodiacal de l'armure de Seiya ?|Pégase|Dragon|Cygne|Phénix
+F|Quel animé suit des joueurs de football japonais, Olive et Tom ?|Olive et Tom|Haikyu!!|Slam Dunk|Kuroko's Basket
+F|Comment s'appelle Olive dans la version japonaise ?|Tsubasa Ozora|Taro Misaki|Kojiro Hyuga|Genzo Wakabayashi
+F|Quel animé suit une équipe de volley-ball de lycée avec Hinata ?|Haikyu!!|Kuroko's Basket|Slam Dunk|Blue Lock
+F|Quel animé de 2022 suit des attaquants de football dans un centre d'entraînement spécial ?|Blue Lock|Olive et Tom|Ao Ashi|Inazuma Eleven
+F|Comment s'appelle le premier fils de Goku ?|Gohan|Goten|Trunks|Pan
+F|Comment s'appelle le prince des Saiyans, rival de Goku ?|Vegeta|Broly|Freezer|Cell
+F|Quel méchant de « Dragon Ball Z » a détruit la planète des Saiyans ?|Freezer|Cell|Boo|Cooler
+F|Quel est le mot japonais pour désigner une bande dessinée ?|Manga|Anime|Kawaii|Otaku
+F|Comment appelle-t-on un dessin animé japonais ?|Un animé|Un manhwa|Un webtoon|Un cosplay
+F|Comment appelle-t-on le fait de se déguiser en personnage de manga ?|Le cosplay|Le kawaii|Le chibi|Le fan art
+F|Dans quel sens lit-on traditionnellement un manga ?|De droite à gauche|De gauche à droite|De bas en haut|En diagonale
+F|Quel animé suit Edward et Alphonse Elric, deux frères alchimistes ?|Fullmetal Alchemist|D.Gray-man|Soul Eater|Blue Exorcist
+F|Dans quoi l'âme d'Alphonse Elric est-elle attachée ?|Une armure|Une poupée|Une épée|Un livre
+F|Quel animé suit Gon, qui veut retrouver son père chasseur ?|Hunter × Hunter|Naruto|Fairy Tail|Black Clover
+F|Quel est le nom du meilleur ami de Naruto devenu son rival ?|Sasuke|Kakashi|Shikamaru|Rock Lee
+F|Qui est le professeur de l'équipe 7 dans « Naruto » ?|Kakashi|Jiraiya|Iruka|Gai
+F|Quel plat préfère Naruto ?|Les ramen|Les sushis|Les onigiri|Les gyozas
+F|Quel personnage de « One Piece » est un épéiste qui manie trois sabres ?|Zoro|Sanji|Usopp|Brook
+F|Quel est le métier de Sanji dans l'équipage de Luffy ?|Cuisinier|Navigateur|Médecin|Charpentier
+F|Quel animal est Chopper, le médecin de « One Piece » ?|Un renne|Un ours|Un chien|Un raton laveur
+F|Comment s'appelle l'équipage de Luffy ?|L'équipage du Chapeau de paille|L'équipage de Barbe Blanche|L'équipage du Roux|L'équipage de Barbe Noire
+F|Quel est le nom du navire actuel de l'équipage de Luffy ?|Le Thousand Sunny|Le Vogue Merry|Le Moby Dick|Le Red Force
+F|Quel animé met en scène Ichigo Kurosaki, un shinigami remplaçant ?|Bleach|Jujutsu Kaisen|Naruto|Soul Eater
+F|Quel animé suit Yuji Itadori, qui avale un doigt de Sukuna ?|Jujutsu Kaisen|Chainsaw Man|Demon Slayer|Hell's Paradise
+F|Quel enseignant aux yeux bandés est le plus puissant exorciste de « Jujutsu Kaisen » ?|Satoru Gojo|Kento Nanami|Suguru Geto|Megumi Fushiguro
+F|Quel animé suit Denji, qui fusionne avec son chien-démon tronçonneuse ?|Chainsaw Man|Jujutsu Kaisen|Fire Force|Devilman
+F|Quel animé met en scène la famille Forger, avec un espion, une tueuse et une télépathe ?|Spy × Family|Mashle|Kaguya-sama|Oshi no Ko
+F|Comment s'appelle la petite fille télépathe de « Spy × Family » ?|Anya|Yor|Becky|Bond
+F|Quel animal est Bond dans « Spy × Family » ?|Un chien|Un chat|Un hibou|Un hamster
+F|Quel animé suit Frieren, une elfe magicienne après la victoire contre le roi démon ?|Frieren|Mushoku Tensei|Re:Zero|Made in Abyss
+F|Quel animé suit un garçon réincarné en slime ?|Moi, quand je me réincarne en Slime|Re:Zero|Overlord|Konosuba
+F|Quel animé suit Kirito, prisonnier d'un jeu en réalité virtuelle ?|Sword Art Online|Log Horizon|.hack//Sign|No Game No Life
+F|Quel détective privé dragueur, « nettoyeur » de Tokyo, est un héros d'animé des années 1980 ?|Nicky Larson|Cobra|Kenshiro|Lupin
+F|Comment s'appelle Nicky Larson dans la version japonaise ?|Ryo Saeba|Ryu Saeba|Kenshiro|Cobra
+F|Quel animé suit trois sœurs cambrioleuses ?|Cat's Eye|Sailor Moon|Lupin III|Nicky Larson
+F|Quel héros de « Ken le survivant » dit « Tu ne le sais pas encore, mais tu es déjà mort » ?|Kenshiro|Raoh|Shin|Rei
+F|Quel animé des années 1970 suit un robot géant piloté par Actarus ?|Goldorak|Mazinger Z|Gundam|Voltron
+F|Quel robot géant est piloté par Amuro Ray ?|Gundam|Goldorak|Evangelion|Macross
+F|Quel animé suit Shinji Ikari, pilote d'un robot géant ?|Neon Genesis Evangelion|Gundam|Code Geass|Macross
+F|Quel animé des années 1980 montre une orpheline japonaise aux tresses blondes, Candy ?|Candy|Heidi|Princesse Sarah|Lady Oscar
+F|Quel animé se déroule dans les Alpes suisses avec une petite fille et son grand-père ?|Heidi|Candy|Les Mystérieuses Cités d'or|Anne aux pignons verts
+F|Quel animé franco-japonais suit Esteban à la recherche des cités d'or ?|Les Mystérieuses Cités d'or|Ulysse 31|Il était une fois… l'Espace|Inspecteur Gadget
+F|Quel animé franco-japonais revisite l'Odyssée dans l'espace ?|Ulysse 31|Albator|Capitaine Flam|Cobra
+F|Quel pirate de l'espace commande l'Arcadia ?|Albator|Cobra|Capitaine Flam|Harlock Junior
+F|Comment s'appelle le vieux maître de Goku qui vit sur une petite île ?|Tortue Géniale|Kaïo|Dende|Piccolo
+F|Quel animé suit des enfants accompagnés de créatures numériques ?|Digimon Adventure|Pokémon|Monster Rancher|Yo-kai Watch
+F|Quel animé suit des duellistes de cartes dont Yugi Muto ?|Yu-Gi-Oh!|Beyblade|Bakugan|Duel Masters
+F|Quel animé met en scène des toupies de combat ?|Beyblade|Bakugan|Yu-Gi-Oh!|Battle B-Daman
+F|Quel est le cri de guerre de « Beyblade » au lancement des toupies ?|Let it rip !|Go Beyblade !|À l'attaque !|Toupie, go !
+F|Quel animé suit Inuyasha, mi-homme mi-démon chien ?|Inuyasha|Ranma ½|Kenshin|Yu Yu Hakusho
+F|Quel animé suit Ranma, qui se transforme en fille au contact de l'eau froide ?|Ranma ½|Inuyasha|Urusei Yatsura|Maison Ikkoku
+F|Quel animé de Ghibli suit une fille dont les parents sont transformés en cochons ?|Le Voyage de Chihiro|Ponyo|Princesse Mononoké|Arrietty
+F|Quel film de Ghibli suit une petite fille-poisson qui veut devenir humaine ?|Ponyo sur la falaise|Le Château dans le ciel|Porco Rosso|Arrietty
+F|Quel film de Ghibli met en scène un aviateur transformé en cochon ?|Porco Rosso|Le vent se lève|Nausicaä|Le Château dans le ciel
+F|Quel film de Ghibli suit une jeune fille qui vit dans le monde des petits « chapardeurs » ?|Arrietty|Ponyo|Kiki|Totoro
+F|Quel animé suit Kenshin, un ancien assassin devenu vagabond au sabre à lame inversée ?|Kenshin le vagabond|Samurai Champloo|Gintama|Inuyasha
+F|Quel est le genre de manga destiné aux jeunes garçons ?|Le shōnen|Le shōjo|Le seinen|Le josei
+F|Quel genre de manga s'adresse plutôt aux jeunes filles ?|Le shōjo|Le shōnen|Le seinen|Le kodomo
+F|Quel magazine japonais publie « One Piece » ?|Weekly Shōnen Jump|Shōnen Magazine|Young Jump|Ribon
+F|Quel mangaka a créé « Dragon Ball » ?|Akira Toriyama|Eiichirō Oda|Masashi Kishimoto|Rumiko Takahashi
+F|Quel mangaka a créé « One Piece » ?|Eiichirō Oda|Akira Toriyama|Tite Kubo|Hajime Isayama
+F|Quel mangaka a créé « Naruto » ?|Masashi Kishimoto|Eiichirō Oda|Yoshihiro Togashi|Kōhei Horikoshi
+F|Comment s'appelle la forme la plus puissante de Luffy, révélée dans l'arc du pays des Wa ?|Gear 5|Gear 4|Gear 3|Gear 2
+F|Quel voleur gentleman, petit-fils d'Arsène Lupin, est un héros d'animé ?|Lupin III|Nicky Larson|Cobra|Kaito Kid
+F|Quel animé suit un jeune détective rajeuni en enfant, Conan ?|Détective Conan|Death Note|Moriarty|Psycho-Pass
+F|Quel animé suit Doraemon, un chat-robot venu du futur ?|Doraemon|Astro Boy|Hamtaro|Chi
+F|Quel robot garçon créé par Osamu Tezuka est un pionnier de l'animé ?|Astro|Goldorak|Gundam|Doraemon

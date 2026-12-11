@@ -5,7 +5,7 @@
 (function () {
   const { api, esc, toast, formulaire, ecran, aller } = window.appli;
 
-  ecran('#/clients', { titre: 'Clients', onglet: 'Clients' }, async vue => {
+  ecran('#/clients', { titre: 'Clients', onglet: 'Clients', icone: 'liste' }, async vue => {
     vue.innerHTML = `<h1>Clients</h1>
       <form class="carte" id="ajout" novalidate><h2>Nouveau client</h2>
         <label class="champ"><span>Nom</span><input name="nom" required maxlength="120"></label>
@@ -43,11 +43,11 @@
     });
   });
 
-  ecran('#/relances', { titre: 'Relances', onglet: 'Relances' }, async vue => {
+  ecran('#/relances', { titre: 'Relances', onglet: 'Relances', icone: 'agenda' }, async vue => {
     const { clients } = await api('GET', '/api/relances');
     vue.innerHTML = `<h1>À relancer</h1><ul class="liste carte">${clients.length ? clients.map(c => `<li><a href="#/clients/${esc(c.id)}" class="ligne"><span class="pousse">${esc(c.nom)}</span>
       <span class="doux">${c.dernier_contact ? 'dernier contact ' + esc(fr.relatif(c.dernier_contact)) : 'jamais contacté'}</span></a></li>`).join('') : '<li class="vide">Personne à relancer.</li>'}</ul>`;
   });
 
-  ecran('#/compte', { titre: 'Mon compte', onglet: 'Compte' }, null);   // onglet vers l'écran du socle
+  ecran('#/compte', { titre: 'Mon compte', onglet: 'Compte', icone: 'compte' }, null);   // onglet vers l'écran du socle
 })();

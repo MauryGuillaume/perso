@@ -86,7 +86,7 @@ function removeTag(i) {
 .chip {
   padding: 9px 16px;
   border-radius: var(--radius-sm);
-  border: 2px solid var(--color-ink);
+  border: 1.5px solid var(--color-border);
   background: var(--color-surface);
   color: var(--color-ink-soft);
   font-size: var(--text-sm);
@@ -96,9 +96,9 @@ function removeTag(i) {
   touch-action: manipulation;
   transition: background var(--transition-fast), color var(--transition-fast), transform var(--transition-bounce), box-shadow var(--transition-fast);
 }
-.chip:hover { box-shadow: 2px 2px 0 rgba(0,0,0,0.3); }
+.chip:hover { box-shadow: var(--shadow-sm); }
 .chip:active { transform: translate(1px, 1px); box-shadow: none; }
-.chip--active { background: var(--color-accent); color: #fff; box-shadow: 2px 2px 0 rgba(0,0,0,0.3); }
+.chip--active { background: var(--color-accent); color: #fff; box-shadow: var(--shadow-sm); }
 
 @media (prefers-reduced-motion: reduce) {
   .chip:active, .chip--active { transform: none; }

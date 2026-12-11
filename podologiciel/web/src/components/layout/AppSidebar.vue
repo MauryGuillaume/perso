@@ -151,10 +151,10 @@ const roleColor = computed(() => ROLES[authStore.currentUser?.role]?.color || 'v
 
 <style scoped>
 .sidebar { position: fixed; top: calc(var(--header-height) + var(--banner-h, 0px)); left: 0; bottom: 0; z-index: 90; transition: top 200ms ease; }
-.sidebar-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.4); z-index: -1; }
+.sidebar-overlay { display: none; position: fixed; inset: 0; background: rgba(11,16,22,.35); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); z-index: -1; }
 .sidebar-content {
   width: var(--sidebar-width); height: 100%;
-  background: var(--color-surface); border-right: 1px solid var(--color-border);
+  background: transparent; border-right: none;
   display: flex; flex-direction: column;
   padding: var(--space-md) 0;
   transform: translateX(0); transition: transform var(--transition-base);
@@ -162,12 +162,12 @@ const roleColor = computed(() => ROLES[authStore.currentUser?.role]?.color || 'v
 .sidebar-nav { flex: 1; display: flex; flex-direction: column; gap: 2px; padding: 0 var(--space-sm); }
 .sidebar-link {
   display: flex; align-items: center; gap: var(--space-md);
-  padding: 10px var(--space-md); border-radius: var(--radius-md);
+  padding: 11px var(--space-md); border-radius: var(--radius-full);
   font-size: var(--text-sm); font-weight: 500; color: var(--color-text-muted);
   transition: all var(--transition-fast); position: relative;
 }
 .sidebar-link:hover { background: var(--color-primary-light); color: var(--color-primary); }
-.sidebar-link--active { background: var(--color-primary-light); color: var(--color-primary); font-weight: 600; }
+.sidebar-link--active { background: var(--color-surface); color: var(--color-primary); font-weight: 600; box-shadow: var(--shadow-sm); }
 .sidebar-link--admin:hover { background: #f5f3ff; color: #7c3aed; }
 .sidebar-icon { display: flex; align-items: center; }
 .admin-badge {
@@ -175,7 +175,7 @@ const roleColor = computed(() => ROLES[authStore.currentUser?.role]?.color || 'v
   background: #ede9fe; color: #7c3aed; padding: 2px 7px; border-radius: var(--radius-full);
 }
 
-.sidebar-footer { border-top: 1px solid var(--color-border); padding: var(--space-sm) var(--space-md); display: flex; flex-direction: column; gap: 10px; }
+.sidebar-footer { border-top: none; padding: var(--space-sm) var(--space-md); display: flex; flex-direction: column; gap: 10px; }
 
 .sidebar-user { display: flex; align-items: center; gap: 10px; }
 .sidebar-user-avatar {
@@ -193,7 +193,7 @@ const roleColor = computed(() => ROLES[authStore.currentUser?.role]?.color || 'v
 .dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
 
 @media (max-width: 900px) {
-  .sidebar-content { transform: translateX(-100%); box-shadow: var(--shadow-xl); }
+  .sidebar-content { transform: translateX(-100%); box-shadow: var(--shadow-xl); background: var(--color-surface); border-radius: 0 var(--radius-lg) var(--radius-lg) 0; }
   .sidebar--open .sidebar-content { transform: translateX(0); }
   .sidebar--open .sidebar-overlay { display: block; }
   /* Sur tablette/mobile, les liens sont plus grands pour les doigts */

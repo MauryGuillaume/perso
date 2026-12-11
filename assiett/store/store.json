@@ -1,0 +1,352 @@
+{
+  "$kit": "Fiche des stores de l'app (KIT.md § 18). Claude la remplit avec l'app ; tu la relis. « node outils/store-app.js » génère tout le reste du dossier store/ et les pages publiques, « node outils/store-visuels.js postgres://…/postgres » les visuels.",
+  "langue": "fr-FR",
+  "identifiant": "fr.techview.assiett",
+  "nom": "Assiett' : repas et courses",
+  "sousTitre": "Menu de la semaine et courses",
+  "descriptionCourte": "Recettes, menu de la semaine et liste de courses partagée avec toute la famille.",
+  "description": "Qu'est-ce qu'on mange ce soir ? Avec Assiett', la question est réglée pour toute la semaine, et sans exploser le budget.\n\nRangez vos recettes de famille, posez-les sur les repas de la semaine d'un simple glisser-déposer, et Assiett' prépare la liste de courses toute seule : les quantités sont additionnées, rangées par rayon, et toute la maison la coche en direct depuis le magasin.\n\nCE QUE VOUS POUVEZ FAIRE\n• Garder toutes vos recettes : ingrédients, étapes, portions, temps, photo du plat, coût estimé\n• Importer une recette depuis un site de cuisine en collant son adresse\n• Préparer le menu de la semaine, midi et soir, en glissant les recettes\n• Ajuster les portions : les quantités se recalculent\n• Obtenir une liste de courses consolidée par rayon (200 g + 300 g = 500 g)\n• Cocher les articles à plusieurs, en direct : chacun voit ce qui est déjà dans le chariot\n• Noter ce qu'il reste dans le frigo et recevoir 3 idées de repas qui respectent votre budget\n• Partager le tout avec votre foyer grâce à un simple code d'invitation\n\nPENSÉE POUR LES PETITS BUDGETS\nChaque recette peut porter son coût estimé, la semaine affiche son total face à votre budget, et les idées de l'IA utilisent d'abord ce qui reste pour éviter le gaspillage.\n\nGRATUIT OU PREMIUM\nTout est gratuit, avec un bandeau publicitaire discret et 5 idées de l'IA par mois. Premium retire la publicité et donne 60 idées par mois.\n\nVOS DONNÉES\nVos recettes et vos listes restent les vôtres : elles ne sont jamais revendues, et vous pouvez supprimer votre compte et toutes vos données depuis l'app, à tout moment.",
+  "motsCles": [
+    "recettes",
+    "menu",
+    "semaine",
+    "courses",
+    "liste",
+    "planning",
+    "batch",
+    "budget",
+    "famille",
+    "frigo"
+  ],
+  "textePromo": "Le menu de la semaine en 5 minutes, et la liste de courses partagée en direct avec toute la famille.",
+  "nouveautes": "Première version d'Assiett' : recettes, menu de la semaine, liste de courses partagée en direct et idées avec ce qu'il reste dans le frigo.",
+  "categorie": "cuisine",
+  "categorie2": "style-de-vie",
+  "appareils": "iphone-ipad",
+  "prix": "gratuit",
+  "editeur": {
+    "nom": "⟦Ton nom ou ta société⟧",
+    "email": "⟦contact@ton-domaine.fr⟧",
+    "site": "",
+    "telephone": "",
+    "adresse": "⟦Adresse postale (obligatoire pour un compte organisation et pour vendre dans l'UE)⟧",
+    "pays": "France"
+  },
+  "copyright": "2026 ⟦Ton nom ou ta société⟧",
+  "urls": {
+    "app": "⟦https://assiett.ton-domaine.fr⟧",
+    "marketing": ""
+  },
+  "soustraitants": [
+    {
+      "nom": "⟦Hébergeur (Scalingo, Render…)⟧",
+      "role": "hébergement de l'app et de sa base de données",
+      "pays": "⟦France (Union européenne)⟧"
+    }
+  ],
+  "public": {
+    "age": "13+",
+    "enfants": false
+  },
+  "contenu": {
+    "violence": false,
+    "peur": false,
+    "sexe": false,
+    "langage": false,
+    "drogues": false,
+    "jeuxArgent": false,
+    "medical": false,
+    "contenusPartages": false,
+    "messagerie": false,
+    "positionPartagee": false,
+    "navigateurWeb": false
+  },
+  "donnees": [
+    {
+      "type": "contenu",
+      "pourquoi": "vos recettes, votre menu de la semaine, votre liste de courses et ce qu'il reste dans le frigo, partagés avec les membres de votre foyer",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": false,
+      "conservation": "tant que le compte existe ; un foyer sans membre est supprimé avec son contenu"
+    },
+    {
+      "type": "photos",
+      "pourquoi": "les photos de vos plats, si vous en ajoutez",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": true,
+      "conservation": "tant que la recette existe"
+    },
+    {
+      "type": "interactions",
+      "pourquoi": "qui a ajouté ou coché un article de la liste de courses, et les demandes d'idées à l'IA (pour la limite du mois)",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": false,
+      "conservation": "jusqu'au retrait de l'article ; 12 mois pour les demandes d'idées"
+    }
+  ],
+  "pub": {
+    "admob": true,
+    "personnalisee": false
+  },
+  "revue": {
+    "compteDemo": "demo@assiett.fr",
+    "notes": "Assiett' aide un foyer à planifier ses repas de la semaine et à faire ses courses. Toute l'app demande un compte : utilisez le compte de démonstration ci-dessus, qui contient déjà des recettes, un menu pour la semaine et une liste de courses. Le glisser-déposer se fait par la poignée ⠿ (ou en touchant une recette puis un repas). Les idées de l'IA envoient seulement la liste des restes et le budget au service d'IA, jamais l'identité de la personne.",
+    "contact": {
+      "prenom": "⟦Prénom⟧",
+      "nom": "⟦Nom⟧",
+      "telephone": "⟦+33 6 00 00 00 00⟧",
+      "email": "⟦contact@ton-domaine.fr⟧"
+    }
+  },
+  "captures": {
+    "offre": "premium",
+    "donnees": [
+      {
+        "garder": "r1",
+        "methode": "POST",
+        "chemin": "/api/recettes",
+        "corps": {
+          "titre": "Gratin de courgettes",
+          "portions": 4,
+          "temps_min": 45,
+          "cout_estime": 6.2,
+          "favori": true,
+          "ingredients": [
+            "4 courgettes",
+            "2 œufs",
+            "20 cl de crème fraîche",
+            "100 g d'emmental râpé",
+            "1 gousse d'ail"
+          ],
+          "etapes": [
+            "Préchauffer le four à 200 °C.",
+            "Couper les courgettes en rondelles et les faire revenir 10 minutes avec l'ail.",
+            "Battre les œufs avec la crème, saler, poivrer.",
+            "Verser sur les courgettes, parsemer de fromage et enfourner 25 minutes."
+          ]
+        }
+      },
+      {
+        "garder": "r2",
+        "methode": "POST",
+        "chemin": "/api/recettes",
+        "corps": {
+          "titre": "Chili sin carne",
+          "portions": 6,
+          "temps_min": 40,
+          "cout_estime": 7.5,
+          "ingredients": [
+            "400 g de haricots rouges",
+            "2 oignons",
+            "400 g de tomates concassées",
+            "200 g de riz",
+            "1 poivron",
+            "1 c. à café de cumin"
+          ],
+          "etapes": [
+            "Faire revenir les oignons et le poivron.",
+            "Ajouter les tomates, les haricots et le cumin, laisser mijoter 25 minutes.",
+            "Servir avec le riz."
+          ]
+        }
+      },
+      {
+        "garder": "r3",
+        "methode": "POST",
+        "chemin": "/api/recettes",
+        "corps": {
+          "titre": "Crêpes du dimanche",
+          "portions": 4,
+          "temps_min": 30,
+          "cout_estime": 2.8,
+          "favori": true,
+          "ingredients": [
+            "250 g de farine",
+            "4 œufs",
+            "50 cl de lait",
+            "1 pincée de sel",
+            "30 g de beurre"
+          ],
+          "etapes": [
+            "Mélanger la farine et les œufs.",
+            "Ajouter le lait petit à petit.",
+            "Laisser reposer 1 heure puis cuire à la poêle."
+          ]
+        }
+      },
+      {
+        "garder": "r4",
+        "methode": "POST",
+        "chemin": "/api/recettes",
+        "corps": {
+          "titre": "Poulet rôti aux pommes de terre",
+          "portions": 4,
+          "temps_min": 75,
+          "cout_estime": 11.9,
+          "ingredients": [
+            "1 poulet",
+            "1 kg de pommes de terre",
+            "3 gousses d'ail",
+            "1 botte de thym"
+          ],
+          "etapes": [
+            "Préchauffer le four à 210 °C.",
+            "Poser le poulet sur les pommes de terre coupées, avec l'ail et le thym.",
+            "Cuire 1 heure en arrosant."
+          ]
+        }
+      },
+      {
+        "garder": "r5",
+        "methode": "POST",
+        "chemin": "/api/recettes",
+        "corps": {
+          "titre": "Soupe de légumes",
+          "portions": 4,
+          "temps_min": 35,
+          "cout_estime": 4.1,
+          "ingredients": [
+            "3 carottes",
+            "2 poireaux",
+            "3 pommes de terre",
+            "1 oignon",
+            "1 cube de bouillon"
+          ],
+          "etapes": [
+            "Éplucher et couper les légumes.",
+            "Cuire 25 minutes dans 1,5 l d'eau avec le bouillon.",
+            "Mixer."
+          ]
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/planning",
+        "corps": {
+          "date_le": "{{jour}}",
+          "moment": "soir",
+          "recette_id": "{{r1.recette.id}}"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/planning",
+        "corps": {
+          "date_le": "{{jour}}",
+          "moment": "midi",
+          "recette_id": "{{r5.recette.id}}"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/planning",
+        "corps": {
+          "date_le": "{{jour+1}}",
+          "moment": "soir",
+          "recette_id": "{{r2.recette.id}}"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/planning",
+        "corps": {
+          "date_le": "{{jour+2}}",
+          "moment": "midi",
+          "recette_id": "{{r4.recette.id}}",
+          "portions": 6
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/planning",
+        "corps": {
+          "date_le": "{{jour+2}}",
+          "moment": "soir",
+          "recette_id": "{{r3.recette.id}}"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/planning",
+        "corps": {
+          "date_le": "{{jour+3}}",
+          "moment": "soir",
+          "recette_id": "{{r5.recette.id}}"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/courses/generer?semaine={{jour}}",
+        "corps": {
+          "depuis": "{{jour}}"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/courses",
+        "corps": {
+          "nom": "1 kg de pommes"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/courses",
+        "corps": {
+          "nom": "essuie-tout"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/frigo",
+        "corps": {
+          "nom": "3 courgettes, un reste de riz, 2 œufs, un demi-poivron, du fromage râpé"
+        }
+      },
+      {
+        "methode": "PATCH",
+        "chemin": "/api/foyer",
+        "corps": {
+          "nom": "Famille Martin",
+          "budget_semaine": 80
+        }
+      }
+    ],
+    "ecrans": [
+      {
+        "route": "#/semaine",
+        "legende": "Le menu de la semaine, en glissant vos recettes"
+      },
+      {
+        "route": "#/courses",
+        "legende": "La liste de courses rangée par rayon, cochée à plusieurs"
+      },
+      {
+        "route": "#/recettes",
+        "legende": "Toutes vos recettes de famille au même endroit"
+      },
+      {
+        "route": "#/recettes/{{r1.recette.id}}",
+        "legende": "Les quantités s'ajustent au nombre de convives"
+      },
+      {
+        "route": "#/frigo",
+        "legende": "Des idées avec ce qu'il reste dans le frigo"
+      },
+      {
+        "route": "#/importer",
+        "legende": "Importez une recette depuis un site en un geste"
+      },
+      {
+        "route": "#/abonnement",
+        "legende": "Gratuit avec pub, Premium sans pub",
+        "compte": "gratuit"
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+D|Quel est le nom complet de Luffy ?|Monkey D. Luffy|Monkey G. Luffy|Gol D. Luffy|Portgas D. Luffy
+D|Quel est le nom complet d'Ace, le frère adoptif de Luffy ?|Portgas D. Ace|Monkey D. Ace|Edward Ace|Marshall D. Ace
+D|Qui est le grand-père de Luffy ?|Monkey D. Garp|Monkey D. Dragon|Silvers Rayleigh|Sengoku
+D|Qui est le père de Luffy ?|Monkey D. Dragon|Shanks|Gol D. Roger|Garp
+D|Quels sont les trois grands pouvoirs qui équilibrent le monde de « One Piece » ?|La Marine, les Sept Grands Corsaires et les Quatre Empereurs|La Marine, le Gouvernement et les Révolutionnaires|Les Dragons célestes, la Marine et les Pirates|Les Amiraux, les Corsaires et les Supernovas
+D|Quel est le nom de la baleine qui attend l'équipage de Brook ?|Laboon|Moby|Lapin|Lovoon
+D|Quel personnage de « One Piece » a mangé le fruit des Ténèbres ?|Barbe Noire|Crocodile|Kaido|Aokiji
+D|Quel est le nom de l'épée de Zoro héritée de son amie d'enfance ?|Wadô Ichimonji|Shûsui|Enma|Sandai Kitetsu
+D|Combien de volumes du manga « One Piece » ont été publiés à l'automne 2026 environ ?|Plus de 110|Environ 80|Environ 95|Plus de 150||2026
+D|Quel est le record détenu par « One Piece » au Guinness ?|La bande dessinée d'un seul auteur la plus publiée|Le manga le plus long en nombre de pages|L'animé le plus long|Le plus grand nombre de personnages
+D|Combien d'exemplaires de « One Piece » ont été vendus dans le monde ?|Plus de 500 millions|Environ 100 millions|Environ 250 millions|Plus d'un milliard||2025
+D|Quel est le nom du clan auquel appartient Kakashi ?|Hatake|Sarutobi|Hyûga|Nara
+D|Qui est le quatrième Hokage de Konoha ?|Minato Namikaze|Hiruzen Sarutobi|Tsunade|Tobirama Senju
+D|Qui est le premier Hokage de Konoha ?|Hashirama Senju|Tobirama Senju|Madara Uchiwa|Hiruzen Sarutobi
+D|Quel est le vrai nom de Pain dans « Naruto » ?|Nagato|Yahiko|Konan|Obito
+D|Qui se cachait derrière le masque de Tobi ?|Obito Uchiwa|Madara Uchiwa|Shisui Uchiwa|Kabuto
+D|Quel est le nom de la bête à neuf queues ?|Kurama|Shukaku|Gyûki|Matatabi
+D|Quel bijû est scellé en Gaara ?|Shukaku|Kurama|Son Gokû|Isobu
+D|Combien de volumes compte le manga « Naruto » ?|72|60|85|100
+D|Quel est le vrai nom de Son Goku dans son ethnie saiyan ?|Kakarotto|Bardock|Raditz|Tarble
+D|Comment s'appelle le père de Goku ?|Bardock|Raditz|Paragus|Vegeta Roi
+D|Quel est le frère aîné de Goku ?|Raditz|Broly|Turles|Tarble
+D|Quel est le nom de la transformation divine aux cheveux bleus de Goku ?|Super Saiyan Blue|Super Saiyan God|Ultra Instinct|Super Saiyan 4
+D|Quel est le nom du dieu de la destruction de l'univers 7 ?|Beerus|Whis|Champa|Zeno
+D|Comment s'appelle l'ange qui accompagne Beerus ?|Whis|Vados|Kaïo Shin|Zeno
+D|Comment s'appelle le tournoi multi-univers de « Dragon Ball Super » ?|Le Tournoi du Pouvoir|Le Tenkaichi Budokai|Le Cell Game|Le Tournoi de l'Autre Monde
+D|Dans « Dragon Ball Z », de qui Vegeta dit-il que la puissance dépasse 8 000 ?|Goku|Gohan|Piccolo|Krilin
+D|Quel animé de 1979 marque le début de la saga « Gundam » ?|Mobile Suit Gundam|Gundam Wing|Zeta Gundam|Gundam Seed
+D|Quel réalisateur a créé « Neon Genesis Evangelion » ?|Hideaki Anno|Hayao Miyazaki|Mamoru Oshii|Shōji Kawamori
+D|Comment s'appellent les ennemis de « Neon Genesis Evangelion » ?|Les Anges|Les Kaiju|Les Titans|Les Démons
+D|Quelle organisation dirige les EVA dans « Evangelion » ?|La NERV|La SEELE|Le WILLE|Le CERN
+D|Qui a réalisé « Ghost in the Shell » (1995) ?|Mamoru Oshii|Katsuhiro Ōtomo|Satoshi Kon|Hideaki Anno
+D|Qui a créé le manga « Akira » ?|Katsuhiro Ōtomo|Masamune Shirow|Osamu Tezuka|Leiji Matsumoto
+D|Quel mangaka est surnommé « le dieu du manga » ?|Osamu Tezuka|Akira Toriyama|Shigeru Mizuki|Leiji Matsumoto
+D|Quel mangaka a créé « Albator » et « Galaxy Express 999 » ?|Leiji Matsumoto|Go Nagai|Osamu Tezuka|Monkey Punch
+D|Quel mangaka a créé « Goldorak » et « Devilman » ?|Gō Nagai|Leiji Matsumoto|Shōtarō Ishinomori|Ken Ishikawa
+D|Quel mangaka a créé « Berserk » ?|Kentarō Miura|Hajime Isayama|Hirohiko Araki|Takehiko Inoue
+D|Quel mangaka a créé « JoJo's Bizarre Adventure » ?|Hirohiko Araki|Kentarō Miura|Tetsuo Hara|Yoshihiro Togashi
+D|Comment s'appellent les pouvoirs incarnés à partir de la partie 3 de « JoJo » ?|Les Stands|Les Quirks|Les Nen|Les Personas
+D|Quel est le nom de la célèbre réplique de Dio quand il arrête le temps ?|ZA WARUDO !|MUDA MUDA !|ORA ORA !|YARE YARE !
+D|Quel mangaka a créé « Slam Dunk » et « Vagabond » ?|Takehiko Inoue|Mitsuru Adachi|Yoichi Takahashi|Kentarō Miura
+D|Quel film « The First Slam Dunk » est sorti en quelle année ?|2022|2018|2020|2024||2022
+D|Quel mangaka a créé « Olive et Tom » ?|Yōichi Takahashi|Takehiko Inoue|Mitsuru Adachi|Tetsuo Hara
+D|Quel est le nom du système de pouvoir dans « Hunter × Hunter » ?|Le Nen|Le Chakra|Le Ki|Le Haki
+D|Combien de catégories de Nen existe-t-il dans « Hunter × Hunter » ?|Six|Quatre|Cinq|Sept
+D|Comment s'appelle le roi des fourmis-chimères dans « Hunter × Hunter » ?|Meruem|Neferpitou|Shaiapouf|Menthuthuyoupi
+D|Combien de types de Haki existe-t-il dans « One Piece » ?|Trois|Deux|Quatre|Cinq
+D|Combien de Lunes supérieures servent Muzan dans « Demon Slayer » ?|Six|Douze|Quatre|Huit
+D|Quel est le nom du Pilier de la Flamme mort au combat contre Akaza ?|Kyôjurô Rengoku|Tengen Uzui|Giyû Tomioka|Gyômei Himejima
+D|Quel est le Pilier de l'Eau dans « Demon Slayer » ?|Giyû Tomioka|Sanemi Shinazugawa|Obanai Iguro|Muichirô Tokitô
+D|Quel studio a animé « Demon Slayer » ?|Ufotable|MAPPA|Wit Studio|Bones
+D|Quel studio a animé la dernière saison de « L'Attaque des Titans » ?|MAPPA|Wit Studio|Production I.G|Ufotable
+D|Quel studio a animé les trois premières saisons de « L'Attaque des Titans » ?|Wit Studio|MAPPA|Bones|Madhouse
+D|Quel studio a animé « My Hero Academia » et « Fullmetal Alchemist : Brotherhood » ?|Bones|Madhouse|Pierrot|Sunrise
+D|Quel studio a animé « Naruto » et « Bleach » ?|Studio Pierrot|Toei Animation|Bones|TMS
+D|Quel studio anime « One Piece » depuis 1999 ?|Toei Animation|Studio Pierrot|Sunrise|TMS Entertainment
+D|Quel studio a animé « Jujutsu Kaisen » et « Chainsaw Man » ?|MAPPA|Ufotable|Bones|CloverWorks
+D|Quel studio a animé « Frieren » ?|Madhouse|MAPPA|Kyoto Animation|A-1 Pictures||2023
+D|Quel studio japonais a été victime d'un incendie criminel meurtrier en 2019 ?|Kyoto Animation|Studio Ghibli|Madhouse|Gainax||2019
+D|Quelle série de Kyoto Animation suit une ancienne soldate qui écrit des lettres pour les autres ?|Violet Evergarden|Clannad|Hyouka|A Silent Voice
+D|Quel film de Kyoto Animation traite du harcèlement d'une jeune sourde ?|A Silent Voice|Your Name|Les Enfants du temps|Wolf Children
+D|Quels insectes géants peuplent la forêt toxique de « Nausicaä de la Vallée du Vent » ?|Les Ohmu|Les Kodama|Les Noiraudes|Les Tanuki
+D|En quelle année a été fondé le studio Ghibli ?|1985|1979|1991|1997
+D|Quel est le premier long métrage officiellement produit par le studio Ghibli ?|Le Château dans le ciel|Nausicaä de la Vallée du Vent|Mon voisin Totoro|Kiki la petite sorcière
+D|Quel personnage de Ghibli est le logo du studio ?|Totoro|Calcifer|Jiji|Le Sans-Visage
+D|Quel film de Miyazaki raconte la vie de l'ingénieur aéronautique Jirō Horikoshi ?|Le vent se lève|Porco Rosso|Le Château dans le ciel|Nausicaä
+D|Quel film de Miyazaki est le premier qu'il a réalisé au cinéma, en 1979 ?|Le Château de Cagliostro|Nausicaä|Panda petit panda|Conan, le fils du futur
+D|Quel est le titre original japonais de « Mon voisin Totoro » ?|Tonari no Totoro|Totoro no mori|Totoro to Mei|Tonari no Yamada-kun
+D|Quel est le nom des deux sœurs de « Mon voisin Totoro » ?|Satsuki et Mei|Chihiro et Lin|Kiki et Ursula|Sophie et Lettie
+D|Quel est le nom de la ville flottante du « Château dans le ciel » ?|Laputa|Cagliostro|Nausicaä|Gondor
+D|Qui a écrit le roman dont est tiré « Le Château ambulant » ?|Diana Wynne Jones|Ursula K. Le Guin|Mary Norton|Eiko Kadono
+D|Quel roman de Mary Norton a inspiré « Arrietty » ?|Les Chapardeurs|Le Petit Prince|Mary Poppins|Les Borrowers de Londres
+D|Quel film de Ghibli de 2013 adapte un conte populaire japonais de la princesse du bambou ?|Le Conte de la princesse Kaguya|Souvenirs de Marnie|La Colline aux coquelicots|Les Contes de Terremer
+D|Quel est le nom de l'auteur de « Frieren » ?|Kanehito Yamada (scénario) et Tsukasa Abe (dessin)|Tatsuki Fujimoto|Ryōgo Narita|Kugane Maruyama
+D|Quel est le nom du héros mort dix ans avant le début de « Frieren » ?|Himmel|Heiter|Eisen|Fern
+D|Quel est le nom de la jeune apprentie de Frieren ?|Fern|Stark|Übel|Sein
+D|Quel mangaka a créé « Chainsaw Man » ?|Tatsuki Fujimoto|Gege Akutami|ONE|Yūki Tabata
+D|Quel est le pseudonyme de l'auteur de « One Punch Man » ?|ONE|Murata|Oda|Togashi
+D|Quel est le nom du disciple cyborg de Saitama ?|Genos|Sonic|King|Garou
+D|Quel est le classement héroïque de Saitama au départ dans « One Punch Man » ?|Classe C|Classe S|Classe A|Classe B
+D|Quel est le métier caché de Yor Forger dans « Spy × Family » ?|Tueuse à gages|Espionne|Policière secrète|Voleuse
+D|Quel est le nom de code de Loid Forger ?|Twilight|Nightfall|Shadow|Phantom
+D|Quel prix le manga « Frieren » a-t-il remporté au Japon en 2021 ?|Le prix Manga Taishō|Le prix Tezuka|Le prix Eisner|Le Fauve d'or||2021
+D|Qui a créé « Détective Conan » ?|Gōshō Aoyama|Rumiko Takahashi|Yoshihiro Togashi|Tsugumi Ohba
+D|Quel animé détient le record du plus grand nombre d'épisodes ?|Sazae-san|One Piece|Détective Conan|Doraemon
+D|Quel film a dépassé « Le Voyage de Chihiro » au box-office japonais en 2020 ?|Demon Slayer : Le Train de l'infini|Your Name|Suzume|One Piece Film Red||2020
+D|Quel animé de 1997 d'Hideaki Anno est sorti au cinéma pour conclure « Evangelion » ?|The End of Evangelion|Evangelion 3.0+1.0|Death & Rebirth|Evangelion 2.0
+D|En quelle année est sorti le film « Evangelion 3.0+1.0 », fin de la tétralogie Rebuild ?|2021|2016|2019|2023||2021
+D|Qui a doublé Goku en japonais pendant plus de 35 ans ?|Masako Nozawa|Mayumi Tanaka|Megumi Hayashibara|Junko Takeuchi
+D|Quelle voix française a doublé Goku dans « Dragon Ball Z » ?|Patrick Borg|Éric Legrand|Brigitte Lecordier|Philippe Ariotti
+D|Quelle comédienne prête sa voix à Son Gohan enfant en version française ?|Brigitte Lecordier|Dorothée|Sophie Arthuys|Céline Monsarrat
+D|En quelle année « Dragon Ball » a-t-il été diffusé pour la première fois à la télévision française ?|1988|1985|1991|1994
+D|Quel manga a lancé l'essor du manga en France chez Glénat en 1990 ?|Akira|Dragon Ball|Ken le survivant|Sailor Moon
+D|Quel éditeur français a publié « Dragon Ball » en premier ?|Glénat|Kana|Pika|Kurokawa
+D|Quel est le nom du navire de Barbe Blanche dans « One Piece » ?|Le Moby Dick|Le Thousand Sunny|Le Red Force|Le Queen Mama Chanter
+D|Quel est le nom de la technique du sabre à trois lames de Zoro ?|Santôryû|Ittôryû|Nitôryû|Kyûtôryû
+D|Quel amiral de la Marine a mangé le fruit du magma dans « One Piece » ?|Akainu|Kizaru|Aokiji|Fujitora
+D|Qui est l'auteur de « Fullmetal Alchemist » qui a aussi créé « Silver Spoon » ?|Hiromu Arakawa|Naoko Takeuchi|Rumiko Takahashi|Ai Yazawa
+D|Quel animé de Shin'ichirō Watanabe mêle samouraïs et hip-hop ?|Samurai Champloo|Afro Samurai|Cowboy Bebop|Gintama
+D|Comment s'appelle le chien de Spike dans « Cowboy Bebop » ?|Ein|Ed|Faye|Jet

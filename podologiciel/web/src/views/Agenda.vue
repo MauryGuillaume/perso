@@ -766,7 +766,7 @@ watch(() => settings.value.workEnd, updateNowLine)
 /* ═══════════════════════ SETTINGS PANEL ════════════════════════════════════ */
 .settings-panel {
   background: var(--color-surface);
-  border: 1px solid var(--color-border);
+  border: none; box-shadow: var(--shadow-sm);
   border-radius: var(--radius-lg);
   padding: var(--space-md) var(--space-lg);
   flex-shrink: 0;
@@ -806,7 +806,7 @@ watch(() => settings.value.workEnd, updateNowLine)
   min-height: 0;
   display: flex;
   flex-direction: column;
-  border: 1px solid var(--color-border);
+  border: none; box-shadow: var(--shadow-sm);
   border-radius: var(--radius-xl);
   overflow: hidden;
   background: var(--color-surface);
@@ -892,11 +892,11 @@ watch(() => settings.value.workEnd, updateNowLine)
 
 .now-line {
   position: absolute; left: 0; right: 0; height: 2px;
-  background: #dc2626; z-index: 4; pointer-events: none;
+  background: var(--color-error); z-index: 4; pointer-events: none;
 }
 .now-line::before {
   content: ''; position: absolute; left: -4px; top: -4px;
-  width: 10px; height: 10px; border-radius: 50%; background: #dc2626;
+  width: 10px; height: 10px; border-radius: 50%; background: var(--color-error);
 }
 
 /* Events */
@@ -994,8 +994,8 @@ watch(() => settings.value.workEnd, updateNowLine)
 .btn--primary:hover:not(:disabled) { opacity: .88; }
 .btn--ghost { background: transparent; color: var(--color-text-muted); border: 1px solid var(--color-border); }
 .btn--ghost:hover { background: var(--color-bg); }
-.btn--danger { background: #fee2e2; color: #dc2626; border: 1px solid #fca5a5; }
-.btn--danger:hover { background: #dc2626; color: white; }
+.btn--danger { background: var(--color-error-light); color: var(--color-error); border: 1px solid var(--color-error-border); }
+.btn--danger:hover { background: var(--color-error); color: white; }
 .btn--outline { background: transparent; color: #0891b2; border: 1px solid #0891b2; }
 .btn--outline:hover { background: #e0f7fa; }
 
@@ -1008,8 +1008,8 @@ watch(() => settings.value.workEnd, updateNowLine)
 .info-note {
   display: flex; align-items: flex-start; gap: 8px;
   padding: 12px 14px; border-radius: var(--radius-md);
-  background: #fffbeb; border: 1px solid #fde68a;
-  font-size: var(--text-sm); line-height: 1.5; color: #92400e;
+  background: var(--color-warning-light); border: 1px solid var(--color-warning-border);
+  font-size: var(--text-sm); line-height: 1.5; color: var(--color-warning);
 }
 
 .info-steps { display: flex; flex-direction: column; gap: var(--space-md); }
@@ -1029,8 +1029,8 @@ watch(() => settings.value.workEnd, updateNowLine)
 .ics-result {
   padding: 10px 14px; border-radius: var(--radius-md); font-size: var(--text-sm); font-weight: 500;
 }
-.ics-result.success { background: #dcfce7; color: #166534; border: 1px solid #86efac; }
-.ics-result.error   { background: #fee2e2; color: #991b1b; border: 1px solid #fca5a5; }
+.ics-result.success { background: var(--color-success-light); color: #166534; border: 1px solid var(--color-success-border); }
+.ics-result.error   { background: var(--color-error-light); color: var(--color-error); border: 1px solid var(--color-error-border); }
 
 /* ═══════════════════════ TRANSITIONS ═══════════════════════════════════════ */
 .slide-down-enter-active, .slide-down-leave-active { transition: all .2s ease; }

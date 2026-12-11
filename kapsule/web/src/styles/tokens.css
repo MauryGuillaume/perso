@@ -1,0 +1,190 @@
+/* ============================================================
+   KAPSULE – Charte commune, ambiance « Sport »
+   Couleurs de la marque, reprises du logo (éclair) :
+   graphite #403E39 · rouge #D02526 · jaune #F5C518 (fondu rouge → jaune)
+   Palette calculée par l'Atelier (textes à 4,5:1 au moins).
+   Pour changer de couleurs : ne toucher qu'aux blocs de couleurs ci-dessous.
+   ============================================================ */
+
+@font-face {
+  font-family: 'Inter';
+  src: url('../assets/polices/inter.woff2') format('woff2');
+  font-weight: 100 900; font-style: normal; font-display: swap;
+}
+
+:root {
+  /* ── Couleurs (clair) ── */
+  --color-bg: #F7F6F2;
+  --color-surface: #FFFFFE;
+  --color-surface-sunken: #EFEDE7;
+  --color-border: #DEDBD3;
+  --color-ink: #1D1C19;
+  --color-ink-soft: #3F3D38;
+  --color-ink-faint: #6B6862;
+  /* Panneaux sombres (héros) : restent sombres en clair ET en sombre */
+  --color-night: #33312D;
+  --color-on-night-soft: #BDB9AF;
+  --gradient-night: linear-gradient(135deg, #2B2A26 0%, #403E39 100%);
+
+  --color-accent: #C81E1E;
+  --color-accent-strong: #A51818;
+  --color-accent-soft: #FDE8E3;
+  --color-accent-ink: #A51818;
+  --color-on-accent: #FFFFFF;
+  --gradient-accent: linear-gradient(135deg, #C81E1E 0%, #C2410C 100%);
+  --gradient-brand: linear-gradient(90deg, #D02526 0%, #F08A1C 55%, #F5C518 100%);
+  --gradient-page: radial-gradient(120% 50% at 100% 0%, #FDEFD9 0%, transparent 60%), #F7F6F2;
+
+  /* Alias « jeu » : même rouge, une seule couleur de marque forte */
+  --color-game: #C81E1E;
+  --color-game-strong: #A51818;
+  --color-game-soft: #FDE8E3;
+  --color-game-ink: #A51818;
+  --color-game-glow: rgba(208, 37, 38, 0.35);
+
+  --color-gold: #F5C518;
+  --color-gold-soft: #FDF3CC;
+  --color-gold-ink: #7A5E00;
+
+  --color-ok: #187A3B;
+  --color-ok-soft: #E2F4E6;
+  --color-ok-ink: #145F2F;
+
+  --color-warn: #985B0C;
+  --color-warn-soft: #FBF0DC;
+  --color-warn-ink: #7A4A0A;
+
+  --color-danger: #BD3933;
+  --color-danger-soft: #FBE9E7;
+  --color-danger-ink: #8F2A25;
+
+  /* ── Typographie : Inter partout, titres en 800 italique majuscules (élan) ── */
+  --font-display: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Menlo, monospace;
+  --display-weight: 800;
+  --display-style: italic;
+  --display-spacing: -0.03em;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.875rem;
+  --text-3xl: 2.25rem;
+
+  /* Espacement */
+  --space-xs: 6px;
+  --space-sm: 10px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 36px;
+  --space-2xl: 56px;
+
+  /* Arrondis : cartes généreuses, boutons en pastille */
+  --radius-sm: 10px;
+  --radius-md: 20px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* Ombres diffuses */
+  --shadow-sm: 0 6px 20px -6px rgba(29, 28, 25, 0.12);
+  --shadow-md: 0 10px 26px -8px rgba(29, 28, 25, 0.16);
+  --shadow-lg: 0 14px 30px -8px rgba(29, 28, 25, 0.2);
+  --shadow-game: 0 8px 18px -8px rgba(208, 37, 38, 0.9);
+
+  /* Mouvement : vif, petit rebond */
+  --transition-fast: 170ms cubic-bezier(0.3, 1.4, 0.5, 1);
+  --transition-base: 220ms cubic-bezier(0.3, 1.4, 0.5, 1);
+  --transition-bounce: 360ms cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  color-scheme: light;
+}
+
+/* ── Couleurs (sombre) : suivent l'appareil, ou le choix forcé dans Réglages ── */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --color-bg: #161512;
+    --color-surface: #201F1C;
+    --color-surface-sunken: #292824;
+    --color-border: #3A3833;
+    --color-ink: #F1EFEA;
+    --color-ink-soft: #CECAC1;
+    --color-ink-faint: #A9A59C;
+    --color-night: #2A2925;
+    --gradient-night: linear-gradient(135deg, #2A2925 0%, #403E39 100%);
+    --color-accent: #FF6B5B;
+    --color-accent-strong: #FF8A7C;
+    --color-accent-soft: #47201B;
+    --color-accent-ink: #FF8A7C;
+    --color-on-accent: #161512;
+    --gradient-accent: linear-gradient(135deg, #FF6B5B 0%, #FFC83D 100%);
+    --gradient-brand: linear-gradient(90deg, #FF5A4A 0%, #FF9A3C 55%, #FFD23F 100%);
+    --gradient-page: radial-gradient(120% 50% at 100% 0%, #2B1A12 0%, transparent 60%), #161512;
+    --color-game: #FF6B5B;
+    --color-game-strong: #FF8A7C;
+    --color-game-soft: #47201B;
+    --color-game-ink: #FF8A7C;
+    --color-game-glow: rgba(255, 107, 91, 0.4);
+    --color-gold: #FFD23F;
+    --color-gold-soft: #3A2F0E;
+    --color-gold-ink: #FFD23F;
+    --color-ok: #6CC581;
+    --color-ok-soft: #15291C;
+    --color-ok-ink: #8EDCA1;
+    --color-warn: #EEB154;
+    --color-warn-soft: #2E2414;
+    --color-warn-ink: #F3C98A;
+    --color-danger: #F47C70;
+    --color-danger-soft: #331A19;
+    --color-danger-ink: #F8A49B;
+    --shadow-sm: 0 6px 20px -6px rgba(0, 0, 0, 0.36);
+    --shadow-md: 0 10px 26px -8px rgba(0, 0, 0, 0.45);
+    --shadow-lg: 0 14px 30px -8px rgba(0, 0, 0, 0.54);
+    --shadow-game: 0 8px 18px -8px rgba(255, 107, 91, 0.6);
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme='dark'] {
+  --color-bg: #161512;
+  --color-surface: #201F1C;
+  --color-surface-sunken: #292824;
+  --color-border: #3A3833;
+  --color-ink: #F1EFEA;
+  --color-ink-soft: #CECAC1;
+  --color-ink-faint: #A9A59C;
+  --color-night: #2A2925;
+  --gradient-night: linear-gradient(135deg, #2A2925 0%, #403E39 100%);
+  --color-accent: #FF6B5B;
+  --color-accent-strong: #FF8A7C;
+  --color-accent-soft: #47201B;
+  --color-accent-ink: #FF8A7C;
+  --color-on-accent: #161512;
+  --gradient-accent: linear-gradient(135deg, #FF6B5B 0%, #FFC83D 100%);
+  --gradient-brand: linear-gradient(90deg, #FF5A4A 0%, #FF9A3C 55%, #FFD23F 100%);
+  --gradient-page: radial-gradient(120% 50% at 100% 0%, #2B1A12 0%, transparent 60%), #161512;
+  --color-game: #FF6B5B;
+  --color-game-strong: #FF8A7C;
+  --color-game-soft: #47201B;
+  --color-game-ink: #FF8A7C;
+  --color-game-glow: rgba(255, 107, 91, 0.4);
+  --color-gold: #FFD23F;
+  --color-gold-soft: #3A2F0E;
+  --color-gold-ink: #FFD23F;
+  --color-ok: #6CC581;
+  --color-ok-soft: #15291C;
+  --color-ok-ink: #8EDCA1;
+  --color-warn: #EEB154;
+  --color-warn-soft: #2E2414;
+  --color-warn-ink: #F3C98A;
+  --color-danger: #F47C70;
+  --color-danger-soft: #331A19;
+  --color-danger-ink: #F8A49B;
+  --shadow-sm: 0 6px 20px -6px rgba(0, 0, 0, 0.36);
+  --shadow-md: 0 10px 26px -8px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 14px 30px -8px rgba(0, 0, 0, 0.54);
+  --shadow-game: 0 8px 18px -8px rgba(255, 107, 91, 0.6);
+  color-scheme: dark;
+}

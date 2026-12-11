@@ -32,7 +32,10 @@ const dateFr = iso => iso ? iso.split('-').reverse().join('/') : '';
 
 module.exports = {
   nom: 'Garanto',
-  version: '1.0.1',
+  version: '1.2.0',
+
+  // Offre commune (socle 1.6) : Gratuit seul pour l'instant ; paliers payants à décider
+  offre: { paliers: [{ id: 'gratuit', libelle: 'Gratuit' }] },
 
   variables: [
     { cle: 'BREVO_API_KEY', type: 'texte', secret: true, obligatoireEnProduction: true, role: 'Clé de l’API transactionnelle Brevo (e-mails sortants) ; absente en développement = e-mails écrits dans le journal du serveur' },

@@ -1,0 +1,132 @@
+/* app.css — mise en page des écrans de Dozo. Uniquement les jetons d'univers.css (règle 24) : aucune couleur, police ni ombre en dur.
+   La gélule est faite de deux images (public/img/gelule-bleue.svg et gelule-jaune.svg) qui s'écartent à l'ouverture. */
+.dz-retour { display: inline-flex; align-items: center; min-height: 44px; margin-bottom: var(--e1); }
+.dz-pousse { flex: 1; min-width: 0; }
+.dz-petit { font-size: var(--t-petit); font-weight: 500; }
+.dz-h3 { font-size: var(--t-normal); margin: var(--e3) 0 var(--e2); }
+.dz-section { font-size: var(--t-titre); margin: var(--e5) 0 var(--e3); }
+.dz-haut { display: flex; flex-wrap: wrap; gap: var(--e2); align-items: center; }
+.semaine > .dz-passee { opacity: .75; }
+.semaine > .dz-futur { opacity: .55; }
+
+/* ---------- La gélule ---------- */
+.dz-gelule { position: relative; display: block; width: 168px; height: 84px; margin: 44px auto; transform: rotate(-38deg); }
+.dz-demi { position: absolute; top: 0; width: 84px; height: 84px; transition: transform var(--duree) var(--courbe), opacity var(--duree) var(--courbe); }
+.dz-bleue { left: 0; } .dz-jaune { left: 84px; }
+.dz-gelule::after { content: ""; position: absolute; left: 50%; top: 50%; width: 96px; height: 96px; margin: -48px 0 0 -48px; border-radius: 50%;
+  background: radial-gradient(circle, var(--carte) 0%, var(--carte) 18%, transparent 70%); opacity: 0; pointer-events: none; transition: opacity var(--duree) var(--courbe); }
+.dz-attend { animation: dz-respire 2.8s ease-in-out infinite; }
+.dz-ouverte .dz-bleue { transform: translateX(-34px) rotate(-14deg); }
+.dz-ouverte .dz-jaune { transform: translateX(34px) rotate(14deg); }
+.dz-ouverte::after { opacity: .95; }
+@keyframes dz-respire { 0%, 100% { transform: rotate(-38deg) scale(1); } 50% { transform: rotate(-34deg) scale(1.05); } }
+.dz-ouvrir { text-align: center; margin: var(--e5) 0; }
+.dz-bouton-gelule { border: 0; background: var(--degrade-teinte); border-radius: 50%; width: 220px; height: 220px; display: inline-grid; place-items: center; cursor: pointer;
+  box-shadow:var(--ombre-forte); transition: transform var(--duree) var(--courbe); }
+.dz-bouton-gelule .dz-gelule { margin: 0 auto; }
+.dz-bouton-gelule:hover { transform: scale(1.03); }
+.dz-bouton-gelule:active { transform: scale(.97); }
+.dz-bouton-gelule:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+.dz-invite { color: var(--doux); margin-top: var(--e4); }
+.dz-grande { width: 200px; height: 100px; margin: 64px auto 56px; } .dz-grande .dz-demi { width: 100px; height: 100px; } .dz-grande .dz-jaune { left: 100px; }
+.dz-mini { width: 72px; height: 36px; margin: 18px auto; transform: rotate(-38deg); } .dz-mini .dz-demi { width: 36px; height: 36px; } .dz-mini .dz-jaune { left: 36px; }
+.dz-eteinte { filter: grayscale(1); opacity: .35; }
+.dz-brille { filter: saturate(1.25) brightness(1.05); }
+.dz-doree .dz-bleue { filter: sepia(1) saturate(4) hue-rotate(-12deg) brightness(1.1); }
+
+/* ---------- La dose ---------- */
+.dz-dose { text-align: center; padding-top: var(--e5); }
+.dz-dose-tete { display: flex; flex-wrap: wrap; gap: var(--e1); justify-content: center; margin-bottom: var(--e3); }
+.dz-defi { font-size: calc(var(--t-titre) + 4px); line-height: 1.35; font-weight: var(--graisse-titres); margin: var(--e3) var(--e2) var(--e4); }
+.dz-astuce { color: var(--doux); font-size: var(--t-petit); background: var(--teinte); border-radius: var(--rayon-champ); padding: var(--e2) var(--e3); margin: 0 0 var(--e4); color: var(--texte); }
+.dz-actions-centre { justify-content: center; }
+.dz-revele { animation: dz-revele var(--duree) var(--courbe) both; }
+@keyframes dz-revele { from { opacity: 0; transform: translateY(18px) scale(.96); } to { opacity: 1; transform: none; } }
+.dz-bravo { display: flex; gap: var(--e3); align-items: center; text-align: left; background: var(--teinte); border-radius: var(--rayon-champ); padding: var(--e3); }
+.dz-bravo-ico { font-size: 36px; line-height: 1; }
+.dz-passee-texte { color: var(--doux); }
+.dz-note { font-style: italic; margin: var(--e3) 0 var(--e2); overflow-wrap: anywhere; }
+.dz-photo { display: block; width: 100%; max-height: 320px; object-fit: cover; border-radius: var(--rayon-champ); margin: var(--e3) 0; }
+.dz-apercu { display: block; max-width: 100%; max-height: 220px; border-radius: var(--rayon-champ); margin-top: var(--e2); }
+.dz-fait { text-align: left; margin-top: var(--e4); border-top: var(--trait) solid var(--bordure); padding-top: var(--e4); }
+.dz-fait .humeurs, .dz-fait .segments { margin-bottom: var(--e3); }
+.dz-photo-zone { margin: var(--e3) 0; }
+.dz-fichier { position: relative; overflow: hidden; }
+.dz-fichier input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.dz-figure { margin: 0; }
+.dz-case { display: flex; align-items: flex-start; gap: var(--e2); min-height: 44px; cursor: pointer; margin-bottom: var(--e1); }
+.dz-case input { width: 22px; height: 22px; margin-top: 2px; flex: none; accent-color: var(--accent); }
+.dz-bloque { cursor: default; color: var(--doux); }
+.dz-groupe-champs { border: 0; padding: 0; margin: var(--e4) 0; }
+.dz-groupe-champs legend { font-weight: 600; margin-bottom: var(--e2); padding: 0; }
+.dz-deux { display: grid; grid-template-columns: 1fr 1fr; gap: var(--e3); }
+.dz-raccourcis { display: grid; grid-template-columns: 1fr 1fr; gap: var(--e3); margin-top: var(--e4); }
+.dz-raccourcis > .carte { display: flex; flex-direction: column; gap: 2px; margin: 0; color: var(--texte); text-decoration: none; }
+.dz-raccourcis > .carte > span:first-child { font-size: 24px; }
+.dz-raccourcis .pastille-offre { align-self: flex-start; margin-top: var(--e1); }
+.dz-cure { display: flex; gap: var(--e3); align-items: center; color: var(--texte); text-decoration: none; }
+.dz-cure-ico, .dz-tribu-ico { font-size: 30px; line-height: 1; flex: none; }
+.dz-cure .progres { margin-bottom: 0; }
+.dz-cure-titre { display: flex; gap: var(--e3); align-items: center; }
+.dz-cure-titre h2 { margin: 0; }
+
+/* Barres de progression : largeur par pas de 5 % (aucun style en ligne, CSP) */
+.progres > i.dz-l-0 { width: 0; } .progres > i.dz-l-5 { width: 5%; } .progres > i.dz-l-10 { width: 10%; } .progres > i.dz-l-15 { width: 15%; } .progres > i.dz-l-20 { width: 20%; }
+.progres > i.dz-l-25 { width: 25%; } .progres > i.dz-l-30 { width: 30%; } .progres > i.dz-l-35 { width: 35%; } .progres > i.dz-l-40 { width: 40%; } .progres > i.dz-l-45 { width: 45%; }
+.progres > i.dz-l-50 { width: 50%; } .progres > i.dz-l-55 { width: 55%; } .progres > i.dz-l-60 { width: 60%; } .progres > i.dz-l-65 { width: 65%; } .progres > i.dz-l-70 { width: 70%; }
+.progres > i.dz-l-75 { width: 75%; } .progres > i.dz-l-80 { width: 80%; } .progres > i.dz-l-85 { width: 85%; } .progres > i.dz-l-90 { width: 90%; } .progres > i.dz-l-95 { width: 95%; }
+.progres > i.dz-l-100 { width: 100%; }
+
+/* ---------- Bienvenue ---------- */
+.dz-bienvenue { text-align: center; margin: var(--e4) 0 var(--e5); }
+
+/* ---------- Pilulier ---------- */
+.dz-mois-nav { display: flex; align-items: center; justify-content: space-between; gap: var(--e2); margin-bottom: var(--e3); }
+.dz-mois-nav h2 { margin: 0; text-transform: capitalize; }
+.dz-mois-nav .btn { min-width: 44px; font-size: var(--t-titre); }
+.dz-nav-vide { width: 44px; }
+.dz-calendrier { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
+.dz-entete { text-align: center; font-size: var(--t-petit); color: var(--doux); font-weight: 600; }
+.dz-jour { aspect-ratio: 1; border-radius: 14px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: var(--champ-fond);
+  color: var(--texte); text-decoration: none; font-size: var(--t-petit); line-height: 1.1; }
+.dz-jour b { font-weight: 600; font-size: 13px; }
+.dz-jour i { font-style: normal; font-size: 16px; min-height: 18px; }
+.dz-vide-jour { background: transparent; }
+.dz-c-faite { background: var(--couleur-3); }
+.dz-c-secours { background: var(--couleur-2); }
+.dz-c-passee { opacity: .8; }
+.dz-c-ouverte { background: var(--teinte); }
+.dz-c-futur { opacity: .45; }
+.dz-auj { outline: 2px solid var(--accent); outline-offset: -2px; }
+a.dz-jour:hover { transform: scale(1.06); transition: transform var(--duree) var(--courbe); }
+.dz-legende { margin: var(--e3) 0 0; }
+.dz-souvenir { display: flex !important; gap: var(--e3); align-items: center; }
+.dz-souvenir img, .dz-souvenir-ico { flex: none; width: 56px; height: 56px; border-radius: 14px; object-fit: cover; }
+.dz-souvenir-ico { display: grid; place-items: center; font-size: 26px; background: var(--couleur-3); }
+
+/* ---------- Collection, boîte du mois ---------- */
+.dz-vitrine { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--e3); }
+.dz-vignette { margin: 0; text-align: center; display: flex; flex-direction: column; gap: var(--e1); align-items: center; padding-top: var(--e5); }
+.dz-verrou { opacity: .7; }
+.dz-ligne-gelule { display: flex; gap: var(--e4); align-items: center; }
+.dz-ligne-gelule .dz-gelule { margin: 18px var(--e2); flex: none; }
+.dz-ligne-gelule p { margin: 0; }
+.dz-boite { text-align: center; }
+.dz-boite .chiffre-cle { margin-bottom: 0; }
+.dz-sur { font-size: var(--t-titre); color: var(--doux); }
+.dz-barre { display: grid; grid-template-columns: 1fr auto; gap: 0 var(--e2); margin-bottom: var(--e2); }
+.dz-barre .progres { grid-column: 1 / -1; margin-top: 2px; }
+
+/* ---------- Tribus ---------- */
+.dz-tribu { display: flex; gap: var(--e3); align-items: center; color: var(--texte); text-decoration: none; }
+.dz-membre { display: flex; gap: var(--e3); align-items: flex-start; }
+.dz-initiale { flex: none; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; background: var(--couleur-2); color: var(--primaire); }
+.dz-reactions { display: flex; gap: var(--e2); margin-top: var(--e2); }
+.dz-reaction { min-height: 36px; min-width: 52px; border: var(--trait) solid var(--bordure); background: var(--carte); color: var(--texte); border-radius: 999px; font: inherit; font-size: var(--t-petit); cursor: pointer; }
+.dz-reaction[aria-pressed="true"] { background: var(--teinte); border-color: var(--accent); }
+.dz-reaction:disabled { cursor: default; }
+.dz-code { font-size: calc(var(--t-grand-titre) * 1.1); font-weight: 700; letter-spacing: .18em; text-align: center; margin: var(--e3) 0; font-variant-numeric: tabular-nums; color: var(--primaire); }
+.dz-mention { margin-top: var(--e3); }
+
+@media (max-width: 380px) { .dz-deux, .dz-raccourcis { grid-template-columns: 1fr; } .dz-calendrier { gap: 4px; } .dz-bouton-gelule { width: 190px; height: 190px; } }
+@media (prefers-reduced-motion: reduce) { .dz-attend, .dz-revele { animation: none; } .dz-demi { transition: none; } }

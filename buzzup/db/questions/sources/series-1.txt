@@ -1,0 +1,100 @@
+F|Dans quelle série des amis se retrouvent-ils au café Central Perk ?|Friends|How I Met Your Mother|Seinfeld|The Big Bang Theory
+F|Comment s'appelle le personnage joué par Jennifer Aniston dans « Friends » ?|Rachel|Monica|Phoebe|Joey
+F|Dans « Friends », quel est le métier de Ross ?|Paléontologue|Chef cuisinier|Acteur|Masseur
+F|Quelle série met en scène la famille Simpson ?|Les Simpson|Les Griffin|American Dad|Bob's Burgers
+F|Comment s'appelle le père de la famille Simpson ?|Homer|Bart|Ned|Abraham
+F|Dans quelle ville vivent les Simpson ?|Springfield|Shelbyville|Quahog|South Park
+F|Quelle série suit un professeur de chimie devenu fabricant de drogue ?|Breaking Bad|Narcos|Ozark|Weeds
+F|Quel est le nom du professeur de chimie de « Breaking Bad » ?|Walter White|Jesse Pinkman|Saul Goodman|Hank Schrader
+F|Dans quelle série les familles Stark et Lannister s'affrontent-elles ?|Game of Thrones|Vikings|The Witcher|Les Tudors
+F|Comment s'appelle le trône convoité dans « Game of Thrones » ?|Le Trône de fer|Le Trône d'or|Le Trône de glace|Le Trône de sang
+F|Quelle série sud-coréenne de Netflix met en scène des jeux d'enfants mortels ?|Squid Game|Alice in Borderland|Kingdom|Sweet Home
+F|Quelle série espagnole suit des braqueurs masqués avec des masques de Dalí ?|La casa de papel|Élite|Vis a vis|Money Heist Korea
+F|Comment s'appelle le cerveau des braqueurs dans « La casa de papel » ?|Le Professeur|Berlin|Tokyo|Rio
+F|Quelle série Netflix se déroule à Hawkins dans les années 1980 ?|Stranger Things|Dark|The OA|Locke & Key
+F|Comment s'appelle la jeune fille aux pouvoirs dans « Stranger Things » ?|Onze|Max|Nancy|Robin
+F|Quelle série française de Netflix met en scène un gentleman cambrioleur joué par Omar Sy ?|Lupin|Marseille|Plan cœur|Mortel
+F|Quelle série raconte la vie de la reine Élisabeth II ?|The Crown|Victoria|Les Tudors|Downton Abbey
+F|Quelle série médicale se déroule au Seattle Grace Hospital ?|Grey's Anatomy|Urgences|Dr House|Scrubs
+F|Quel médecin boiteux et misanthrope résout des cas médicaux difficiles ?|Dr House|Dr Ross|Dr Shepherd|Dr Kildare
+F|Quelle série suit des scientifiques géniaux dont Sheldon Cooper ?|The Big Bang Theory|Silicon Valley|Young Sheldon|The IT Crowd
+F|Quelle série suit les aventures de Ted Mosby qui raconte à ses enfants comment il a rencontré leur mère ?|How I Met Your Mother|Friends|New Girl|Scrubs
+F|Quelle série suit les survivants d'un monde envahi par les zombies avec Rick Grimes ?|The Walking Dead|Z Nation|Fear the Walking Dead|The Last of Us
+F|Quelle série met en scène un détective qui habite au 221B Baker Street ?|Sherlock|Elementary|Luther|Broadchurch
+F|Quel acteur joue Sherlock Holmes dans la série « Sherlock » de la BBC ?|Benedict Cumberbatch|Martin Freeman|Tom Hiddleston|Matt Smith
+F|Quelle série met en scène un voyageur du temps dans une cabine téléphonique bleue ?|Doctor Who|Torchwood|Sliders|Outlander
+F|Comment s'appelle la cabine bleue de « Doctor Who » ?|Le TARDIS|Le DeLorean|Le Portail|Le Vortex
+F|Quelle série comique française raconte la légende du roi Arthur ?|Kaamelott|Merlin|Camelot|Les Chevaliers
+F|Qui a créé et joue le roi Arthur dans « Kaamelott » ?|Alexandre Astier|Franck Pitiot|Jean-Christophe Hembert|Lionnel Astier
+F|Quelle série courte met en scène un couple joué par Jean Dujardin et Alexandra Lamy ?|Un gars, une fille|Scènes de ménages|Caméra Café|Bref
+F|Quelle série courte de M6 montre des couples dans leur quotidien ?|Scènes de ménages|Caméra Café|Vestiaires|Bref
+F|Quel feuilleton quotidien de France 2 se déroule à Montpellier ?|Un si grand soleil|Demain nous appartient|Plus belle la vie|Ici tout commence
+F|Quel feuilleton de France 3 se déroulait dans le quartier du Mistral à Marseille ?|Plus belle la vie|Sous le soleil|Un si grand soleil|Marseille
+F|Quel feuilleton se déroule à Sète sur TF1 ?|Demain nous appartient|Ici tout commence|Plus belle la vie|Les Mystères de l'amour
+F|Quelle série animée suit une éponge qui vit sous la mer, à Bikini Bottom ?|Bob l'éponge|Oggy et les Cafards|Zig et Sharko|Le Monde incroyable de Gumball
+F|Comment s'appelle l'étoile de mer meilleure amie de Bob l'éponge ?|Patrick|Carlo|Sandy|Plankton
+F|Quelle série animée suit Rick et son petit-fils Morty ?|Rick et Morty|Futurama|Gravity Falls|Final Space
+F|Quelle série suit un roi viking légendaire, Ragnar Lothbrok ?|Vikings|The Last Kingdom|Valhalla|Barbarians
+F|Quelle série met en scène les employés de l'agence Dunder Mifflin ?|The Office|Parks and Recreation|Brooklyn Nine-Nine|Veep
+F|Quelle série met en scène les policiers du 99e district de Brooklyn ?|Brooklyn Nine-Nine|NYPD Blue|Blue Bloods|New York Unité spéciale
+F|Quelle série suit Carrie Bradshaw et ses amies à New York ?|Sex and the City|Gossip Girl|Girls|Desperate Housewives
+F|Quelle série met en scène les habitantes de Wisteria Lane ?|Desperate Housewives|Gossip Girl|Big Little Lies|Pretty Little Liars
+F|Quelle série met en scène les jeunes de l'Upper East Side et une blogueuse anonyme ?|Gossip Girl|One Tree Hill|The O.C.|90210
+F|Quelle série Netflix suit Mercredi Addams à l'académie Nevermore ?|Mercredi|Sabrina|Riverdale|Locke & Key
+F|Quelle actrice joue Mercredi Addams dans la série Netflix ?|Jenna Ortega|Millie Bobby Brown|Emma Myers|Sadie Sink
+F|Quelle série suit la famille Shelby à Birmingham après la Première Guerre mondiale ?|Peaky Blinders|Boardwalk Empire|Taboo|Ripper Street
+F|Quel acteur joue Thomas Shelby dans « Peaky Blinders » ?|Cillian Murphy|Tom Hardy|Paul Anderson|Joe Cole
+F|Quelle série suit les détenues d'une prison pour femmes avec Piper Chapman ?|Orange Is the New Black|Prison Break|Vis a vis|Wentworth
+F|Dans quelle série Michael Scofield se fait-il tatouer le plan d'une prison ?|Prison Break|Oz|Orange Is the New Black|Alcatraz
+F|Quelle série suit Jack Bauer pendant 24 heures en temps réel ?|24 heures chrono|Homeland|Le Bureau des légendes|Jack Ryan
+F|Quelle série suit les naufragés du vol Oceanic 815 ?|Lost|Manifest|Yellowjackets|Survivors
+F|Quelle série française de Canal+ suit des agents de la DGSE ?|Le Bureau des légendes|Engrenages|Baron noir|Braquo
+F|Quel personnage de dessin animé dit « D'oh ! » ?|Homer Simpson|Peter Griffin|Fred Pierrafeu|Stan Smith
+F|Quelle série de Disney+ suit un chasseur de primes mandalorien et un bébé vert ?|The Mandalorian|Andor|Obi-Wan Kenobi|Ahsoka
+F|Comment les fans surnomment-ils Grogu dans « The Mandalorian » ?|Bébé Yoda|Petit Jedi|Mini Vador|Baby Ewok
+F|Quelle série Marvel de Disney+ met en scène le dieu de la malice ?|Loki|WandaVision|Hawkeye|Moon Knight
+F|Quelle série suit un sorceleur aux cheveux blancs nommé Geralt ?|The Witcher|Shadow and Bone|La Roue du temps|Merlin
+F|Quel acteur a joué Geralt de Riv dans les trois premières saisons de « The Witcher » ?|Henry Cavill|Liam Hemsworth|Jason Momoa|Chris Hemsworth
+F|Quelle série d'HBO adapte un jeu vidéo avec Joel et Ellie ?|The Last of Us|Arcane|Fallout|Halo
+F|Quelle série animée de Netflix adapte l'univers de « League of Legends » ?|Arcane|Castlevania|Cyberpunk : Edgerunners|Dota : Dragon's Blood
+F|Quelle série suit Sabrina, une adolescente sorcière, avec un chat qui parle ?|Sabrina, l'apprentie sorcière|Charmed|Ma sorcière bien-aimée|Buffy
+F|Comment s'appelle le chat de Sabrina ?|Salem|Garfield|Felix|Tom
+F|Quelle série met en scène trois sœurs sorcières à San Francisco ?|Charmed|Les Sorcières d'Eastwick|Sabrina|Witches of East End
+F|Quelle série suit une tueuse de vampires lycéenne ?|Buffy contre les vampires|Vampire Diaries|True Blood|Angel
+F|Quelle série suit les frères Salvatore à Mystic Falls ?|Vampire Diaries|True Blood|The Originals|Twilight
+F|Quelle série suit deux agents du FBI, Mulder et Scully, enquêtant sur le paranormal ?|X-Files|Fringe|Supernatural|Millennium
+F|Quelle série suit les frères Winchester qui chassent les démons ?|Supernatural|Grimm|Constantine|Lucifer
+F|Quelle série met en scène le diable qui ouvre une boîte de nuit à Los Angeles ?|Lucifer|Good Omens|Preacher|Supernatural
+F|Quelle série suit la famille royale de Westeros des Targaryen, avant « Game of Thrones » ?|House of the Dragon|Les Anneaux de pouvoir|The Witcher|Vikings
+F|Quelle série d'Amazon se déroule en Terre du Milieu ?|Les Anneaux de pouvoir|House of the Dragon|La Roue du temps|The Wheel
+F|Quelle série met en scène le policier Navarro ?|Navarro|Julie Lescaut|Commissaire Moulin|Le Commissaire Maigret
+F|Quelle série de TF1 met en scène un instituteur joué par Gérard Klein ?|L'Instit|Joséphine, ange gardien|Le Village français|Louis la Brocante
+F|Qui joue Joséphine, l'ange gardien ?|Mimie Mathy|Muriel Robin|Line Renaud|Valérie Lemercier
+F|Quelle série de TF1 suit une femme de ménage surdouée qui aide la police de Lille ?|HPI|Candice Renoir|Astrid et Raphaëlle|Capitaine Marleau
+F|Quelle actrice joue Morgane Alvaro dans « HPI » ?|Audrey Fleurot|Julie de Bona|Corinne Masiero|Cécile Bois
+F|Quelle actrice joue la capitaine Marleau ?|Corinne Masiero|Josiane Balasko|Mimie Mathy|Anne Marivin
+F|Quel est l'accessoire emblématique de la capitaine Marleau ?|Une chapka|Un béret|Un chapeau de cowboy|Une casquette
+F|Quel commissaire à la pipe, créé par Simenon, a été joué à la télévision par Jean Richard puis Bruno Cremer ?|Maigret|Columbo|Navarro|Moulin
+F|Quel inspecteur en imperméable dit souvent « Juste une dernière chose » ?|Columbo|Derrick|Kojak|Maigret
+F|Quel inspecteur allemand était célèbre sur la télévision française des années 1980 ?|Derrick|Le Renard|Tatort|Schimanski
+F|Quelle série d'animation japonaise suit Sacha et Pikachu ?|Pokémon|Digimon|Yu-Gi-Oh!|Beyblade
+F|Quelle série suit des sauveteurs en maillot rouge sur les plages de Californie ?|Alerte à Malibu|Sous le soleil|Baywatch Nights|Les Feux de l'amour
+F|Quel acteur est la vedette d'« Alerte à Malibu » ?|David Hasselhoff|Pamela Anderson|Jason Momoa|David Charvet
+F|Quelle série suit Michael Knight et sa voiture qui parle, KITT ?|K 2000|Supercopter|L'Agence tous risques|MacGyver
+F|Quel héros bricoleur se sort de tout avec un couteau suisse ?|MacGyver|Magnum|Rick Hunter|Starsky
+F|Dans « Game of Thrones », à quel personnage Ygritte répète-t-elle « Tu ne sais rien » ?|Jon Snow|Robb Stark|Samwell Tarly|Bran Stark
+F|Quelle série suit les élèves d'une école de danse new-yorkaise avec « Fame » ?|Fame|Glee|Step Up|Flashdance
+F|Quelle série suit la chorale d'un lycée de l'Ohio ?|Glee|Fame|High School Musical|Smash
+F|Quelle série suit Hannah Montana, une ado star de la pop en secret ?|Hannah Montana|iCarly|Victorious|Les Sorciers de Waverly Place
+F|Quelle actrice joue Hannah Montana ?|Miley Cyrus|Selena Gomez|Demi Lovato|Ariana Grande
+F|Quelle série suit les aventures de Zack et Cody dans un hôtel ?|La Vie de palace de Zack et Cody|Drake et Josh|Ned ou l'Étude de survie|Phil du futur
+F|Quelle série Netflix suit Bridgerton et la haute société londonienne ?|La Chronique des Bridgerton|Downton Abbey|The Crown|Outlander
+F|Quelle série met en scène une Américaine qui travaille à Paris pour une agence de marketing ?|Emily in Paris|Lupin|Call My Agent!|Paris Police 1900
+F|Quelle série française suit des agents de stars à Paris ?|Dix pour cent|Emily in Paris|Mortel|En thérapie
+F|Quelle série Netflix suit des élèves d'un lycée espagnol huppé ?|Élite|La casa de papel|Merlí|Les Demoiselles du téléphone
+F|Quelle série d'animation française suit une héroïne masquée parisienne et Chat Noir ?|Miraculous|Totally Spies|Code Lyoko|Wakfu
+F|Quelle série animée française suit trois espionnes adolescentes à Beverly Hills ?|Totally Spies|Les Supers Nanas|Kim Possible|W.I.T.C.H.
+F|Quelle série d'animation française suit des enfants qui combattent dans un monde virtuel ?|Code Lyoko|Wakfu|Miraculous|Oggy et les Cafards
+F|Quelle série d'animation sans dialogue suit un chat bleu et trois cafards ?|Oggy et les Cafards|Tom et Jerry|Zig et Sharko|Grizzy et les Lemmings
+F|Quelle série Netflix suit Mike, Dustin et Lucas, qui ont terminé leur histoire en 2025 ?|Stranger Things|Dark|The Umbrella Academy|Outer Banks||2025
+F|Quelle série d'animation suit la famille Griffin à Quahog ?|Les Griffin|Les Simpson|American Dad|South Park

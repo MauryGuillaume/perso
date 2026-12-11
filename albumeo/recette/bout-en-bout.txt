@@ -1,0 +1,25 @@
+  ✓ app démarrée avec le stockage S3
+  ✓ règle CORS du seau (ExposeHeaders ETag) posée
+  ✓ inscription de l’organisatrice
+  ✓ événement Premium créé (code 5KAAA6)
+  ✓ code faux refusé
+  ✓ 3 photos envoyées directement vers S3 (envoi simple)
+  ✓ coupure pendant l’envoi en morceaux : l’envoi attend la reprise
+  ✓ grosse photo (20 Mo) terminée après rechargement : Envoyée ✓
+  ✓ reprise sans renvoyer le 1er morceau (morceaux envoyés après reprise : 2, 3)
+  ✓ galerie : 4 vignettes affichées depuis S3 (CSP_MEDIAS)
+  ✓ visionneuse : photo originale 1600 px
+  ✓ livre d’or : message publié
+  ✓ aucune erreur CSP côté invité
+  ✓ modération : photo masquée
+  ✓ la photo masquée disparaît de la galerie des invités
+  ✓ ZIP préparé en tâche de fond, intègre : 3 photos + livre d’or
+      testing: Mariage de Léa et Hugo/0001 - Camille.jpg   OK
+      testing: Mariage de Léa et Hugo/0002 - Camille.jpg   OK
+      testing: Mariage de Léa et Hugo/0003 - Camille.jpg   OK
+      testing: Mariage de Léa et Hugo/Livre d'or.txt   OK
+  ✓ diaporama : photo affichée en plein écran avec le QR
+  ✓ aucune erreur CSP côté organisateur
+  ✓ événement supprimé : tous ses fichiers effacés du stockage
+
+Tout est vert.

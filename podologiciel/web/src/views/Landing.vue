@@ -228,7 +228,7 @@ async function simulateUpgrade() {
 .l-hero {
   display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;
   padding: 80px 40px;
-  background: linear-gradient(135deg, var(--color-primary-light) 0%, #f0fdf4 100%);
+  background: linear-gradient(135deg, var(--color-primary-light) 0%, var(--color-success-light) 100%);
   max-width: 1280px; margin: 0 auto; width: 100%;
 }
 .l-hero-logo { height: 80px; width: auto; object-fit: contain; margin-bottom: 24px; }
@@ -248,7 +248,7 @@ async function simulateUpgrade() {
 .l-mockup {
   width: 100%; max-width: 400px; background: var(--color-surface);
   border-radius: var(--radius-xl); box-shadow: var(--shadow-xl);
-  overflow: hidden; border: 1px solid var(--color-border);
+  overflow: hidden; border: none; box-shadow: var(--shadow-sm);
 }
 .l-mockup-bar { display: flex; gap: 6px; padding: 12px 16px; background: var(--color-surface-alt); }
 .l-mockup-bar span { width: 12px; height: 12px; border-radius: 50%; background: var(--color-border); }
@@ -262,15 +262,15 @@ async function simulateUpgrade() {
 .l-mockup-row { display: flex; align-items: center; justify-content: space-between; padding: 10px 12px; background: var(--color-surface-alt); border-radius: var(--radius-md); }
 .l-mockup-label { font-size: 12px; font-weight: 600; color: var(--color-text-muted); }
 .l-mockup-val { font-size: 12px; color: var(--color-text); }
-.l-mockup-eva { font-size: 12px; font-weight: 700; color: #ef4444; }
-.l-mockup-badge { font-size: 11px; padding: 3px 10px; background: #dcfce7; color: #16a34a; border-radius: var(--radius-full); font-weight: 600; }
+.l-mockup-eva { font-size: 12px; font-weight: 700; color: var(--color-error); }
+.l-mockup-badge { font-size: 11px; padding: 3px 10px; background: var(--color-success-light); color: var(--color-success); border-radius: var(--radius-full); font-weight: 600; }
 
 /* ── Features ─── */
 .l-features { padding: 80px 40px; max-width: 1280px; margin: 0 auto; width: 100%; }
 .l-section-title { font-size: clamp(22px, 3vw, 36px); font-weight: 800; text-align: center; margin-bottom: 48px; color: var(--color-text); }
 .l-features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
 .l-feature-card {
-  background: var(--color-surface); border: 1px solid var(--color-border);
+  background: var(--color-surface); border: none; box-shadow: var(--shadow-sm);
   border-radius: var(--radius-xl); padding: 28px; transition: all var(--transition-base);
 }
 .l-feature-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
@@ -283,7 +283,7 @@ async function simulateUpgrade() {
 .l-pricing-sub { text-align: center; color: var(--color-text-muted); font-size: var(--text-md); margin-top: -32px; margin-bottom: 48px; }
 .l-pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; max-width: 840px; margin: 0 auto; }
 .l-pricing-card {
-  background: var(--color-surface); border: 1px solid var(--color-border);
+  background: var(--color-surface); border: none; box-shadow: var(--shadow-sm);
   border-radius: var(--radius-xl); padding: 36px; display: flex; flex-direction: column; gap: 20px;
   position: relative;
 }
@@ -344,7 +344,7 @@ async function simulateUpgrade() {
 
 .l-upgrade-success { text-align: center; padding: 20px 0; }
 .l-success-icon {
-  width: 72px; height: 72px; background: #dcfce7; color: #15803d;
+  width: 72px; height: 72px; background: var(--color-success-light); color: var(--color-success);
   border-radius: 50%; font-size: 36px; display: flex; align-items: center; justify-content: center;
   margin: 0 auto 20px; font-weight: 700;
 }

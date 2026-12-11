@@ -1,6 +1,6 @@
 /* sw.js — service worker de Notix (socle PWA). CHANGER LA VERSION À CHAQUE LIVRAISON, sinon les téléphones gardent l'ancienne app. */
-const VERSION = 'notix-v1.0.0';
-const FICHIERS = ['./', 'index.html', 'style.css', 'texte.js', 'base.js', 'dictee.js', 'commun.js',
+const VERSION = 'notix-v1.1.0';
+const FICHIERS = ['./', 'index.html', 'style.css', 'charte-commune.css', 'polices/inter.woff2', 'texte.js', 'base.js', 'dictee.js', 'commun.js',
   'ecran-enregistrer.js', 'ecran-notes.js', 'ecran-note.js', 'ecran-dossiers.js', 'ecran-reglages.js', 'app.js',
   'manifest.webmanifest', 'icone.svg', 'icone-180.png', 'icone-192.png', 'icone-512.png'];
 

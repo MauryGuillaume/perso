@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; font-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
+  <title>Scoreo</title>
+  <meta name="description" content="Comptez chaque manche sans prise de tête : tarot, belote, belote coinchée, rami, 5 dés, pétanque, fléchettes, mode libre et tes propres règles. Classement en direct, historique et statistiques par joueur.">
+  <meta name="theme-color" content="#998264">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Scoreo">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icone.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icone-180.png">
+  <link rel="preload" href="/polices/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="univers.css">
+  <link rel="stylesheet" href="charte.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="barre"><span class="barre-logo"><img src="icone-192.png" alt=""></span><span class="barre-titre" id="titre">Scoreo</span></header>
+  <main id="vue" class="vue" tabindex="-1"></main>
+  <nav class="onglets" id="onglets" aria-label="Navigation principale"></nav>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><p class="vide">Scoreo a besoin de JavaScript.</p></noscript>
+  <script src="scoreo-jeux.js"></script>
+  <script src="scoreo-donnees.js"></script>
+  <script src="ecran-commun.js"></script>
+  <script src="ecran-accueil.js"></script>
+  <script src="ecran-partie.js"></script>
+  <script src="ecran-historique.js"></script>
+  <script src="ecran-joueurs.js"></script>
+  <script src="ecran-nouvelle.js"></script>
+  <script src="ecran-manche.js"></script>
+  <script src="ecran-regle.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

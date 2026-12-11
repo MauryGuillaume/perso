@@ -1,0 +1,100 @@
+M|En quelle année est sorti l'album « Thriller » de Michael Jackson ?|1982|1979|1985|1987
+M|Quel album de Michael Jackson contient « Billie Jean » ?|Thriller|Bad|Off the Wall|Dangerous
+M|Quel est le vrai nom de Lady Gaga ?|Stefani Germanotta|Alecia Moore|Katheryn Hudson|Robyn Fenty
+M|Quel est le vrai prénom de Rihanna ?|Robyn|Ashley|Destiny|Onika
+M|Quel est le vrai nom de Stromae ?|Paul Van Haver|Paul Van Dyck|Jacques Van Rees|Pierre Vandermeulen
+M|Quel est le vrai nom de Johnny Hallyday ?|Jean-Philippe Smet|Jean-Pierre Smet|Jean-Paul Hallyday|Jean-Philippe Halliday
+M|Quel chanteur est mort en 1978 électrocuté dans sa baignoire ?|Claude François|Mike Brant|Joe Dassin|Daniel Balavoine
+M|Dans quelle ville est né le groupe des Beatles ?|Liverpool|Manchester|Londres|Birmingham
+M|Quel est le nom du club de Liverpool où les Beatles ont débuté ?|The Cavern Club|The Marquee|The Roxy|The 100 Club
+M|Quel album des Beatles montre les quatre membres traversant un passage piéton ?|Abbey Road|Revolver|Help!|Let It Be
+M|Quel membre des Rolling Stones en est le chanteur ?|Mick Jagger|Keith Richards|Charlie Watts|Ronnie Wood
+M|Quel groupe a sorti l'album « The Dark Side of the Moon » ?|Pink Floyd|Led Zeppelin|Genesis|Yes
+M|Quel groupe a sorti « Stairway to Heaven » ?|Led Zeppelin|Deep Purple|Black Sabbath|The Doors
+M|Quelle chanson de Queen dure près de six minutes et mêle opéra et hard rock ?|Bohemian Rhapsody|Somebody to Love|Radio Ga Ga|Don't Stop Me Now
+M|Quel film de 2018 retrace la carrière de Queen ?|Bohemian Rhapsody|Rocketman|Walk the Line|Elvis
+M|Quel acteur incarne Freddie Mercury dans « Bohemian Rhapsody » ?|Rami Malek|Taron Egerton|Austin Butler|Joseph Fiennes
+M|Quel chanteur est au centre du film « Rocketman » (2019) ?|Elton John|David Bowie|George Michael|Rod Stewart
+M|À quel âge sont morts Jimi Hendrix, Janis Joplin, Jim Morrison, Kurt Cobain et Amy Winehouse ?|27 ans|25 ans|30 ans|33 ans
+M|Dans quel cimetière parisien repose Jim Morrison ?|Le Père-Lachaise|Montparnasse|Montmartre|Passy
+M|Quel groupe américain avait Jim Morrison pour chanteur ?|The Doors|The Byrds|Jefferson Airplane|The Velvet Underground
+M|Quelle chanson de Serge Gainsbourg et Jane Birkin a fait scandale en 1969 ?|Je t'aime… moi non plus|La Javanaise|Initials B.B.|Le Poinçonneur des Lilas
+M|Quel chanteur a écrit « La Bohème » ?|Charles Aznavour|Gilbert Bécaud|Jacques Brel|Serge Reggiani
+M|Quelle chanteuse a écrit et interprété « L'Aigle noir » ?|Barbara|Juliette Gréco|Anne Sylvestre|Françoise Hardy
+M|Quelle chanteuse a chanté « Tous les garçons et les filles » en 1962 ?|Françoise Hardy|Sylvie Vartan|France Gall|Sheila
+M|Quelle chanteuse a remporté l'Eurovision 1965 pour le Luxembourg avec « Poupée de cire, poupée de son » ?|France Gall|Sylvie Vartan|Sheila|Nana Mouskouri
+M|Qui a écrit « Poupée de cire, poupée de son » ?|Serge Gainsbourg|Michel Berger|Claude François|Jacques Dutronc
+M|Quelle chanteuse a été l'épouse de Michel Berger ?|France Gall|Véronique Sanson|Françoise Hardy|Sheila
+M|Quel opéra-rock de Michel Berger et Luc Plamondon a été créé en 1979 ?|Starmania|Notre-Dame de Paris|La Légende de Jimmy|Émilie Jolie
+M|Quelle chanson de Daniel Balavoine (1985) est une déclaration d'amour contre le racisme ?|L'Aziza|Le Chanteur|SOS d'un terrien en détresse|Mon fils ma bataille
+M|Quel chanteur a fondé les Restos du cœur en 1985 ?|Coluche|Jean-Jacques Goldman|Renaud|Michel Sardou
+M|Qui a écrit la chanson « Les Restos du cœur » de 1985 ?|Jean-Jacques Goldman|Coluche|Renaud|Michel Berger
+M|Quel collectif d'artistes chante chaque année pour les Restos du cœur ?|Les Enfoirés|Les Copains|Les Bénévoles|Les Amis du cœur
+M|Quel genre d'œuvre est « Eine kleine Nachtmusik » de Mozart ?|Une sérénade|Un opéra|Un requiem|Une messe
+M|Quel compositeur a écrit « Le Boléro » ?|Maurice Ravel|Claude Debussy|Erik Satie|Hector Berlioz
+M|Quel compositeur a écrit « Clair de lune » ?|Claude Debussy|Maurice Ravel|Gabriel Fauré|Camille Saint-Saëns
+M|Quel compositeur a écrit « Le Carnaval des animaux » ?|Camille Saint-Saëns|Georges Bizet|Paul Dukas|Darius Milhaud
+M|Quel compositeur a écrit l'opéra « Carmen » ?|Georges Bizet|Giuseppe Verdi|Jules Massenet|Charles Gounod
+M|Quel compositeur russe a écrit « Le Lac des cygnes » ?|Tchaïkovski|Rachmaninov|Moussorgski|Stravinsky
+M|Quel compositeur a écrit « Les Gymnopédies » ?|Erik Satie|Claude Debussy|Francis Poulenc|Maurice Ravel
+M|Quel compositeur allemand a écrit les « Concertos brandebourgeois » ?|Jean-Sébastien Bach|Haendel|Telemann|Brahms
+M|Quel compositeur a écrit « La Truite » et « Le Roi des aulnes » ?|Franz Schubert|Robert Schumann|Felix Mendelssohn|Franz Liszt
+M|Quel compositeur italien a écrit « La Traviata » et « Aïda » ?|Giuseppe Verdi|Giacomo Puccini|Gioachino Rossini|Vincenzo Bellini
+M|Quel compositeur a écrit l'« Ode à la joie », hymne de l'Union européenne ?|Beethoven|Mozart|Haydn|Wagner
+M|Quel compositeur allemand a écrit la tétralogie « L'Anneau du Nibelung » ?|Richard Wagner|Richard Strauss|Carl Orff|Gustav Mahler
+M|Combien de symphonies a composé Beethoven ?|Neuf|Sept|Douze|Cinq
+M|À quel âge Mozart est-il mort ?|35 ans|27 ans|42 ans|51 ans
+M|Quel morceau de Carl Orff est souvent utilisé dans les films et pubs, avec « O Fortuna » ?|Carmina Burana|Le Sacre du printemps|Requiem|Les Planètes
+M|Qui a interprété « Rolling in the Deep » ?|Adele|Duffy|Amy Winehouse|Joss Stone
+M|Quelle chanteuse britannique a sorti l'album « Back to Black » ?|Amy Winehouse|Adele|Lily Allen|Florence Welch
+M|Quel rappeur a sorti « Lose Yourself » pour le film « 8 Mile » ?|Eminem|50 Cent|Jay-Z|Kanye West
+M|Quel rappeur a remporté le prix Pulitzer de musique en 2018 ?|Kendrick Lamar|Drake|J. Cole|Jay-Z||2018
+M|Quel rappeur a assuré le show de la mi-temps du Super Bowl 2025 ?|Kendrick Lamar|Drake|Eminem|Travis Scott||2025
+M|Quelle chanson de Kendrick Lamar visant Drake a remporté le Grammy de l'enregistrement de l'année en 2025 ?|Not Like Us|Euphoria|Family Matters|HUMBLE.||2025
+M|Quel album de Beyoncé a remporté le Grammy de l'album de l'année en 2025 ?|Cowboy Carter|Renaissance|Lemonade|4||2025
+M|Quelle chanteuse détient le record du nombre de Grammy Awards remportés ?|Beyoncé|Taylor Swift|Adele|Aretha Franklin
+M|Quelle artiste détient le record de quatre Grammy de l'album de l'année ?|Taylor Swift|Adele|Beyoncé|Billie Eilish||2024
+M|Quel est le nom du rappeur Drake de naissance ?|Aubrey Graham|Shawn Carter|Marshall Mathers|Calvin Broadus
+M|Quel est le vrai nom de Snoop Dogg ?|Calvin Broadus|O'Shea Jackson|Andre Young|Curtis Jackson
+M|Quel rappeur américain s'appelle Shawn Carter ?|Jay-Z|Nas|Diddy|Kanye West
+M|Quel duo de rappeurs français est composé de deux frères de Corbeil-Essonnes ?|PNL|Bigflo et Oli|Casseurs Flowters|Lunatic
+M|Quel duo toulousain de rap est composé de deux frères ?|Bigflo et Oli|PNL|Ärsenik|Casseurs Flowters
+M|Quel rappeur français est l'auteur de l'album « Feu » (2015) ?|Nekfeu|Orelsan|Lomepal|Vald
+M|Quel rappeur caennais a formé Casseurs Flowters avec Gringe ?|Orelsan|Nekfeu|Vald|Lomepal
+M|Quel groupe de rap français des années 1990 est composé de Kool Shen et JoeyStarr ?|Suprême NTM|IAM|Assassin|Ministère A.M.E.R.
+M|Quel groupe de rap marseillais a sorti « L'École du micro d'argent » ?|IAM|Psy 4 de la rime|Fonky Family|3e Œil
+M|Quel rappeur français porte le surnom de « Duc de Boulogne » ?|Booba|Rohff|Kaaris|La Fouine
+M|Quel chanteur a représenté la France à l'Eurovision 2024 avec « Mon amour » ?|Slimane|Amir|Kendji Girac|Vianney||2024
+M|Quel pays a remporté l'Eurovision 2024 avec Nemo ?|La Suisse|La Croatie|L'Italie|La Suède||2024
+M|Quel pays a remporté l'Eurovision 2025 avec JJ et « Wasted Love » ?|L'Autriche|La Suède|Israël|La France||2025
+M|Quelle chanteuse a représenté la France à l'Eurovision 2025 avec « Maman » ?|Louane|Zaho de Sagazan|Barbara Pravi|Angèle||2025
+M|Quelle chanteuse a chanté « La symphonie des éclairs » et a fait sensation aux Victoires de la musique 2024 ?|Zaho de Sagazan|Clara Luciani|Juliette Armanet|Pomme||2024
+M|Quelle chanteuse française a chanté « Hymne à l'amour » à la cérémonie d'ouverture des JO de Paris 2024 ?|Céline Dion|Aya Nakamura|Mylène Farmer|Juliette Armanet||2024
+M|Quelle chanteuse a chanté avec la Garde républicaine lors de l'ouverture des JO de Paris 2024 ?|Aya Nakamura|Lady Gaga|Céline Dion|Angèle||2024
+M|Quelle chanteuse américaine a chanté « Mon truc en plumes » à l'ouverture des JO de Paris 2024 ?|Lady Gaga|Beyoncé|Taylor Swift|Madonna||2024
+M|Quelle chanteuse française aux cheveux roux est connue pour « Libertine » et « Désenchantée » ?|Mylène Farmer|Patricia Kaas|Vanessa Paradis|Lio
+M|Quelle chanteuse française chante « Joe le taxi » à 14 ans ?|Vanessa Paradis|Alizée|Elsa|Jeanne Mas
+M|Qui chante « Moi… Lolita » (2000) ?|Alizée|Lorie|Jenifer|Nolwenn Leroy
+M|Quelle chanteuse a remporté la première édition de la « Star Academy » en 2001 ?|Jenifer|Nolwenn Leroy|Elodie Frégé|Lorie||2001
+M|Qui a remporté la Star Academy relancée par TF1, lors de la finale de février 2024 ?|Pierre Garnier|Julien Lieb|Héléna Bailly|Axel Marbeuf||2024
+M|Quel chanteur a remporté « The Voice » en France en 2015 ?|Lilian Renaud|Slimane|Kendji Girac|Claudio Capéo||2015
+M|Quel duo a chanté « Dommage » en 2017 ?|Bigflo et Oli|PNL|Casseurs Flowters|Ofenbach||2017
+M|Quel rappeur a fait partie du groupe marseillais Psy 4 de la rime avant sa carrière solo ?|Soprano|Jul|Naps|SCH
+M|Quel guitariste de Queen est aussi docteur en astrophysique ?|Brian May|Roger Taylor|John Deacon|Brian Eno
+M|Quelle chanteuse a sorti l'album « Midnights » en 2022 ?|Taylor Swift|Lana Del Rey|Lorde|Halsey||2022
+M|Quel album de Taylor Swift est sorti en avril 2024 ?|The Tortured Poets Department|Midnights|Folklore|Evermore||2024
+M|Quel album de Taylor Swift est sorti en octobre 2025 ?|The Life of a Showgirl|Lover|Red (Taylor's Version)|Reputation||2025
+M|Quel groupe de K-pop a été le premier à atteindre la première place du Billboard Hot 100 avec « Dynamite » ?|BTS|BLACKPINK|EXO|Seventeen||2020
+M|De quel pays vient le groupe ABBA ?|Suède|Norvège|Danemark|Finlande
+M|Quel instrument joue Yo-Yo Ma ?|Le violoncelle|Le violon|Le piano|La contrebasse
+M|Quelle clé de lecture utilise le violon ?|La clé de sol|La clé de fa|La clé d'ut|La clé de si
+M|Combien de temps dure une ronde par rapport à une noire ?|Quatre fois plus longtemps|Deux fois plus longtemps|Autant|Huit fois plus longtemps
+M|Comment s'appelle un ensemble de quatre musiciens ?|Un quatuor|Un quintette|Un trio|Un octuor
+M|Quel est le tempo le plus lent parmi ces indications ?|Largo|Allegro|Presto|Andante
+M|Comment s'appelle le signe qui élève une note d'un demi-ton ?|Le dièse|Le bémol|Le bécarre|La pause
+M|Quel instrument de l'orchestre donne le « la » pour accorder les autres ?|Le hautbois|Le violon|Le piano|La flûte
+M|Quel groupe d'électro français a sorti « D.A.N.C.E. » ?|Justice|Daft Punk|Air|Phoenix
+M|Quel album de Daft Punk a remporté le Grammy de l'album de l'année en 2014 ?|Random Access Memories|Discovery|Homework|Human After All||2014
+M|Quel artiste a chanté « Get Lucky » avec Daft Punk ?|Pharrell Williams|The Weeknd|Kanye West|Bruno Mars
+M|Quel chanteur a sorti l'album « Racine carrée » en 2013 ?|Stromae|Christine and the Queens|Woodkid|Benjamin Biolay
+M|Quel artiste a interprété la chanson « Formidable » ?|Stromae|Angèle|Maître Gims|Calogero

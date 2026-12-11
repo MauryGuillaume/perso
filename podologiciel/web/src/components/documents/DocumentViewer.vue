@@ -383,14 +383,14 @@ async function ajouterAuBilan() {
 .pdf-pages :deep(.pdf-page) { box-shadow: var(--shadow-md); background: #fff; max-width: 100%; height: auto !important; }
 .chips { display: flex; flex-wrap: wrap; gap: 4px; }
 .chip { font-size: var(--text-xs); padding: 2px 8px; border-radius: var(--radius-full); background: var(--color-surface-alt); border: 1px solid var(--color-border); }
-.chip-mot { background: #fef3c7; border-color: #fde68a; color: #92400e; }
-.chip-medecin { background: #dbeafe; border-color: #bfdbfe; color: #1d4ed8; }
+.chip-mot { background: var(--color-warning-light); border-color: var(--color-warning-border); color: var(--color-warning); }
+.chip-medecin { background: var(--color-primary-light); border-color: var(--color-primary-light); color: var(--color-primary); }
 
 .ann-toolbar { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; background: var(--color-surface); padding: 6px; border-radius: var(--radius-md); box-shadow: var(--shadow-sm); position: sticky; top: 0; z-index: 2; }
 .ann-tool { border: 1px solid var(--color-border); background: var(--color-surface); border-radius: var(--radius-sm); padding: 5px 10px; font-size: var(--text-xs); font-weight: 600; cursor: pointer; color: var(--color-text); }
 .ann-tool.active { background: var(--color-primary); color: #fff; border-color: var(--color-primary); }
 .ann-tool:disabled { opacity: .4; cursor: default; }
-.ann-color { width: 22px; height: 22px; border-radius: 50%; border: 2px solid #cbd5e1; cursor: pointer; padding: 0; }
+.ann-color { width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--color-border); cursor: pointer; padding: 0; }
 .ann-color.active { outline: 2px solid var(--color-primary); outline-offset: 1px; }
 .ann-input { width: 200px; padding: 4px 8px; font-size: var(--text-xs); }
 .ann-sep { width: 1px; height: 20px; background: var(--color-border); margin: 0 4px; }

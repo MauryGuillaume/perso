@@ -1,0 +1,5267 @@
+{
+  "version": "1.0.0",
+  "date": "2026-12-11",
+  "langue": "fr",
+  "avertissement": "Contenu informatif, ne remplace pas un avis médical ou kinésithérapique. Voir 01-securite.md.",
+  "exercices": [
+    {
+      "id": "respiration-diaphragmatique",
+      "nom": "Respiration abdominale (diaphragmatique)",
+      "alias": [],
+      "zones": [
+        "general",
+        "rachis-lombaire"
+      ],
+      "categorie": "respiration",
+      "niveau": 1,
+      "objectif": "Diminuer la tension, apprendre à respirer sans crisper le haut du corps, base du gainage.",
+      "position_depart": "Allongé sur le dos, genoux fléchis, une main sur le ventre, une main sur la poitrine.",
+      "etapes": [
+        "Inspirer par le nez en laissant le ventre se gonfler, la main de la poitrine bouge peu.",
+        "Expirer lentement par la bouche (environ 2 fois plus long que l'inspiration).",
+        "Rester relâché au niveau des épaules et de la mâchoire."
+      ],
+      "dosage": {
+        "series": 1,
+        "repetitions": null,
+        "duree_s": 300,
+        "frequence": "1 à 3 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [],
+      "contre_indications": [],
+      "precautions": [
+        "Arrêter en cas de vertige (respiration trop rapide)."
+      ],
+      "erreurs_frequentes": [
+        "Forcer l'inspiration",
+        "Hausser les épaules"
+      ],
+      "progression": "dead-bug",
+      "regression": null,
+      "douleur_max_toleree": 0,
+      "sources": [
+        "has-lombalgie-2019"
+      ],
+      "utilise_dans": [
+        "lombalgie-aigue",
+        "lombalgie-chronique",
+        "sciatique",
+        "cervicalgie-commune",
+        "grossesse-post-partum",
+        "routine-retour-au-calme"
+      ]
+    },
+    {
+      "id": "marche-progressive",
+      "nom": "Marche progressive",
+      "alias": [],
+      "zones": [
+        "general"
+      ],
+      "categorie": "cardio",
+      "niveau": 1,
+      "objectif": "Maintenir l'activité, réduire la peur du mouvement, améliorer l'endurance.",
+      "position_depart": "Debout, chaussures confortables.",
+      "etapes": [
+        "Marcher à un rythme confortable sur terrain plat.",
+        "Augmenter la durée de 10 % à 20 % par semaine si la douleur reste stable.",
+        "Possible de fractionner (3 x 10 min)."
+      ],
+      "dosage": {
+        "series": 1,
+        "repetitions": null,
+        "duree_s": 1200,
+        "frequence": "Tous les jours",
+        "repos_s": null,
+        "note": "Commencer par la durée tolérée, viser 30 min/jour."
+      },
+      "materiel": [
+        "Chaussures"
+      ],
+      "contre_indications": [],
+      "precautions": [
+        "Signal d'alerte si douleur de mollet à l'effort qui oblige à s'arrêter et cède au repos (avis médical)."
+      ],
+      "erreurs_frequentes": [],
+      "progression": "velo-leger",
+      "regression": null,
+      "douleur_max_toleree": 3,
+      "sources": [
+        "has-lombalgie-2019",
+        "oms-activite-2020"
+      ],
+      "utilise_dans": [
+        "lombalgie-aigue",
+        "lombalgie-chronique",
+        "sciatique",
+        "canal-lombaire-etroit",
+        "coxarthrose",
+        "prothese-hanche",
+        "gonarthrose",
+        "prothese-genou",
+        "lesion-ischio-jambiers",
+        "courbatures",
+        "prevention-chutes-senior",
+        "osteoporose",
+        "grossesse-post-partum",
+        "routine-retour-au-calme",
+        "equilibre-senior"
+      ]
+    },
+    {
+      "id": "velo-leger",
+      "nom": "Vélo d'appartement à faible résistance",
+      "alias": [],
+      "zones": [
+        "general",
+        "genou",
+        "hanche"
+      ],
+      "categorie": "cardio",
+      "niveau": 1,
+      "objectif": "Échauffement, mobilité du genou et de la hanche, récupération active.",
+      "position_depart": "Assis sur le vélo, selle réglée pour que le genou reste légèrement fléchi en bas du coup de pédale.",
+      "etapes": [
+        "Pédaler à résistance faible, cadence 60 à 90 tours/min.",
+        "Rester capable de parler (intensité légère)."
+      ],
+      "dosage": {
+        "series": 1,
+        "repetitions": null,
+        "duree_s": 900,
+        "frequence": "1 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Vélo d'appartement"
+      ],
+      "contre_indications": [],
+      "precautions": [
+        "Après chirurgie du genou : seulement quand la flexion atteint environ 100 à 110°, avec accord du chirurgien ou du kiné."
+      ],
+      "erreurs_frequentes": [
+        "Selle trop basse (forte flexion du genou)"
+      ],
+      "progression": null,
+      "regression": "marche-progressive",
+      "douleur_max_toleree": 2,
+      "sources": [
+        "has-lca-2008"
+      ],
+      "utilise_dans": [
+        "lombalgie-aigue",
+        "lombalgie-chronique",
+        "canal-lombaire-etroit",
+        "coxarthrose",
+        "prothese-hanche",
+        "gonarthrose",
+        "rupture-lca",
+        "lesion-meniscale",
+        "prothese-genou",
+        "periostite-tibiale",
+        "courbatures",
+        "grossesse-post-partum",
+        "routine-echauffement-dynamique"
+      ]
+    },
+    {
+      "id": "bascule-bassin",
+      "nom": "Bascule du bassin allongé",
+      "alias": [],
+      "zones": [
+        "rachis-lombaire"
+      ],
+      "categorie": "mobilite",
+      "niveau": 1,
+      "objectif": "Mobiliser doucement le bas du dos, prendre conscience du bassin.",
+      "position_depart": "Allongé sur le dos, genoux fléchis, pieds à plat.",
+      "etapes": [
+        "Plaquer doucement le bas du dos au sol en basculant le bassin (rétroversion).",
+        "Puis creuser légèrement (antéversion).",
+        "Mouvement lent, dans l'amplitude sans douleur."
+      ],
+      "dosage": {
+        "series": 2,
+        "repetitions": "10 à 15",
+        "duree_s": null,
+        "frequence": "1 à 3 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Tapis"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Bloquer la respiration",
+        "Décoller les fesses"
+      ],
+      "progression": "chat-vache",
+      "regression": null,
+      "douleur_max_toleree": 3,
+      "sources": [
+        "has-lombalgie-2019"
+      ],
+      "utilise_dans": [
+        "lombalgie-aigue",
+        "canal-lombaire-etroit",
+        "grossesse-post-partum"
+      ]
+    },
+    {
+      "id": "genoux-poitrine",
+      "nom": "Genoux à la poitrine",
+      "alias": [],
+      "zones": [
+        "rachis-lombaire",
+        "hanche"
+      ],
+      "categorie": "mobilite",
+      "niveau": 1,
+      "objectif": "Détendre la région lombaire, mobilité en flexion.",
+      "position_depart": "Allongé sur le dos.",
+      "etapes": [
+        "Ramener un genou puis les deux vers la poitrine avec les mains.",
+        "Tenir en respirant calmement, relâcher."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": null,
+        "duree_s": 20,
+        "frequence": "1 à 3 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Tapis"
+      ],
+      "contre_indications": [
+        "Ostéoporose avérée ou tassement vertébral récent (flexion répétée déconseillée)."
+      ],
+      "precautions": [
+        "Si la douleur descend dans la jambe en flexion, préférer l'extension (voir extension-allonge-ventre)."
+      ],
+      "erreurs_frequentes": [
+        "Tirer brusquement"
+      ],
+      "progression": "rotation-lombaire-allonge",
+      "regression": null,
+      "douleur_max_toleree": 3,
+      "sources": [
+        "has-lombalgie-2019"
+      ],
+      "utilise_dans": [
+        "lombalgie-aigue",
+        "canal-lombaire-etroit"
+      ]
+    },
+    {
+      "id": "rotation-lombaire-allonge",
+      "nom": "Essuie-glace (rotation lombaire allongé)",
+      "alias": [],
+      "zones": [
+        "rachis-lombaire"
+      ],
+      "categorie": "mobilite",
+      "niveau": 1,
+      "objectif": "Mobilité en rotation du bas du dos.",
+      "position_depart": "Allongé sur le dos, genoux fléchis et serrés, bras en croix.",
+      "etapes": [
+        "Laisser tomber les genoux d'un côté sans décoller les épaules.",
+        "Revenir au centre puis de l'autre côté."
+      ],
+      "dosage": {
+        "series": 2,
+        "repetitions": "10 de chaque côté",
+        "duree_s": null,
+        "frequence": "1 à 2 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Tapis"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Aller trop loin, épaule qui décolle"
+      ],
+      "progression": "ouverture-livre",
+      "regression": "bascule-bassin",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "has-lombalgie-2019"
+      ],
+      "utilise_dans": [
+        "lombalgie-aigue"
+      ]
+    },
+    {
+      "id": "chat-vache",
+      "nom": "Chat-vache (dos rond, dos creux)",
+      "alias": [],
+      "zones": [
+        "rachis-lombaire",
+        "rachis-thoracique"
+      ],
+      "categorie": "mobilite",
+      "niveau": 1,
+      "objectif": "Mobilité segmentaire de toute la colonne.",
+      "position_depart": "À quatre pattes, mains sous les épaules, genoux sous les hanches.",
+      "etapes": [
+        "Arrondir le dos en rentrant le menton (expiration).",
+        "Creuser doucement le dos en regardant devant (inspiration)."
+      ],
+      "dosage": {
+        "series": 2,
+        "repetitions": "10",
+        "duree_s": null,
+        "frequence": "1 à 2 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Tapis"
+      ],
+      "contre_indications": [],
+      "precautions": [
+        "Douleur aux poignets : faire sur les poings ou les avant-bras."
+      ],
+      "erreurs_frequentes": [
+        "Aller vite",
+        "Forcer le creux lombaire"
+      ],
+      "progression": "bird-dog",
+      "regression": "bascule-bassin",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "has-lombalgie-2019"
+      ],
+      "utilise_dans": [
+        "lombalgie-aigue",
+        "lombalgie-chronique",
+        "grossesse-post-partum",
+        "routine-echauffement-dynamique"
+      ]
+    },
+    {
+      "id": "posture-enfant",
+      "nom": "Posture de l'enfant",
+      "alias": [],
+      "zones": [
+        "rachis-lombaire",
+        "rachis-thoracique",
+        "epaule"
+      ],
+      "categorie": "etirement",
+      "niveau": 1,
+      "objectif": "Détente du dos et des épaules.",
+      "position_depart": "À genoux, fesses vers les talons.",
+      "etapes": [
+        "Allonger les bras devant, front vers le sol.",
+        "Respirer profondément dans le dos."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": null,
+        "duree_s": 30,
+        "frequence": "1 à 2 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Tapis"
+      ],
+      "contre_indications": [
+        "Prothèse de genou récente (flexion importante)."
+      ],
+      "precautions": [],
+      "erreurs_frequentes": [],
+      "progression": null,
+      "regression": "genoux-poitrine",
+      "douleur_max_toleree": 2,
+      "sources": [],
+      "utilise_dans": [
+        "routine-retour-au-calme"
+      ]
+    },
+    {
+      "id": "extension-allonge-ventre",
+      "nom": "Extension sur les bras allongé sur le ventre (type McKenzie)",
+      "alias": [
+        "Press-up"
+      ],
+      "zones": [
+        "rachis-lombaire"
+      ],
+      "categorie": "mobilite",
+      "niveau": 1,
+      "objectif": "Mobilité en extension, parfois soulage la douleur irradiée (centralisation).",
+      "position_depart": "Allongé sur le ventre, mains sous les épaules.",
+      "etapes": [
+        "Pousser sur les bras pour relever le haut du corps, bassin et ventre restent au sol, fessiers relâchés.",
+        "Redescendre lentement. Commencer par la position sur les coudes si c'est trop."
+      ],
+      "dosage": {
+        "series": 1,
+        "repetitions": "10",
+        "duree_s": null,
+        "frequence": "Plusieurs fois/jour si soulage",
+        "repos_s": null
+      },
+      "materiel": [
+        "Tapis"
+      ],
+      "contre_indications": [
+        "Canal lombaire étroit symptomatique (extension souvent mal tolérée).",
+        "Spondylolisthésis douloureux en extension."
+      ],
+      "precautions": [
+        "Bon signe : la douleur de jambe remonte vers le dos (centralisation). Mauvais signe : elle descend plus bas dans la jambe, arrêter."
+      ],
+      "erreurs_frequentes": [
+        "Contracter les fesses",
+        "Décoller le bassin"
+      ],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 3,
+      "sources": [
+        "mckenzie-centralisation"
+      ],
+      "utilise_dans": [
+        "lombalgie-aigue",
+        "sciatique"
+      ]
+    },
+    {
+      "id": "pont-fessier",
+      "nom": "Pont fessier",
+      "alias": [
+        "Glute bridge"
+      ],
+      "zones": [
+        "rachis-lombaire",
+        "hanche",
+        "genou"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Renforcer fessiers et chaîne postérieure.",
+      "position_depart": "Allongé sur le dos, genoux fléchis, pieds à largeur de hanches.",
+      "etapes": [
+        "Pousser dans les talons pour soulever le bassin jusqu'à l'alignement épaules-hanches-genoux.",
+        "Tenir 2 secondes, redescendre lentement."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "10 à 15",
+        "duree_s": null,
+        "frequence": "3 fois/semaine",
+        "repos_s": 60
+      },
+      "materiel": [
+        "Tapis"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Creuser les lombaires en haut",
+        "Pousser sur la pointe des pieds"
+      ],
+      "progression": "pont-fessier-unipodal",
+      "regression": "bascule-bassin",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "has-lombalgie-2019"
+      ],
+      "utilise_dans": [
+        "lombalgie-aigue",
+        "lombalgie-chronique",
+        "sciatique",
+        "canal-lombaire-etroit",
+        "tendinopathie-fessiers",
+        "coxarthrose",
+        "douleur-aine-sportif",
+        "conflit-femoro-acetabulaire",
+        "prothese-hanche",
+        "syndrome-femoro-patellaire",
+        "rupture-lca",
+        "lesion-meniscale",
+        "syndrome-bandelette",
+        "osgood-schlatter",
+        "lesion-ischio-jambiers",
+        "osteoporose",
+        "grossesse-post-partum",
+        "routine-echauffement-dynamique"
+      ]
+    },
+    {
+      "id": "pont-fessier-unipodal",
+      "nom": "Pont fessier sur une jambe",
+      "alias": [
+        "Single leg bridge"
+      ],
+      "zones": [
+        "hanche",
+        "rachis-lombaire",
+        "genou"
+      ],
+      "categorie": "renforcement",
+      "niveau": 2,
+      "objectif": "Renforcement fessier asymétrique, stabilité du bassin.",
+      "position_depart": "Comme le pont, une jambe tendue en l'air.",
+      "etapes": [
+        "Soulever le bassin sur une jambe sans qu'il ne bascule.",
+        "Redescendre lentement."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "8 à 12 par côté",
+        "duree_s": null,
+        "frequence": "3 fois/semaine",
+        "repos_s": 60
+      },
+      "materiel": [
+        "Tapis"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Bassin qui tourne"
+      ],
+      "progression": "pont-ischio-talon",
+      "regression": "pont-fessier",
+      "douleur_max_toleree": 3,
+      "sources": [],
+      "utilise_dans": [
+        "lombalgie-aigue",
+        "lombalgie-chronique",
+        "tendinopathie-fessiers",
+        "syndrome-bandelette",
+        "prevention-coureur"
+      ]
+    },
+    {
+      "id": "bird-dog",
+      "nom": "Bird-dog (quadrupédie bras-jambe opposés)",
+      "alias": [],
+      "zones": [
+        "rachis-lombaire"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Contrôle du tronc et des extenseurs du dos sans compression excessive.",
+      "position_depart": "À quatre pattes, dos neutre.",
+      "etapes": [
+        "Tendre un bras devant et la jambe opposée derrière, sans bouger le bassin.",
+        "Tenir 5 à 10 s, revenir, alterner."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "6 à 10 par côté",
+        "duree_s": null,
+        "frequence": "3 à 5 fois/semaine",
+        "repos_s": 45
+      },
+      "materiel": [
+        "Tapis"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Lever la jambe trop haut (creuse le dos)",
+        "Bassin qui tourne"
+      ],
+      "progression": "gainage-ventral",
+      "regression": "chat-vache",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "mcgill-big3"
+      ],
+      "utilise_dans": [
+        "lombalgie-aigue",
+        "lombalgie-chronique",
+        "sciatique"
+      ]
+    },
+    {
+      "id": "dead-bug",
+      "nom": "Dead-bug (insecte mort)",
+      "alias": [],
+      "zones": [
+        "rachis-lombaire",
+        "general"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Gainage abdominal profond en gardant le dos neutre.",
+      "position_depart": "Allongé sur le dos, hanches et genoux à 90°, bras tendus vers le plafond.",
+      "etapes": [
+        "Descendre lentement un bras derrière la tête et la jambe opposée vers le sol, sans que le bas du dos ne se creuse.",
+        "Revenir et alterner. Expirer pendant la descente."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "6 à 10 par côté",
+        "duree_s": null,
+        "frequence": "3 à 5 fois/semaine",
+        "repos_s": 45
+      },
+      "materiel": [
+        "Tapis"
+      ],
+      "contre_indications": [],
+      "precautions": [
+        "Grossesse avancée et diastasis : avis d'un professionnel (sage-femme, kiné périnéal)."
+      ],
+      "erreurs_frequentes": [
+        "Dos qui se creuse",
+        "Bloquer la respiration"
+      ],
+      "progression": "gainage-ventral",
+      "regression": "respiration-diaphragmatique",
+      "douleur_max_toleree": 3,
+      "sources": [],
+      "utilise_dans": [
+        "lombalgie-aigue",
+        "lombalgie-chronique",
+        "sciatique",
+        "canal-lombaire-etroit",
+        "douleur-aine-sportif",
+        "conflit-femoro-acetabulaire",
+        "grossesse-post-partum"
+      ]
+    },
+    {
+      "id": "mcgill-curl-up",
+      "nom": "Curl-up de McGill",
+      "alias": [],
+      "zones": [
+        "rachis-lombaire"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Renforcer les abdominaux en limitant la flexion lombaire.",
+      "position_depart": "Allongé sur le dos, une jambe fléchie, l'autre tendue, mains sous le creux lombaire.",
+      "etapes": [
+        "Décoller légèrement tête et épaules d'un bloc (quelques cm), sans fléchir la nuque.",
+        "Tenir 8 à 10 s, redescendre."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "6 (pyramide 6-4-2)",
+        "duree_s": null,
+        "frequence": "3 à 5 fois/semaine",
+        "repos_s": 30
+      },
+      "materiel": [
+        "Tapis"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Tirer sur la nuque",
+        "Se relever trop haut"
+      ],
+      "progression": "gainage-ventral",
+      "regression": "dead-bug",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "mcgill-big3"
+      ],
+      "utilise_dans": [
+        "lombalgie-aigue"
+      ]
+    },
+    {
+      "id": "gainage-ventral",
+      "nom": "Gainage ventral (planche)",
+      "alias": [
+        "Plank"
+      ],
+      "zones": [
+        "rachis-lombaire",
+        "general"
+      ],
+      "categorie": "renforcement",
+      "niveau": 2,
+      "objectif": "Endurance des muscles du tronc.",
+      "position_depart": "Sur les avant-bras et les genoux (débutant) ou les pointes de pieds.",
+      "etapes": [
+        "Aligner tête, dos, bassin.",
+        "Respirer normalement en tenant la position."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": null,
+        "duree_s": "20 à 45",
+        "frequence": "3 à 4 fois/semaine",
+        "repos_s": 45
+      },
+      "materiel": [
+        "Tapis"
+      ],
+      "contre_indications": [
+        "Hypertension non contrôlée (blocage respiratoire)."
+      ],
+      "precautions": [
+        "Respirer : ne jamais bloquer."
+      ],
+      "erreurs_frequentes": [
+        "Fesses trop hautes ou ventre qui tombe"
+      ],
+      "progression": "gainage-lateral",
+      "regression": "dead-bug",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "mcgill-big3"
+      ],
+      "utilise_dans": [
+        "lombalgie-aigue",
+        "lombalgie-chronique",
+        "douleur-posturale-bureau",
+        "prevention-membres-inferieurs"
+      ]
+    },
+    {
+      "id": "gainage-lateral-genoux",
+      "nom": "Gainage latéral sur les genoux",
+      "alias": [],
+      "zones": [
+        "rachis-lombaire",
+        "hanche"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Endurance des muscles latéraux du tronc, version facile.",
+      "position_depart": "Allongé sur le côté, appui sur l'avant-bras et les genoux fléchis.",
+      "etapes": [
+        "Soulever le bassin pour aligner épaule-hanche-genou.",
+        "Tenir en respirant."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": null,
+        "duree_s": "15 à 30",
+        "frequence": "3 à 4 fois/semaine",
+        "repos_s": 45
+      },
+      "materiel": [
+        "Tapis"
+      ],
+      "contre_indications": [],
+      "precautions": [
+        "Douleur d'épaule : passer en version contre un mur."
+      ],
+      "erreurs_frequentes": [
+        "Bassin qui recule"
+      ],
+      "progression": "gainage-lateral",
+      "regression": null,
+      "douleur_max_toleree": 3,
+      "sources": [
+        "mcgill-big3"
+      ],
+      "utilise_dans": [
+        "lombalgie-aigue",
+        "sciatique"
+      ]
+    },
+    {
+      "id": "gainage-lateral",
+      "nom": "Gainage latéral (side plank)",
+      "alias": [],
+      "zones": [
+        "rachis-lombaire",
+        "hanche"
+      ],
+      "categorie": "renforcement",
+      "niveau": 2,
+      "objectif": "Endurance des muscles latéraux du tronc et du moyen fessier.",
+      "position_depart": "Allongé sur le côté, appui sur l'avant-bras et les pieds.",
+      "etapes": [
+        "Soulever le bassin en ligne droite.",
+        "Tenir en respirant, changer de côté."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": null,
+        "duree_s": "15 à 45",
+        "frequence": "3 à 4 fois/semaine",
+        "repos_s": 45
+      },
+      "materiel": [
+        "Tapis"
+      ],
+      "contre_indications": [],
+      "precautions": [
+        "Épaule douloureuse : rester sur les genoux."
+      ],
+      "erreurs_frequentes": [
+        "Bassin qui tombe ou recule"
+      ],
+      "progression": "adducteurs-copenhague",
+      "regression": "gainage-lateral-genoux",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "mcgill-big3"
+      ],
+      "utilise_dans": [
+        "lombalgie-aigue",
+        "lombalgie-chronique",
+        "douleur-aine-sportif",
+        "conflit-femoro-acetabulaire",
+        "prevention-membres-inferieurs"
+      ]
+    },
+    {
+      "id": "charniere-hanche-baton",
+      "nom": "Charnière de hanche avec bâton",
+      "alias": [
+        "Hip hinge"
+      ],
+      "zones": [
+        "rachis-lombaire",
+        "hanche"
+      ],
+      "categorie": "controle-moteur",
+      "niveau": 1,
+      "objectif": "Apprendre à se pencher en pliant les hanches, dos neutre (préparation au port de charges).",
+      "position_depart": "Debout, un bâton le long du dos touchant tête, haut du dos et sacrum.",
+      "etapes": [
+        "Pousser les fesses en arrière en pliant légèrement les genoux.",
+        "Garder les 3 points de contact avec le bâton.",
+        "Revenir en poussant les hanches vers l'avant."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "10",
+        "duree_s": null,
+        "frequence": "3 fois/semaine",
+        "repos_s": null
+      },
+      "materiel": [
+        "Bâton (manche à balai)"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Perdre le contact du bâton",
+        "Plier surtout les genoux"
+      ],
+      "progression": "souleve-de-terre-roumain",
+      "regression": null,
+      "douleur_max_toleree": 3,
+      "sources": [],
+      "utilise_dans": [
+        "lombalgie-aigue",
+        "lombalgie-chronique",
+        "sciatique"
+      ]
+    },
+    {
+      "id": "souleve-de-terre-roumain",
+      "nom": "Soulevé de terre jambes semi-tendues (kettlebell ou haltères)",
+      "alias": [
+        "RDL"
+      ],
+      "zones": [
+        "rachis-lombaire",
+        "hanche",
+        "ischio-jambiers"
+      ],
+      "categorie": "renforcement",
+      "niveau": 2,
+      "objectif": "Renforcer la chaîne postérieure et regagner la confiance pour porter des charges.",
+      "position_depart": "Debout, charge devant les cuisses.",
+      "etapes": [
+        "Faire la charnière de hanche en descendant la charge le long des jambes.",
+        "Remonter en contractant les fessiers."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "8 à 12",
+        "duree_s": null,
+        "frequence": "2 à 3 fois/semaine",
+        "repos_s": 90,
+        "note": "Charge progressive : la dernière répétition doit rester propre."
+      },
+      "materiel": [
+        "Kettlebell ou haltères"
+      ],
+      "contre_indications": [
+        "Phase aiguë très douloureuse."
+      ],
+      "precautions": [
+        "Progression de charge lente (environ 5 à 10 % par semaine)."
+      ],
+      "erreurs_frequentes": [
+        "Dos qui s'arrondit",
+        "Charge trop lourde d'emblée"
+      ],
+      "progression": null,
+      "regression": "charniere-hanche-baton",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "has-lombalgie-2019"
+      ],
+      "utilise_dans": [
+        "lombalgie-aigue",
+        "lombalgie-chronique",
+        "lesion-ischio-jambiers"
+      ]
+    },
+    {
+      "id": "glissement-nerf-sciatique",
+      "nom": "Glissement neural du nerf sciatique",
+      "alias": [
+        "Slider sciatique"
+      ],
+      "zones": [
+        "rachis-lombaire",
+        "ischio-jambiers"
+      ],
+      "categorie": "neurodynamique",
+      "niveau": 1,
+      "objectif": "Mobiliser le nerf sciatique sans le mettre en tension (sciatique, raideur postérieure).",
+      "position_depart": "Assis au bord d'une chaise, dos droit.",
+      "etapes": [
+        "Tendre le genou en levant la tête (regard vers le haut).",
+        "Plier le genou en baissant la tête.",
+        "Mouvement fluide, sans étirement ni décharge électrique."
+      ],
+      "dosage": {
+        "series": 2,
+        "repetitions": "10 à 15",
+        "duree_s": null,
+        "frequence": "2 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Chaise"
+      ],
+      "contre_indications": [
+        "Déficit neurologique qui s'aggrave (faiblesse, pied qui tombe) : avis médical d'abord."
+      ],
+      "precautions": [
+        "Accepter une légère sensation qui disparaît en quelques secondes. Arrêter si fourmillements persistants."
+      ],
+      "erreurs_frequentes": [
+        "Tirer jusqu'à la douleur",
+        "Aller vite"
+      ],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 2,
+      "sources": [
+        "neurodynamique-basson-2017"
+      ],
+      "utilise_dans": [
+        "sciatique"
+      ]
+    },
+    {
+      "id": "etirement-piriforme",
+      "nom": "Étirement du piriforme (fessier profond)",
+      "alias": [],
+      "zones": [
+        "hanche",
+        "rachis-lombaire"
+      ],
+      "categorie": "etirement",
+      "niveau": 1,
+      "objectif": "Détendre les fessiers profonds.",
+      "position_depart": "Allongé sur le dos, cheville posée sur le genou opposé (figure 4).",
+      "etapes": [
+        "Tirer doucement la cuisse d'appui vers la poitrine.",
+        "Sentir l'étirement dans la fesse."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": null,
+        "duree_s": 30,
+        "frequence": "1 à 2 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Tapis"
+      ],
+      "contre_indications": [
+        "Prothèse totale de hanche récente (voie postérieure) : flexion + rotation à éviter."
+      ],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Forcer sur le genou"
+      ],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 2,
+      "sources": [],
+      "utilise_dans": [
+        "routine-retour-au-calme"
+      ]
+    },
+    {
+      "id": "etirement-flechisseurs-hanche",
+      "nom": "Étirement des fléchisseurs de hanche (fente à genou)",
+      "alias": [],
+      "zones": [
+        "hanche",
+        "rachis-lombaire"
+      ],
+      "categorie": "etirement",
+      "niveau": 1,
+      "objectif": "Gagner en extension de hanche (position assise prolongée).",
+      "position_depart": "Un genou au sol (sur un coussin), l'autre pied devant.",
+      "etapes": [
+        "Rentrer le bassin (rétroversion) et serrer la fesse du côté du genou au sol.",
+        "Avancer légèrement le bassin."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": null,
+        "duree_s": 30,
+        "frequence": "1 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Coussin"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Creuser le dos au lieu d'étirer la hanche"
+      ],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 2,
+      "sources": [],
+      "utilise_dans": [
+        "douleur-posturale-bureau",
+        "coxarthrose",
+        "pauses-bureau"
+      ]
+    },
+    {
+      "id": "etirement-ischio-allonge",
+      "nom": "Étirement des ischio-jambiers allongé",
+      "alias": [],
+      "zones": [
+        "ischio-jambiers",
+        "genou"
+      ],
+      "categorie": "etirement",
+      "niveau": 1,
+      "objectif": "Souplesse de l'arrière de la cuisse.",
+      "position_depart": "Allongé sur le dos, une sangle sous le pied.",
+      "etapes": [
+        "Lever la jambe tendue avec la sangle jusqu'à une tension modérée.",
+        "Tenir, relâcher."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": null,
+        "duree_s": 30,
+        "frequence": "1 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Sangle ou serviette"
+      ],
+      "contre_indications": [
+        "Lésion aiguë des ischio-jambiers (première semaine) : pas d'étirement forcé."
+      ],
+      "precautions": [
+        "Si fourmillements dans le pied : tension sur le nerf, réduire l'amplitude."
+      ],
+      "erreurs_frequentes": [
+        "Rebonds"
+      ],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 2,
+      "sources": [],
+      "utilise_dans": [
+        "routine-retour-au-calme"
+      ]
+    },
+    {
+      "id": "ouverture-livre",
+      "nom": "Ouverture du livre (rotation thoracique)",
+      "alias": [
+        "Open book"
+      ],
+      "zones": [
+        "rachis-thoracique",
+        "epaule"
+      ],
+      "categorie": "mobilite",
+      "niveau": 1,
+      "objectif": "Mobilité en rotation du haut du dos.",
+      "position_depart": "Allongé sur le côté, genoux fléchis à 90°, bras tendus devant l'un sur l'autre.",
+      "etapes": [
+        "Ouvrir le bras du dessus vers l'arrière en suivant la main des yeux.",
+        "Genoux restent collés au sol."
+      ],
+      "dosage": {
+        "series": 2,
+        "repetitions": "10 par côté",
+        "duree_s": null,
+        "frequence": "1 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Tapis",
+        "Coussin sous la tête"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Genoux qui décollent"
+      ],
+      "progression": null,
+      "regression": "rotation-lombaire-allonge",
+      "douleur_max_toleree": 2,
+      "sources": [],
+      "utilise_dans": [
+        "cervicalgie-commune",
+        "douleur-posturale-bureau",
+        "routine-echauffement-dynamique"
+      ]
+    },
+    {
+      "id": "extension-thoracique-chaise",
+      "nom": "Extension thoracique sur dossier de chaise",
+      "alias": [],
+      "zones": [
+        "rachis-thoracique",
+        "rachis-cervical"
+      ],
+      "categorie": "mobilite",
+      "niveau": 1,
+      "objectif": "Contrer la position voûtée (travail sur écran).",
+      "position_depart": "Assis, haut du dos contre le haut du dossier, mains derrière la tête.",
+      "etapes": [
+        "Se pencher doucement en arrière au-dessus du dossier.",
+        "Revenir. Changer de hauteur en glissant sur la chaise."
+      ],
+      "dosage": {
+        "series": 2,
+        "repetitions": "8 à 10",
+        "duree_s": null,
+        "frequence": "Plusieurs fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Chaise à dossier"
+      ],
+      "contre_indications": [
+        "Ostéoporose sévère."
+      ],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Tirer sur la nuque"
+      ],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 2,
+      "sources": [],
+      "utilise_dans": [
+        "cervicalgie-commune",
+        "douleur-posturale-bureau",
+        "pauses-bureau"
+      ]
+    },
+    {
+      "id": "rouleau-thoracique",
+      "nom": "Extension thoracique sur rouleau",
+      "alias": [],
+      "zones": [
+        "rachis-thoracique"
+      ],
+      "categorie": "auto-massage",
+      "niveau": 1,
+      "objectif": "Mobilité du haut du dos, récupération.",
+      "position_depart": "Allongé sur le dos, rouleau en travers sous le haut du dos, mains derrière la tête.",
+      "etapes": [
+        "Laisser le haut du dos s'enrouler sur le rouleau.",
+        "Déplacer le rouleau de quelques cm, sans aller sur le bas du dos."
+      ],
+      "dosage": {
+        "series": 1,
+        "repetitions": null,
+        "duree_s": 60,
+        "frequence": "1 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Rouleau de massage"
+      ],
+      "contre_indications": [
+        "Ostéoporose."
+      ],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Rouler sur les lombaires"
+      ],
+      "progression": null,
+      "regression": "extension-thoracique-chaise",
+      "douleur_max_toleree": 2,
+      "sources": [
+        "wiewelhove-2019"
+      ],
+      "utilise_dans": [
+        "douleur-posturale-bureau",
+        "routine-auto-massage"
+      ]
+    },
+    {
+      "id": "retraction-menton",
+      "nom": "Rétraction du menton (double menton)",
+      "alias": [
+        "Chin tuck"
+      ],
+      "zones": [
+        "rachis-cervical"
+      ],
+      "categorie": "controle-moteur",
+      "niveau": 1,
+      "objectif": "Corriger la tête projetée en avant, soulager les cervicales.",
+      "position_depart": "Assis ou debout, regard horizontal.",
+      "etapes": [
+        "Reculer la tête comme pour faire un double menton, sans baisser le regard.",
+        "Tenir 3 à 5 s, relâcher."
+      ],
+      "dosage": {
+        "series": 2,
+        "repetitions": "10",
+        "duree_s": null,
+        "frequence": "Plusieurs fois/jour",
+        "repos_s": null
+      },
+      "materiel": [],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Baisser la tête",
+        "Serrer la mâchoire"
+      ],
+      "progression": "flexion-cranio-cervicale",
+      "regression": null,
+      "douleur_max_toleree": 2,
+      "sources": [
+        "jospt-neck-2017"
+      ],
+      "utilise_dans": [
+        "cervicalgie-commune",
+        "cephalee-cervicogenique",
+        "cervicalgie-radiculaire",
+        "douleur-posturale-bureau",
+        "pauses-bureau"
+      ]
+    },
+    {
+      "id": "flexion-cranio-cervicale",
+      "nom": "Renforcement des fléchisseurs profonds du cou (allongé)",
+      "alias": [
+        "Deep neck flexor"
+      ],
+      "zones": [
+        "rachis-cervical"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Endurance des muscles profonds du cou (cervicalgie chronique, céphalée cervicogénique).",
+      "position_depart": "Allongé sur le dos, genoux fléchis, serviette roulée sous la nuque.",
+      "etapes": [
+        "Faire un petit « oui » de la tête (menton vers la gorge) en écrasant doucement la serviette.",
+        "Les muscles de l'avant du cou en surface restent relâchés.",
+        "Tenir 10 s."
+      ],
+      "dosage": {
+        "series": 1,
+        "repetitions": "10 x 10 s",
+        "duree_s": null,
+        "frequence": "1 à 2 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Serviette"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Soulever la tête",
+        "Contracter fort les muscles superficiels"
+      ],
+      "progression": "isometrie-cervicale",
+      "regression": "retraction-menton",
+      "douleur_max_toleree": 2,
+      "sources": [
+        "jospt-neck-2017",
+        "jull-2002"
+      ],
+      "utilise_dans": [
+        "cervicalgie-commune",
+        "cephalee-cervicogenique",
+        "cervicalgie-radiculaire"
+      ]
+    },
+    {
+      "id": "rotation-cervicale-active",
+      "nom": "Rotation active de la tête",
+      "alias": [],
+      "zones": [
+        "rachis-cervical"
+      ],
+      "categorie": "mobilite",
+      "niveau": 1,
+      "objectif": "Maintenir la mobilité du cou (torticolis, raideur).",
+      "position_depart": "Assis, dos droit.",
+      "etapes": [
+        "Tourner lentement la tête d'un côté dans l'amplitude confortable, revenir, puis l'autre côté."
+      ],
+      "dosage": {
+        "series": 2,
+        "repetitions": "10 par côté",
+        "duree_s": null,
+        "frequence": "Plusieurs fois/jour",
+        "repos_s": null
+      },
+      "materiel": [],
+      "contre_indications": [
+        "Vertiges, troubles de la vue ou de la parole pendant le mouvement : arrêter et consulter en urgence."
+      ],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Forcer en fin d'amplitude"
+      ],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 3,
+      "sources": [
+        "jospt-neck-2017"
+      ],
+      "utilise_dans": [
+        "cervicalgie-commune"
+      ]
+    },
+    {
+      "id": "inclinaison-cervicale-active",
+      "nom": "Inclinaison latérale active de la tête",
+      "alias": [],
+      "zones": [
+        "rachis-cervical"
+      ],
+      "categorie": "mobilite",
+      "niveau": 1,
+      "objectif": "Mobilité latérale du cou.",
+      "position_depart": "Assis, épaules relâchées.",
+      "etapes": [
+        "Pencher l'oreille vers l'épaule sans lever l'épaule.",
+        "Revenir et alterner."
+      ],
+      "dosage": {
+        "series": 2,
+        "repetitions": "10 par côté",
+        "duree_s": null,
+        "frequence": "Plusieurs fois/jour",
+        "repos_s": null
+      },
+      "materiel": [],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Tourner la tête en même temps"
+      ],
+      "progression": "etirement-trapeze-superieur",
+      "regression": null,
+      "douleur_max_toleree": 3,
+      "sources": [],
+      "utilise_dans": [
+        "cervicalgie-commune"
+      ]
+    },
+    {
+      "id": "isometrie-cervicale",
+      "nom": "Isométrie cervicale contre la main",
+      "alias": [],
+      "zones": [
+        "rachis-cervical"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Renforcer le cou sans mouvement.",
+      "position_depart": "Assis, une main sur le front (puis sur la tempe, puis derrière la tête).",
+      "etapes": [
+        "Pousser la tête contre la main à environ 30 % de la force, sans bouger.",
+        "Tenir 5 à 10 s dans chaque direction."
+      ],
+      "dosage": {
+        "series": 1,
+        "repetitions": "5 par direction",
+        "duree_s": null,
+        "frequence": "1 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Pousser trop fort"
+      ],
+      "progression": null,
+      "regression": "flexion-cranio-cervicale",
+      "douleur_max_toleree": 2,
+      "sources": [
+        "jospt-neck-2017"
+      ],
+      "utilise_dans": [
+        "cervicalgie-commune"
+      ]
+    },
+    {
+      "id": "etirement-trapeze-superieur",
+      "nom": "Étirement du trapèze supérieur",
+      "alias": [],
+      "zones": [
+        "rachis-cervical",
+        "epaule"
+      ],
+      "categorie": "etirement",
+      "niveau": 1,
+      "objectif": "Détendre le haut des épaules.",
+      "position_depart": "Assis, une main sous la fesse (pour fixer l'épaule).",
+      "etapes": [
+        "Pencher la tête du côté opposé, aider très légèrement avec l'autre main.",
+        "Tenir en respirant."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": null,
+        "duree_s": 30,
+        "frequence": "1 à 2 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Chaise"
+      ],
+      "contre_indications": [],
+      "precautions": [
+        "Fourmillements dans le bras : réduire l'amplitude."
+      ],
+      "erreurs_frequentes": [
+        "Tirer fort sur la tête"
+      ],
+      "progression": null,
+      "regression": "inclinaison-cervicale-active",
+      "douleur_max_toleree": 2,
+      "sources": [],
+      "utilise_dans": [
+        "cephalee-cervicogenique",
+        "douleur-posturale-bureau"
+      ]
+    },
+    {
+      "id": "etirement-elevateur-scapula",
+      "nom": "Étirement de l'élévateur de la scapula",
+      "alias": [],
+      "zones": [
+        "rachis-cervical",
+        "epaule"
+      ],
+      "categorie": "etirement",
+      "niveau": 1,
+      "objectif": "Détendre l'arrière-côté du cou.",
+      "position_depart": "Assis, une main sous la fesse.",
+      "etapes": [
+        "Tourner la tête de 45° du côté opposé puis regarder vers l'aisselle.",
+        "Aider légèrement avec la main sur l'arrière du crâne."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": null,
+        "duree_s": 30,
+        "frequence": "1 à 2 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Chaise"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Forcer"
+      ],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 2,
+      "sources": [],
+      "utilise_dans": [
+        "cephalee-cervicogenique"
+      ]
+    },
+    {
+      "id": "roulement-epaules",
+      "nom": "Haussement et roulement des épaules",
+      "alias": [],
+      "zones": [
+        "rachis-cervical",
+        "epaule"
+      ],
+      "categorie": "mobilite",
+      "niveau": 1,
+      "objectif": "Détente, pause active au bureau.",
+      "position_depart": "Assis ou debout.",
+      "etapes": [
+        "Monter les épaules vers les oreilles, les rouler vers l'arrière puis relâcher vers le bas."
+      ],
+      "dosage": {
+        "series": 2,
+        "repetitions": "10",
+        "duree_s": null,
+        "frequence": "Toutes les heures au bureau",
+        "repos_s": null
+      },
+      "materiel": [],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 2,
+      "sources": [],
+      "utilise_dans": [
+        "cervicalgie-commune",
+        "douleur-posturale-bureau",
+        "pauses-bureau"
+      ]
+    },
+    {
+      "id": "retraction-scapulaire",
+      "nom": "Serrage des omoplates",
+      "alias": [],
+      "zones": [
+        "epaule",
+        "rachis-thoracique"
+      ],
+      "categorie": "controle-moteur",
+      "niveau": 1,
+      "objectif": "Activer les muscles entre les omoplates, posture.",
+      "position_depart": "Assis ou debout, bras le long du corps.",
+      "etapes": [
+        "Rapprocher les omoplates vers l'arrière et légèrement vers le bas.",
+        "Tenir 5 s, relâcher."
+      ],
+      "dosage": {
+        "series": 2,
+        "repetitions": "10 à 15",
+        "duree_s": null,
+        "frequence": "1 à 2 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Hausser les épaules",
+        "Creuser le dos"
+      ],
+      "progression": "rowing-elastique",
+      "regression": null,
+      "douleur_max_toleree": 2,
+      "sources": [],
+      "utilise_dans": [
+        "cervicalgie-commune",
+        "cephalee-cervicogenique",
+        "cervicalgie-radiculaire",
+        "douleur-posturale-bureau",
+        "tendinopathie-coiffe",
+        "capsulite-retractile",
+        "instabilite-epaule",
+        "osteoporose",
+        "pauses-bureau"
+      ]
+    },
+    {
+      "id": "rowing-elastique",
+      "nom": "Tirage horizontal à l'élastique (rowing)",
+      "alias": [],
+      "zones": [
+        "epaule",
+        "rachis-thoracique"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Renforcer le haut du dos et stabilisateurs de l'omoplate.",
+      "position_depart": "Debout ou assis, élastique fixé devant à hauteur de poitrine.",
+      "etapes": [
+        "Tirer les coudes vers l'arrière en serrant les omoplates.",
+        "Revenir lentement (2 à 3 s)."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "12 à 15",
+        "duree_s": null,
+        "frequence": "3 fois/semaine",
+        "repos_s": 60
+      },
+      "materiel": [
+        "Élastique de résistance"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Hausser les épaules",
+        "Tirer avec les poignets"
+      ],
+      "progression": "face-pull",
+      "regression": "retraction-scapulaire",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "jospt-neck-2017"
+      ],
+      "utilise_dans": [
+        "cervicalgie-commune",
+        "cephalee-cervicogenique",
+        "cervicalgie-radiculaire",
+        "douleur-posturale-bureau",
+        "tendinopathie-coiffe",
+        "rupture-coiffe-degenerative",
+        "instabilite-epaule",
+        "post-op-epaule",
+        "epicondylalgie-laterale",
+        "osteoporose"
+      ]
+    },
+    {
+      "id": "face-pull",
+      "nom": "Face pull (tirage visage à l'élastique)",
+      "alias": [],
+      "zones": [
+        "epaule"
+      ],
+      "categorie": "renforcement",
+      "niveau": 2,
+      "objectif": "Renforcer rotateurs externes et arrière de l'épaule.",
+      "position_depart": "Debout, élastique fixé à hauteur des yeux, prise en pronation.",
+      "etapes": [
+        "Tirer vers le visage en écartant les mains, coudes hauts.",
+        "Finir les mains à hauteur des oreilles, revenir lentement."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "12 à 15",
+        "duree_s": null,
+        "frequence": "2 à 3 fois/semaine",
+        "repos_s": 60
+      },
+      "materiel": [
+        "Élastique"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Se cambrer"
+      ],
+      "progression": null,
+      "regression": "rowing-elastique",
+      "douleur_max_toleree": 3,
+      "sources": [],
+      "utilise_dans": [
+        "douleur-posturale-bureau",
+        "tendinopathie-coiffe"
+      ]
+    },
+    {
+      "id": "pendule-codman",
+      "nom": "Pendule (Codman)",
+      "alias": [],
+      "zones": [
+        "epaule"
+      ],
+      "categorie": "mobilite",
+      "niveau": 1,
+      "objectif": "Mobiliser l'épaule douloureuse sans effort musculaire.",
+      "position_depart": "Penché en avant, main valide appuyée sur une table, bras douloureux pendant.",
+      "etapes": [
+        "Laisser le bras pendre, faire de petits cercles avec le corps (le bras suit passivement).",
+        "Changer de sens."
+      ],
+      "dosage": {
+        "series": 2,
+        "repetitions": null,
+        "duree_s": 60,
+        "frequence": "2 à 4 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Table"
+      ],
+      "contre_indications": [],
+      "precautions": [
+        "Utilisé souvent en début de rééducation post-opératoire, selon protocole du chirurgien."
+      ],
+      "erreurs_frequentes": [
+        "Faire le mouvement avec les muscles de l'épaule"
+      ],
+      "progression": "flexion-baton-allonge",
+      "regression": null,
+      "douleur_max_toleree": 2,
+      "sources": [],
+      "utilise_dans": [
+        "tendinopathie-coiffe",
+        "capsulite-retractile",
+        "post-op-epaule"
+      ]
+    },
+    {
+      "id": "flexion-baton-allonge",
+      "nom": "Élévation assistée avec bâton (allongé)",
+      "alias": [],
+      "zones": [
+        "epaule"
+      ],
+      "categorie": "mobilite",
+      "niveau": 1,
+      "objectif": "Gagner de l'amplitude en élévation avec l'aide de l'autre bras.",
+      "position_depart": "Allongé sur le dos, bâton tenu à deux mains.",
+      "etapes": [
+        "Monter le bâton au-dessus de la tête, le bras sain guide le mouvement.",
+        "Redescendre lentement."
+      ],
+      "dosage": {
+        "series": 2,
+        "repetitions": "10",
+        "duree_s": null,
+        "frequence": "2 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Bâton"
+      ],
+      "contre_indications": [],
+      "precautions": [
+        "Capsulite en phase très douloureuse : rester dans l'amplitude sans douleur forte."
+      ],
+      "erreurs_frequentes": [
+        "Se cambrer"
+      ],
+      "progression": "glissement-mur",
+      "regression": "pendule-codman",
+      "douleur_max_toleree": 3,
+      "sources": [],
+      "utilise_dans": [
+        "rupture-coiffe-degenerative",
+        "capsulite-retractile",
+        "post-op-epaule"
+      ]
+    },
+    {
+      "id": "rotation-externe-baton",
+      "nom": "Rotation externe assistée avec bâton",
+      "alias": [],
+      "zones": [
+        "epaule"
+      ],
+      "categorie": "mobilite",
+      "niveau": 1,
+      "objectif": "Gagner de la rotation externe (capsulite, post-opératoire selon protocole).",
+      "position_depart": "Allongé ou debout, coude collé au corps à 90°, bâton dans les deux mains.",
+      "etapes": [
+        "Le bras sain pousse le bâton pour tourner l'avant-bras douloureux vers l'extérieur.",
+        "Revenir."
+      ],
+      "dosage": {
+        "series": 2,
+        "repetitions": "10",
+        "duree_s": null,
+        "frequence": "2 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Bâton"
+      ],
+      "contre_indications": [
+        "Post-opératoire de l'épaule : uniquement si autorisé par le chirurgien (souvent limité en rotation externe)."
+      ],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Décoller le coude"
+      ],
+      "progression": "rotation-externe-elastique",
+      "regression": null,
+      "douleur_max_toleree": 3,
+      "sources": [],
+      "utilise_dans": [
+        "capsulite-retractile",
+        "post-op-epaule"
+      ]
+    },
+    {
+      "id": "glissement-mur",
+      "nom": "Glissement des mains au mur (wall slide)",
+      "alias": [
+        "Wall slide"
+      ],
+      "zones": [
+        "epaule"
+      ],
+      "categorie": "mobilite",
+      "niveau": 1,
+      "objectif": "Élévation active assistée de l'épaule.",
+      "position_depart": "Face au mur, avant-bras ou mains sur le mur (ou serviette sous les mains).",
+      "etapes": [
+        "Faire glisser les mains vers le haut le plus loin possible sans hausser l'épaule.",
+        "Redescendre lentement."
+      ],
+      "dosage": {
+        "series": 2,
+        "repetitions": "10",
+        "duree_s": null,
+        "frequence": "1 à 2 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Mur",
+        "Serviette"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Hausser les épaules"
+      ],
+      "progression": "elevation-plan-scapula",
+      "regression": "flexion-baton-allonge",
+      "douleur_max_toleree": 3,
+      "sources": [],
+      "utilise_dans": [
+        "tendinopathie-coiffe",
+        "rupture-coiffe-degenerative",
+        "capsulite-retractile",
+        "post-op-epaule"
+      ]
+    },
+    {
+      "id": "isometrie-rotation-externe",
+      "nom": "Isométrie en rotation externe contre un mur",
+      "alias": [],
+      "zones": [
+        "epaule"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Charger la coiffe des rotateurs quand le mouvement est douloureux (effet antalgique possible).",
+      "position_depart": "Debout, coude plié à 90° collé au corps, dos de la main contre un mur ou cadre de porte.",
+      "etapes": [
+        "Pousser vers l'extérieur contre le mur, sans mouvement, à environ 30 à 50 % de la force.",
+        "Tenir 30 à 45 s."
+      ],
+      "dosage": {
+        "series": 5,
+        "repetitions": null,
+        "duree_s": 30,
+        "frequence": "1 à 2 fois/jour",
+        "repos_s": 60
+      },
+      "materiel": [
+        "Mur"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Pousser trop fort",
+        "Décoller le coude"
+      ],
+      "progression": "rotation-externe-elastique",
+      "regression": null,
+      "douleur_max_toleree": 3,
+      "sources": [
+        "littlewood-2016"
+      ],
+      "utilise_dans": [
+        "tendinopathie-coiffe",
+        "instabilite-epaule"
+      ]
+    },
+    {
+      "id": "rotation-externe-elastique",
+      "nom": "Rotation externe à l'élastique",
+      "alias": [],
+      "zones": [
+        "epaule"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Renforcer les rotateurs externes (sous-épineux, petit rond).",
+      "position_depart": "Debout, coude plié à 90° collé au corps (serviette roulée sous le bras), élastique dans la main.",
+      "etapes": [
+        "Tourner l'avant-bras vers l'extérieur.",
+        "Revenir lentement en 3 s."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "10 à 15",
+        "duree_s": null,
+        "frequence": "3 fois/semaine (ou tous les jours en charge légère)",
+        "repos_s": 60
+      },
+      "materiel": [
+        "Élastique",
+        "Serviette"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Décoller le coude",
+        "Tourner le tronc"
+      ],
+      "progression": "rotation-externe-allonge-cote",
+      "regression": "isometrie-rotation-externe",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "littlewood-2016",
+        "lewis-2016-rcrsp"
+      ],
+      "utilise_dans": [
+        "tendinopathie-coiffe",
+        "rupture-coiffe-degenerative",
+        "capsulite-retractile",
+        "instabilite-epaule",
+        "post-op-epaule"
+      ]
+    },
+    {
+      "id": "rotation-externe-allonge-cote",
+      "nom": "Rotation externe allongé sur le côté avec haltère",
+      "alias": [],
+      "zones": [
+        "epaule"
+      ],
+      "categorie": "renforcement",
+      "niveau": 2,
+      "objectif": "Renforcement des rotateurs externes en charge progressive.",
+      "position_depart": "Allongé sur le côté sain, coude à 90° posé sur la hanche, petit haltère.",
+      "etapes": [
+        "Lever l'haltère en tournant l'avant-bras vers le plafond.",
+        "Redescendre lentement."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "8 à 15",
+        "duree_s": null,
+        "frequence": "3 fois/semaine",
+        "repos_s": 60
+      },
+      "materiel": [
+        "Haltère léger (0,5 à 3 kg)"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Rouler le tronc en arrière"
+      ],
+      "progression": "rotation-externe-90-abduction",
+      "regression": "rotation-externe-elastique",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "lewis-2016-rcrsp"
+      ],
+      "utilise_dans": [
+        "tendinopathie-coiffe",
+        "instabilite-epaule"
+      ]
+    },
+    {
+      "id": "rotation-externe-90-abduction",
+      "nom": "Rotation externe bras à 90° d'abduction (élastique)",
+      "alias": [],
+      "zones": [
+        "epaule"
+      ],
+      "categorie": "renforcement",
+      "niveau": 3,
+      "objectif": "Renforcement dans la position des sports de lancer (réathlétisation).",
+      "position_depart": "Debout, bras écarté à 90°, coude à 90°, élastique fixé devant.",
+      "etapes": [
+        "Tourner l'avant-bras vers le haut (position d'armé).",
+        "Revenir lentement."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "10 à 15",
+        "duree_s": null,
+        "frequence": "2 à 3 fois/semaine",
+        "repos_s": 60
+      },
+      "materiel": [
+        "Élastique"
+      ],
+      "contre_indications": [
+        "Instabilité antérieure non stabilisée (position d'appréhension)."
+      ],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Coude qui descend"
+      ],
+      "progression": null,
+      "regression": "rotation-externe-allonge-cote",
+      "douleur_max_toleree": 3,
+      "sources": [],
+      "utilise_dans": [
+        "tendinopathie-coiffe",
+        "instabilite-epaule"
+      ]
+    },
+    {
+      "id": "rotation-interne-elastique",
+      "nom": "Rotation interne à l'élastique",
+      "alias": [],
+      "zones": [
+        "epaule"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Renforcer les rotateurs internes (sous-scapulaire).",
+      "position_depart": "Debout, coude à 90° collé au corps, élastique fixé sur le côté du bras.",
+      "etapes": [
+        "Ramener l'avant-bras vers le ventre.",
+        "Revenir lentement."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "10 à 15",
+        "duree_s": null,
+        "frequence": "3 fois/semaine",
+        "repos_s": 60
+      },
+      "materiel": [
+        "Élastique"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Décoller le coude"
+      ],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 3,
+      "sources": [],
+      "utilise_dans": [
+        "tendinopathie-coiffe",
+        "instabilite-epaule",
+        "post-op-epaule"
+      ]
+    },
+    {
+      "id": "elevation-plan-scapula",
+      "nom": "Élévation dans le plan de l'omoplate (scaption)",
+      "alias": [
+        "Scaption"
+      ],
+      "zones": [
+        "epaule"
+      ],
+      "categorie": "renforcement",
+      "niveau": 2,
+      "objectif": "Renforcer deltoïde et sus-épineux dans un plan bien toléré.",
+      "position_depart": "Debout, bras à 30° vers l'avant (entre devant et côté), pouces vers le haut.",
+      "etapes": [
+        "Lever les bras jusqu'à hauteur d'épaules (puis plus haut si non douloureux).",
+        "Redescendre en 3 s."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "8 à 15",
+        "duree_s": null,
+        "frequence": "3 fois/semaine",
+        "repos_s": 60
+      },
+      "materiel": [
+        "Haltères légers ou bouteilles d'eau"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Hausser les épaules",
+        "Aller trop haut trop tôt"
+      ],
+      "progression": "developpe-epaules",
+      "regression": "glissement-mur",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "lewis-2016-rcrsp"
+      ],
+      "utilise_dans": [
+        "tendinopathie-coiffe",
+        "rupture-coiffe-degenerative",
+        "capsulite-retractile",
+        "instabilite-epaule",
+        "post-op-epaule"
+      ]
+    },
+    {
+      "id": "developpe-epaules",
+      "nom": "Développé au-dessus de la tête (haltères)",
+      "alias": [],
+      "zones": [
+        "epaule"
+      ],
+      "categorie": "renforcement",
+      "niveau": 3,
+      "objectif": "Renforcement fonctionnel en élévation complète (fin de rééducation).",
+      "position_depart": "Assis ou debout, haltères à hauteur d'épaules.",
+      "etapes": [
+        "Pousser au-dessus de la tête, redescendre lentement."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "8 à 12",
+        "duree_s": null,
+        "frequence": "2 à 3 fois/semaine",
+        "repos_s": 90
+      },
+      "materiel": [
+        "Haltères"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Cambrer le dos"
+      ],
+      "progression": null,
+      "regression": "elevation-plan-scapula",
+      "douleur_max_toleree": 3,
+      "sources": [],
+      "utilise_dans": [
+        "tendinopathie-coiffe"
+      ]
+    },
+    {
+      "id": "pompe-mur-plus",
+      "nom": "Pompe au mur avec protraction (push-up plus)",
+      "alias": [],
+      "zones": [
+        "epaule"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Renforcer le dentelé antérieur (stabilité de l'omoplate).",
+      "position_depart": "Debout face au mur, mains à hauteur d'épaules.",
+      "etapes": [
+        "Faire une pompe au mur.",
+        "En fin de poussée, pousser encore pour écarter les omoplates (dos s'arrondit légèrement)."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "10 à 15",
+        "duree_s": null,
+        "frequence": "3 fois/semaine",
+        "repos_s": 60
+      },
+      "materiel": [
+        "Mur"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Hausser les épaules"
+      ],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 3,
+      "sources": [],
+      "utilise_dans": [
+        "tendinopathie-coiffe",
+        "rupture-coiffe-degenerative",
+        "instabilite-epaule"
+      ]
+    },
+    {
+      "id": "ytw-ventre",
+      "nom": "Y-T-W allongé sur le ventre",
+      "alias": [],
+      "zones": [
+        "epaule",
+        "rachis-thoracique"
+      ],
+      "categorie": "renforcement",
+      "niveau": 2,
+      "objectif": "Renforcer trapèzes moyens/inférieurs et arrière d'épaule.",
+      "position_depart": "Allongé sur le ventre, front sur une serviette.",
+      "etapes": [
+        "Lever les bras en forme de Y (pouces vers le haut), tenir 2 s.",
+        "Puis en T, puis en W (coudes pliés).",
+        "Garder les épaules loin des oreilles."
+      ],
+      "dosage": {
+        "series": 2,
+        "repetitions": "8 par lettre",
+        "duree_s": null,
+        "frequence": "3 fois/semaine",
+        "repos_s": 60
+      },
+      "materiel": [
+        "Tapis"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Lever la tête",
+        "Hausser les épaules"
+      ],
+      "progression": null,
+      "regression": "retraction-scapulaire",
+      "douleur_max_toleree": 3,
+      "sources": [],
+      "utilise_dans": [
+        "cervicalgie-commune",
+        "douleur-posturale-bureau",
+        "tendinopathie-coiffe"
+      ]
+    },
+    {
+      "id": "etirement-transversal-epaule",
+      "nom": "Étirement transversal de l'épaule (bras croisé)",
+      "alias": [
+        "Cross-body stretch"
+      ],
+      "zones": [
+        "epaule"
+      ],
+      "categorie": "etirement",
+      "niveau": 1,
+      "objectif": "Étirer l'arrière de l'épaule (capsule postérieure).",
+      "position_depart": "Debout ou allongé.",
+      "etapes": [
+        "Amener le bras devant la poitrine avec l'autre main au-dessus du coude.",
+        "Tenir 30 s."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": null,
+        "duree_s": 30,
+        "frequence": "1 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Tourner le tronc"
+      ],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 2,
+      "sources": [],
+      "utilise_dans": [
+        "capsulite-retractile"
+      ]
+    },
+    {
+      "id": "isometrie-extenseurs-poignet",
+      "nom": "Isométrie des extenseurs du poignet",
+      "alias": [],
+      "zones": [
+        "coude",
+        "poignet"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Charger le tendon de l'épicondyle quand le mouvement est douloureux.",
+      "position_depart": "Assis, avant-bras posé sur une table, paume vers le bas, poignet dans le vide.",
+      "etapes": [
+        "Garder le poignet droit pendant que l'autre main appuie vers le bas (ou tenir un poids).",
+        "Tenir 30 à 45 s."
+      ],
+      "dosage": {
+        "series": 5,
+        "repetitions": null,
+        "duree_s": 45,
+        "frequence": "1 à 2 fois/jour",
+        "repos_s": 60
+      },
+      "materiel": [
+        "Table"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Plier le coude"
+      ],
+      "progression": "extension-poignet-excentrique",
+      "regression": null,
+      "douleur_max_toleree": 3,
+      "sources": [
+        "coombes-2015"
+      ],
+      "utilise_dans": [
+        "epicondylalgie-laterale"
+      ]
+    },
+    {
+      "id": "extension-poignet-excentrique",
+      "nom": "Extension du poignet lente (excentrique) avec haltère",
+      "alias": [],
+      "zones": [
+        "coude",
+        "poignet"
+      ],
+      "categorie": "renforcement",
+      "niveau": 2,
+      "objectif": "Renforcement progressif des extenseurs (épicondylalgie latérale, « tennis elbow »).",
+      "position_depart": "Assis, avant-bras sur la cuisse ou une table, paume vers le bas, haltère léger.",
+      "etapes": [
+        "Monter le poignet en s'aidant de l'autre main.",
+        "Redescendre lentement seul en 3 à 4 s."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "15",
+        "duree_s": null,
+        "frequence": "1 fois/jour, 6 à 12 semaines",
+        "repos_s": 60,
+        "note": "Augmenter le poids quand 3 x 15 deviennent faciles."
+      },
+      "materiel": [
+        "Haltère 0,5 à 3 kg ou bouteille"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Coude tendu en l'air",
+        "Descente rapide"
+      ],
+      "progression": "torsion-barre-flexible",
+      "regression": "isometrie-extenseurs-poignet",
+      "douleur_max_toleree": 4,
+      "sources": [
+        "coombes-2015",
+        "cullinane-2014"
+      ],
+      "utilise_dans": [
+        "epicondylalgie-laterale"
+      ]
+    },
+    {
+      "id": "torsion-barre-flexible",
+      "nom": "Torsion de barre flexible (Tyler twist)",
+      "alias": [],
+      "zones": [
+        "coude",
+        "poignet"
+      ],
+      "categorie": "renforcement",
+      "niveau": 2,
+      "objectif": "Excentrique des extenseurs du poignet avec barre flexible.",
+      "position_depart": "Debout, barre flexible tenue verticalement devant soi.",
+      "etapes": [
+        "Tordre la barre avec la main saine, poignet douloureux en extension.",
+        "Amener la barre à l'horizontale et laisser le poignet douloureux se dérouler lentement."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "15",
+        "duree_s": null,
+        "frequence": "1 fois/jour",
+        "repos_s": 60
+      },
+      "materiel": [
+        "Barre flexible (FlexBar)"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [],
+      "progression": null,
+      "regression": "extension-poignet-excentrique",
+      "douleur_max_toleree": 4,
+      "sources": [
+        "tyler-2010"
+      ],
+      "utilise_dans": [
+        "epicondylalgie-laterale"
+      ]
+    },
+    {
+      "id": "flexion-poignet-excentrique",
+      "nom": "Flexion du poignet lente (excentrique)",
+      "alias": [],
+      "zones": [
+        "coude",
+        "poignet"
+      ],
+      "categorie": "renforcement",
+      "niveau": 2,
+      "objectif": "Renforcer les fléchisseurs (épitrochléite, « golfer's elbow »).",
+      "position_depart": "Assis, avant-bras sur la cuisse, paume vers le haut, haltère léger.",
+      "etapes": [
+        "Monter le poignet avec l'aide de l'autre main, redescendre lentement seul."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "15",
+        "duree_s": null,
+        "frequence": "1 fois/jour",
+        "repos_s": 60
+      },
+      "materiel": [
+        "Haltère léger"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 4,
+      "sources": [],
+      "utilise_dans": [
+        "epicondylalgie-mediale"
+      ]
+    },
+    {
+      "id": "prono-supination",
+      "nom": "Prono-supination avec haltère ou marteau",
+      "alias": [],
+      "zones": [
+        "coude",
+        "poignet"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Renforcer la rotation de l'avant-bras.",
+      "position_depart": "Assis, avant-bras sur la cuisse, poignet dans le vide, marteau tenu par le manche.",
+      "etapes": [
+        "Tourner lentement la paume vers le haut puis vers le bas.",
+        "Plus la main est loin de la tête du marteau, plus c'est dur."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "10 à 15",
+        "duree_s": null,
+        "frequence": "3 à 5 fois/semaine",
+        "repos_s": 60
+      },
+      "materiel": [
+        "Marteau ou haltère"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 3,
+      "sources": [],
+      "utilise_dans": [
+        "epicondylalgie-laterale",
+        "epicondylalgie-mediale"
+      ]
+    },
+    {
+      "id": "serrage-balle",
+      "nom": "Serrage de balle (préhension)",
+      "alias": [],
+      "zones": [
+        "poignet",
+        "main"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Force de préhension.",
+      "position_depart": "Assis, balle souple dans la main.",
+      "etapes": [
+        "Serrer 3 à 5 s, relâcher."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "10",
+        "duree_s": null,
+        "frequence": "1 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Balle souple"
+      ],
+      "contre_indications": [],
+      "precautions": [
+        "Épicondylalgie : serrage fort souvent douloureux, adapter."
+      ],
+      "erreurs_frequentes": [],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 3,
+      "sources": [],
+      "utilise_dans": [
+        "epicondylalgie-laterale",
+        "epicondylalgie-mediale",
+        "de-quervain"
+      ]
+    },
+    {
+      "id": "glissement-tendons-doigts",
+      "nom": "Glissement des tendons des doigts",
+      "alias": [
+        "Tendon gliding"
+      ],
+      "zones": [
+        "poignet",
+        "main"
+      ],
+      "categorie": "mobilite",
+      "niveau": 1,
+      "objectif": "Mobiliser les tendons fléchisseurs (canal carpien, post-immobilisation).",
+      "position_depart": "Assis, coude posé, main ouverte doigts tendus.",
+      "etapes": [
+        "Enchaîner 5 positions : main ouverte, crochet, poing, table (doigts tendus à 90°), poing droit.",
+        "Tenir chaque position 3 s."
+      ],
+      "dosage": {
+        "series": 1,
+        "repetitions": "5 à 10 cycles",
+        "duree_s": null,
+        "frequence": "3 à 5 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 2,
+      "sources": [
+        "has-canal-carpien"
+      ],
+      "utilise_dans": [
+        "canal-carpien",
+        "de-quervain"
+      ]
+    },
+    {
+      "id": "glissement-nerf-median",
+      "nom": "Glissement neural du nerf médian",
+      "alias": [],
+      "zones": [
+        "poignet",
+        "main",
+        "coude"
+      ],
+      "categorie": "neurodynamique",
+      "niveau": 1,
+      "objectif": "Mobiliser le nerf médian (canal carpien) sans le mettre en tension.",
+      "position_depart": "Debout, bras le long du corps.",
+      "etapes": [
+        "Écarter le bras sur le côté, poignet en extension, en inclinant la tête du même côté.",
+        "Puis plier le poignet en inclinant la tête de l'autre côté. Mouvement fluide."
+      ],
+      "dosage": {
+        "series": 2,
+        "repetitions": "10",
+        "duree_s": null,
+        "frequence": "2 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [],
+      "contre_indications": [],
+      "precautions": [
+        "Arrêter si fourmillements persistants après l'exercice."
+      ],
+      "erreurs_frequentes": [
+        "Tenir en tension"
+      ],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 2,
+      "sources": [
+        "neurodynamique-basson-2017"
+      ],
+      "utilise_dans": [
+        "cervicalgie-radiculaire",
+        "canal-carpien"
+      ]
+    },
+    {
+      "id": "etirement-extenseurs-poignet",
+      "nom": "Étirement des extenseurs du poignet",
+      "alias": [],
+      "zones": [
+        "coude",
+        "poignet"
+      ],
+      "categorie": "etirement",
+      "niveau": 1,
+      "objectif": "Détendre les muscles de l'avant-bras.",
+      "position_depart": "Bras tendu devant, paume vers le bas.",
+      "etapes": [
+        "Plier le poignet vers le bas avec l'autre main.",
+        "Tenir 30 s."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": null,
+        "duree_s": 30,
+        "frequence": "1 à 2 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Forcer"
+      ],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 2,
+      "sources": [],
+      "utilise_dans": [
+        "epicondylalgie-laterale"
+      ]
+    },
+    {
+      "id": "deviation-ulnaire-pouce",
+      "nom": "Mobilité et renforcement doux du pouce (De Quervain)",
+      "alias": [],
+      "zones": [
+        "poignet",
+        "main"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Charger progressivement les tendons du pouce après la phase douloureuse.",
+      "position_depart": "Avant-bras posé sur le côté, élastique fin autour du pouce et de l'index.",
+      "etapes": [
+        "Écarter le pouce contre l'élastique, revenir lentement."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "10 à 15",
+        "duree_s": null,
+        "frequence": "1 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Élastique fin"
+      ],
+      "contre_indications": [],
+      "precautions": [
+        "Pendant la phase aiguë, l'orthèse de repos est prioritaire."
+      ],
+      "erreurs_frequentes": [],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 3,
+      "sources": [],
+      "utilise_dans": [
+        "de-quervain"
+      ]
+    },
+    {
+      "id": "coquillage",
+      "nom": "Coquillage (clamshell)",
+      "alias": [
+        "Clamshell"
+      ],
+      "zones": [
+        "hanche"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Renforcer le moyen fessier et les rotateurs externes.",
+      "position_depart": "Allongé sur le côté, hanches et genoux fléchis, pieds joints.",
+      "etapes": [
+        "Ouvrir le genou du dessus sans faire basculer le bassin.",
+        "Redescendre lentement."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "12 à 20",
+        "duree_s": null,
+        "frequence": "3 à 5 fois/semaine",
+        "repos_s": 45
+      },
+      "materiel": [
+        "Tapis",
+        "Élastique (option)"
+      ],
+      "contre_indications": [],
+      "precautions": [
+        "Tendinopathie des fessiers : si douloureux, rester en isométrie."
+      ],
+      "erreurs_frequentes": [
+        "Bassin qui roule en arrière"
+      ],
+      "progression": "abduction-hanche-allonge",
+      "regression": null,
+      "douleur_max_toleree": 3,
+      "sources": [
+        "crossley-2018-sfp"
+      ],
+      "utilise_dans": [
+        "tendinopathie-fessiers",
+        "conflit-femoro-acetabulaire",
+        "syndrome-femoro-patellaire",
+        "syndrome-bandelette",
+        "osgood-schlatter"
+      ]
+    },
+    {
+      "id": "isometrie-abduction-hanche",
+      "nom": "Isométrie en abduction de hanche (allongé)",
+      "alias": [],
+      "zones": [
+        "hanche"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Charger les fessiers sans compression du tendon (tendinopathie du moyen fessier).",
+      "position_depart": "Allongé sur le dos, jambes tendues, élastique ou ceinture autour des genoux.",
+      "etapes": [
+        "Pousser les genoux vers l'extérieur contre la ceinture, sans mouvement.",
+        "Tenir 30 à 45 s."
+      ],
+      "dosage": {
+        "series": 5,
+        "repetitions": null,
+        "duree_s": 45,
+        "frequence": "1 fois/jour",
+        "repos_s": 60
+      },
+      "materiel": [
+        "Ceinture ou élastique"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [],
+      "progression": "coquillage",
+      "regression": null,
+      "douleur_max_toleree": 3,
+      "sources": [
+        "mellor-2018-leap"
+      ],
+      "utilise_dans": [
+        "tendinopathie-fessiers"
+      ]
+    },
+    {
+      "id": "abduction-hanche-allonge",
+      "nom": "Abduction de hanche allongé sur le côté",
+      "alias": [],
+      "zones": [
+        "hanche"
+      ],
+      "categorie": "renforcement",
+      "niveau": 2,
+      "objectif": "Renforcer le moyen fessier.",
+      "position_depart": "Allongé sur le côté, jambe du dessous fléchie, jambe du dessus tendue dans l'axe du corps.",
+      "etapes": [
+        "Lever la jambe légèrement en arrière, pointe du pied vers l'avant.",
+        "Redescendre lentement."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "10 à 15",
+        "duree_s": null,
+        "frequence": "3 fois/semaine",
+        "repos_s": 60
+      },
+      "materiel": [
+        "Tapis",
+        "Lest (option)"
+      ],
+      "contre_indications": [],
+      "precautions": [
+        "Tendinopathie des fessiers : éviter de croiser la jambe ; peut être douloureux au début."
+      ],
+      "erreurs_frequentes": [
+        "Jambe qui part vers l'avant"
+      ],
+      "progression": "marche-laterale-elastique",
+      "regression": "coquillage",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "crossley-2018-sfp"
+      ],
+      "utilise_dans": [
+        "tendinopathie-fessiers",
+        "coxarthrose",
+        "conflit-femoro-acetabulaire",
+        "prothese-hanche",
+        "syndrome-femoro-patellaire",
+        "syndrome-bandelette"
+      ]
+    },
+    {
+      "id": "marche-laterale-elastique",
+      "nom": "Marche latérale avec élastique (monster walk)",
+      "alias": [],
+      "zones": [
+        "hanche",
+        "genou"
+      ],
+      "categorie": "renforcement",
+      "niveau": 2,
+      "objectif": "Renforcer les abducteurs en charge, contrôle du genou.",
+      "position_depart": "Debout, élastique autour des genoux ou des chevilles, demi-flexion.",
+      "etapes": [
+        "Faire des pas latéraux en gardant l'élastique tendu et les genoux au-dessus des pieds."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "10 à 15 pas dans chaque sens",
+        "duree_s": null,
+        "frequence": "3 fois/semaine",
+        "repos_s": 60
+      },
+      "materiel": [
+        "Élastique en boucle"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Genoux qui rentrent",
+        "Tronc qui se balance"
+      ],
+      "progression": null,
+      "regression": "abduction-hanche-allonge",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "crossley-2018-sfp"
+      ],
+      "utilise_dans": [
+        "tendinopathie-fessiers",
+        "douleur-aine-sportif",
+        "syndrome-femoro-patellaire",
+        "syndrome-bandelette",
+        "routine-echauffement-dynamique"
+      ]
+    },
+    {
+      "id": "isometrie-adducteurs-ballon",
+      "nom": "Serrage de ballon entre les genoux (adducteurs)",
+      "alias": [],
+      "zones": [
+        "hanche",
+        "aine"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Charger les adducteurs sans douleur (pubalgie, douleur d'aine).",
+      "position_depart": "Allongé sur le dos, genoux fléchis, ballon entre les genoux.",
+      "etapes": [
+        "Serrer le ballon progressivement, tenir 10 à 30 s."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "5 x 10 à 30 s",
+        "duree_s": null,
+        "frequence": "1 fois/jour",
+        "repos_s": 30
+      },
+      "materiel": [
+        "Ballon ou coussin"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [],
+      "progression": "adducteurs-copenhague",
+      "regression": null,
+      "douleur_max_toleree": 3,
+      "sources": [
+        "doha-2015"
+      ],
+      "utilise_dans": [
+        "douleur-aine-sportif"
+      ]
+    },
+    {
+      "id": "adducteurs-copenhague",
+      "nom": "Copenhagen adduction (gainage latéral adducteurs)",
+      "alias": [],
+      "zones": [
+        "hanche",
+        "aine"
+      ],
+      "categorie": "renforcement",
+      "niveau": 2,
+      "objectif": "Renforcer fortement les adducteurs (prévention des douleurs d'aine).",
+      "position_depart": "Gainage latéral, jambe du dessus posée sur un banc (genou pour niveau 1, cheville pour niveau 2).",
+      "etapes": [
+        "Soulever le bassin, la jambe du dessous rejoint le banc.",
+        "Redescendre lentement."
+      ],
+      "dosage": {
+        "series": 1,
+        "repetitions": "3 à 15 par côté selon semaine",
+        "duree_s": null,
+        "frequence": "2 à 3 fois/semaine (1 fois en entretien)",
+        "repos_s": 60,
+        "note": "Protocole Harøy : 3 séances/semaine au début, progression de 3 à 15 répétitions."
+      },
+      "materiel": [
+        "Banc ou chaise",
+        "Partenaire (option)"
+      ],
+      "contre_indications": [
+        "Douleur d'aine aiguë."
+      ],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Bassin qui tombe"
+      ],
+      "progression": null,
+      "regression": "isometrie-adducteurs-ballon",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "haroy-2019"
+      ],
+      "utilise_dans": [
+        "douleur-aine-sportif",
+        "prevention-membres-inferieurs"
+      ]
+    },
+    {
+      "id": "etirement-adducteurs",
+      "nom": "Étirement des adducteurs (papillon)",
+      "alias": [],
+      "zones": [
+        "hanche",
+        "aine"
+      ],
+      "categorie": "etirement",
+      "niveau": 1,
+      "objectif": "Souplesse de l'intérieur des cuisses.",
+      "position_depart": "Assis, plantes de pieds collées.",
+      "etapes": [
+        "Laisser les genoux descendre, dos droit, appuyer légèrement avec les coudes."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": null,
+        "duree_s": 30,
+        "frequence": "1 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Tapis"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Dos rond"
+      ],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 2,
+      "sources": [],
+      "utilise_dans": [
+        "routine-retour-au-calme"
+      ]
+    },
+    {
+      "id": "assis-debout",
+      "nom": "Assis-debout depuis une chaise",
+      "alias": [
+        "Sit to stand"
+      ],
+      "zones": [
+        "genou",
+        "hanche",
+        "general"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Force fonctionnelle des jambes (arthrose, seniors, post-opératoire).",
+      "position_depart": "Assis au bord d'une chaise stable, pieds à plat, bras croisés (ou aide des mains au début).",
+      "etapes": [
+        "Se lever en poussant dans les talons, genoux dans l'axe des pieds.",
+        "Se rasseoir lentement en 3 s."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "8 à 15",
+        "duree_s": null,
+        "frequence": "3 à 5 fois/semaine",
+        "repos_s": 60,
+        "note": "Test fonctionnel : nombre de levers en 30 s (personnes âgées)."
+      },
+      "materiel": [
+        "Chaise stable"
+      ],
+      "contre_indications": [],
+      "precautions": [
+        "Prothèse de hanche récente : chaise haute et pas de flexion de hanche au-delà de 90° selon consignes."
+      ],
+      "erreurs_frequentes": [
+        "Genoux qui rentrent",
+        "Se laisser tomber"
+      ],
+      "progression": "squat",
+      "regression": null,
+      "douleur_max_toleree": 3,
+      "sources": [
+        "has-arthrose-aps-2022",
+        "oms-activite-2020"
+      ],
+      "utilise_dans": [
+        "canal-lombaire-etroit",
+        "tendinopathie-fessiers",
+        "coxarthrose",
+        "prothese-hanche",
+        "gonarthrose",
+        "prothese-genou",
+        "prevention-chutes-senior",
+        "osteoporose",
+        "pauses-bureau",
+        "equilibre-senior"
+      ]
+    },
+    {
+      "id": "montee-marche",
+      "nom": "Montée sur marche (step-up)",
+      "alias": [
+        "Step-up"
+      ],
+      "zones": [
+        "genou",
+        "hanche"
+      ],
+      "categorie": "renforcement",
+      "niveau": 2,
+      "objectif": "Renforcement fonctionnel quadriceps et fessiers.",
+      "position_depart": "Face à une marche (10 à 20 cm).",
+      "etapes": [
+        "Monter avec la jambe travaillée, pousser dans le talon, genou dans l'axe.",
+        "Redescendre lentement avec l'autre jambe."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "8 à 12 par côté",
+        "duree_s": null,
+        "frequence": "3 fois/semaine",
+        "repos_s": 60
+      },
+      "materiel": [
+        "Marche ou step"
+      ],
+      "contre_indications": [],
+      "precautions": [
+        "Tenir une rampe si équilibre précaire."
+      ],
+      "erreurs_frequentes": [
+        "Pousser avec la jambe du bas",
+        "Genou qui rentre"
+      ],
+      "progression": "descente-marche",
+      "regression": "assis-debout",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "crossley-2018-sfp"
+      ],
+      "utilise_dans": [
+        "tendinopathie-fessiers",
+        "coxarthrose",
+        "prothese-hanche",
+        "syndrome-femoro-patellaire",
+        "gonarthrose",
+        "rupture-lca",
+        "lesion-meniscale",
+        "prothese-genou",
+        "prevention-chutes-senior",
+        "osteoporose",
+        "equilibre-senior"
+      ]
+    },
+    {
+      "id": "fente-avant",
+      "nom": "Fente avant",
+      "alias": [
+        "Lunge"
+      ],
+      "zones": [
+        "genou",
+        "hanche"
+      ],
+      "categorie": "renforcement",
+      "niveau": 2,
+      "objectif": "Force et contrôle unipodal.",
+      "position_depart": "Debout, grand pas en avant.",
+      "etapes": [
+        "Descendre le genou arrière vers le sol, genou avant au-dessus du pied.",
+        "Remonter en poussant dans le talon avant."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "8 à 12 par côté",
+        "duree_s": null,
+        "frequence": "2 à 3 fois/semaine",
+        "repos_s": 60
+      },
+      "materiel": [
+        "Haltères (option)"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Genou qui rentre",
+        "Tronc qui penche"
+      ],
+      "progression": "fente-bulgare",
+      "regression": "montee-marche",
+      "douleur_max_toleree": 3,
+      "sources": [],
+      "utilise_dans": [
+        "lombalgie-chronique",
+        "douleur-aine-sportif",
+        "syndrome-femoro-patellaire",
+        "rupture-lca",
+        "routine-echauffement-dynamique",
+        "prevention-membres-inferieurs"
+      ]
+    },
+    {
+      "id": "fente-bulgare",
+      "nom": "Squat bulgare (pied arrière surélevé)",
+      "alias": [],
+      "zones": [
+        "genou",
+        "hanche"
+      ],
+      "categorie": "renforcement",
+      "niveau": 3,
+      "objectif": "Force unipodale avancée (réathlétisation).",
+      "position_depart": "Pied arrière posé sur un banc.",
+      "etapes": [
+        "Descendre sur la jambe avant, remonter.",
+        "Charge progressive."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "6 à 12 par côté",
+        "duree_s": null,
+        "frequence": "2 fois/semaine",
+        "repos_s": 90
+      },
+      "materiel": [
+        "Banc",
+        "Haltères"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Genou qui rentre"
+      ],
+      "progression": null,
+      "regression": "fente-avant",
+      "douleur_max_toleree": 3,
+      "sources": [],
+      "utilise_dans": [
+        "tendinopathie-rotulienne",
+        "rupture-lca",
+        "prevention-coureur"
+      ]
+    },
+    {
+      "id": "contraction-quadriceps",
+      "nom": "Contraction statique du quadriceps (genou tendu)",
+      "alias": [
+        "Quad set"
+      ],
+      "zones": [
+        "genou"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Réveiller le quadriceps (post-opératoire, épanchement, début de rééducation).",
+      "position_depart": "Assis ou allongé, jambe tendue, serviette roulée sous le genou.",
+      "etapes": [
+        "Écraser la serviette avec l'arrière du genou en contractant la cuisse, pointe du pied vers soi.",
+        "Tenir 5 à 10 s."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "10",
+        "duree_s": null,
+        "frequence": "3 à 5 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Serviette"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Contracter les fessiers à la place"
+      ],
+      "progression": "elevation-jambe-tendue",
+      "regression": null,
+      "douleur_max_toleree": 3,
+      "sources": [
+        "has-lca-2008"
+      ],
+      "utilise_dans": [
+        "prothese-hanche",
+        "syndrome-femoro-patellaire",
+        "gonarthrose",
+        "rupture-lca",
+        "lesion-meniscale",
+        "prothese-genou",
+        "entorse-cheville"
+      ]
+    },
+    {
+      "id": "elevation-jambe-tendue",
+      "nom": "Élévation jambe tendue",
+      "alias": [
+        "SLR"
+      ],
+      "zones": [
+        "genou",
+        "hanche"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Renforcer le quadriceps sans flexion du genou.",
+      "position_depart": "Allongé sur le dos, une jambe fléchie, l'autre tendue.",
+      "etapes": [
+        "Verrouiller le genou (contraction du quadriceps) puis lever la jambe à hauteur de l'autre genou.",
+        "Redescendre lentement."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "10 à 15",
+        "duree_s": null,
+        "frequence": "1 à 2 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Tapis",
+        "Lest (option)"
+      ],
+      "contre_indications": [],
+      "precautions": [
+        "Si le genou se plie en levant (« lag »), revenir à la contraction statique."
+      ],
+      "erreurs_frequentes": [
+        "Genou qui plie"
+      ],
+      "progression": "extension-genou-assis",
+      "regression": "contraction-quadriceps",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "has-lca-2008"
+      ],
+      "utilise_dans": [
+        "gonarthrose",
+        "rupture-lca",
+        "prothese-genou"
+      ]
+    },
+    {
+      "id": "glissement-talon",
+      "nom": "Glissement du talon (flexion du genou)",
+      "alias": [
+        "Heel slide"
+      ],
+      "zones": [
+        "genou"
+      ],
+      "categorie": "mobilite",
+      "niveau": 1,
+      "objectif": "Récupérer la flexion du genou.",
+      "position_depart": "Allongé sur le dos ou assis, talon sur une serviette.",
+      "etapes": [
+        "Faire glisser le talon vers les fesses, tenir 5 s, revenir.",
+        "Aider avec une sangle si besoin."
+      ],
+      "dosage": {
+        "series": 2,
+        "repetitions": "10 à 15",
+        "duree_s": null,
+        "frequence": "3 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Serviette",
+        "Sangle"
+      ],
+      "contre_indications": [],
+      "precautions": [
+        "Post-opératoire : respecter les limites d'amplitude données par le chirurgien."
+      ],
+      "erreurs_frequentes": [],
+      "progression": "velo-leger",
+      "regression": null,
+      "douleur_max_toleree": 4,
+      "sources": [
+        "has-lca-2008"
+      ],
+      "utilise_dans": [
+        "rupture-lca",
+        "prothese-genou"
+      ]
+    },
+    {
+      "id": "extension-genou-passive",
+      "nom": "Extension passive du genou (talon surélevé)",
+      "alias": [],
+      "zones": [
+        "genou"
+      ],
+      "categorie": "mobilite",
+      "niveau": 1,
+      "objectif": "Récupérer l'extension complète (priorité après chirurgie du genou).",
+      "position_depart": "Assis ou allongé, talon posé sur un coussin, rien sous le genou.",
+      "etapes": [
+        "Laisser le genou descendre par gravité, contracter le quadriceps de temps en temps."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": null,
+        "duree_s": 300,
+        "frequence": "3 à 4 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Coussin"
+      ],
+      "contre_indications": [],
+      "precautions": [
+        "Ne jamais mettre de coussin sous le genou au repos après chirurgie (risque de flessum)."
+      ],
+      "erreurs_frequentes": [
+        "Coussin sous le genou"
+      ],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 4,
+      "sources": [
+        "has-lca-2008"
+      ],
+      "utilise_dans": [
+        "rupture-lca",
+        "prothese-genou"
+      ]
+    },
+    {
+      "id": "extension-genou-assis",
+      "nom": "Extension du genou assis (avec lest)",
+      "alias": [],
+      "zones": [
+        "genou"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Renforcer le quadriceps en chaîne ouverte.",
+      "position_depart": "Assis sur une chaise, lest à la cheville.",
+      "etapes": [
+        "Tendre le genou, tenir 2 s, redescendre lentement."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "10 à 15",
+        "duree_s": null,
+        "frequence": "3 fois/semaine",
+        "repos_s": 60
+      },
+      "materiel": [
+        "Chaise",
+        "Lest"
+      ],
+      "contre_indications": [
+        "Après ligamentoplastie du LCA : amplitude limitée (souvent 90° à 45°) les premières semaines selon protocole."
+      ],
+      "precautions": [
+        "Syndrome fémoro-patellaire : souvent mieux toléré entre 90° et 45°."
+      ],
+      "erreurs_frequentes": [],
+      "progression": "leg-extension-isometrie",
+      "regression": "elevation-jambe-tendue",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "has-lca-2008",
+        "crossley-2018-sfp"
+      ],
+      "utilise_dans": [
+        "syndrome-femoro-patellaire",
+        "tendinopathie-rotulienne",
+        "gonarthrose",
+        "rupture-lca",
+        "lesion-meniscale",
+        "prothese-genou"
+      ]
+    },
+    {
+      "id": "extension-terminale-elastique",
+      "nom": "Extension terminale du genou avec élastique (TKE)",
+      "alias": [
+        "TKE"
+      ],
+      "zones": [
+        "genou"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Contrôle du verrouillage du genou en charge.",
+      "position_depart": "Debout, élastique derrière le genou, fixé devant.",
+      "etapes": [
+        "Partir genou légèrement plié, tendre complètement contre l'élastique.",
+        "Tenir 2 s."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "15",
+        "duree_s": null,
+        "frequence": "1 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Élastique"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [],
+      "progression": "mini-squat",
+      "regression": null,
+      "douleur_max_toleree": 3,
+      "sources": [],
+      "utilise_dans": [
+        "rupture-lca"
+      ]
+    },
+    {
+      "id": "mini-squat",
+      "nom": "Mini-squat (0 à 45°)",
+      "alias": [],
+      "zones": [
+        "genou",
+        "hanche"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Renforcement en charge à faible flexion.",
+      "position_depart": "Debout, pieds largeur de hanches, mains sur un appui si besoin.",
+      "etapes": [
+        "Plier légèrement les genoux en poussant les fesses en arrière, genoux dans l'axe des pieds.",
+        "Remonter."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "10 à 15",
+        "duree_s": null,
+        "frequence": "3 à 5 fois/semaine",
+        "repos_s": 60
+      },
+      "materiel": [
+        "Appui (option)"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Genoux qui rentrent",
+        "Talons qui décollent"
+      ],
+      "progression": "squat",
+      "regression": "assis-debout",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "has-lca-2008",
+        "has-arthrose-aps-2022"
+      ],
+      "utilise_dans": [
+        "conflit-femoro-acetabulaire",
+        "prothese-hanche",
+        "syndrome-femoro-patellaire",
+        "gonarthrose",
+        "rupture-lca",
+        "lesion-meniscale",
+        "prothese-genou",
+        "prevention-chutes-senior",
+        "equilibre-senior"
+      ]
+    },
+    {
+      "id": "squat",
+      "nom": "Squat",
+      "alias": [],
+      "zones": [
+        "genou",
+        "hanche"
+      ],
+      "categorie": "renforcement",
+      "niveau": 2,
+      "objectif": "Force globale des membres inférieurs.",
+      "position_depart": "Debout, pieds largeur d'épaules.",
+      "etapes": [
+        "Descendre en pliant hanches et genoux, dos neutre, poids sur tout le pied.",
+        "Remonter en poussant le sol."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "8 à 15",
+        "duree_s": null,
+        "frequence": "2 à 3 fois/semaine",
+        "repos_s": 90,
+        "note": "Ajouter une charge progressivement."
+      },
+      "materiel": [
+        "Haltères ou kettlebell (option)"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Genoux qui rentrent",
+        "Dos rond"
+      ],
+      "progression": "fente-bulgare",
+      "regression": "mini-squat",
+      "douleur_max_toleree": 3,
+      "sources": [],
+      "utilise_dans": [
+        "lombalgie-chronique",
+        "rupture-lca",
+        "prevention-membres-inferieurs"
+      ]
+    },
+    {
+      "id": "chaise-murale",
+      "nom": "Chaise contre le mur (isométrie)",
+      "alias": [
+        "Wall sit"
+      ],
+      "zones": [
+        "genou"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Isométrie du quadriceps, souvent antalgique dans les tendinopathies rotuliennes.",
+      "position_depart": "Dos au mur, glisser jusqu'à un angle de genou de 60° à 90° (selon tolérance).",
+      "etapes": [
+        "Tenir la position en respirant."
+      ],
+      "dosage": {
+        "series": 5,
+        "repetitions": null,
+        "duree_s": 45,
+        "frequence": "1 à 2 fois/jour",
+        "repos_s": 120
+      },
+      "materiel": [
+        "Mur"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Genoux qui dépassent largement les pieds"
+      ],
+      "progression": "squat-espagnol",
+      "regression": "mini-squat",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "rio-2015"
+      ],
+      "utilise_dans": [
+        "syndrome-femoro-patellaire",
+        "tendinopathie-rotulienne",
+        "osgood-schlatter"
+      ]
+    },
+    {
+      "id": "leg-extension-isometrie",
+      "nom": "Isométrie du quadriceps sur machine ou élastique (60°)",
+      "alias": [],
+      "zones": [
+        "genou"
+      ],
+      "categorie": "renforcement",
+      "niveau": 2,
+      "objectif": "Effet antalgique et charge du tendon rotulien.",
+      "position_depart": "Assis, genou à 60° de flexion, résistance à la cheville (machine, élastique ou partenaire).",
+      "etapes": [
+        "Pousser contre la résistance sans bouger, environ 70 % de l'effort maximal.",
+        "Tenir 45 s."
+      ],
+      "dosage": {
+        "series": 5,
+        "repetitions": null,
+        "duree_s": 45,
+        "frequence": "1 à 2 fois/jour (dont avant l'entraînement)",
+        "repos_s": 120
+      },
+      "materiel": [
+        "Machine leg extension ou élastique"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [],
+      "progression": "squat-decline",
+      "regression": "chaise-murale",
+      "douleur_max_toleree": 4,
+      "sources": [
+        "rio-2015"
+      ],
+      "utilise_dans": [
+        "tendinopathie-rotulienne"
+      ]
+    },
+    {
+      "id": "squat-espagnol",
+      "nom": "Squat espagnol (sangle derrière les genoux)",
+      "alias": [],
+      "zones": [
+        "genou"
+      ],
+      "categorie": "renforcement",
+      "niveau": 2,
+      "objectif": "Charger fortement le quadriceps et le tendon rotulien avec le tibia vertical.",
+      "position_depart": "Sangle solide fixée devant, passée derrière les genoux.",
+      "etapes": [
+        "Se pencher en arrière contre la sangle et descendre en squat, tibias verticaux.",
+        "Tenir en isométrie ou faire des répétitions lentes."
+      ],
+      "dosage": {
+        "series": 5,
+        "repetitions": null,
+        "duree_s": 45,
+        "frequence": "1 fois/jour",
+        "repos_s": 120
+      },
+      "materiel": [
+        "Sangle solide"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [],
+      "progression": "squat-decline",
+      "regression": "chaise-murale",
+      "douleur_max_toleree": 4,
+      "sources": [],
+      "utilise_dans": [
+        "tendinopathie-rotulienne"
+      ]
+    },
+    {
+      "id": "squat-decline",
+      "nom": "Squat unipodal sur plan incliné (25°)",
+      "alias": [
+        "Decline squat"
+      ],
+      "zones": [
+        "genou"
+      ],
+      "categorie": "renforcement",
+      "niveau": 3,
+      "objectif": "Charge progressive du tendon rotulien (tendinopathie rotulienne).",
+      "position_depart": "Debout sur une planche inclinée à 25°, talons en haut.",
+      "etapes": [
+        "Descendre sur une jambe jusqu'à 60° de flexion en 3 s.",
+        "Remonter avec les deux jambes."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "15",
+        "duree_s": null,
+        "frequence": "1 fois/jour, 12 semaines",
+        "repos_s": 60,
+        "note": "Douleur jusqu'à 4-5/10 acceptable si elle disparaît le lendemain."
+      },
+      "materiel": [
+        "Planche inclinée"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Genou qui rentre"
+      ],
+      "progression": "sauts-progressifs",
+      "regression": "squat-espagnol",
+      "douleur_max_toleree": 5,
+      "sources": [
+        "kongsgaard-2009",
+        "malliaras-2015"
+      ],
+      "utilise_dans": [
+        "tendinopathie-rotulienne"
+      ]
+    },
+    {
+      "id": "descente-marche",
+      "nom": "Descente de marche contrôlée (step-down)",
+      "alias": [
+        "Step-down"
+      ],
+      "zones": [
+        "genou",
+        "hanche"
+      ],
+      "categorie": "renforcement",
+      "niveau": 2,
+      "objectif": "Contrôle excentrique du quadriceps et du genou dans l'axe.",
+      "position_depart": "Debout sur une marche, une jambe dans le vide.",
+      "etapes": [
+        "Descendre lentement le talon libre vers le sol en pliant la jambe d'appui, genou dans l'axe.",
+        "Remonter."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "8 à 12",
+        "duree_s": null,
+        "frequence": "3 fois/semaine",
+        "repos_s": 60
+      },
+      "materiel": [
+        "Marche"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Genou qui rentre",
+        "Bassin qui tombe"
+      ],
+      "progression": "fente-bulgare",
+      "regression": "montee-marche",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "crossley-2018-sfp"
+      ],
+      "utilise_dans": [
+        "syndrome-femoro-patellaire",
+        "rupture-lca",
+        "syndrome-bandelette",
+        "prevention-coureur"
+      ]
+    },
+    {
+      "id": "presse-heavy-slow",
+      "nom": "Presse à cuisses lourde et lente (HSR)",
+      "alias": [
+        "HSR"
+      ],
+      "zones": [
+        "genou"
+      ],
+      "categorie": "renforcement",
+      "niveau": 3,
+      "objectif": "Protocole « heavy slow resistance » pour tendinopathie rotulienne.",
+      "position_depart": "Sur presse à cuisses.",
+      "etapes": [
+        "3 s de descente, 3 s de montée, charge lourde.",
+        "Progression : 15 répétitions max (semaine 1) vers 6 répétitions max (semaine 12)."
+      ],
+      "dosage": {
+        "series": 4,
+        "repetitions": "15 à 6 (lourd)",
+        "duree_s": null,
+        "frequence": "3 fois/semaine, 12 semaines",
+        "repos_s": 120
+      },
+      "materiel": [
+        "Presse à cuisses (salle)"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [],
+      "progression": null,
+      "regression": "squat-decline",
+      "douleur_max_toleree": 4,
+      "sources": [
+        "kongsgaard-2009"
+      ],
+      "utilise_dans": [
+        "tendinopathie-rotulienne"
+      ]
+    },
+    {
+      "id": "etirement-quadriceps",
+      "nom": "Étirement du quadriceps debout",
+      "alias": [],
+      "zones": [
+        "genou",
+        "hanche"
+      ],
+      "categorie": "etirement",
+      "niveau": 1,
+      "objectif": "Souplesse de l'avant de la cuisse.",
+      "position_depart": "Debout, une main sur un appui.",
+      "etapes": [
+        "Attraper la cheville derrière, genoux serrés, bassin rentré.",
+        "Tenir 30 s."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": null,
+        "duree_s": 30,
+        "frequence": "1 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Appui"
+      ],
+      "contre_indications": [
+        "Post-opératoire genou : seulement quand la flexion le permet."
+      ],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Cambrer le dos"
+      ],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 2,
+      "sources": [],
+      "utilise_dans": [
+        "osgood-schlatter"
+      ]
+    },
+    {
+      "id": "alphabet-cheville",
+      "nom": "Alphabet avec la cheville",
+      "alias": [],
+      "zones": [
+        "cheville"
+      ],
+      "categorie": "mobilite",
+      "niveau": 1,
+      "objectif": "Mobilité précoce après entorse.",
+      "position_depart": "Assis ou allongé, jambe surélevée.",
+      "etapes": [
+        "Écrire les lettres de l'alphabet avec le gros orteil, mouvement de la cheville seulement."
+      ],
+      "dosage": {
+        "series": 2,
+        "repetitions": "1 alphabet",
+        "duree_s": null,
+        "frequence": "3 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [],
+      "progression": "flexion-dorsale-genou-mur",
+      "regression": null,
+      "douleur_max_toleree": 3,
+      "sources": [
+        "vuurberg-2018"
+      ],
+      "utilise_dans": [
+        "entorse-cheville"
+      ]
+    },
+    {
+      "id": "flexion-dorsale-genou-mur",
+      "nom": "Mobilité en flexion dorsale genou au mur (knee to wall)",
+      "alias": [
+        "Knee to wall"
+      ],
+      "zones": [
+        "cheville"
+      ],
+      "categorie": "mobilite",
+      "niveau": 1,
+      "objectif": "Récupérer la flexion dorsale de cheville (squat, course, escaliers).",
+      "position_depart": "Face au mur, pied à quelques cm du mur.",
+      "etapes": [
+        "Avancer le genou pour toucher le mur sans décoller le talon.",
+        "Reculer le pied progressivement. Mesure : distance orteil-mur (normal environ 10 cm ou plus)."
+      ],
+      "dosage": {
+        "series": 2,
+        "repetitions": "10 à 15",
+        "duree_s": null,
+        "frequence": "1 à 2 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Mur"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Talon qui décolle",
+        "Genou qui rentre"
+      ],
+      "progression": null,
+      "regression": "alphabet-cheville",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "vuurberg-2018"
+      ],
+      "utilise_dans": [
+        "entorse-cheville"
+      ]
+    },
+    {
+      "id": "eversion-elastique",
+      "nom": "Éversion de cheville à l'élastique",
+      "alias": [],
+      "zones": [
+        "cheville"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Renforcer les fibulaires (stabilité après entorse latérale).",
+      "position_depart": "Assis, jambe tendue, élastique autour de l'avant-pied, fixé du côté intérieur.",
+      "etapes": [
+        "Tourner le pied vers l'extérieur contre l'élastique.",
+        "Revenir lentement."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "15",
+        "duree_s": null,
+        "frequence": "1 fois/jour",
+        "repos_s": 30
+      },
+      "materiel": [
+        "Élastique"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Tourner la jambe au lieu du pied"
+      ],
+      "progression": "equilibre-unipodal",
+      "regression": null,
+      "douleur_max_toleree": 3,
+      "sources": [
+        "vuurberg-2018",
+        "jospt-ankle-2021"
+      ],
+      "utilise_dans": [
+        "entorse-cheville",
+        "instabilite-chronique-cheville"
+      ]
+    },
+    {
+      "id": "inversion-elastique",
+      "nom": "Inversion de cheville à l'élastique",
+      "alias": [],
+      "zones": [
+        "cheville",
+        "pied"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Renforcer le tibial postérieur.",
+      "position_depart": "Assis, élastique fixé du côté extérieur.",
+      "etapes": [
+        "Tourner le pied vers l'intérieur contre l'élastique, revenir lentement."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "15",
+        "duree_s": null,
+        "frequence": "1 fois/jour",
+        "repos_s": 30
+      },
+      "materiel": [
+        "Élastique"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 3,
+      "sources": [],
+      "utilise_dans": [
+        "entorse-cheville"
+      ]
+    },
+    {
+      "id": "flexion-plantaire-elastique",
+      "nom": "Flexion plantaire à l'élastique",
+      "alias": [],
+      "zones": [
+        "cheville",
+        "mollet"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Renforcer le mollet sans mise en charge.",
+      "position_depart": "Assis, jambe tendue, élastique sous l'avant-pied tenu dans les mains.",
+      "etapes": [
+        "Pousser comme sur une pédale d'accélérateur, revenir lentement."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "15 à 20",
+        "duree_s": null,
+        "frequence": "1 fois/jour",
+        "repos_s": 30
+      },
+      "materiel": [
+        "Élastique"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [],
+      "progression": "montee-pointes-bipodal",
+      "regression": null,
+      "douleur_max_toleree": 3,
+      "sources": [],
+      "utilise_dans": [
+        "entorse-cheville",
+        "tendinopathie-achille",
+        "lesion-mollet"
+      ]
+    },
+    {
+      "id": "montee-pointes-bipodal",
+      "nom": "Montée sur la pointe des pieds (deux pieds)",
+      "alias": [
+        "Calf raise"
+      ],
+      "zones": [
+        "cheville",
+        "mollet"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Renforcer les mollets en charge.",
+      "position_depart": "Debout, mains sur un appui.",
+      "etapes": [
+        "Monter sur la pointe des pieds en 2 s, redescendre en 3 s."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "15 à 20",
+        "duree_s": null,
+        "frequence": "1 fois/jour",
+        "repos_s": 60
+      },
+      "materiel": [
+        "Appui"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Cheville qui part vers l'extérieur"
+      ],
+      "progression": "montee-pointes-unipodal",
+      "regression": "flexion-plantaire-elastique",
+      "douleur_max_toleree": 4,
+      "sources": [
+        "silbernagel-2007"
+      ],
+      "utilise_dans": [
+        "entorse-cheville",
+        "tendinopathie-achille",
+        "periostite-tibiale",
+        "lesion-mollet",
+        "prevention-chutes-senior",
+        "equilibre-senior"
+      ]
+    },
+    {
+      "id": "montee-pointes-unipodal",
+      "nom": "Montée sur la pointe d'un pied",
+      "alias": [],
+      "zones": [
+        "cheville",
+        "mollet"
+      ],
+      "categorie": "renforcement",
+      "niveau": 2,
+      "objectif": "Renforcement du mollet et du tendon d'Achille.",
+      "position_depart": "Debout sur un pied, main sur un appui.",
+      "etapes": [
+        "Monter le plus haut possible, redescendre lentement.",
+        "Repère : un adulte sain fait environ 25 répétitions ou plus."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "15",
+        "duree_s": null,
+        "frequence": "1 fois/jour ou 3 fois/semaine en charge",
+        "repos_s": 60,
+        "note": "Ajouter un sac lesté quand 3 x 15 sont faciles."
+      },
+      "materiel": [
+        "Appui",
+        "Sac à dos lesté (option)"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Amplitude incomplète"
+      ],
+      "progression": "excentrique-achille-marche",
+      "regression": "montee-pointes-bipodal",
+      "douleur_max_toleree": 5,
+      "sources": [
+        "silbernagel-2007"
+      ],
+      "utilise_dans": [
+        "entorse-cheville",
+        "instabilite-chronique-cheville",
+        "tendinopathie-achille",
+        "periostite-tibiale",
+        "lesion-mollet",
+        "prevention-coureur"
+      ]
+    },
+    {
+      "id": "montee-pointes-genou-flechi",
+      "nom": "Montée sur pointes genou fléchi (soléaire)",
+      "alias": [],
+      "zones": [
+        "cheville",
+        "mollet"
+      ],
+      "categorie": "renforcement",
+      "niveau": 2,
+      "objectif": "Cibler le muscle soléaire.",
+      "position_depart": "Debout, genoux fléchis environ 30° à 45°, ou assis avec charge sur les genoux.",
+      "etapes": [
+        "Monter sur les pointes en gardant les genoux fléchis, redescendre lentement."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "15",
+        "duree_s": null,
+        "frequence": "3 fois/semaine",
+        "repos_s": 60
+      },
+      "materiel": [
+        "Appui",
+        "Charge (option)"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [],
+      "progression": null,
+      "regression": "montee-pointes-bipodal",
+      "douleur_max_toleree": 5,
+      "sources": [
+        "alfredson-1998"
+      ],
+      "utilise_dans": [
+        "tendinopathie-achille",
+        "periostite-tibiale",
+        "lesion-mollet",
+        "prevention-coureur"
+      ]
+    },
+    {
+      "id": "excentrique-achille-marche",
+      "nom": "Excentrique du mollet sur marche (protocole Alfredson)",
+      "alias": [
+        "Alfredson"
+      ],
+      "zones": [
+        "cheville",
+        "mollet"
+      ],
+      "categorie": "renforcement",
+      "niveau": 2,
+      "objectif": "Protocole historique de la tendinopathie d'Achille (corps du tendon).",
+      "position_depart": "Debout sur une marche, talons dans le vide.",
+      "etapes": [
+        "Monter sur la pointe des deux pieds.",
+        "Passer sur la jambe douloureuse et descendre lentement le talon sous le niveau de la marche.",
+        "Faire la moitié des répétitions genou tendu, l'autre moitié genou fléchi."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "15 genou tendu + 15 genou fléchi",
+        "duree_s": null,
+        "frequence": "2 fois/jour, 7 jours/7, 12 semaines",
+        "repos_s": 60,
+        "note": "Douleur pendant l'exercice acceptée par le protocole d'origine ; d'autres protocoles (HSR, Silbernagel) sont aussi efficaces."
+      },
+      "materiel": [
+        "Marche"
+      ],
+      "contre_indications": [
+        "Tendinopathie d'insertion (au niveau du talon) : ne pas descendre sous le niveau de la marche (faire sur sol plat)."
+      ],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Descendre vite"
+      ],
+      "progression": "sauts-pogo",
+      "regression": "montee-pointes-unipodal",
+      "douleur_max_toleree": 5,
+      "sources": [
+        "alfredson-1998",
+        "silbernagel-2007",
+        "beyer-2015"
+      ],
+      "utilise_dans": [
+        "tendinopathie-achille"
+      ]
+    },
+    {
+      "id": "equilibre-unipodal",
+      "nom": "Équilibre sur un pied",
+      "alias": [],
+      "zones": [
+        "cheville",
+        "genou",
+        "general"
+      ],
+      "categorie": "proprioception",
+      "niveau": 1,
+      "objectif": "Proprioception et prévention des récidives d'entorse et des chutes.",
+      "position_depart": "Debout sur un pied, près d'un appui.",
+      "etapes": [
+        "Tenir l'équilibre 30 s.",
+        "Progression : yeux fermés, tête qui tourne, lancer de balle, surface instable."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": null,
+        "duree_s": 30,
+        "frequence": "1 fois/jour",
+        "repos_s": 30
+      },
+      "materiel": [
+        "Appui"
+      ],
+      "contre_indications": [],
+      "precautions": [
+        "Personnes âgées : toujours près d'un appui stable."
+      ],
+      "erreurs_frequentes": [
+        "Bloquer le genou en hyperextension"
+      ],
+      "progression": "equilibre-yeux-fermes",
+      "regression": null,
+      "douleur_max_toleree": 2,
+      "sources": [
+        "vuurberg-2018",
+        "jospt-ankle-2021"
+      ],
+      "utilise_dans": [
+        "coxarthrose",
+        "conflit-femoro-acetabulaire",
+        "prothese-hanche",
+        "gonarthrose",
+        "rupture-lca",
+        "lesion-meniscale",
+        "prothese-genou",
+        "entorse-cheville",
+        "prevention-chutes-senior",
+        "osteoporose",
+        "prevention-membres-inferieurs",
+        "equilibre-senior"
+      ]
+    },
+    {
+      "id": "equilibre-yeux-fermes",
+      "nom": "Équilibre sur un pied yeux fermés",
+      "alias": [],
+      "zones": [
+        "cheville",
+        "general"
+      ],
+      "categorie": "proprioception",
+      "niveau": 2,
+      "objectif": "Proprioception sans contrôle visuel.",
+      "position_depart": "Debout sur un pied, appui à portée de main.",
+      "etapes": [
+        "Fermer les yeux et tenir 20 à 30 s."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": null,
+        "duree_s": 30,
+        "frequence": "1 fois/jour",
+        "repos_s": 30
+      },
+      "materiel": [
+        "Appui"
+      ],
+      "contre_indications": [
+        "Troubles de l'équilibre connus sans supervision."
+      ],
+      "precautions": [],
+      "erreurs_frequentes": [],
+      "progression": "equilibre-surface-instable",
+      "regression": "equilibre-unipodal",
+      "douleur_max_toleree": 2,
+      "sources": [
+        "vuurberg-2018"
+      ],
+      "utilise_dans": [
+        "entorse-cheville",
+        "instabilite-chronique-cheville"
+      ]
+    },
+    {
+      "id": "equilibre-surface-instable",
+      "nom": "Équilibre sur surface instable (coussin, mousse)",
+      "alias": [],
+      "zones": [
+        "cheville",
+        "genou"
+      ],
+      "categorie": "proprioception",
+      "niveau": 2,
+      "objectif": "Proprioception avancée.",
+      "position_depart": "Debout sur un pied sur un coussin ou un plateau.",
+      "etapes": [
+        "Tenir l'équilibre, puis ajouter des mouvements de bras ou des passes de balle."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": null,
+        "duree_s": 30,
+        "frequence": "3 à 5 fois/semaine",
+        "repos_s": 30
+      },
+      "materiel": [
+        "Coussin d'équilibre ou oreiller"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [],
+      "progression": "star-excursion",
+      "regression": "equilibre-yeux-fermes",
+      "douleur_max_toleree": 2,
+      "sources": [
+        "vuurberg-2018"
+      ],
+      "utilise_dans": [
+        "rupture-lca",
+        "entorse-cheville",
+        "instabilite-chronique-cheville"
+      ]
+    },
+    {
+      "id": "star-excursion",
+      "nom": "Étoile d'équilibre (Y-balance / star excursion)",
+      "alias": [
+        "Y-balance"
+      ],
+      "zones": [
+        "cheville",
+        "genou",
+        "hanche"
+      ],
+      "categorie": "proprioception",
+      "niveau": 3,
+      "objectif": "Contrôle dynamique unipodal (rééducation et test de reprise).",
+      "position_depart": "Debout sur un pied au centre d'une étoile ou d'un Y tracé au sol.",
+      "etapes": [
+        "Aller toucher le plus loin possible avec l'autre pied dans 3 directions (avant, arrière-intérieur, arrière-extérieur).",
+        "Revenir au centre sans poser le pied."
+      ],
+      "dosage": {
+        "series": 2,
+        "repetitions": "3 par direction",
+        "duree_s": null,
+        "frequence": "3 fois/semaine",
+        "repos_s": 30,
+        "note": "Test : asymétrie de plus de 4 cm en direction avant associée à un risque de blessure."
+      },
+      "materiel": [
+        "Ruban adhésif au sol"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Poser le pied en appui"
+      ],
+      "progression": "sauts-progressifs",
+      "regression": "equilibre-surface-instable",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "plisky-2006"
+      ],
+      "utilise_dans": [
+        "rupture-lca",
+        "entorse-cheville",
+        "instabilite-chronique-cheville"
+      ]
+    },
+    {
+      "id": "short-foot",
+      "nom": "Pied court (renforcement de la voûte plantaire)",
+      "alias": [
+        "Short foot"
+      ],
+      "zones": [
+        "pied"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Renforcer les muscles intrinsèques du pied.",
+      "position_depart": "Assis puis debout, pied nu.",
+      "etapes": [
+        "Rapprocher la tête du gros orteil du talon en creusant la voûte, sans recroqueviller les orteils.",
+        "Tenir 5 à 10 s."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "10",
+        "duree_s": null,
+        "frequence": "1 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Recroqueviller les orteils"
+      ],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 2,
+      "sources": [],
+      "utilise_dans": [
+        "fasciopathie-plantaire",
+        "periostite-tibiale",
+        "prevention-coureur"
+      ]
+    },
+    {
+      "id": "serviette-orteils",
+      "nom": "Ramasser une serviette avec les orteils",
+      "alias": [],
+      "zones": [
+        "pied"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Renforcer les fléchisseurs des orteils.",
+      "position_depart": "Assis, pied nu sur une serviette.",
+      "etapes": [
+        "Froisser la serviette vers soi avec les orteils."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "1 serviette",
+        "duree_s": null,
+        "frequence": "1 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Serviette"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 2,
+      "sources": [],
+      "utilise_dans": [
+        "prevention-coureur"
+      ]
+    },
+    {
+      "id": "etirement-fascia-plantaire",
+      "nom": "Étirement du fascia plantaire",
+      "alias": [],
+      "zones": [
+        "pied"
+      ],
+      "categorie": "etirement",
+      "niveau": 1,
+      "objectif": "Diminuer la douleur du talon le matin (fasciopathie plantaire).",
+      "position_depart": "Assis, cheville posée sur le genou opposé.",
+      "etapes": [
+        "Tirer les orteils vers le tibia jusqu'à sentir la tension sous le pied.",
+        "Faire avant les premiers pas du matin."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": null,
+        "duree_s": 30,
+        "frequence": "3 fois/jour (dont au réveil)",
+        "repos_s": null
+      },
+      "materiel": [],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [],
+      "progression": "montee-pointes-serviette",
+      "regression": null,
+      "douleur_max_toleree": 3,
+      "sources": [
+        "digiovanni-2006",
+        "jospt-heel-2023"
+      ],
+      "utilise_dans": [
+        "fasciopathie-plantaire"
+      ]
+    },
+    {
+      "id": "montee-pointes-serviette",
+      "nom": "Montée sur pointe avec orteils relevés (protocole Rathleff)",
+      "alias": [],
+      "zones": [
+        "pied",
+        "mollet"
+      ],
+      "categorie": "renforcement",
+      "niveau": 2,
+      "objectif": "Renforcement à forte charge pour la fasciopathie plantaire.",
+      "position_depart": "Debout sur une marche, serviette roulée sous les orteils (orteils relevés), sur un pied.",
+      "etapes": [
+        "Monter en 3 s, tenir 2 s en haut, redescendre en 3 s."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "12 (puis 10, puis 8 avec sac lesté)",
+        "duree_s": null,
+        "frequence": "1 jour sur 2",
+        "repos_s": 120
+      },
+      "materiel": [
+        "Marche",
+        "Serviette",
+        "Sac à dos lesté"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [],
+      "progression": null,
+      "regression": "etirement-fascia-plantaire",
+      "douleur_max_toleree": 5,
+      "sources": [
+        "rathleff-2015"
+      ],
+      "utilise_dans": [
+        "fasciopathie-plantaire"
+      ]
+    },
+    {
+      "id": "roulement-balle-plante",
+      "nom": "Massage de la plante du pied avec une balle",
+      "alias": [],
+      "zones": [
+        "pied"
+      ],
+      "categorie": "auto-massage",
+      "niveau": 1,
+      "objectif": "Soulagement de la plante du pied.",
+      "position_depart": "Assis ou debout, balle (ou bouteille d'eau congelée) sous le pied.",
+      "etapes": [
+        "Rouler la balle du talon aux orteils avec une pression confortable."
+      ],
+      "dosage": {
+        "series": 1,
+        "repetitions": null,
+        "duree_s": 120,
+        "frequence": "1 à 2 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Balle"
+      ],
+      "contre_indications": [
+        "Diabète avec perte de sensibilité du pied (risque de plaie)."
+      ],
+      "precautions": [],
+      "erreurs_frequentes": [],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 3,
+      "sources": [],
+      "utilise_dans": [
+        "fasciopathie-plantaire",
+        "routine-auto-massage"
+      ]
+    },
+    {
+      "id": "etirement-mollet-gastrocnemien",
+      "nom": "Étirement du mollet (gastrocnémien) au mur",
+      "alias": [],
+      "zones": [
+        "mollet",
+        "cheville"
+      ],
+      "categorie": "etirement",
+      "niveau": 1,
+      "objectif": "Souplesse du mollet, genou tendu.",
+      "position_depart": "Face au mur, une jambe en arrière tendue, talon au sol.",
+      "etapes": [
+        "Avancer le bassin vers le mur jusqu'à la tension dans le mollet arrière.",
+        "Tenir 30 s."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": null,
+        "duree_s": 30,
+        "frequence": "1 à 2 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Mur"
+      ],
+      "contre_indications": [
+        "Lésion aiguë du mollet (première semaine)."
+      ],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Talon qui décolle"
+      ],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 2,
+      "sources": [],
+      "utilise_dans": [
+        "fasciopathie-plantaire",
+        "routine-retour-au-calme"
+      ]
+    },
+    {
+      "id": "etirement-soleaire",
+      "nom": "Étirement du soléaire (genou fléchi)",
+      "alias": [],
+      "zones": [
+        "mollet",
+        "cheville"
+      ],
+      "categorie": "etirement",
+      "niveau": 1,
+      "objectif": "Souplesse du soléaire.",
+      "position_depart": "Comme l'étirement du mollet, mais genou arrière fléchi.",
+      "etapes": [
+        "Plier le genou arrière en gardant le talon au sol."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": null,
+        "duree_s": 30,
+        "frequence": "1 à 2 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Mur"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 2,
+      "sources": [],
+      "utilise_dans": [
+        "fasciopathie-plantaire",
+        "lesion-mollet"
+      ]
+    },
+    {
+      "id": "pont-ischio-talon",
+      "nom": "Pont ischio-jambiers talons sur chaise",
+      "alias": [],
+      "zones": [
+        "ischio-jambiers"
+      ],
+      "categorie": "renforcement",
+      "niveau": 2,
+      "objectif": "Renforcer les ischio-jambiers (rééducation de lésion).",
+      "position_depart": "Allongé, talons posés sur une chaise, genoux légèrement fléchis.",
+      "etapes": [
+        "Soulever le bassin en appuyant les talons, redescendre lentement.",
+        "Progression : jambes plus tendues, puis sur une jambe."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "8 à 12",
+        "duree_s": null,
+        "frequence": "3 fois/semaine",
+        "repos_s": 60
+      },
+      "materiel": [
+        "Chaise ou banc"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Crampes : réduire l'amplitude"
+      ],
+      "progression": "glissement-ischio",
+      "regression": "pont-fessier",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "askling-2013"
+      ],
+      "utilise_dans": [
+        "lesion-ischio-jambiers"
+      ]
+    },
+    {
+      "id": "isometrie-ischio",
+      "nom": "Isométrie des ischio-jambiers (talon contre le sol)",
+      "alias": [],
+      "zones": [
+        "ischio-jambiers"
+      ],
+      "categorie": "renforcement",
+      "niveau": 1,
+      "objectif": "Charger sans douleur un ischio-jambier blessé (premiers jours).",
+      "position_depart": "Allongé sur le dos, genou fléchi environ 30°, talon au sol.",
+      "etapes": [
+        "Pousser le talon dans le sol (comme pour le tirer vers les fesses) sans bouger.",
+        "Tenir 10 s, intensité sans douleur."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "5 x 10 s",
+        "duree_s": null,
+        "frequence": "1 à 2 fois/jour",
+        "repos_s": null
+      },
+      "materiel": [
+        "Tapis"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [],
+      "progression": "pont-ischio-talon",
+      "regression": null,
+      "douleur_max_toleree": 2,
+      "sources": [
+        "askling-2013"
+      ],
+      "utilise_dans": [
+        "lesion-ischio-jambiers"
+      ]
+    },
+    {
+      "id": "glissement-ischio",
+      "nom": "Glissement des talons (slider curl)",
+      "alias": [],
+      "zones": [
+        "ischio-jambiers"
+      ],
+      "categorie": "renforcement",
+      "niveau": 2,
+      "objectif": "Renforcement excentrique des ischio-jambiers.",
+      "position_depart": "En pont, talons sur une serviette (sol lisse) ou des patins.",
+      "etapes": [
+        "Laisser glisser les talons vers l'avant en gardant le bassin haut, puis les ramener."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "6 à 10",
+        "duree_s": null,
+        "frequence": "2 fois/semaine",
+        "repos_s": 90
+      },
+      "materiel": [
+        "Serviette ou patins"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Bassin qui tombe"
+      ],
+      "progression": "nordic-ischio",
+      "regression": "pont-ischio-talon",
+      "douleur_max_toleree": 3,
+      "sources": [],
+      "utilise_dans": [
+        "lesion-ischio-jambiers"
+      ]
+    },
+    {
+      "id": "extender-askling",
+      "nom": "Exercice « L-protocol » Extender (Askling)",
+      "alias": [],
+      "zones": [
+        "ischio-jambiers"
+      ],
+      "categorie": "renforcement",
+      "niveau": 2,
+      "objectif": "Renforcement en position allongée (étirement actif) du protocole L d'Askling.",
+      "position_depart": "Allongé, hanche fléchie à 90°, cuisse tenue avec les mains.",
+      "etapes": [
+        "Tendre rapidement le genou jusqu'à une légère tension, sans douleur, revenir."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "12",
+        "duree_s": null,
+        "frequence": "1 jour sur 2",
+        "repos_s": 60
+      },
+      "materiel": [
+        "Tapis"
+      ],
+      "contre_indications": [],
+      "precautions": [
+        "Doit rester indolore (protocole Askling)."
+      ],
+      "erreurs_frequentes": [],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 0,
+      "sources": [
+        "askling-2013"
+      ],
+      "utilise_dans": [
+        "lesion-ischio-jambiers"
+      ]
+    },
+    {
+      "id": "nordic-ischio",
+      "nom": "Nordic hamstring (ischio nordique)",
+      "alias": [
+        "Nordic curl"
+      ],
+      "zones": [
+        "ischio-jambiers"
+      ],
+      "categorie": "renforcement",
+      "niveau": 3,
+      "objectif": "Prévention des lésions des ischio-jambiers (environ 50 % de blessures en moins).",
+      "position_depart": "À genoux, chevilles tenues par un partenaire ou sous un meuble lourd.",
+      "etapes": [
+        "Se pencher lentement en avant, corps droit, en freinant le plus longtemps possible.",
+        "Se rattraper avec les mains, remonter en poussant."
+      ],
+      "dosage": {
+        "series": 2,
+        "repetitions": "5 à 12",
+        "duree_s": null,
+        "frequence": "1 à 3 fois/semaine",
+        "repos_s": 120,
+        "note": "Progression FIFA 11+/van der Horst : 2 x 5 en semaine 1 jusqu'à 3 x 12 ; entretien 1 séance/semaine."
+      },
+      "materiel": [
+        "Partenaire ou point d'ancrage",
+        "Coussin pour les genoux"
+      ],
+      "contre_indications": [
+        "Lésion récente des ischio-jambiers non rééduquée."
+      ],
+      "precautions": [
+        "Courbatures importantes les premières semaines : commencer bas en volume."
+      ],
+      "erreurs_frequentes": [
+        "Plier les hanches"
+      ],
+      "progression": null,
+      "regression": "glissement-ischio",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "van-der-horst-2015",
+        "vandyk-2019"
+      ],
+      "utilise_dans": [
+        "rupture-lca",
+        "lesion-ischio-jambiers",
+        "prevention-membres-inferieurs"
+      ]
+    },
+    {
+      "id": "sauts-pogo",
+      "nom": "Sauts pogo (petits rebonds cheville)",
+      "alias": [
+        "Pogo jumps"
+      ],
+      "zones": [
+        "cheville",
+        "mollet"
+      ],
+      "categorie": "pliometrie",
+      "niveau": 2,
+      "objectif": "Réintroduire la raideur élastique du tendon d'Achille et de la cheville.",
+      "position_depart": "Debout, deux pieds.",
+      "etapes": [
+        "Faire de petits rebonds rapides sur l'avant-pied, genoux presque tendus.",
+        "Progression : sur un pied, puis vers l'avant/arrière/côté."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "20 à 30 contacts",
+        "duree_s": null,
+        "frequence": "2 à 3 fois/semaine",
+        "repos_s": 90
+      },
+      "materiel": [],
+      "contre_indications": [
+        "Tendinopathie encore réactive (douleur forte le lendemain)."
+      ],
+      "precautions": [
+        "Prérequis : 25 montées sur pointe d'un pied sans douleur forte."
+      ],
+      "erreurs_frequentes": [
+        "Talons qui touchent le sol"
+      ],
+      "progression": "sauts-progressifs",
+      "regression": "montee-pointes-unipodal",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "silbernagel-2007"
+      ],
+      "utilise_dans": [
+        "tendinopathie-rotulienne",
+        "entorse-cheville",
+        "instabilite-chronique-cheville",
+        "tendinopathie-achille",
+        "periostite-tibiale",
+        "lesion-mollet",
+        "routine-echauffement-dynamique",
+        "prevention-coureur"
+      ]
+    },
+    {
+      "id": "sauts-progressifs",
+      "nom": "Progression de sauts (bipodal → unipodal → réception)",
+      "alias": [],
+      "zones": [
+        "genou",
+        "cheville",
+        "hanche"
+      ],
+      "categorie": "pliometrie",
+      "niveau": 3,
+      "objectif": "Préparer le retour au sport (réceptions, changements de direction).",
+      "position_depart": "Debout, surface souple.",
+      "etapes": [
+        "Sauts sur place deux pieds, réception amortie genoux dans l'axe.",
+        "Sauts avant/arrière/côté.",
+        "Sauts sur un pied avec réception stabilisée 2 s.",
+        "Puis enchaînements (hop tests)."
+      ],
+      "dosage": {
+        "series": 3,
+        "repetitions": "5 à 10 par variante",
+        "duree_s": null,
+        "frequence": "2 fois/semaine",
+        "repos_s": 120,
+        "note": "Volume par séance : 60 à 120 contacts au début."
+      },
+      "materiel": [
+        "Surface souple"
+      ],
+      "contre_indications": [
+        "Post-LCA : pas avant l'autorisation de l'équipe (souvent 3 à 4 mois), avec force suffisante."
+      ],
+      "precautions": [
+        "Critère avant les sauts unipodaux : squat unipodal propre et force du quadriceps à au moins 70 % de l'autre côté (repère usuel)."
+      ],
+      "erreurs_frequentes": [
+        "Genou qui rentre à la réception",
+        "Réception jambe tendue"
+      ],
+      "progression": "changements-direction",
+      "regression": "star-excursion",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "ardern-2016",
+        "kotsifaki-2023-lca"
+      ],
+      "utilise_dans": [
+        "syndrome-femoro-patellaire",
+        "tendinopathie-rotulienne",
+        "rupture-lca",
+        "entorse-cheville",
+        "instabilite-chronique-cheville",
+        "tendinopathie-achille",
+        "lesion-mollet",
+        "lesion-ischio-jambiers",
+        "prevention-membres-inferieurs"
+      ]
+    },
+    {
+      "id": "course-reprise",
+      "nom": "Programme de reprise de course (marche-course)",
+      "alias": [
+        "Walk-run"
+      ],
+      "zones": [
+        "general",
+        "genou",
+        "cheville"
+      ],
+      "categorie": "reathletisation",
+      "niveau": 2,
+      "objectif": "Retour progressif à la course après blessure.",
+      "position_depart": "Terrain plat et régulier.",
+      "etapes": [
+        "Alterner 1 min course / 1 min marche x 10, puis augmenter la part de course à chaque séance réussie.",
+        "Séance réussie = douleur ≤ 3/10 pendant et revenue à l'état initial le lendemain matin.",
+        "1 jour de repos entre les séances au début."
+      ],
+      "dosage": {
+        "series": 1,
+        "repetitions": null,
+        "duree_s": 1200,
+        "frequence": "3 fois/semaine",
+        "repos_s": null,
+        "note": "Prérequis courants : marche rapide 30 min sans douleur, 10 sauts sur un pied, équilibre 30 s."
+      },
+      "materiel": [
+        "Chaussures de course"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Augmenter vitesse et volume en même temps"
+      ],
+      "progression": "changements-direction",
+      "regression": "marche-progressive",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "ardern-2016"
+      ],
+      "utilise_dans": [
+        "douleur-aine-sportif",
+        "syndrome-femoro-patellaire",
+        "rupture-lca",
+        "syndrome-bandelette",
+        "entorse-cheville",
+        "tendinopathie-achille",
+        "periostite-tibiale",
+        "lesion-mollet",
+        "lesion-ischio-jambiers"
+      ]
+    },
+    {
+      "id": "changements-direction",
+      "nom": "Changements de direction et appuis (réathlétisation)",
+      "alias": [],
+      "zones": [
+        "genou",
+        "cheville",
+        "hanche"
+      ],
+      "categorie": "reathletisation",
+      "niveau": 3,
+      "objectif": "Retrouver les appuis spécifiques au sport (pivots, freinages).",
+      "position_depart": "Terrain de sport, plots.",
+      "etapes": [
+        "Courses en slalom à vitesse modérée.",
+        "Puis changements de direction à 45°, puis 90°, puis 180°.",
+        "Puis réactions à un signal (décision non anticipée)."
+      ],
+      "dosage": {
+        "series": 4,
+        "repetitions": "4 à 6 passages",
+        "duree_s": null,
+        "frequence": "2 fois/semaine",
+        "repos_s": 120
+      },
+      "materiel": [
+        "Plots"
+      ],
+      "contre_indications": [
+        "Instabilité du genou ressentie."
+      ],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Genou qui rentre lors de l'appui"
+      ],
+      "progression": null,
+      "regression": "course-reprise",
+      "douleur_max_toleree": 3,
+      "sources": [
+        "ardern-2016",
+        "kotsifaki-2023-lca"
+      ],
+      "utilise_dans": [
+        "douleur-aine-sportif",
+        "tendinopathie-rotulienne",
+        "rupture-lca",
+        "entorse-cheville",
+        "lesion-ischio-jambiers"
+      ]
+    },
+    {
+      "id": "rouleau-mollet",
+      "nom": "Rouleau de massage sur le mollet",
+      "alias": [
+        "Foam roller"
+      ],
+      "zones": [
+        "mollet"
+      ],
+      "categorie": "auto-massage",
+      "niveau": 1,
+      "objectif": "Sensation de récupération, gain temporaire de souplesse.",
+      "position_depart": "Assis, mollet sur le rouleau, mains au sol.",
+      "etapes": [
+        "Rouler lentement de la cheville au genou, s'arrêter 10 à 20 s sur les zones sensibles."
+      ],
+      "dosage": {
+        "series": 1,
+        "repetitions": null,
+        "duree_s": 90,
+        "frequence": "Après l'effort",
+        "repos_s": null
+      },
+      "materiel": [
+        "Rouleau de massage"
+      ],
+      "contre_indications": [
+        "Suspicion de phlébite (mollet chaud, gonflé, douloureux) : ne pas masser, consulter."
+      ],
+      "precautions": [],
+      "erreurs_frequentes": [
+        "Rouler sur l'arrière du genou"
+      ],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 4,
+      "sources": [
+        "wiewelhove-2019"
+      ],
+      "utilise_dans": [
+        "courbatures",
+        "routine-auto-massage"
+      ]
+    },
+    {
+      "id": "rouleau-quadriceps",
+      "nom": "Rouleau de massage sur la cuisse (quadriceps)",
+      "alias": [],
+      "zones": [
+        "genou",
+        "hanche"
+      ],
+      "categorie": "auto-massage",
+      "niveau": 1,
+      "objectif": "Récupération et sensation de souplesse.",
+      "position_depart": "Allongé sur le ventre, avant de la cuisse sur le rouleau, appui sur les avant-bras.",
+      "etapes": [
+        "Rouler de la hanche au-dessus du genou."
+      ],
+      "dosage": {
+        "series": 1,
+        "repetitions": null,
+        "duree_s": 90,
+        "frequence": "Après l'effort",
+        "repos_s": null
+      },
+      "materiel": [
+        "Rouleau"
+      ],
+      "contre_indications": [],
+      "precautions": [],
+      "erreurs_frequentes": [],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 4,
+      "sources": [
+        "wiewelhove-2019"
+      ],
+      "utilise_dans": [
+        "courbatures",
+        "routine-auto-massage"
+      ]
+    },
+    {
+      "id": "rouleau-ischio",
+      "nom": "Rouleau de massage arrière de cuisse",
+      "alias": [],
+      "zones": [
+        "ischio-jambiers"
+      ],
+      "categorie": "auto-massage",
+      "niveau": 1,
+      "objectif": "Récupération.",
+      "position_depart": "Assis, arrière des cuisses sur le rouleau.",
+      "etapes": [
+        "Rouler du pli de la fesse au-dessus du genou."
+      ],
+      "dosage": {
+        "series": 1,
+        "repetitions": null,
+        "duree_s": 90,
+        "frequence": "Après l'effort",
+        "repos_s": null
+      },
+      "materiel": [
+        "Rouleau"
+      ],
+      "contre_indications": [
+        "Lésion récente des ischio-jambiers."
+      ],
+      "precautions": [],
+      "erreurs_frequentes": [],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 4,
+      "sources": [
+        "wiewelhove-2019"
+      ],
+      "utilise_dans": [
+        "courbatures",
+        "routine-auto-massage"
+      ]
+    },
+    {
+      "id": "rouleau-fessier",
+      "nom": "Rouleau ou balle sur les fessiers",
+      "alias": [],
+      "zones": [
+        "hanche"
+      ],
+      "categorie": "auto-massage",
+      "niveau": 1,
+      "objectif": "Détente des fessiers.",
+      "position_depart": "Assis sur le rouleau, cheville sur le genou opposé.",
+      "etapes": [
+        "Pencher sur la fesse étirée et rouler doucement."
+      ],
+      "dosage": {
+        "series": 1,
+        "repetitions": null,
+        "duree_s": 90,
+        "frequence": "Après l'effort",
+        "repos_s": null
+      },
+      "materiel": [
+        "Rouleau ou balle"
+      ],
+      "contre_indications": [],
+      "precautions": [
+        "Douleur sciatique : ne pas appuyer sur un point qui déclenche des décharges."
+      ],
+      "erreurs_frequentes": [],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 4,
+      "sources": [
+        "wiewelhove-2019"
+      ],
+      "utilise_dans": [
+        "routine-auto-massage"
+      ]
+    },
+    {
+      "id": "rouleau-bandelette",
+      "nom": "Rouleau sur l'extérieur de la cuisse (TFL)",
+      "alias": [],
+      "zones": [
+        "hanche",
+        "genou"
+      ],
+      "categorie": "auto-massage",
+      "niveau": 1,
+      "objectif": "Détendre le tenseur du fascia lata (la bandelette elle-même s'étire peu).",
+      "position_depart": "Allongé sur le côté, rouleau sous la hanche.",
+      "etapes": [
+        "Rouler sur la partie haute (sous l'os de la hanche), pas sur le genou."
+      ],
+      "dosage": {
+        "series": 1,
+        "repetitions": null,
+        "duree_s": 60,
+        "frequence": "Après l'effort",
+        "repos_s": null
+      },
+      "materiel": [
+        "Rouleau"
+      ],
+      "contre_indications": [],
+      "precautions": [
+        "Très douloureux chez beaucoup : bénéfice modeste, optionnel."
+      ],
+      "erreurs_frequentes": [],
+      "progression": null,
+      "regression": null,
+      "douleur_max_toleree": 4,
+      "sources": [
+        "wiewelhove-2019"
+      ],
+      "utilise_dans": [
+        "syndrome-bandelette"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+/* ============================================================
+   PODALIS – Charte commune, ambiance « Bien-être »
+   Couleurs reprises du logo : bleu nuit #09425F · bleu empreinte #56ACDA · bleu glacier #B5E0F1
+   Bleu des boutons assombri en #1C6EA4 (texte blanc à 5,5:1). Textes à 4,5:1 au moins.
+   ============================================================ */
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/polices/inter.woff2') format('woff2');
+  font-weight: 100 900; font-style: normal; font-display: swap;
+}
+
+:root {
+  /* Marque */
+  --color-primary: #1C6EA4;           /* bleu des empreintes, assombri pour le contraste */
+  --color-primary-dark: #0E5583;
+  --color-primary-light: #E2F1FA;
+  --color-accent: #0B4A6B;            /* bleu nuit du fond du logo */
+  --color-accent-dark: #09425F;
+  --color-accent-light: #DDEFF8;      /* bleu glacier */
+  --color-on-primary: #FFFFFF;
+
+  /* Fondus (dégradés vers une teinte voisine, contraste conservé) */
+  --gradient-brand: linear-gradient(135deg, #1F78B4 0%, #09425F 100%);
+  --gradient-brand-soft: linear-gradient(160deg, #DDEFF8 0%, #FCFEFF 85%);
+  --gradient-primary: linear-gradient(135deg, #1F78B4 0%, #0E5583 100%);
+  --gradient-page: radial-gradient(120% 60% at 100% 0%, #DDF0FA 0%, transparent 60%),
+                   radial-gradient(90% 50% at 0% 100%, #E1ECF6 0%, transparent 65%), #F2F8FC;
+  --glow-primary: 0 8px 18px -8px rgba(28, 110, 164, .85);
+
+  /* Neutres (légèrement teintés par le bleu nuit) */
+  --color-bg: #F2F8FC;
+  --color-surface: #FCFEFF;
+  --color-surface-alt: #E9F2F8;       /* fond des champs, zones calmes */
+  --color-border: #D3E0EA;
+  --color-text: #0E1E2A;
+  --color-text-muted: #566775;
+  --color-text-light: #85939F;
+
+  /* États (lisibles sur carte et fond) */
+  --color-success: #187A3B;
+  --color-success-light: #E2F4E6;
+  --color-success-border: #A9DDB7;
+  --color-warning: #9B5E11;
+  --color-warning-light: #FBF0DC;
+  --color-warning-border: #EBCB8F;
+  --color-error: #C13C36;
+  --color-error-light: #FBE9E7;
+  --color-error-border: #F0B4AE;
+  --color-info: #1C6EA4;
+  --color-info-light: #E2F1FA;
+
+  /* Espacements (bien-être : plus d'air) */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+
+  /* Arrondis */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+  --radius-field: 18px;
+  --radius-btn: 9999px;
+
+  /* Ombres diffuses */
+  --shadow-sm: 0 6px 20px -6px rgba(20, 27, 36, .12);
+  --shadow-md: 0 10px 26px -8px rgba(20, 27, 36, .14);
+  --shadow-lg: 0 14px 30px -8px rgba(20, 27, 36, .18);
+  --shadow-xl: 0 22px 44px -12px rgba(20, 27, 36, .22);
+
+  /* Typographie */
+  --font-base: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-weight-title: 600;
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-md: 15px;
+  --text-base: 15px;
+  --text-lg: 18px;
+  --text-xl: 22px;
+  --text-2xl: 30px;
+  --text-3xl: 36px;
+
+  /* Mouvements (calmes) */
+  --ease: cubic-bezier(.4, 0, .2, 1);
+  --transition-fast: 180ms var(--ease);
+  --transition-base: 280ms var(--ease);
+  --transition-slow: 380ms var(--ease);
+
+  /* Mise en page */
+  --sidebar-width: 260px;
+  --header-height: 64px;
+  --bottom-nav-height: 64px;
+}
+
+[data-theme="dark"] {
+  /* Mode sombre : fond bleu nuit du logo, boutons bleu empreinte avec texte sombre */
+  --color-primary: #56ACDA;
+  --color-primary-dark: #7FC3E8;
+  --color-primary-light: #12303F;
+  --color-on-primary: #06222F;
+  --color-accent: #8CCDEB;
+  --color-accent-dark: #B5E0F1;
+  --color-accent-light: #102A38;
+  --gradient-brand: linear-gradient(135deg, #1F78B4 0%, #09425F 100%);
+  --gradient-primary: linear-gradient(135deg, #6BBAE3 0%, #4CA3D6 100%);
+  --gradient-brand-soft: linear-gradient(160deg, #102A38 0%, #0E202B 85%);
+  --gradient-page: radial-gradient(120% 60% at 100% 0%, #0C3247 0%, transparent 60%),
+                   radial-gradient(90% 50% at 0% 100%, #0B2737 0%, transparent 65%), #07141C;
+  --glow-primary: 0 8px 18px -8px rgba(86, 172, 218, .55);
+
+  --color-bg: #07141C;
+  --color-surface: #0E202B;
+  --color-surface-alt: #142A37;
+  --color-border: #21394A;
+  --color-text: #E8F1F7;
+  --color-text-muted: #9EB0BD;
+  --color-text-light: #6A7F8E;
+
+  --color-success: #6CC581;
+  --color-success-light: #15291C;
+  --color-success-border: #2C5A3A;
+  --color-warning: #EEB154;
+  --color-warning-light: #2E2414;
+  --color-warning-border: #5E4620;
+  --color-error: #F47C70;
+  --color-error-light: #331A19;
+  --color-error-border: #6A2E2A;
+  --color-info: #7FC3E8;
+  --color-info-light: #12303F;
+
+  --shadow-sm: 0 6px 20px -6px rgba(0, 0, 0, .36);
+  --shadow-md: 0 10px 26px -8px rgba(0, 0, 0, .45);
+  --shadow-lg: 0 14px 30px -8px rgba(0, 0, 0, .54);
+  --shadow-xl: 0 22px 44px -12px rgba(0, 0, 0, .6);
+}
+
+/* ── Reset ─────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 16px; scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  font-family: var(--font-base);
+  font-size: var(--text-md);
+  color: var(--color-text);
+  background: var(--gradient-page);
+  background-attachment: fixed;
+  line-height: 1.6;
+  min-height: 100dvh;
+  -webkit-font-smoothing: antialiased;
+}
+img, svg { display: block; max-width: 100%; }
+button { cursor: pointer; font-family: inherit; }
+input, textarea, select { font-family: inherit; }
+a { color: inherit; text-decoration: none; }
+h1, h2, h3, .page-title { font-weight: var(--font-weight-title); letter-spacing: -0.01em; }
+h1, .page-title { font-size: var(--text-2xl); line-height: 1.2; }
+:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 2px; }
+
+/* ── Utilities ──────────────────────────────────────────── */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+.truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.gap-sm { gap: var(--space-sm); }
+.gap-md { gap: var(--space-md); }
+.gap-lg { gap: var(--space-lg); }
+.w-full { width: 100%; }
+
+/* ── Form Elements ──────────────────────────────────────── */
+.form-group { display: flex; flex-direction: column; gap: var(--space-xs); }
+.form-label {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-text-muted);
+  letter-spacing: .01em;
+}
+.form-input,
+.form-textarea,
+.form-select {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1.5px solid transparent;
+  border-radius: var(--radius-field);
+  background: var(--color-surface-alt);
+  color: var(--color-text);
+  font-size: var(--text-md);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+  outline: none;
+  appearance: none;
+}
+.form-input:focus,
+.form-textarea:focus,
+.form-select:focus {
+  border-color: var(--color-primary);
+  background: var(--color-surface);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--color-primary) 16%, transparent);
+}
+.form-textarea { resize: vertical; min-height: 80px; }
+.form-select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%235F6A77' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 36px;
+}
+
+/* ── Buttons ─────────────────────────────────────────────── */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  gap: var(--space-sm);
+  padding: 11px 22px;
+  border: none; border-radius: var(--radius-btn);
+  font-size: var(--text-sm); font-weight: 600;
+  transition: all var(--transition-fast);
+  white-space: nowrap; user-select: none;
+}
+.btn:active { transform: scale(.97); }
+.btn-primary { background: var(--gradient-primary); color: var(--color-on-primary); box-shadow: var(--glow-primary); }
+.btn-primary:hover { filter: brightness(1.06); box-shadow: 0 10px 22px -8px rgba(28,110,164,.95); transform: translateY(-1px); }
+.btn-secondary { background: var(--color-primary-light); color: var(--color-primary); }
+.btn-secondary:hover { background: color-mix(in srgb, var(--color-primary) 18%, var(--color-surface)); }
+.btn-accent { background: var(--color-accent); color: #fff; box-shadow: 0 8px 18px -8px color-mix(in srgb, var(--color-accent) 85%, transparent); }
+.btn-accent:hover { background: var(--color-accent-dark); }
+[data-theme="dark"] .btn-accent { color: #06222F; }
+.btn-ghost { background: transparent; color: var(--color-text-muted); }
+.btn-ghost:hover { background: var(--color-primary-light); color: var(--color-primary); }
+.btn-danger { background: var(--color-error-light); color: var(--color-error); }
+.btn-danger:hover { background: color-mix(in srgb, var(--color-error) 18%, var(--color-surface)); }
+.btn:disabled, .btn[disabled] { opacity: .5; cursor: not-allowed; transform: none; box-shadow: none; }
+.btn-sm { padding: 6px 14px; font-size: var(--text-xs); }
+.btn-lg { padding: 14px 28px; font-size: var(--text-md); }
+.btn-icon { padding: 8px; border-radius: var(--radius-full); }
+.btn-icon.btn-sm { padding: 6px; }
+
+/* ── Cards ───────────────────────────────────────────────── */
+.card {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-sm);
+  border: none;
+}
+.card-header {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: var(--space-md);
+  padding-bottom: 0;
+  border-bottom: none;
+}
+.card-title { font-size: var(--text-lg); font-weight: var(--font-weight-title); }
+
+/* ── Badges ──────────────────────────────────────────────── */
+.badge {
+  display: inline-flex; align-items: center;
+  padding: 3px 11px; border-radius: var(--radius-full);
+  font-size: var(--text-xs); font-weight: 600; letter-spacing: .01em;
+}
+.badge-success { background: var(--color-success-light); color: var(--color-success); }
+.badge-warning { background: var(--color-warning-light); color: var(--color-warning); }
+.badge-error   { background: var(--color-error-light); color: var(--color-error); }
+.badge-info    { background: var(--color-info-light); color: var(--color-info); }
+.badge-neutral { background: var(--color-primary-light); color: var(--color-primary); }
+.badge-accent  { background: var(--color-accent-light); color: var(--color-accent); }
+
+/* ── Tabs ────────────────────────────────────────────────── */
+.tabs { display: flex; gap: 2px; background: var(--color-surface-alt); border-radius: var(--radius-full); padding: 4px; }
+.tab {
+  flex: 1; padding: 8px 12px;
+  border: none; border-radius: var(--radius-full);
+  background: transparent; color: var(--color-text-muted);
+  font-size: var(--text-sm); font-weight: 500;
+  transition: all var(--transition-fast); cursor: pointer;
+  white-space: nowrap;
+}
+.tab.active { background: var(--color-surface); color: var(--color-primary); font-weight: 600; box-shadow: var(--shadow-sm); }
+.tab:hover:not(.active) { color: var(--color-text); background: color-mix(in srgb, var(--color-surface) 55%, transparent); }
+
+/* ── Divider ─────────────────────────────────────────────── */
+.divider { border: none; border-top: 1px solid var(--color-border); margin: var(--space-md) 0; }
+
+/* ── Scrollbar ───────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--color-border); border-radius: var(--radius-full); }
+
+/* ── Animations ──────────────────────────────────────────── */
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes slideIn { from { transform: translateX(-100%); } to { transform: translateX(0); } }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .5; } }
+.fade-in { animation: fadeIn var(--transition-slow) both; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+
+/* ── Utilitaires de marque Podalis ────────────────────────────── */
+.text-brand-blue  { color: var(--color-primary); }
+.text-brand-green { color: var(--color-accent); }
+.bg-brand-gradient { background: var(--gradient-brand); }
+.bg-brand-soft { background: var(--gradient-brand-soft); }
+
+/* Titre de section avec accent bleu nuit Podalis */
+.section-title-brand {
+  font-size: var(--text-md); font-weight: 700;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Scrollbar aux couleurs Podalis */
+::-webkit-scrollbar-thumb { background: var(--color-border); }
+::-webkit-scrollbar-thumb:hover { background: var(--color-primary); }
+
+/* ── Mobile/Tablet responsiveness ────────────────────────── */
+
+/* Empêcher tout défilement horizontal */
+html, body { overflow-x: hidden; }
+
+/* ── Tablette (768px – 1024px) ── */
+@media (max-width: 1024px) and (min-width: 769px) {
+  :root { --header-height: 60px; }
+  .card { padding: var(--space-md) var(--space-lg); }
+  .stats-grid { grid-template-columns: repeat(2, 1fr) !important; }
+}
+
+/* ── Mobile (≤ 768px) ── */
+@media (max-width: 768px) {
+  :root {
+    --header-height: 56px;
+    --space-lg: 16px;
+    --space-xl: 24px;
+  }
+  .card { padding: var(--space-md); }
+
+  /* Cibles tactiles : 44px minimum (WCAG 2.5.5) */
+  .btn { min-height: 44px; }
+  .btn-sm { min-height: 38px; }
+  .btn-lg { min-height: 50px; }
+  .btn-icon { min-height: 44px; min-width: 44px; }
+
+  /* Évite le zoom iOS sur les inputs */
+  .form-input,
+  .form-textarea,
+  .form-select,
+  select.form-input,
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  input[type="number"],
+  input[type="date"],
+  input[type="search"],
+  textarea {
+    min-height: 44px;
+    font-size: 16px !important;
+  }
+
+  /* Modales plein écran sur mobile */
+  .modal {
+    max-height: 92dvh;
+    overflow-y: auto;
+    margin: 0 var(--space-sm);
+    max-width: calc(100vw - var(--space-md));
+  }
+
+  /* Page headers : empile titre + action en colonne */
+  .page-header {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: var(--space-md) !important;
+  }
+  .page-header > *:last-child {
+    width: 100%;
+  }
+
+  /* Tabs: défilement horizontal */
+  .tabs {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    flex-wrap: nowrap;
+  }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tab { flex-shrink: 0; }
+}
+
+/* ── Très petit écran (≤ 480px) ── */
+@media (max-width: 480px) {
+  :root { --header-height: 52px; }
+  .page-title, h1 { font-size: 26px !important; }
+
+  /* Boutons pleine largeur dans les modales */
+  .modal-actions {
+    flex-direction: column-reverse !important;
+  }
+  .modal-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* ── Marque Podalis : logo + nom ───────────────────────── */
+.marque { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
+.marque img, .marque-img { border-radius: 22%; box-shadow: 0 6px 16px -8px rgba(9, 66, 95, .6); }
+.marque-nom { font-weight: 750; font-size: 1.25em; letter-spacing: -.02em; color: var(--color-accent); line-height: 1; }
+.marque--pile { display: flex; flex-direction: column; gap: 12px; margin: 0 auto 24px; }
+.marque--pile .marque-nom { font-size: 26px; }

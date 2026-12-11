@@ -1,0 +1,17 @@
+{
+  "name": "Assiett'",
+  "short_name": "Assiett'",
+  "description": "Qu'est-ce qu'on mange ce soir ? Recettes, planning de la semaine et liste de courses partagée.",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FEF4F2",
+  "theme_color": "#913926",
+  "icons": [
+    { "src": "/icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

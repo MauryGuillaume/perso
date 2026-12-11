@@ -1,0 +1,135 @@
+{
+  "nom": "Invento",
+  "description": "Inventaire du logement pour l'assurance : pièces, objets avec photo, valeur et facture, totaux, vétusté, PDF horodaté, export ZIP, mode hors ligne.",
+  "version": "1.0.0",
+  "kit": "app-complete",
+  "icone": "mdi-home-search",
+  "stack": "HTML, CSS, JavaScript + Node.js + PostgreSQL",
+  "web": "public",
+  "schema": [
+    "noyau/migrations",
+    "db/migrations"
+  ],
+  "admin": {
+    "api": "/api/admin",
+    "cle": "ADMIN_API_KEY"
+  },
+  "env": [
+    {
+      "cle": "DATABASE_URL",
+      "role": "Connexion à la base PostgreSQL",
+      "secret": true
+    },
+    {
+      "cle": "ADMIN_API_KEY",
+      "role": "Clé de gestion depuis l'Atelier (générée par l'Atelier)",
+      "secret": true
+    },
+    {
+      "cle": "APP_URL",
+      "role": "Adresse publique de l'app",
+      "secret": false
+    },
+    {
+      "cle": "APP_ENV",
+      "role": "production en ligne",
+      "secret": false
+    },
+    {
+      "cle": "INSCRIPTION_OUVERTE",
+      "role": "1 : chacun crée son compte (conseillé pour Invento)",
+      "secret": false
+    },
+    {
+      "cle": "CHIFFREMENT_CLE",
+      "role": "Clé AES-256 (base64) : adresses, contrats, photos et factures chiffrés ; facultative mais conseillée",
+      "secret": true
+    },
+    {
+      "cle": "S3_POINT",
+      "role": "Stockage S3 des photos et factures (Scaleway, OVHcloud) ; vide = dans PostgreSQL",
+      "secret": false
+    },
+    {
+      "cle": "S3_SEAU",
+      "role": "Bucket S3 privé",
+      "secret": false
+    },
+    {
+      "cle": "S3_CLE_ACCES",
+      "role": "Clé d'accès S3",
+      "secret": false
+    },
+    {
+      "cle": "S3_CLE_SECRETE",
+      "role": "Clé secrète S3",
+      "secret": true
+    },
+    {
+      "cle": "BREVO_CLE",
+      "role": "Relance annuelle par e-mail (facultatif)",
+      "secret": true
+    },
+    {
+      "cle": "PUB_ACTIVE",
+      "role": "1 : bandeau de pub pour le palier Gratuit (0 par défaut)",
+      "secret": false
+    },
+    {
+      "cle": "PAIEMENT_ACTIF",
+      "role": "1 : abonnement Premium achetable (0 par défaut)",
+      "secret": false
+    }
+  ],
+  "fonctionnalites": [
+    [
+      "Comptes et rôles",
+      "app-complete"
+    ],
+    [
+      "Offre Gratuit / Premium (charte commune)",
+      "app-complete"
+    ],
+    [
+      "Logements et pièces avec totaux",
+      ""
+    ],
+    [
+      "Objets avec photos, valeur, date, n° de série",
+      ""
+    ],
+    [
+      "Factures et justificatifs (Premium)",
+      ""
+    ],
+    [
+      "Vétusté simple par catégorie",
+      ""
+    ],
+    [
+      "PDF d'inventaire horodaté (empreinte SHA-256)",
+      ""
+    ],
+    [
+      "Export ZIP : PDF + photos + factures (Premium)",
+      ""
+    ],
+    [
+      "Mode hors ligne et synchronisation",
+      ""
+    ],
+    [
+      "Chiffrement AES-256-GCM (facultatif)",
+      ""
+    ],
+    [
+      "Stockage S3 des fichiers",
+      ""
+    ],
+    [
+      "Relance annuelle par e-mail",
+      ""
+    ]
+  ],
+  "notes": "Liste complète des variables : .env.example. Gestion des données, comptes, journal, RGPD et sauvegarde depuis l'Atelier (Gestion de l'app). Rôles admin, vip et utilisateur du socle, aucun rôle métier. Offre commune : Gratuit (pub, 1 logement, 20 objets, 1 photo par objet) / Premium 1,99 €/mois ou 14,99 €/an."
+}

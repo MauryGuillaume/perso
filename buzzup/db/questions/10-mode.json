@@ -1,0 +1,3637 @@
+{
+ "code": "mode",
+ "titre": "Mode",
+ "theme": "Mode",
+ "icone": "mode",
+ "ordre": 10,
+ "description": "Créateurs, maisons de couture, vêtements et histoire de la mode.",
+ "questions": [
+  {
+   "cle": "mode-0001",
+   "texte": "Quelle créatrice française a popularisé la « petite robe noire » ?",
+   "choix": [
+    "Jeanne Lanvin",
+    "Elsa Schiaparelli",
+    "Coco Chanel",
+    "Madeleine Vionnet"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0002",
+   "texte": "Quel parfum de Chanel porte un numéro célèbre ?",
+   "choix": [
+    "N° 5",
+    "N° 7",
+    "N° 9",
+    "N° 3"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0003",
+   "texte": "Quelle maison de luxe a pour logo deux C entrelacés ?",
+   "choix": [
+    "Céline",
+    "Cartier",
+    "Courrèges",
+    "Chanel"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0004",
+   "texte": "Quelle maison française est célèbre pour son monogramme « LV » ?",
+   "choix": [
+    "Louis Vuitton",
+    "Lanvin",
+    "Longchamp",
+    "Lacoste"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0005",
+   "texte": "Quel animal est le logo de la marque Lacoste ?",
+   "choix": [
+    "Un tigre",
+    "Un crocodile",
+    "Un cheval",
+    "Un aigle"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0006",
+   "texte": "Quel animal figure sur le logo de Ralph Lauren ?",
+   "choix": [
+    "Un crocodile",
+    "Un aigle",
+    "Un joueur de polo à cheval",
+    "Un lion"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0007",
+   "texte": "Quelle marque de sport a pour logo une virgule ?",
+   "choix": [
+    "Adidas",
+    "Nike",
+    "Puma",
+    "Reebok"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0008",
+   "texte": "Quelle marque de sport a pour logo trois bandes ?",
+   "choix": [
+    "Nike",
+    "Puma",
+    "Adidas",
+    "Le Coq sportif"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0009",
+   "texte": "Quel animal est le logo de la marque Puma ?",
+   "choix": [
+    "Un félin",
+    "Un loup",
+    "Un aigle",
+    "Un taureau"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0010",
+   "texte": "Quel animal figure sur le logo de la marque Le Coq sportif ?",
+   "choix": [
+    "Un coq",
+    "Un crocodile",
+    "Un aigle",
+    "Un lion"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0011",
+   "texte": "Dans quelle ville se déroule la Fashion Week la plus célèbre de France ?",
+   "choix": [
+    "Lyon",
+    "Cannes",
+    "Paris",
+    "Nice"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0012",
+   "texte": "Quelles sont les quatre grandes capitales de la mode ?",
+   "choix": [
+    "Paris, Rome, Tokyo et Los Angeles",
+    "Paris, Milan, Londres et New York",
+    "Milan, Berlin, Madrid et Paris",
+    "Londres, Moscou, Séoul et Paris"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0013",
+   "texte": "Comment appelle-t-on une personne qui présente des vêtements lors d'un défilé ?",
+   "choix": [
+    "Un mannequin",
+    "Un styliste",
+    "Un couturier",
+    "Un modiste"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0014",
+   "texte": "Comment appelle-t-on la piste où défilent les mannequins ?",
+   "choix": [
+    "Le podium",
+    "Le plateau",
+    "La scène",
+    "Le couloir"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0015",
+   "texte": "Quel tissu est fabriqué à partir de la laine d'une chèvre d'Asie ?",
+   "choix": [
+    "Le cachemire",
+    "Le lin",
+    "La soie",
+    "Le coton"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0016",
+   "texte": "Quel insecte produit la soie ?",
+   "choix": [
+    "Le ver à soie",
+    "L'araignée",
+    "L'abeille",
+    "La mite"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0017",
+   "texte": "De quelle plante tire-t-on le jean (denim) ?",
+   "choix": [
+    "Du lin",
+    "Du chanvre",
+    "De la soie",
+    "Du coton"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0018",
+   "texte": "Quelle marque a inventé le jean à rivets avec Jacob Davis ?",
+   "choix": [
+    "Levi's",
+    "Lee",
+    "Wrangler",
+    "Diesel"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0019",
+   "texte": "Quel vêtement porte-t-on sur la tête pour se protéger du soleil, avec une visière ?",
+   "choix": [
+    "Un béret",
+    "Une écharpe",
+    "Un bonnet",
+    "Une casquette"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0020",
+   "texte": "Quel chapeau est associé à la France et aux artistes ?",
+   "choix": [
+    "Le borsalino",
+    "Le panama",
+    "Le stetson",
+    "Le béret"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0021",
+   "texte": "Quel chapeau de paille vient en réalité d'Équateur ?",
+   "choix": [
+    "Le panama",
+    "Le canotier",
+    "Le sombrero",
+    "Le fedora"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0022",
+   "texte": "Quel accessoire noue-t-on autour du cou avec un costume ?",
+   "choix": [
+    "Une cravate",
+    "Une ceinture",
+    "Une écharpe",
+    "Un foulard"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0023",
+   "texte": "Quel accessoire noué en forme de papillon se porte avec un smoking ?",
+   "choix": [
+    "La lavallière",
+    "Le nœud papillon",
+    "La cravate",
+    "L'ascot"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0024",
+   "texte": "Quelle chaussure à talon très fin et haut porte un nom italien ?",
+   "choix": [
+    "La ballerine",
+    "Le mocassin",
+    "La sandale",
+    "L'escarpin stiletto"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0025",
+   "texte": "Quel créateur français est célèbre pour ses semelles rouges ?",
+   "choix": [
+    "Christian Dior",
+    "Christian Louboutin",
+    "Jean Paul Gaultier",
+    "Roger Vivier"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0026",
+   "texte": "Quel créateur français est connu pour ses marinières et le parfum « Le Mâle » ?",
+   "choix": [
+    "Yves Saint Laurent",
+    "Kenzo Takada",
+    "Christian Lacroix",
+    "Jean Paul Gaultier"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0027",
+   "texte": "Quel vêtement à rayures bleues et blanches est associé aux marins bretons ?",
+   "choix": [
+    "Le caban",
+    "Le ciré",
+    "La marinière",
+    "Le kilt"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0028",
+   "texte": "Quel vêtement est une jupe portée par les hommes en Écosse ?",
+   "choix": [
+    "Le sarong",
+    "Le kilt",
+    "Le pagne",
+    "La toge"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0029",
+   "texte": "Quel vêtement traditionnel japonais se ferme avec une large ceinture appelée obi ?",
+   "choix": [
+    "Le hanbok",
+    "Le sari",
+    "Le qipao",
+    "Le kimono"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0030",
+   "texte": "Quel vêtement traditionnel indien est une longue étoffe drapée ?",
+   "choix": [
+    "Le kimono",
+    "Le kaftan",
+    "Le poncho",
+    "Le sari"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0031",
+   "texte": "Quel vêtement de pluie est souvent jaune et associé aux pêcheurs ?",
+   "choix": [
+    "Le caban",
+    "Le trench",
+    "Le duffle-coat",
+    "Le ciré"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0032",
+   "texte": "Quel manteau beige à ceinture a été créé pour les soldats britanniques par Burberry ?",
+   "choix": [
+    "Le caban",
+    "La parka",
+    "Le duffle-coat",
+    "Le trench-coat"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0033",
+   "texte": "Quelle marque britannique est célèbre pour son motif à carreaux beige, noir et rouge ?",
+   "choix": [
+    "Burberry",
+    "Barbour",
+    "Paul Smith",
+    "Mulberry"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0034",
+   "texte": "Quel imprimé reproduit le pelage d'un félin tacheté ?",
+   "choix": [
+    "L'imprimé zèbre",
+    "L'imprimé léopard",
+    "Le pied-de-poule",
+    "Le tartan"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0035",
+   "texte": "Comment s'appelle le motif écossais à carreaux ?",
+   "choix": [
+    "Le pied-de-poule",
+    "Le prince-de-galles",
+    "Le vichy",
+    "Le tartan"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0036",
+   "texte": "Comment appelle-t-on le motif à petits carreaux blancs et colorés, souvent rose ou bleu ?",
+   "choix": [
+    "Le tartan",
+    "Le vichy",
+    "Le paisley",
+    "Le chevron"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0037",
+   "texte": "Quel vêtement d'été couvre les jambes jusqu'au-dessus du genou ?",
+   "choix": [
+    "Le legging",
+    "Le short",
+    "Le jogging",
+    "Le pantacourt"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0038",
+   "texte": "Quelle pièce de lingerie est souvent appelée « soutien-gorge » ?",
+   "choix": [
+    "La guêpière",
+    "Le body",
+    "Le soutien-gorge",
+    "La nuisette"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0039",
+   "texte": "Quel vêtement de sport ample se porte avec une capuche ?",
+   "choix": [
+    "Le blazer",
+    "Le sweat à capuche",
+    "Le gilet",
+    "Le polo"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0040",
+   "texte": "Quelle marque suédoise de prêt-à-porter a pour sigle deux lettres séparées par « & » ?",
+   "choix": [
+    "C&A",
+    "M&S",
+    "A&F",
+    "H&M"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0041",
+   "texte": "Quelle marque espagnole de prêt-à-porter appartient au groupe Inditex ?",
+   "choix": [
+    "Zara",
+    "Mango",
+    "Desigual",
+    "Primark"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0042",
+   "texte": "Quelle marque japonaise vend des vêtements basiques comme la doudoune ultra-légère ?",
+   "choix": [
+    "Muji",
+    "Kenzo",
+    "Uniqlo",
+    "Comme des Garçons"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0043",
+   "texte": "Quelle marque chinoise de mode ultra-rapide vend surtout en ligne à très bas prix ?",
+   "choix": [
+    "Temu",
+    "AliExpress",
+    "Shein",
+    "Zalando"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0044",
+   "texte": "Comment appelle-t-on la mode produite très vite et à bas prix ?",
+   "choix": [
+    "La haute couture",
+    "Le slow wear",
+    "La fast fashion",
+    "Le vintage"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0045",
+   "texte": "Comment appelle-t-on les vêtements d'occasion d'une autre époque recherchés pour leur style ?",
+   "choix": [
+    "Le vintage",
+    "Le neuf",
+    "La haute couture",
+    "Le prêt-à-porter"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0046",
+   "texte": "Quelle application très populaire permet de revendre ses vêtements entre particuliers ?",
+   "choix": [
+    "Le Bon Coin",
+    "Depop",
+    "Vestiaire Collective",
+    "Vinted"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0047",
+   "texte": "De quel pays vient l'application Vinted ?",
+   "choix": [
+    "La France",
+    "La Lituanie",
+    "La Suède",
+    "L'Allemagne"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0048",
+   "texte": "Quelle plateforme française de revente de luxe d'occasion est connue ?",
+   "choix": [
+    "Vinted",
+    "Zalando",
+    "Veepee",
+    "Vestiaire Collective"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0049",
+   "texte": "Quelle marque française de baskets écoresponsables a le « V » pour logo ?",
+   "choix": [
+    "Vans",
+    "Veja",
+    "Victoria",
+    "Vuitton"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0050",
+   "texte": "Quelle marque de baskets a pour modèle culte la « Stan Smith » ?",
+   "choix": [
+    "Nike",
+    "Adidas",
+    "Puma",
+    "Reebok"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0051",
+   "texte": "Quel modèle de basket Nike est associé à Michael Jordan ?",
+   "choix": [
+    "Air Max",
+    "Air Force 1",
+    "Air Jordan",
+    "Cortez"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0052",
+   "texte": "Quelle marque de chaussures en toile a le modèle « Chuck Taylor All Star » ?",
+   "choix": [
+    "Vans",
+    "Converse",
+    "Keds",
+    "Superga"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0053",
+   "texte": "Quelle marque de skate a un damier noir et blanc emblématique ?",
+   "choix": [
+    "Converse",
+    "DC Shoes",
+    "Etnies",
+    "Vans"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0054",
+   "texte": "Quelle marque allemande de sandales est célèbre pour ses semelles en liège ?",
+   "choix": [
+    "Crocs",
+    "Teva",
+    "Havaianas",
+    "Birkenstock"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0055",
+   "texte": "Quelle marque de sabots en mousse colorés à trous est devenue culte ?",
+   "choix": [
+    "Birkenstock",
+    "Crocs",
+    "UGG",
+    "Havaianas"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0056",
+   "texte": "Quelle marque australienne de bottes fourrées en peau de mouton est célèbre ?",
+   "choix": [
+    "Timberland",
+    "UGG",
+    "Dr. Martens",
+    "Sorel"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0057",
+   "texte": "Quelle marque britannique de bottes à semelle jaune cousue est culte ?",
+   "choix": [
+    "Dr. Martens",
+    "Clarks",
+    "Timberland",
+    "Church's"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0058",
+   "texte": "Quelle marque américaine de bottes jaunes de travail est connue pour son arbre ?",
+   "choix": [
+    "Caterpillar",
+    "Red Wing",
+    "Dr. Martens",
+    "Timberland"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0059",
+   "texte": "Quelle marque de tongs brésilienne est mondialement connue ?",
+   "choix": [
+    "Ipanema",
+    "Rider",
+    "Crocs",
+    "Havaianas"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0060",
+   "texte": "Quelle maison italienne est célèbre pour sa tête de Méduse ?",
+   "choix": [
+    "Gucci",
+    "Versace",
+    "Prada",
+    "Armani"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0061",
+   "texte": "Quelle maison italienne a pour logo deux G entrelacés ?",
+   "choix": [
+    "Givenchy",
+    "Guess",
+    "Galliano",
+    "Gucci"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0062",
+   "texte": "Quelle maison de luxe italienne a pour logo un triangle inversé ?",
+   "choix": [
+    "Moschino",
+    "Prada",
+    "Fendi",
+    "Valentino"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0063",
+   "texte": "Quel créateur italien a fondé une maison célèbre pour ses costumes épurés et son style « Emporio » ?",
+   "choix": [
+    "Gianni Versace",
+    "Valentino Garavani",
+    "Giorgio Armani",
+    "Ermenegildo Zegna"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0064",
+   "texte": "Quel couturier italien, fondateur d'une maison célèbre, est mort en septembre 2025 ?",
+   "choix": [
+    "Valentino Garavani",
+    "Domenico Dolce",
+    "Miuccia Prada",
+    "Giorgio Armani"
+   ],
+   "bonne": 3,
+   "difficulte": "facile",
+   "annee": 2025
+  },
+  {
+   "cle": "mode-0065",
+   "texte": "Quelle maison de mode a pour fondateurs Domenico et Stefano ?",
+   "choix": [
+    "Versace",
+    "Dolce & Gabbana",
+    "Moschino",
+    "Missoni"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0066",
+   "texte": "Quel couturier français a créé le « New Look » en 1947 ?",
+   "choix": [
+    "Christian Dior",
+    "Yves Saint Laurent",
+    "Pierre Balmain",
+    "Hubert de Givenchy"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0067",
+   "texte": "Quel couturier a créé le smoking pour femme en 1966 ?",
+   "choix": [
+    "Christian Dior",
+    "Pierre Cardin",
+    "Yves Saint Laurent",
+    "André Courrèges"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0068",
+   "texte": "Quel couturier français est célèbre pour ses vêtements futuristes et a vécu jusqu'à 98 ans ?",
+   "choix": [
+    "André Courrèges",
+    "Paco Rabanne",
+    "Pierre Cardin",
+    "Pierre Balmain"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0069",
+   "texte": "Quelle maison française est réputée pour ses sacs Kelly et Birkin ?",
+   "choix": [
+    "Hermès",
+    "Chanel",
+    "Louis Vuitton",
+    "Dior"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0070",
+   "texte": "Quel accessoire de soie Hermès est mondialement connu ?",
+   "choix": [
+    "La cravate",
+    "L'éventail",
+    "Le gant",
+    "Le carré (foulard)"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0071",
+   "texte": "Quelle actrice a donné son nom au sac Birkin d'Hermès ?",
+   "choix": [
+    "Grace Kelly",
+    "Jane Birkin",
+    "Catherine Deneuve",
+    "Brigitte Bardot"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0072",
+   "texte": "Quelle princesse a donné son nom au sac Kelly d'Hermès ?",
+   "choix": [
+    "Grace Kelly",
+    "Diana",
+    "Caroline",
+    "Stéphanie"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0073",
+   "texte": "Quelle princesse a donné son nom à un sac de Dior, le « Lady Dior » ?",
+   "choix": [
+    "Grace",
+    "Caroline",
+    "Diana",
+    "Charlotte"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0074",
+   "texte": "Quel métier consiste à créer des chapeaux ?",
+   "choix": [
+    "Maroquinier",
+    "Modiste",
+    "Bottier",
+    "Tailleur"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0075",
+   "texte": "Comment appelle-t-on l'artisan qui fabrique des chaussures sur mesure ?",
+   "choix": [
+    "Un modiste",
+    "Un tailleur",
+    "Un bottier",
+    "Un plumassier"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0076",
+   "texte": "Comment appelle-t-on un artisan qui fabrique des sacs et objets en cuir ?",
+   "choix": [
+    "Un maroquinier",
+    "Un tanneur",
+    "Un tapissier",
+    "Un bourrelier"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0077",
+   "texte": "Quelle grande école de mode parisienne porte le sigle IFM ?",
+   "choix": [
+    "L'École Boulle",
+    "Les Beaux-Arts",
+    "La Fémis",
+    "L'Institut français de la mode"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0078",
+   "texte": "Quel magazine de mode américain est dirigé pendant des décennies par Anna Wintour ?",
+   "choix": [
+    "Elle",
+    "Harper's Bazaar",
+    "Marie Claire",
+    "Vogue"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0079",
+   "texte": "Quel magazine de mode français a été créé en 1945 ?",
+   "choix": [
+    "Elle",
+    "Vogue",
+    "Marie Claire",
+    "Grazia"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0080",
+   "texte": "Quel film de 2006 suit l'assistante d'une rédactrice en chef tyrannique de magazine de mode ?",
+   "choix": [
+    "Confessions d'une accro du shopping",
+    "Zoolander",
+    "Le diable s'habille en Prada",
+    "Coco avant Chanel"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0081",
+   "texte": "Quelle actrice joue Miranda Priestly dans « Le diable s'habille en Prada » ?",
+   "choix": [
+    "Meryl Streep",
+    "Glenn Close",
+    "Helen Mirren",
+    "Judi Dench"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0082",
+   "texte": "Quel film de 2009 raconte la jeunesse de Coco Chanel avec Audrey Tautou ?",
+   "choix": [
+    "Coco Chanel et Igor Stravinsky",
+    "Coco avant Chanel",
+    "Chanel N° 5",
+    "Mademoiselle C"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0083",
+   "texte": "Quel film de 2014 retrace la vie d'Yves Saint Laurent avec Pierre Niney ?",
+   "choix": [
+    "Saint Laurent",
+    "Le Couturier",
+    "YSL",
+    "Yves Saint Laurent"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0084",
+   "texte": "Quel accessoire de mode protège les yeux du soleil ?",
+   "choix": [
+    "Les lunettes de soleil",
+    "Le chapeau",
+    "Le bandeau",
+    "Le monocle"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0085",
+   "texte": "Quelle marque américaine de lunettes a créé le modèle « Aviator » ?",
+   "choix": [
+    "Persol",
+    "Ray-Ban",
+    "Oakley",
+    "Gucci"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0086",
+   "texte": "Quel type de lunettes de soleil a été créé pour les pilotes de l'armée américaine ?",
+   "choix": [
+    "Le wayfarer",
+    "Le papillon",
+    "Le pantos",
+    "L'aviateur"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0087",
+   "texte": "Quelle maison est célèbre pour ses montres « Tank » et ses bijoux « Love » ?",
+   "choix": [
+    "Cartier",
+    "Van Cleef & Arpels",
+    "Chaumet",
+    "Boucheron"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0088",
+   "texte": "Quel pays est réputé pour ses montres de luxe comme Rolex et Patek Philippe ?",
+   "choix": [
+    "L'Allemagne",
+    "Le Japon",
+    "La Suisse",
+    "L'Italie"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0089",
+   "texte": "Quelle marque de montres suisse a pour logo une couronne ?",
+   "choix": [
+    "Rolex",
+    "Omega",
+    "Tag Heuer",
+    "Swatch"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0090",
+   "texte": "Quelle pierre précieuse est la plus dure ?",
+   "choix": [
+    "Le rubis",
+    "Le diamant",
+    "Le saphir",
+    "L'émeraude"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0091",
+   "texte": "Quel accessoire tenu à la main sert à se rafraîchir et était très à la mode au XVIIIe siècle ?",
+   "choix": [
+    "L'ombrelle",
+    "Le manchon",
+    "La canne",
+    "L'éventail"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0092",
+   "texte": "De quelle couleur est un rubis ?",
+   "choix": [
+    "Vert",
+    "Bleu",
+    "Rouge",
+    "Jaune"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0093",
+   "texte": "Quelle couleur Pantone a été désignée couleur de l'année 2025 ?",
+   "choix": [
+    "Peach Fuzz",
+    "Viva Magenta",
+    "Mocha Mousse",
+    "Very Peri"
+   ],
+   "bonne": 2,
+   "difficulte": "facile",
+   "annee": 2025
+  },
+  {
+   "cle": "mode-0094",
+   "texte": "Quelle partie du vêtement sert à le fermer avec des dents qui s'emboîtent ?",
+   "choix": [
+    "La fermeture éclair",
+    "Le bouton",
+    "La pression",
+    "Le velcro"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0095",
+   "texte": "Quel tissu doux et côtelé est utilisé pour les pantalons « velours côtelé » ?",
+   "choix": [
+    "Le velours",
+    "Le satin",
+    "Le tweed",
+    "La flanelle"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0096",
+   "texte": "Quelle matière synthétique élastique est utilisée dans les leggings ?",
+   "choix": [
+    "La laine",
+    "L'élasthanne",
+    "Le lin",
+    "Le coton bio"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0097",
+   "texte": "Quelle ancienne Spice Girl a lancé sa propre maison de mode en 2008 ?",
+   "choix": [
+    "Geri Halliwell",
+    "Mel B",
+    "Emma Bunton",
+    "Victoria Beckham"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0098",
+   "texte": "Quel vêtement en jean à bretelles est porté par les ouvriers et les enfants ?",
+   "choix": [
+    "La combinaison",
+    "Le bleu de travail",
+    "Le kimono",
+    "La salopette"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0099",
+   "texte": "Quelle couleur est traditionnellement portée par la mariée en Occident ?",
+   "choix": [
+    "Le rouge",
+    "Le noir",
+    "Le bleu",
+    "Le blanc"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0100",
+   "texte": "Quel accessoire en cuir se porte à la taille pour tenir le pantalon ?",
+   "choix": [
+    "La ceinture",
+    "Le foulard",
+    "Le nœud",
+    "La broche"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "mode-0101",
+   "texte": "En quelle année Gabrielle « Coco » Chanel a-t-elle ouvert sa première boutique de chapeaux à Paris ?",
+   "choix": [
+    "1925",
+    "1898",
+    "1946",
+    "1910"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0102",
+   "texte": "Dans quelle rue parisienne se trouve la maison historique de Chanel ?",
+   "choix": [
+    "La rue Cambon",
+    "La rue du Faubourg-Saint-Honoré",
+    "L'avenue Montaigne",
+    "La rue de la Paix"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0103",
+   "texte": "Quel est le prénom réel de Coco Chanel ?",
+   "choix": [
+    "Coralie",
+    "Colette",
+    "Charlotte",
+    "Gabrielle"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0104",
+   "texte": "Quel créateur allemand a dirigé Chanel de 1983 à 2019 ?",
+   "choix": [
+    "Hedi Slimane",
+    "Tom Ford",
+    "Karl Lagerfeld",
+    "Jil Sander"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2019
+  },
+  {
+   "cle": "mode-0105",
+   "texte": "Quel chat célèbre appartenait à Karl Lagerfeld ?",
+   "choix": [
+    "Minette",
+    "Choupette",
+    "Coco",
+    "Kitty"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0106",
+   "texte": "Quelle créatrice a dirigé Chanel après Karl Lagerfeld, de 2019 à 2024 ?",
+   "choix": [
+    "Maria Grazia Chiuri",
+    "Phoebe Philo",
+    "Clare Waight Keller",
+    "Virginie Viard"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "mode-0107",
+   "texte": "Quel créateur a été nommé directeur artistique de Chanel en 2024 ?",
+   "choix": [
+    "Hedi Slimane",
+    "Jonathan Anderson",
+    "Pierpaolo Piccioli",
+    "Matthieu Blazy"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "mode-0108",
+   "texte": "Quel créateur nord-irlandais a été nommé à la tête des collections de Dior en 2025 ?",
+   "choix": [
+    "Jonathan Anderson",
+    "Matthieu Blazy",
+    "Kim Jones",
+    "Hedi Slimane"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "mode-0109",
+   "texte": "Quelle créatrice italienne a été la première femme directrice artistique de Dior ?",
+   "choix": [
+    "Miuccia Prada",
+    "Maria Grazia Chiuri",
+    "Donatella Versace",
+    "Alessandra Facchinetti"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2016
+  },
+  {
+   "cle": "mode-0110",
+   "texte": "Quel couturier a fondé sa maison en 1946 avec le soutien de Marcel Boussac ?",
+   "choix": [
+    "Christian Dior",
+    "Pierre Balmain",
+    "Jacques Fath",
+    "Hubert de Givenchy"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0111",
+   "texte": "Quel jeune couturier a succédé à Christian Dior à sa mort en 1957 ?",
+   "choix": [
+    "Karl Lagerfeld",
+    "Pierre Cardin",
+    "Marc Bohan",
+    "Yves Saint Laurent"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0112",
+   "texte": "Quel homme d'affaires était le compagnon et associé d'Yves Saint Laurent ?",
+   "choix": [
+    "Pierre Bergé",
+    "Bernard Arnault",
+    "François Pinault",
+    "Pierre Cardin"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0113",
+   "texte": "Dans quelle ville marocaine se trouve le jardin Majorelle racheté par Yves Saint Laurent ?",
+   "choix": [
+    "Casablanca",
+    "Marrakech",
+    "Fès",
+    "Tanger"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0114",
+   "texte": "Quelle robe d'Yves Saint Laurent (1965) s'inspire des tableaux d'un peintre néerlandais ?",
+   "choix": [
+    "La robe Mondrian",
+    "La robe Van Gogh",
+    "La robe Rembrandt",
+    "La robe Vermeer"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0115",
+   "texte": "Quel couturier a habillé Audrey Hepburn dans « Diamants sur canapé » ?",
+   "choix": [
+    "Christian Dior",
+    "Coco Chanel",
+    "Hubert de Givenchy",
+    "Yves Saint Laurent"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0116",
+   "texte": "Quel couturier espagnol a fondé sa maison à Paris en 1937 ?",
+   "choix": [
+    "Paco Rabanne",
+    "Manolo Blahnik",
+    "Cristóbal Balenciaga",
+    "Pedro Rodríguez"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0117",
+   "texte": "Quel créateur géorgien a dirigé Balenciaga de 2015 à 2025 ?",
+   "choix": [
+    "Demna",
+    "Nicolas Ghesquière",
+    "Alexander Wang",
+    "Pierpaolo Piccioli"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "mode-0118",
+   "texte": "Quel couturier espagnol est célèbre pour ses robes en plaques de métal dans les années 1960 ?",
+   "choix": [
+    "Cristóbal Balenciaga",
+    "Manuel Pertegaz",
+    "Adolfo Domínguez",
+    "Paco Rabanne"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0119",
+   "texte": "Quel couturier français est célèbre pour ses robes trapèze blanches et ses bottes plates des années 1960 ?",
+   "choix": [
+    "André Courrèges",
+    "Pierre Cardin",
+    "Paco Rabanne",
+    "Guy Laroche"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0120",
+   "texte": "Quel créateur japonais a fondé une marque française au logo de tigre puis de fleur ?",
+   "choix": [
+    "Issey Miyake",
+    "Yohji Yamamoto",
+    "Kansai Yamamoto",
+    "Kenzo Takada"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0121",
+   "texte": "Quel créateur japonais est célèbre pour ses plissés « Pleats Please » ?",
+   "choix": [
+    "Yohji Yamamoto",
+    "Issey Miyake",
+    "Rei Kawakubo",
+    "Junya Watanabe"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0122",
+   "texte": "Quelle créatrice japonaise a fondé Comme des Garçons ?",
+   "choix": [
+    "Hanae Mori",
+    "Junko Shimada",
+    "Rei Kawakubo",
+    "Chitose Abe"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0123",
+   "texte": "Quel créateur américain a été directeur artistique de Gucci puis a fondé sa marque et réalisé des films ?",
+   "choix": [
+    "Marc Jacobs",
+    "Michael Kors",
+    "Tom Ford",
+    "Alexander Wang"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0124",
+   "texte": "Quel créateur américain a dirigé Louis Vuitton de 1997 à 2013 ?",
+   "choix": [
+    "Tom Ford",
+    "Marc Jacobs",
+    "Nicolas Ghesquière",
+    "Virgil Abloh"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0125",
+   "texte": "Quel créateur et DJ américain a dirigé l'homme chez Louis Vuitton de 2018 à 2021 ?",
+   "choix": [
+    "Kanye West",
+    "Pharrell Williams",
+    "Jerry Lorenzo",
+    "Virgil Abloh"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2021
+  },
+  {
+   "cle": "mode-0126",
+   "texte": "Quel chanteur dirige les collections homme de Louis Vuitton depuis 2023 ?",
+   "choix": [
+    "Pharrell Williams",
+    "Kanye West",
+    "Travis Scott",
+    "A$AP Rocky"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2023
+  },
+  {
+   "cle": "mode-0127",
+   "texte": "Quelle marque de streetwear Virgil Abloh avait-il fondée ?",
+   "choix": [
+    "Supreme",
+    "Off-White",
+    "Palace",
+    "Fear of God"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0128",
+   "texte": "Quelle marque de streetwear new-yorkaise est célèbre pour son logo rouge ?",
+   "choix": [
+    "Off-White",
+    "Stüssy",
+    "Kith",
+    "Supreme"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0129",
+   "texte": "Quel créateur britannique, surnommé « l'enfant terrible », a fondé une maison en 1992 et est mort en 2010 ?",
+   "choix": [
+    "John Galliano",
+    "Vivienne Westwood",
+    "Alexander McQueen",
+    "Gareth Pugh"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0130",
+   "texte": "Quelle créatrice britannique est considérée comme la mère du punk dans la mode ?",
+   "choix": [
+    "Vivienne Westwood",
+    "Mary Quant",
+    "Stella McCartney",
+    "Zandra Rhodes"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0131",
+   "texte": "Quelle créatrice britannique est associée à l'invention de la minijupe dans les années 1960 ?",
+   "choix": [
+    "Vivienne Westwood",
+    "Twiggy",
+    "Mary Quant",
+    "Biba"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0132",
+   "texte": "Quelle mannequin britannique des années 1960 est surnommée « la Brindille » ?",
+   "choix": [
+    "Twiggy",
+    "Jean Shrimpton",
+    "Kate Moss",
+    "Naomi Campbell"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0133",
+   "texte": "Quelle créatrice britannique, fille d'un Beatles, défend une mode sans cuir ni fourrure ?",
+   "choix": [
+    "Stella McCartney",
+    "Mary McCartney",
+    "Phoebe Philo",
+    "Victoria Beckham"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0134",
+   "texte": "Quels mannequins des années 1990 étaient appelés les « supermodels » ?",
+   "choix": [
+    "Naomi Campbell, Cindy Crawford, Claudia Schiffer…",
+    "Kate Moss, Twiggy, Jean Shrimpton…",
+    "Gigi Hadid, Kendall Jenner, Bella Hadid…",
+    "Laetitia Casta, Inès de La Fressange…"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0135",
+   "texte": "De quel pays vient le mannequin Claudia Schiffer ?",
+   "choix": [
+    "La Suisse",
+    "L'Autriche",
+    "La Suède",
+    "L'Allemagne"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0136",
+   "texte": "De quel pays vient la mannequin Gisele Bündchen ?",
+   "choix": [
+    "L'Argentine",
+    "L'Allemagne",
+    "Le Brésil",
+    "Le Portugal"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0137",
+   "texte": "Quel mannequin français a été l'égérie de Chanel et le visage de Marianne en 1989 ?",
+   "choix": [
+    "Laetitia Casta",
+    "Inès de La Fressange",
+    "Estelle Lefébure",
+    "Stéphanie Seymour"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0138",
+   "texte": "Quelle mannequin britannique a incarné le style « heroin chic » dans les années 1990 ?",
+   "choix": [
+    "Naomi Campbell",
+    "Twiggy",
+    "Jerry Hall",
+    "Kate Moss"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0139",
+   "texte": "Quelles sœurs mannequins américaines sont d'origine palestinienne par leur père ?",
+   "choix": [
+    "Kendall et Kylie Jenner",
+    "Mary-Kate et Ashley Olsen",
+    "Gigi et Bella Hadid",
+    "Lily et Rose Depp"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0140",
+   "texte": "Quelle marque de lingerie organisait un défilé avec des « Anges » ailés ?",
+   "choix": [
+    "Etam",
+    "Calzedonia",
+    "Intimissimi",
+    "Victoria's Secret"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0141",
+   "texte": "Quel défilé de lingerie célèbre se déroule à Paris et est retransmis à la télévision par une marque française ?",
+   "choix": [
+    "Le Live Show d'Etam",
+    "Le défilé Chantelle",
+    "Le Show Dim",
+    "Le Lingerie Fashion Night"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0142",
+   "texte": "Quelle célèbre cérémonie de mode a lieu chaque premier lundi de mai à New York ?",
+   "choix": [
+    "Les Fashion Awards",
+    "Le Met Gala",
+    "Le CFDA",
+    "Les Oscars de la mode"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0143",
+   "texte": "Au profit de quel musée est organisé le Met Gala ?",
+   "choix": [
+    "Le MoMA",
+    "Le Costume Institute du Metropolitan Museum",
+    "Le Guggenheim",
+    "Le Whitney"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0144",
+   "texte": "Quelle appellation est protégée en France et réservée à quelques maisons répondant à des critères stricts ?",
+   "choix": [
+    "Haute couture",
+    "Prêt-à-porter",
+    "Luxe",
+    "Couture de création"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0145",
+   "texte": "Combien de fois par an ont lieu les défilés haute couture à Paris ?",
+   "choix": [
+    "Une",
+    "Quatre",
+    "Deux",
+    "Six"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0146",
+   "texte": "Comment appelle-t-on les collections présentées en septembre-octobre ?",
+   "choix": [
+    "Automne-hiver",
+    "Croisière",
+    "Printemps-été",
+    "Pré-fall"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0147",
+   "texte": "Comment appelle-t-on la collection intermédiaire présentée entre les saisons, souvent en voyage ?",
+   "choix": [
+    "La collection croisière (resort)",
+    "La collection capsule",
+    "La collection hiver",
+    "La haute couture"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0148",
+   "texte": "Comment appelle-t-on une petite collection limitée créée souvent en collaboration ?",
+   "choix": [
+    "Une collection croisière",
+    "Une collection capsule",
+    "Une collection permanente",
+    "Une collection mère"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0149",
+   "texte": "Quelle marque suédoise a lancé des collaborations avec Karl Lagerfeld (2004) puis Balmain (2015) ?",
+   "choix": [
+    "Zara",
+    "Uniqlo",
+    "Mango",
+    "H&M"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0150",
+   "texte": "Quelle créatrice française a collaboré avec Uniqlo pour des collections parisiennes depuis 2014 ?",
+   "choix": [
+    "Agnès b.",
+    "Inès de La Fressange",
+    "Isabel Marant",
+    "Vanessa Bruno"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0151",
+   "texte": "Quelle créatrice française est connue pour ses boots compensées « Dicker » et son style bohème ?",
+   "choix": [
+    "Vanessa Bruno",
+    "Sonia Rykiel",
+    "Agnès b.",
+    "Isabel Marant"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0152",
+   "texte": "Quelle créatrice française était surnommée « la reine du tricot » ?",
+   "choix": [
+    "Chantal Thomass",
+    "Agnès b.",
+    "Isabel Marant",
+    "Sonia Rykiel"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0153",
+   "texte": "Quelle créatrice française est connue pour sa lingerie et sa coupe au carré noir ?",
+   "choix": [
+    "Sonia Rykiel",
+    "Agnès b.",
+    "Chantal Thomass",
+    "Inès de La Fressange"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0154",
+   "texte": "Quelle créatrice française a fondé Agnès b. ?",
+   "choix": [
+    "Agnès Bardot",
+    "Agnès Bernard",
+    "Agnès Troublé",
+    "Agnès Blanc"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0155",
+   "texte": "Quelles marques françaises ont été fondées par deux sœurs, Evelyne Chétrit et Judith Milgrom ?",
+   "choix": [
+    "Sandro et Maje",
+    "The Kooples et Zadig & Voltaire",
+    "Ba&sh et Sézane",
+    "Kookaï et Naf Naf"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0156",
+   "texte": "Quelle marque française est célèbre pour ses sacs pliables « Le Pliage » ?",
+   "choix": [
+    "Longchamp",
+    "Lancel",
+    "Le Tanneur",
+    "Vanessa Bruno"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0157",
+   "texte": "Quelle marque française de maroquinerie a un sac culte « Premier Flirt » ?",
+   "choix": [
+    "Longchamp",
+    "Sézane",
+    "Lancel",
+    "Polène"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0158",
+   "texte": "Quelle marque française en ligne, lancée par Morgane Sézalory, est devenue très populaire ?",
+   "choix": [
+    "Rouje",
+    "Balzac Paris",
+    "Sézane",
+    "Maison Kitsuné"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0159",
+   "texte": "Quelle marque de sacs française au design épuré fabriqués en Espagne est devenue culte, avec le modèle « Numéro Un » ?",
+   "choix": [
+    "Sézane",
+    "Jacquemus",
+    "A.P.C.",
+    "Polène"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0160",
+   "texte": "Quel créateur français originaire du Sud est connu pour ses mini-sacs « Le Chiquito » ?",
+   "choix": [
+    "Simon Porte Jacquemus",
+    "Olivier Rousteing",
+    "Alexandre Mattiussi",
+    "Julien Dossena"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0161",
+   "texte": "Quel créateur français dirige Balmain depuis 2011 ?",
+   "choix": [
+    "Olivier Rousteing",
+    "Simon Porte Jacquemus",
+    "Hedi Slimane",
+    "Alexandre Vauthier"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "mode-0162",
+   "texte": "Quelle marque française a pour logo un cœur avec un A ?",
+   "choix": [
+    "A.P.C.",
+    "Ami Paris",
+    "Agnès b.",
+    "The Kooples"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0163",
+   "texte": "Quel créateur français a dirigé Saint Laurent puis Celine ?",
+   "choix": [
+    "Anthony Vaccarello",
+    "Hedi Slimane",
+    "Stefano Pilati",
+    "Tom Ford"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0164",
+   "texte": "Quel créateur belge dirige Saint Laurent depuis 2016 ?",
+   "choix": [
+    "Raf Simons",
+    "Dries Van Noten",
+    "Anthony Vaccarello",
+    "Martin Margiela"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "mode-0165",
+   "texte": "Quel créateur belge a créé une maison célèbre pour ses étiquettes blanches à quatre points ?",
+   "choix": [
+    "Ann Demeulemeester",
+    "Martin Margiela",
+    "Dries Van Noten",
+    "Walter Van Beirendonck"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0166",
+   "texte": "Quel groupe de créateurs belges est surnommé « les Six d'Anvers » ?",
+   "choix": [
+    "Raf Simons et ses élèves",
+    "Martin Margiela seul",
+    "Les frères Dardenne",
+    "Dries Van Noten, Ann Demeulemeester et d'autres"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0167",
+   "texte": "Quelle ville est le siège de LVMH ?",
+   "choix": [
+    "Milan",
+    "Londres",
+    "Paris",
+    "Genève"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0168",
+   "texte": "Quelles marques réunit le sigle LVMH ?",
+   "choix": [
+    "Louis Vuitton, Moët et Hennessy",
+    "Lancel, Vuitton, Mugler et Hermès",
+    "Lacroix, Vuitton, Margiela et Hermès",
+    "Louis Vuitton, Miu Miu et Hublot"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0169",
+   "texte": "Quel groupe français possède Gucci, Saint Laurent et Balenciaga ?",
+   "choix": [
+    "LVMH",
+    "Richemont",
+    "Kering",
+    "Chanel SAS"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0170",
+   "texte": "Quel groupe suisse possède Cartier et Van Cleef & Arpels ?",
+   "choix": [
+    "Swatch Group",
+    "Richemont",
+    "LVMH",
+    "Kering"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0171",
+   "texte": "Quelle marque de mode italienne utilise le motif « FF » ?",
+   "choix": [
+    "Fendi",
+    "Ferragamo",
+    "Furla",
+    "Fiorucci"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0172",
+   "texte": "Quel créateur allemand a dirigé à la fois Chanel et Fendi ?",
+   "choix": [
+    "Jil Sander",
+    "Karl Lagerfeld",
+    "Wolfgang Joop",
+    "Philipp Plein"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0173",
+   "texte": "Quelle créatrice italienne dirige Prada et Miu Miu ?",
+   "choix": [
+    "Donatella Versace",
+    "Miuccia Prada",
+    "Alberta Ferretti",
+    "Elsa Schiaparelli"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0174",
+   "texte": "Qui a dirigé la maison Versace après la mort de son frère Gianni en 1997 ?",
+   "choix": [
+    "Donatella Versace",
+    "Allegra Versace",
+    "Santo Versace",
+    "Gianni Versace Jr"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0175",
+   "texte": "Quelle couturière italienne des années 1930 était célèbre pour son « rose shocking » ?",
+   "choix": [
+    "Coco Chanel",
+    "Madeleine Vionnet",
+    "Elsa Schiaparelli",
+    "Jeanne Lanvin"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0176",
+   "texte": "Quelle couturière française a inventé la coupe en biais dans les années 1920 ?",
+   "choix": [
+    "Madeleine Vionnet",
+    "Coco Chanel",
+    "Jeanne Lanvin",
+    "Elsa Schiaparelli"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0177",
+   "texte": "Quelle est la plus ancienne maison de couture parisienne encore en activité ?",
+   "choix": [
+    "Chanel",
+    "Dior",
+    "Lanvin",
+    "Hermès"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0178",
+   "texte": "Quel couturier anglais est considéré comme le fondateur de la haute couture à Paris au XIXe siècle ?",
+   "choix": [
+    "Paul Poiret",
+    "Charles Frederick Worth",
+    "Jacques Doucet",
+    "John Redfern"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0179",
+   "texte": "Quel couturier a libéré les femmes du corset au début du XXe siècle ?",
+   "choix": [
+    "Charles Frederick Worth",
+    "Christian Dior",
+    "Jean Patou",
+    "Paul Poiret"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0180",
+   "texte": "Quel couturier a inventé le premier maillot de bain deux pièces appelé « bikini » en 1946 ?",
+   "choix": [
+    "Louis Réard",
+    "Jacques Heim",
+    "Coco Chanel",
+    "Jean Patou"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0181",
+   "texte": "D'où vient le nom « bikini » ?",
+   "choix": [
+    "D'une plage brésilienne",
+    "D'une marque américaine",
+    "D'un mot polynésien signifiant « petit »",
+    "D'un atoll du Pacifique"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0182",
+   "texte": "Qui a inventé le jean au XIXe siècle avec Levi Strauss ?",
+   "choix": [
+    "Jacob Davis",
+    "Levi Davis",
+    "Jacob Wrangler",
+    "Levi Lee"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0183",
+   "texte": "De quelle ville vient le nom « jean » ?",
+   "choix": [
+    "Nîmes",
+    "Genève",
+    "Jena",
+    "Gênes"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0184",
+   "texte": "De quelle ville française vient le nom « denim » ?",
+   "choix": [
+    "Nice",
+    "Nantes",
+    "Nîmes",
+    "Narbonne"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0185",
+   "texte": "Quel tissu à motif en zigzag doit son nom à une arête de poisson ?",
+   "choix": [
+    "Le pied-de-poule",
+    "Le tweed",
+    "Le chevron",
+    "Le tartan"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0186",
+   "texte": "De quel pays vient le tissu « tweed » ?",
+   "choix": [
+    "L'Irlande",
+    "Le pays de Galles",
+    "L'Angleterre",
+    "L'Écosse"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0187",
+   "texte": "Quel motif en forme de goutte d'origine perse est appelé du nom d'une ville écossaise ?",
+   "choix": [
+    "Le tartan",
+    "Le jacquard",
+    "Le liberty",
+    "Le paisley (cachemire)"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0188",
+   "texte": "Quel motif de petits imprimés fleuris doit son nom à un grand magasin londonien ?",
+   "choix": [
+    "Le liberty",
+    "Le paisley",
+    "Le toile de Jouy",
+    "Le vichy"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0189",
+   "texte": "Quel motif français représente des scènes champêtres monochromes sur fond clair ?",
+   "choix": [
+    "Le liberty",
+    "Le pied-de-poule",
+    "Le damassé",
+    "La toile de Jouy"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0190",
+   "texte": "Quelle ville française est célèbre pour sa soie depuis la Renaissance ?",
+   "choix": [
+    "Tours",
+    "Nîmes",
+    "Lyon",
+    "Calais"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0191",
+   "texte": "Quelle ville française est célèbre pour sa dentelle ?",
+   "choix": [
+    "Lyon",
+    "Calais",
+    "Roubaix",
+    "Troyes"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0192",
+   "texte": "Quels ouvriers lyonnais de la soie se sont révoltés au XIXe siècle ?",
+   "choix": [
+    "Les tisserands",
+    "Les lainiers",
+    "Les canuts",
+    "Les gantiers"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0193",
+   "texte": "Quelle ville française est la capitale du gant ?",
+   "choix": [
+    "Grenoble",
+    "Millau",
+    "Romans",
+    "Lyon"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0194",
+   "texte": "Quelle ville de la Drôme est célèbre pour la chaussure ?",
+   "choix": [
+    "Valence",
+    "Romans-sur-Isère",
+    "Montélimar",
+    "Die"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0195",
+   "texte": "Quelle ville est la capitale mondiale du parfum ?",
+   "choix": [
+    "Grasse",
+    "Paris",
+    "Cannes",
+    "Nice"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0196",
+   "texte": "Quelle marque de sport française est née à Romilly-sur-Seine, avec un coq pour logo ?",
+   "choix": [
+    "Le Coq sportif",
+    "Kappa",
+    "Airness",
+    "Ellesse"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0197",
+   "texte": "Quelle marque de sport italienne a pour logo deux silhouettes dos à dos ?",
+   "choix": [
+    "Kappa",
+    "Fila",
+    "Ellesse",
+    "Lotto"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0198",
+   "texte": "Quelle marque de doudounes française, née en montagne près de Grenoble, est devenue un symbole de luxe ?",
+   "choix": [
+    "Pyrenex",
+    "Rossignol",
+    "Canada Goose",
+    "Moncler"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0199",
+   "texte": "Quelle maison italienne de joaillerie a créé la ligne « Serpenti » ?",
+   "choix": [
+    "Bulgari",
+    "Cartier",
+    "Chopard",
+    "Pomellato"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0200",
+   "texte": "Quel bottier français a inventé le talon « virgule » ?",
+   "choix": [
+    "Christian Louboutin",
+    "Roger Vivier",
+    "Manolo Blahnik",
+    "Pierre Hardy"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "mode-0201",
+   "texte": "Dans quel orphelinat Coco Chanel a-t-elle passé une partie de son enfance ?",
+   "choix": [
+    "L'abbaye d'Aubazine",
+    "Le couvent de Moulins",
+    "L'orphelinat de Saumur",
+    "L'abbaye de Fontevraud"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0202",
+   "texte": "Dans quelle ville est née Gabrielle Chanel ?",
+   "choix": [
+    "Moulins",
+    "Deauville",
+    "Saumur",
+    "Paris"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0203",
+   "texte": "Dans quelle station balnéaire Coco Chanel a-t-elle ouvert une boutique en 1913 ?",
+   "choix": [
+    "Biarritz",
+    "Cannes",
+    "Deauville",
+    "Dinard"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0204",
+   "texte": "Quel est le nom de l'appartement-musée de Coco Chanel ?",
+   "choix": [
+    "Le 30 avenue Montaigne",
+    "Le 24 Faubourg",
+    "Le 31 rue Cambon",
+    "Le 5 place Vendôme"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0205",
+   "texte": "Quel tissu, utilisé jusque-là pour les sous-vêtements masculins, Chanel a-t-elle rendu chic ?",
+   "choix": [
+    "Le tweed",
+    "La mousseline",
+    "Le satin",
+    "Le jersey"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0206",
+   "texte": "Quel parfumeur a créé le N° 5 de Chanel en 1921 ?",
+   "choix": [
+    "Jacques Guerlain",
+    "Ernest Beaux",
+    "François Coty",
+    "Jacques Polge"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0207",
+   "texte": "Quelle actrice a déclaré ne porter que « quelques gouttes de N° 5 » pour dormir ?",
+   "choix": [
+    "Catherine Deneuve",
+    "Marilyn Monroe",
+    "Grace Kelly",
+    "Audrey Hepburn"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0208",
+   "texte": "Quel est le nom de la ligne de vêtements de Dior en 1947 qui révolutionna la mode d'après-guerre ?",
+   "choix": [
+    "Ligne H",
+    "Corolle (dite « New Look »)",
+    "Ligne A",
+    "Ligne Y"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0209",
+   "texte": "Quel tailleur emblématique de Dior a été présenté en 1947 ?",
+   "choix": [
+    "Le tailleur Tweed",
+    "Le tailleur Smoking",
+    "Le tailleur Bar",
+    "Le tailleur Saharienne"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0210",
+   "texte": "Dans quelle ville normande se trouve la maison d'enfance de Christian Dior, devenue musée ?",
+   "choix": [
+    "Deauville",
+    "Granville",
+    "Honfleur",
+    "Cherbourg"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0211",
+   "texte": "Quelle adresse parisienne abrite le siège historique de Dior ?",
+   "choix": [
+    "30 avenue Montaigne",
+    "31 rue Cambon",
+    "24 rue du Faubourg-Saint-Honoré",
+    "22 rue de Grenelle"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0212",
+   "texte": "Quelle adresse est celle du siège historique d'Hermès ?",
+   "choix": [
+    "30 avenue Montaigne",
+    "31 rue Cambon",
+    "5 avenue Marceau",
+    "24 rue du Faubourg-Saint-Honoré"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0213",
+   "texte": "Quel était le métier d'origine de la maison Hermès en 1837 ?",
+   "choix": [
+    "Malletier",
+    "Gantier",
+    "Harnacheur-sellier",
+    "Bottier"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0214",
+   "texte": "Quel était le métier d'origine de Louis Vuitton ?",
+   "choix": [
+    "Sellier",
+    "Bottier",
+    "Malletier",
+    "Chapelier"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0215",
+   "texte": "Quelle toile à damier a créé la maison Louis Vuitton en 1888 ?",
+   "choix": [
+    "La toile Damier",
+    "La toile Monogram",
+    "La toile Épi",
+    "La toile Tressage"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0216",
+   "texte": "En quelle année a été créée la toile Monogram de Louis Vuitton ?",
+   "choix": [
+    "1854",
+    "1920",
+    "1958",
+    "1896"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0217",
+   "texte": "Quel est le nom de l'adresse du musée Yves Saint Laurent à Paris ?",
+   "choix": [
+    "30 avenue Montaigne",
+    "31 rue Cambon",
+    "5 avenue Marceau",
+    "24 Faubourg"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0218",
+   "texte": "Quelle tenue de 1968 d'Yves Saint Laurent s'inspire des vêtements d'explorateurs ?",
+   "choix": [
+    "Le caban",
+    "La saharienne",
+    "Le trench",
+    "Le smoking"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0219",
+   "texte": "Quel photographe a immortalisé le « Smoking » d'Yves Saint Laurent dans une rue parisienne en 1975 ?",
+   "choix": [
+    "Richard Avedon",
+    "Irving Penn",
+    "Guy Bourdin",
+    "Helmut Newton"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0220",
+   "texte": "Quel photographe est célèbre pour ses portraits de mode surréalistes et ses images pour Charles Jourdan ?",
+   "choix": [
+    "Guy Bourdin",
+    "Helmut Newton",
+    "Peter Lindbergh",
+    "Jean-Baptiste Mondino"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0221",
+   "texte": "Quel photographe allemand a photographié les supermodels en noir et blanc pour Vogue en 1990 ?",
+   "choix": [
+    "Helmut Newton",
+    "Juergen Teller",
+    "Peter Lindbergh",
+    "Steven Meisel"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0222",
+   "texte": "Quel photographe américain a réalisé la célèbre photo « Dovima avec les éléphants » ?",
+   "choix": [
+    "Richard Avedon",
+    "Irving Penn",
+    "Cecil Beaton",
+    "Horst P. Horst"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0223",
+   "texte": "Quelle rédactrice en chef de Vogue US a été en poste de 1988 à 2025 ?",
+   "choix": [
+    "Diana Vreeland",
+    "Grace Coddington",
+    "Carine Roitfeld",
+    "Anna Wintour"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "mode-0224",
+   "texte": "Quelle rédactrice en chef a dirigé Vogue Paris de 2001 à 2011 ?",
+   "choix": [
+    "Emmanuelle Alt",
+    "Carine Roitfeld",
+    "Anna Wintour",
+    "Franca Sozzani"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0225",
+   "texte": "Quelle célèbre rédactrice de mode a dirigé Vogue US de 1963 à 1971 ?",
+   "choix": [
+    "Anna Wintour",
+    "Carmel Snow",
+    "Grace Mirabella",
+    "Diana Vreeland"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0226",
+   "texte": "Quel magazine a été fondé en 1867 à New York ?",
+   "choix": [
+    "Harper's Bazaar",
+    "Vogue",
+    "Elle",
+    "Cosmopolitan"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0227",
+   "texte": "En quelle année a été fondé le magazine Vogue ?",
+   "choix": [
+    "1867",
+    "1920",
+    "1945",
+    "1892"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0228",
+   "texte": "Quelle créatrice a fondé le magazine « Elle » ?",
+   "choix": [
+    "Marcelle Auclair",
+    "Anna Wintour",
+    "Hélène Gordon-Lazareff",
+    "Edmonde Charles-Roux"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0229",
+   "texte": "Quelle célèbre princesse a porté une robe de mariée créée par David et Elizabeth Emanuel ?",
+   "choix": [
+    "Kate",
+    "Diana",
+    "Grace Kelly",
+    "Meghan"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0230",
+   "texte": "Quelle maison a dessiné la robe de mariée de Kate Middleton en 2011 ?",
+   "choix": [
+    "Jenny Packham",
+    "Alexander McQueen (Sarah Burton)",
+    "Vera Wang",
+    "Elie Saab"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2011
+  },
+  {
+   "cle": "mode-0231",
+   "texte": "Quelle maison a dessiné la robe de mariée de Meghan Markle en 2018 ?",
+   "choix": [
+    "Stella McCartney",
+    "Ralph & Russo",
+    "Givenchy (Clare Waight Keller)",
+    "Erdem"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile",
+   "annee": 2018
+  },
+  {
+   "cle": "mode-0232",
+   "texte": "Quelle costumière de la MGM a créé la robe de mariée de Grace Kelly ?",
+   "choix": [
+    "Helen Rose",
+    "Edith Head",
+    "Coco Chanel",
+    "Christian Dior"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0233",
+   "texte": "Quel couturier espagnol est le père de la haute couture moderne selon Christian Dior, qui l'appelait « notre maître à tous » ?",
+   "choix": [
+    "Cristóbal Balenciaga",
+    "Paco Rabanne",
+    "Antonio del Castillo",
+    "Manuel Pertegaz"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0234",
+   "texte": "Quel vêtement Balenciaga a lancé en 1957, avec une silhouette sans taille ?",
+   "choix": [
+    "La robe trapèze",
+    "La robe sac",
+    "La robe portefeuille",
+    "La robe bustier"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0235",
+   "texte": "Quel créateur a lancé la robe portefeuille en 1974 ?",
+   "choix": [
+    "Halston",
+    "Calvin Klein",
+    "Donna Karan",
+    "Diane von Fürstenberg"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0236",
+   "texte": "Quel créateur a lancé une silhouette trapèze chez Dior en 1958 ?",
+   "choix": [
+    "Yves Saint Laurent",
+    "Marc Bohan",
+    "Gianfranco Ferré",
+    "John Galliano"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0237",
+   "texte": "Quel créateur britannique a dirigé Dior de 1996 à 2011 ?",
+   "choix": [
+    "Alexander McQueen",
+    "Raf Simons",
+    "Hedi Slimane",
+    "John Galliano"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0238",
+   "texte": "Quel créateur belge a dirigé Dior femme de 2012 à 2015 ?",
+   "choix": [
+    "Raf Simons",
+    "Dries Van Noten",
+    "Kris Van Assche",
+    "Martin Margiela"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0239",
+   "texte": "Quel créateur britannique a dirigé Dior Homme de 2018 à 2025 ?",
+   "choix": [
+    "Hedi Slimane",
+    "Kim Jones",
+    "Kris Van Assche",
+    "Jonathan Anderson"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "mode-0240",
+   "texte": "Quel créateur a dirigé Givenchy de 2005 à 2017 ?",
+   "choix": [
+    "Alexander McQueen",
+    "John Galliano",
+    "Clare Waight Keller",
+    "Riccardo Tisci"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0241",
+   "texte": "Quel créateur italien a dirigé Gucci de 2015 à 2022 avec un style maximaliste ?",
+   "choix": [
+    "Sabato De Sarno",
+    "Frida Giannini",
+    "Tom Ford",
+    "Alessandro Michele"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2022
+  },
+  {
+   "cle": "mode-0242",
+   "texte": "Quelle maison Alessandro Michele dirige-t-il depuis 2024 ?",
+   "choix": [
+    "Versace",
+    "Valentino",
+    "Fendi",
+    "Bottega Veneta"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2024
+  },
+  {
+   "cle": "mode-0243",
+   "texte": "Quel créateur dirige Gucci depuis 2025 ?",
+   "choix": [
+    "Sabato De Sarno",
+    "Demna",
+    "Alessandro Michele",
+    "Tom Ford"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "mode-0244",
+   "texte": "Quel créateur français a dirigé Louis Vuitton femme depuis 2013 ?",
+   "choix": [
+    "Hedi Slimane",
+    "Nicolas Ghesquière",
+    "Olivier Rousteing",
+    "Julien Dossena"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "mode-0245",
+   "texte": "Quelle maison italienne a pour symbole une tresse de cuir appelée « intrecciato » ?",
+   "choix": [
+    "Bottega Veneta",
+    "Ferragamo",
+    "Tod's",
+    "Loro Piana"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0246",
+   "texte": "Quelle maison italienne est célèbre pour son cachemire ultra-luxueux et appartient à LVMH ?",
+   "choix": [
+    "Loro Piana",
+    "Brunello Cucinelli",
+    "Zegna",
+    "Max Mara"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0247",
+   "texte": "Quelle marque italienne est célèbre pour ses manteaux camel, dont le modèle 101801 ?",
+   "choix": [
+    "Loro Piana",
+    "Moncler",
+    "Max Mara",
+    "Burberry"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0248",
+   "texte": "Quel créateur japonais a fondé une marque avec un logo de cœur à yeux dessiné par Filip Pagowski ?",
+   "choix": [
+    "Rei Kawakubo (Comme des Garçons PLAY)",
+    "Yohji Yamamoto",
+    "Issey Miyake",
+    "Kenzo Takada"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0249",
+   "texte": "Quel créateur japonais a cofondé Adidas Y-3 ?",
+   "choix": [
+    "Issey Miyake",
+    "Junya Watanabe",
+    "Nigo",
+    "Yohji Yamamoto"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0250",
+   "texte": "Quel créateur japonais a fondé A Bathing Ape (BAPE) ?",
+   "choix": [
+    "Hiroshi Fujiwara",
+    "Jun Takahashi",
+    "Yohji Yamamoto",
+    "Nigo"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0251",
+   "texte": "Quel créateur britannique dirige Burberry depuis 2022 ?",
+   "choix": [
+    "Riccardo Tisci",
+    "Christopher Bailey",
+    "Jonathan Anderson",
+    "Daniel Lee"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2022
+  },
+  {
+   "cle": "mode-0252",
+   "texte": "Quel est le nom de l'usine textile qui s'est effondrée au Bangladesh en 2013 ?",
+   "choix": [
+    "Tazreen Fashions",
+    "Le Rana Plaza",
+    "Le Dhaka Mill",
+    "Le Savar Center"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2013
+  },
+  {
+   "cle": "mode-0253",
+   "texte": "Combien de personnes sont mortes dans l'effondrement du Rana Plaza en 2013 ?",
+   "choix": [
+    "Environ 100",
+    "Environ 500",
+    "Plus de 3 000",
+    "Plus de 1 100"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2013
+  },
+  {
+   "cle": "mode-0254",
+   "texte": "Quel mouvement est né après le Rana Plaza pour demander « Who made my clothes? » ?",
+   "choix": [
+    "Clean Clothes",
+    "Slow Fashion Day",
+    "Fair Wear",
+    "Fashion Revolution"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2013
+  },
+  {
+   "cle": "mode-0255",
+   "texte": "Quelle loi française de 2020 interdit la destruction des invendus non alimentaires, dont les vêtements ?",
+   "choix": [
+    "La loi AGEC",
+    "La loi Climat et résilience",
+    "La loi Egalim",
+    "La loi Pacte"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2020
+  },
+  {
+   "cle": "mode-0256",
+   "texte": "Quel pays est le premier exportateur mondial de vêtements ?",
+   "choix": [
+    "Le Bangladesh",
+    "Le Vietnam",
+    "L'Inde",
+    "La Chine"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0257",
+   "texte": "Combien de litres d'eau faut-il environ pour fabriquer un jean ?",
+   "choix": [
+    "Environ 100 litres",
+    "Environ 750 litres",
+    "Environ 7 500 litres",
+    "Environ 50 000 litres"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0258",
+   "texte": "Quel est le nom de l'unité de mesure de la finesse des fibres de soie et nylon ?",
+   "choix": [
+    "Le tex",
+    "Le carat",
+    "Le denier",
+    "Le micron"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0259",
+   "texte": "Que mesure le nombre de « deniers » d'un collant ?",
+   "choix": [
+    "La taille",
+    "L'élasticité",
+    "L'épaisseur et l'opacité du fil",
+    "La couleur"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0260",
+   "texte": "Quelle fibre animale est la plus fine et la plus chère, issue d'un camélidé des Andes ?",
+   "choix": [
+    "L'alpaga",
+    "Le lama",
+    "Le mohair",
+    "La vigogne"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0261",
+   "texte": "De quel animal vient le mohair ?",
+   "choix": [
+    "Le lapin angora",
+    "Le mouton mérinos",
+    "Le yak",
+    "La chèvre angora"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0262",
+   "texte": "De quel animal vient la laine angora ?",
+   "choix": [
+    "Le lapin angora",
+    "La chèvre angora",
+    "Le mouton",
+    "L'alpaga"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0263",
+   "texte": "Quelle race de mouton est célèbre pour sa laine très fine ?",
+   "choix": [
+    "Le mérinos",
+    "Le Suffolk",
+    "Le Texel",
+    "Le Lacaune"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0264",
+   "texte": "Quel tissu est fabriqué à partir de fibres de bois de hêtre ?",
+   "choix": [
+    "Le lin",
+    "Le polyester",
+    "Le modal",
+    "L'élasthanne"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0265",
+   "texte": "Quelle fibre naturelle est extraite de la tige d'une plante cultivée en Normandie, premier producteur mondial ?",
+   "choix": [
+    "Le chanvre",
+    "Le coton",
+    "Le lin",
+    "Le jute"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0266",
+   "texte": "Quelle technique de tissage permet de créer des motifs complexes grâce à un métier inventé à Lyon en 1801 ?",
+   "choix": [
+    "Le crochet",
+    "Le tricot",
+    "Le batik",
+    "Le jacquard"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0267",
+   "texte": "Qui a inventé le métier à tisser programmable par cartes perforées ?",
+   "choix": [
+    "Jacques de Vaucanson",
+    "Basile Bouchon",
+    "Edmund Cartwright",
+    "Joseph Marie Jacquard"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0268",
+   "texte": "Quelle technique de teinture consiste à nouer le tissu avant de le teindre ?",
+   "choix": [
+    "Le tie-dye",
+    "Le batik",
+    "L'ikat",
+    "Le pochoir"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0269",
+   "texte": "Quelle technique indonésienne de teinture utilise de la cire ?",
+   "choix": [
+    "Le tie-dye",
+    "L'ikat",
+    "Le jacquard",
+    "Le batik"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0270",
+   "texte": "Quel est le nom de la teinture bleue naturelle utilisée pour le jean ?",
+   "choix": [
+    "Le pastel",
+    "L'indigo",
+    "La garance",
+    "La cochenille"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0271",
+   "texte": "Quelle plante tinctoriale a fait la richesse de Toulouse au XVIe siècle ?",
+   "choix": [
+    "L'indigo",
+    "La garance",
+    "Le pastel",
+    "Le safran"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0272",
+   "texte": "Quel insecte fournit une teinture rouge carmin ?",
+   "choix": [
+    "La cochenille",
+    "La coccinelle",
+    "Le ver à soie",
+    "Le bombyx"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0273",
+   "texte": "Quel métier d'art consiste à travailler les plumes pour la mode ?",
+   "choix": [
+    "Modiste",
+    "Brodeur",
+    "Parurier",
+    "Plumassier"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0274",
+   "texte": "Quelle maison de broderie, rachetée par Chanel, est célèbre dans la haute couture ?",
+   "choix": [
+    "Lemarié",
+    "Lesage",
+    "Massaro",
+    "Goossens"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0275",
+   "texte": "Quelle maison, filiale de Chanel, est spécialisée dans les plumes et fleurs ?",
+   "choix": [
+    "Lemarié",
+    "Lesage",
+    "Massaro",
+    "Desrues"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0276",
+   "texte": "Quel bottier, filiale de Chanel, fabrique les escarpins bicolores de la maison ?",
+   "choix": [
+    "Massaro",
+    "Lemarié",
+    "Lesage",
+    "Goossens"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0277",
+   "texte": "Comment s'appellent les jeunes ouvrières de la haute couture parisienne, traditionnellement fêtées le 25 novembre ?",
+   "choix": [
+    "Les midinettes",
+    "Les petites mains",
+    "Les grisettes",
+    "Les catherinettes"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0278",
+   "texte": "Comment appelle-t-on les couturières qui travaillent dans les ateliers de haute couture ?",
+   "choix": [
+    "Les catherinettes",
+    "Les modistes",
+    "Les petites mains",
+    "Les brodeuses"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0279",
+   "texte": "À partir de quel âge une femme célibataire était-elle traditionnellement « catherinette » ?",
+   "choix": [
+    "25 ans",
+    "20 ans",
+    "30 ans",
+    "18 ans"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0280",
+   "texte": "Quelle épouse du couturier Worth est considérée comme le premier mannequin de l'histoire ?",
+   "choix": [
+    "Gabrielle Worth",
+    "Marie Vernet Worth",
+    "Jeanne Paquin",
+    "Madeleine Worth"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0281",
+   "texte": "Comment appelle-t-on la silhouette très cintrée obtenue grâce au corset au XIXe siècle ?",
+   "choix": [
+    "Le panier",
+    "La taille de guêpe",
+    "La crinoline",
+    "La tournure"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0282",
+   "texte": "Comment s'appelle le jupon à cerceaux qui donnait du volume aux robes au XIXe siècle ?",
+   "choix": [
+    "La tournure",
+    "Le vertugadin",
+    "Le panier",
+    "La crinoline"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0283",
+   "texte": "Comment s'appelaient les armatures de hanches des robes de cour au XVIIIe siècle ?",
+   "choix": [
+    "Les crinolines",
+    "Les paniers",
+    "Les tournures",
+    "Les faux-culs"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0284",
+   "texte": "Quel couturier a inventé le prêt-à-porter de luxe avec sa boutique « Rive Gauche » en 1966 ?",
+   "choix": [
+    "Pierre Cardin",
+    "Sonia Rykiel",
+    "Yves Saint Laurent",
+    "Karl Lagerfeld"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0285",
+   "texte": "Quel couturier français a été le premier à présenter une collection de prêt-à-porter dans un grand magasin, en 1959 ?",
+   "choix": [
+    "Yves Saint Laurent",
+    "Jacques Esterel",
+    "Ted Lapidus",
+    "Pierre Cardin"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0286",
+   "texte": "Quel grand magasin parisien a été le premier, fondé par Aristide Boucicaut ?",
+   "choix": [
+    "Les Galeries Lafayette",
+    "Le Bon Marché",
+    "Le Printemps",
+    "La Samaritaine"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0287",
+   "texte": "Quel grand magasin parisien a rouvert en 2021 après seize ans de fermeture ?",
+   "choix": [
+    "Le Printemps",
+    "Le Bon Marché",
+    "La Samaritaine",
+    "Le BHV"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile",
+   "annee": 2021
+  },
+  {
+   "cle": "mode-0288",
+   "texte": "Quel roman d'Émile Zola se déroule dans un grand magasin ?",
+   "choix": [
+    "Nana",
+    "L'Assommoir",
+    "La Curée",
+    "Au Bonheur des Dames"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0289",
+   "texte": "Quel est le sigle de l'école de la Chambre syndicale de la couture, fusionnée avec l'IFM en 2019 ?",
+   "choix": [
+    "Studio Berçot",
+    "Esmod",
+    "Duperré",
+    "ECSCP"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2019
+  },
+  {
+   "cle": "mode-0290",
+   "texte": "Quelle célèbre école de stylisme française a été fondée en 1841, la plus ancienne du monde ?",
+   "choix": [
+    "Studio Berçot",
+    "L'IFM",
+    "Duperré",
+    "Esmod"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0291",
+   "texte": "Quel prix récompense chaque année de jeunes créateurs, organisé par LVMH ?",
+   "choix": [
+    "Le prix Andam",
+    "Le prix LVMH",
+    "Le prix de Hyères",
+    "Le CFDA Award"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0292",
+   "texte": "Dans quelle ville du Var se tient un célèbre festival international de mode et de photographie ?",
+   "choix": [
+    "Toulon",
+    "Hyères",
+    "Saint-Tropez",
+    "Fréjus"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0293",
+   "texte": "Quel est le premier parfum lancé par la maison Dior, en 1947 ?",
+   "choix": [
+    "J'adore",
+    "Miss Dior",
+    "Poison",
+    "Diorissimo"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0294",
+   "texte": "Quel parfum de Jean Paul Gaultier (1993) est vendu dans un flacon en forme de buste féminin ?",
+   "choix": [
+    "Le Mâle",
+    "Classique",
+    "Scandal",
+    "La Belle"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0295",
+   "texte": "Quel parfum Guerlain de 1919 doit son nom à un roman de Claude Farrère ?",
+   "choix": [
+    "Mitsouko",
+    "Shalimar",
+    "L'Heure bleue",
+    "Jicky"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0296",
+   "texte": "Quel parfum de Guerlain, lancé en 1889, est souvent considéré comme le premier parfum moderne ?",
+   "choix": [
+    "Shalimar",
+    "Mitsouko",
+    "Jicky",
+    "Vol de Nuit"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0297",
+   "texte": "Quelle maison a créé le parfum « Opium » en 1977 ?",
+   "choix": [
+    "Guerlain",
+    "Yves Saint Laurent",
+    "Dior",
+    "Chanel"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0298",
+   "texte": "Quel nez a créé de nombreux parfums pour Hermès, dont « Terre d'Hermès » ?",
+   "choix": [
+    "Jacques Polge",
+    "François Demachy",
+    "Jean-Claude Ellena",
+    "Thierry Wasser"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0299",
+   "texte": "Quelle maison possède le parfum « Shalimar » ?",
+   "choix": [
+    "Chanel",
+    "Dior",
+    "Guerlain",
+    "Lancôme"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "mode-0300",
+   "texte": "Quel couturier a créé la célèbre robe « Delphos » plissée, inspirée de la Grèce antique ?",
+   "choix": [
+    "Madeleine Vionnet",
+    "Paul Poiret",
+    "Mariano Fortuny",
+    "Issey Miyake"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+/* app.css — mise en page des écrans d'Assiett'. Uniquement les jetons d'univers.css (aucune couleur, police ni ombre en dur). */
+
+/* Semaine : tiroir de recettes et grille des repas */
+.tiroir h2 { margin-top: 0; }
+.tiroir-titre { font-size: var(--t-normal); }
+.tiroir-titre .doux { font-weight: 500; font-size: var(--t-petit); }
+.bandeau-recettes { display: flex; gap: var(--e2); overflow-x: auto; padding: var(--e1) 2px var(--e2); scrollbar-width: thin; }
+.puce-recette { flex: none; min-height: 44px; border: 0; cursor: pointer; font: inherit; font-size: var(--t-normal); color: var(--texte); background: var(--teinte); padding: 0 var(--e3) 0 0; }
+.puce-recette[aria-pressed="true"] { background: var(--btn-fond); color: var(--sur-accent); }
+.poignee { display: inline-grid; place-items: center; min-width: 36px; min-height: 44px; cursor: grab; touch-action: none; user-select: none; color: var(--doux); font-size: 18px; }
+.puce-recette[aria-pressed="true"] .poignee { color: var(--sur-accent); }
+.en-glisse, .en-glisse * { cursor: grabbing; user-select: none; }
+.fantome { position: fixed; left: 0; top: 0; z-index: 40; pointer-events: none; opacity: .92; list-style: none; max-width: 260px; box-shadow:var(--ombre-forte);
+  background: var(--carte); border-radius: var(--rayon-pastille); padding: var(--e1) var(--e3); }
+.grille-semaine { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--e3); margin-bottom: var(--e4); }
+.grille-semaine > .carte { margin: 0; }
+.jour h3 { margin: 0 0 var(--e2); font-size: var(--t-normal); }
+.jour-auj { outline: 2px solid var(--accent); outline-offset: 0; }
+.creneau { border-radius: calc(var(--rayon) - 8px); background: var(--champ-fond); padding: var(--e2); margin-top: var(--e2); transition: background var(--duree) var(--courbe); }
+.creneau.cible { background: var(--teinte); outline: 2px dashed var(--accent); outline-offset: -2px; }
+.creneau-nom { display: block; font-size: var(--t-petit); font-weight: 700; color: var(--doux); text-transform: uppercase; letter-spacing: .04em; }
+.plats { list-style: none; margin: 0; padding: 0; }
+.plat { display: flex; align-items: center; gap: var(--e1); background: var(--carte); border-radius: calc(var(--rayon) - 10px); margin: var(--e1) 0; padding-right: var(--e1); box-shadow:var(--ombre); }
+.plat a { color: var(--texte); text-decoration: none; font-weight: 600; min-width: 0; overflow-wrap: anywhere; }
+.plat .btn-discret, .portions .btn-discret { min-width: 36px; min-height: 44px; padding: 0; }
+.portions { display: inline-flex; align-items: center; gap: var(--e1); white-space: nowrap; }
+.poser { width: 100%; min-height: 44px; margin-top: var(--e1); }
+.bouton-ligne { width: 100%; min-height: 44px; border: 0; background: none; font: inherit; color: var(--texte); text-align: left; cursor: pointer; padding: 0; }
+
+/* Recettes */
+.grille-recettes { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: var(--e3); }
+a.carte-recette { display: flex; flex-direction: row; align-items: stretch; padding: 0; overflow: hidden; margin: 0; min-height: 104px; }
+.carte-recette img, .carte-recette .sans-photo { flex: none; display: block; width: 104px; object-fit: cover; background: var(--degrade-teinte, var(--teinte)); }
+.carte-recette .sans-photo { background: var(--illustration) center / 70% no-repeat, var(--degrade-teinte, var(--teinte)); }
+.carte-recette-texte { display: flex; flex-direction: column; justify-content: center; gap: var(--e1); padding: var(--e3); align-items: flex-start; min-width: 0; }
+.tiroir { position: sticky; bottom: calc(72px + env(safe-area-inset-bottom)); z-index: 4; box-shadow:var(--ombre-forte); }
+body.avec-pub .tiroir { bottom: calc(128px + env(safe-area-inset-bottom)); }
+.entete-ingredients { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--e2); }
+.entete-ingredients h2 { margin: 0; }
+.photo-recette { display: block; width: 100%; max-height: 320px; object-fit: cover; border-radius: var(--rayon); margin-bottom: var(--e3); box-shadow:var(--ombre); }
+.vignette { width: 72px; height: 72px; object-fit: cover; border-radius: calc(var(--rayon) - 10px); }
+.etapes-recette { margin: 0; padding-left: var(--e5); }
+.etapes-recette li { margin-bottom: var(--e3); line-height: 1.55; }
+.champs-ligne { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 0 var(--e3); }
+textarea { width: 100%; }
+
+/* Courses (mode magasin) */
+.ajout-rapide { display: flex; gap: var(--e2); align-items: flex-end; flex-wrap: wrap; }
+.ajout-rapide .champ { flex: 1; min-width: 180px; margin-bottom: 0; }
+.rayon h2 { margin-top: 0; font-size: var(--t-normal); color: var(--doux); text-transform: uppercase; letter-spacing: .04em; }
+.article { display: flex; align-items: center; gap: var(--e1); padding: 0 !important; }
+.case { flex: 1; display: flex; align-items: center; gap: var(--e3); min-height: 56px; border: 0; background: none; font: inherit; font-size: calc(var(--t-normal) + 1px);
+  color: var(--texte); text-align: left; cursor: pointer; padding: var(--e2) 0; }
+.coche-boite { flex: none; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 9px; border: 2px solid var(--bordure); font-weight: 800; color: var(--sur-accent);
+  transition: background var(--duree) var(--courbe), transform var(--duree) var(--courbe); }
+.coche .coche-boite { background: var(--btn-fond); border-color: transparent; transform: scale(1.05); }
+.coche .article-nom { text-decoration: line-through; color: var(--doux); }
+.direct { text-align: center; margin-top: var(--e4); }
+
+/* Frigo et idées */
+.etiquettes { display: flex; flex-wrap: wrap; gap: var(--e2); margin-bottom: var(--e3); }
+.etiquettes .pastille { font-size: var(--t-normal); padding-right: 0; }
+.etiquettes .btn-discret { min-width: 40px; min-height: 40px; padding: 0; }
+.idee details { margin: var(--e2) 0; }
+.idee summary { cursor: pointer; font-weight: 600; color: var(--accent); min-height: 44px; display: flex; align-items: center; }
+
+/* Foyer */
+.code-invitation { font-size: calc(var(--t-grand-titre) * 1.2); font-weight: 800; letter-spacing: .25em; text-align: center; margin: var(--e3) 0; font-variant-numeric: tabular-nums; }
+
+@media (prefers-reduced-motion: reduce) { .creneau, .coche-boite { transition: none; } }
+
+.ce-soir { margin: 0; }
+.carte-teinte .photos { margin-top: var(--e3); }

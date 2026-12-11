@@ -1,0 +1,65 @@
+/* univers.css — couleurs et ambiance de Apogée : ambiance « Gestion », couleurs #3B1225 et #A97339.
+   Généré par l'Atelier de Blocs (charte commune v2). PROPRE À L'APP : les valeurs se changent, les noms restent (verifier-app.js, règle 24).
+   Pour changer les couleurs : Atelier › l'app › Nom, logo et charte (2 couleurs), tout le reste est recalculé. Voir UNIVERS.md. */
+:root {
+  --univers: gestion;
+  /* Couleurs, calculées depuis les 2 couleurs de l’app (contraste 4,5:1 contrôlé, règle 24) */
+  --primaire: #3B1225;
+  --sur-primaire: #FFFFFF;
+  --accent: #935E22;
+  --sur-accent: #FFFFFF;
+  --fond: #FDF4F7;
+  --carte: #FFFDFD;
+  --texte: #23171B;
+  --doux: #75636A;
+  --bordure: #E8D9DF;
+  --teinte: #FFEBD8;
+  --couleur-2: #F8E1E9;
+  --couleur-3: #EEEDCF;
+  --danger: #BD3933;
+  --succes: #187A3B;
+  --alerte: #985B0C;
+  --champ-fond: #F8EDF1;
+  /* Dégradés et fonds */
+  --degrade-primaire: linear-gradient(135deg, #3B1225 0%, #4F2221 100%);
+  --degrade-accent: linear-gradient(135deg, #935E22 0%, #7F6A15 100%);
+  --degrade-teinte: linear-gradient(160deg, #FFEBD8 0%, #FFFDFD 85%);
+  --degrade-fond: radial-gradient(120% 60% at 100% 0%, #FFEBD8 0%, transparent 60%), radial-gradient(90% 50% at 0% 100%, #F8E1E9 0%, transparent 65%), #FDF4F7;
+  --barre-fond: linear-gradient(135deg, #3B1225 0%, #4F2221 100%);
+  --btn-fond: #935E22;
+  --fond-page: #FDF4F7;
+  /* Relief (ombres diffuses communes) et illustration des écrans vides */
+  --ombre: 0 6px 20px -6px rgba(35, 23, 27, 0.12);
+  --ombre-forte: 0 14px 30px -8px rgba(35, 23, 27, 0.18);
+  --btn-ombre: 0 6px 14px -6px rgba(147, 94, 34, 0.9);
+  --motif: none;
+  --motif-taille: 32px;
+  --fond-motif: none;
+  --illustration: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20240%20180%27%3E%3Crect%20x%3D%2762%27%20y%3D%2730%27%20width%3D%27100%27%20height%3D%27128%27%20rx%3D%2710%27%20fill%3D%27%23F8E1E9%27%2F%3E%3Crect%20x%3D%2772%27%20y%3D%2730%27%20width%3D%2790%27%20height%3D%27128%27%20rx%3D%2710%27%20fill%3D%27%23FFFDFD%27%20stroke%3D%27%233B1225%27%20stroke-width%3D%273%27%2F%3E%3Cpath%20d%3D%27M88%2064%20H146%20M88%2084%20H146%20M88%20104%20H126%27%20stroke%3D%27%23EEEDCF%27%20stroke-width%3D%276%27%20stroke-linecap%3D%27round%27%2F%3E%3Cpath%20d%3D%27M150%20128%20L186%2092%20L196%20102%20L160%20138%20L146%20142%20Z%27%20fill%3D%27%23935E22%27%2F%3E%3C%2Fsvg%3E");
+  /* Typographie (Inter, fichier public/polices/inter.woff2 ; jamais de CDN : la CSP les bloque) */
+  --police: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --police-titres: var(--police);
+  --graisse-titres: 700;
+  --casse-titres: none;
+  --lettrage-titres: -0.02em;
+  --style-titres: normal;
+  --t-petit: 14px;
+  --t-normal: 16px;
+  --t-titre: 18px;
+  --t-grand-titre: 26px;
+  --t-chiffre: 26px;
+  /* Formes, mouvement et rythme (base commune, réglée par l’ambiance) */
+  --rayon: 12px;
+  --rayon-btn: 10px;
+  --rayon-champ: 10px;
+  --rayon-pastille: 6px;
+  --trait: 1px;
+  --duree: 180ms;
+  --courbe: cubic-bezier(.2, .7, .2, 1);
+  --e1: 4px;
+  --e2: 8px;
+  --e3: 12px;
+  --e4: 16px;
+  --e5: 24px;
+  --e6: 32px;
+}

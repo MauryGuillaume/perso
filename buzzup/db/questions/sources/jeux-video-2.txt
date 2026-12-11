@@ -1,0 +1,100 @@
+M|En quelle année est sortie la première console NES (Famicom) au Japon ?|1983|1985|1980|1988
+M|Quelle entreprise japonaise fabriquait à l'origine des cartes à jouer avant les jeux vidéo ?|Nintendo|Sega|Sony|Capcom
+M|Quel jeu de 1972 est considéré comme le premier grand succès commercial des jeux vidéo ?|Pong|Space Invaders|Pac-Man|Asteroids
+M|Quelle entreprise a créé « Pong » ?|Atari|Nintendo|Magnavox|Sega
+M|Quel jeu d'arcade de 1978 faisait tirer sur des envahisseurs extraterrestres ?|Space Invaders|Galaga|Asteroids|Defender
+M|Quel était le métier de Mario dans « Donkey Kong » (1981) ?|Charpentier|Plombier|Électricien|Maçon
+M|Sous quel nom Mario est-il apparu dans « Donkey Kong » ?|Jumpman|Mr. Video|Super Man|Ossan
+M|Quel créateur japonais a inventé Mario et Zelda ?|Shigeru Miyamoto|Hideo Kojima|Satoru Iwata|Yuji Naka
+M|Quel créateur japonais est à l'origine de « Metal Gear Solid » ?|Hideo Kojima|Shigeru Miyamoto|Hironobu Sakaguchi|Shinji Mikami
+M|Quel jeu de Hideo Kojima de 2019 met en scène un livreur interprété par Norman Reedus ?|Death Stranding|Metal Gear Solid V|P.T.|Silent Hills
+M|Quelle série japonaise de jeux de rôle a pour monstre emblématique un Gluant (Slime) ?|Dragon Quest|Final Fantasy|Pokémon|Tales of
+M|Quel oiseau jaune sert de monture dans « Final Fantasy » ?|Le Chocobo|Le Moogle|Le Cactuar|Le Tonberry
+M|Quel est le nom du héros de « Final Fantasy VII » ?|Cloud Strife|Squall Leonhart|Tidus|Zidane
+M|Quel personnage de « Final Fantasy VII » meurt dans une scène célèbre ?|Aerith|Tifa|Yuffie|Barret
+M|Quel est le méchant aux cheveux argentés de « Final Fantasy VII » ?|Sephiroth|Kefka|Seymour|Ultimecia
+M|Quel est le nom de l'épée de Link qui repousse le mal ?|L'Épée de légende|L'Épée de Kokiri|L'Épée de Biggoron|L'Épée des Dieux
+M|Quel est le nom du royaume de « The Legend of Zelda » ?|Hyrule|Termina|Koholint|Lorule
+M|Quelle forme a le symbole de puissance de « Zelda » ?|Trois triangles (la Triforce)|Une étoile|Un cercle|Une épée
+M|Quelle console de Sega est sortie en 1988 au Japon (Mega Drive) ?|La Mega Drive|La Saturn|La Dreamcast|La Master System
+M|Quelle a été la dernière console de salon de Sega ?|La Dreamcast|La Saturn|La Mega Drive|La Game Gear
+M|Quel jeu est le plus vendu de l'histoire ?|Minecraft|GTA V|Tetris|Wii Sports||2025
+M|Quel jeu « Zelda » de 1998 sur Nintendo 64 est souvent cité parmi les meilleurs jeux ?|Ocarina of Time|Majora's Mask|A Link to the Past|Twilight Princess
+M|Quel jeu « Mario » de 1996 a lancé le héros en 3D ?|Super Mario 64|Super Mario Sunshine|Super Mario Galaxy|Super Mario Odyssey
+M|Quel jeu de 2017 a reçu le titre de jeu de l'année aux Game Awards ?|The Legend of Zelda : Breath of the Wild|Super Mario Odyssey|Horizon Zero Dawn|PlayerUnknown's Battlegrounds||2017
+M|Quel jeu a reçu le titre de jeu de l'année aux Game Awards 2023 ?|Baldur's Gate 3|Tears of the Kingdom|Alan Wake 2|Spider-Man 2||2023
+M|Quel jeu a remporté le titre de jeu de l'année aux Game Awards 2024 ?|Astro Bot|Final Fantasy VII Rebirth|Elden Ring : Shadow of the Erdtree|Black Myth : Wukong||2024
+M|Quel jeu français a été sacré jeu de l'année aux Game Awards 2025 ?|Clair Obscur : Expedition 33|Hades II|Hollow Knight : Silksong|Death Stranding 2||2025
+M|Quel studio montpelliérain a créé « Clair Obscur : Expedition 33 » ?|Sandfall Interactive|Ubisoft Montpellier|Quantic Dream|Dontnod||2025
+M|Quel jeu de FromSoftware de 2022 se déroule dans l'Entre-terre ?|Elden Ring|Dark Souls III|Sekiro|Bloodborne||2022
+M|Quel auteur de fantasy a collaboré à l'univers d'« Elden Ring » ?|George R. R. Martin|Brandon Sanderson|Neil Gaiman|Patrick Rothfuss||2022
+M|Quel studio japonais a créé « Dark Souls » ?|FromSoftware|Capcom|PlatinumGames|Team Ninja
+M|Quel jeu de 2018 suit Kratos et son fils Atreus dans la mythologie nordique ?|God of War|Hellblade|Assassin's Creed Valhalla|Ragnarok Online||2018
+M|Dans quelle mythologie se déroulaient les premiers « God of War » ?|Grecque|Nordique|Égyptienne|Japonaise
+M|Quel jeu de Naughty Dog suit Joel et Ellie dans un monde post-apocalyptique ?|The Last of Us|Uncharted|Days Gone|Death Stranding
+M|Quel champignon cause l'épidémie dans « The Last of Us » ?|Le Cordyceps|L'Amanite|Le Mycélium X|Le Penicillium
+M|Quel aventurier est le héros de la série « Uncharted » ?|Nathan Drake|Lara Croft|Indiana Jones|Elena Fisher
+M|Quel jeu d'horreur de Capcom a popularisé le « survival horror » en 1996 ?|Resident Evil|Silent Hill|Alone in the Dark|Dino Crisis
+M|Quel jeu français de 1992 est considéré comme l'ancêtre du survival horror en 3D ?|Alone in the Dark|Resident Evil|Another World|Flashback
+M|Quel jeu d'Éric Chahi (1991) est un classique du jeu vidéo français ?|Another World|Flashback|Rayman|Little Big Adventure
+M|Quel jeu de Quantic Dream fait suivre des androïdes à Détroit ?|Detroit : Become Human|Heavy Rain|Beyond : Two Souls|Fahrenheit
+M|Quel studio parisien a créé « Heavy Rain » et « Detroit : Become Human » ?|Quantic Dream|Dontnod|Arkane|Ubisoft Paris
+M|Quel jeu de Dontnod suit Max, une adolescente qui peut remonter le temps ?|Life is Strange|Remember Me|Vampyr|Tell Me Why
+M|Quelle ville sert de cadre à « Assassin's Creed Unity » ?|Paris pendant la Révolution|Londres victorienne|Venise de la Renaissance|Le Caire antique
+M|Quel est le nom de l'assassin italien de « Assassin's Creed II » ?|Ezio Auditore|Altaïr|Connor|Arno Dorian
+M|Quel pays sert de cadre à « Assassin's Creed Shadows » (2025) ?|Le Japon féodal|La Chine impériale|La Corée|L'Inde moghole||2025
+M|Quel jeu de 2015 de CD Projekt suit le sorceleur Geralt ?|The Witcher 3 : Wild Hunt|Dragon Age : Inquisition|Skyrim|Kingdom Come
+M|De quel pays vient le studio CD Projekt Red ?|La Pologne|L'Allemagne|La République tchèque|L'Ukraine
+M|Dans quelle ville fictive se déroule « Cyberpunk 2077 » ?|Night City|Neo Tokyo|Rapture|Columbia
+M|Quel acteur américain incarne Johnny Silverhand dans « Cyberpunk 2077 » ?|Keanu Reeves|Idris Elba|Norman Reedus|Mads Mikkelsen
+M|Quelle ville sous-marine sert de cadre à « BioShock » ?|Rapture|Columbia|Atlantis|Aquaria
+M|Quel jeu de Bethesda se déroule dans la province de Bordeciel ?|Skyrim|Oblivion|Morrowind|Fallout 4
+M|Quel jeu de Bethesda de 2023 se déroule dans l'espace ?|Starfield|No Man's Sky|Outer Wilds|Elite Dangerous||2023
+M|Quel jeu de Valve fait tirer des portails pour résoudre des énigmes ?|Portal|Half-Life|The Talos Principle|Antichamber
+M|Quel mensonge célèbre répète l'intelligence artificielle de « Portal » ?|Le gâteau est un mensonge|Le café est gratuit|La sortie est proche|Tout va bien
+M|Quel est le nom du physicien muet de « Half-Life » ?|Gordon Freeman|Alyx Vance|Barney Calhoun|G-Man
+M|Quel jeu de stratégie de Blizzard oppose Terrans, Zergs et Protoss ?|StarCraft|Warcraft III|Command & Conquer|Age of Empires
+M|Quelle série de jeux de stratégie fait bâtir une civilisation de la préhistoire au futur ?|Civilization|Age of Empires|Total War|Anno
+M|Quel jeu de stratégie de Microsoft fait passer les civilisations de l'âge de pierre au Moyen Âge ?|Age of Empires|Civilization|Rise of Nations|Empire Earth
+M|Quelle série de jeux de gestion fait bâtir une ville, avec ses impôts et ses catastrophes ?|SimCity|Les Sims|Anno|Tropico
+M|Quel jeu fait gérer un parc d'attractions avec ses montagnes russes ?|RollerCoaster Tycoon|Theme Hospital|SimCity|Zoo Tycoon
+M|Quel jeu indépendant de 2011 est un jeu d'action-aventure en 2D avec un monde à creuser et à construire ?|Terraria|Starbound|Minecraft|Spelunky
+M|Quel jeu de Supergiant Games (2020) se déroule dans les Enfers grecs avec Zagreus ?|Hades|Bastion|Transistor|Pyre||2020
+M|Quel jeu de 2017 suit un chevalier insecte dans le royaume d'Hallownest ?|Hollow Knight|Ori and the Blind Forest|Dead Cells|Blasphemous
+M|Quelle suite très attendue de « Hollow Knight » est enfin sortie en septembre 2025 ?|Silksong|Hallownest|Bloodmoon|Hornet's Quest||2025
+M|Quel jeu de rôle de Larian Studios (2023) adapte l'univers de « Donjons et Dragons » ?|Baldur's Gate 3|Divinity : Original Sin 2|Neverwinter Nights|Pillars of Eternity||2023
+M|Quel jeu de 2020 a été très populaire pendant le confinement pour créer son île ?|Animal Crossing : New Horizons|Stardew Valley|Minecraft Dungeons|Fall Guys||2020
+M|Quel personnage chien est l'assistante du maire dans « Animal Crossing » ?|Marie|Tom Nook|Kéké Laglisse|Thibou
+M|Quel jeu de Sony de 2024 a pour héros un petit robot blanc et bleu ?|Astro Bot|Ratchet et Clank|Sackboy|Knack||2024
+M|Quel est le nom de la région de départ de « Pokémon Rouge et Bleu » ?|Kanto|Johto|Hoenn|Sinnoh
+M|Quel jeu Pokémon de 2025 se déroule à Illumis, inspirée de Paris ?|Légendes Pokémon : Z-A|Pokémon Écarlate|Pokémon X|Pokémon Paris||2025
+M|Quelle région Pokémon est inspirée de la France ?|Kalos|Galar|Paldea|Unys
+M|Quel est l'ennemi juré de Crash Bandicoot ?|Le Dr Neo Cortex|Le Dr Eggman|Le Dr Wily|Le Dr Light
+M|Quel duo de Sony met en scène un Lombax et un petit robot ?|Ratchet et Clank|Jak et Daxter|Sly Cooper|Sackboy
+M|Quel jeu de Sony met en scène Sackboy dans un monde à créer soi-même ?|LittleBigPlanet|Dreams|Astro Bot|Tearaway
+M|Quel jeu de tir de 1993 d'id Software a popularisé le genre du FPS ?|Doom|Wolfenstein 3D|Quake|Duke Nukem 3D
+M|Que signifie l'acronyme « FPS » pour un genre de jeu ?|First-Person Shooter|Fast Play System|Free Player Simulation|Fight Per Second
+M|Que signifie « MMORPG » ?|Jeu de rôle en ligne massivement multijoueur|Jeu de tir mobile|Jeu de course en réseau|Jeu de gestion multijoueur
+M|Quel est le nom de la célèbre compétition annuelle de « League of Legends » ?|Les Worlds|La Major|The International|La Coupe du monde LoL
+M|Quel joueur coréen est considéré comme le plus grand joueur de « League of Legends » ?|Faker|Caps|Uzi|Rekkles
+M|Quelle structure française d'e-sport a été fondée par Kameto ?|Karmine Corp|Team Vitality|Gentle Mates|Solary
+M|Quel jeu de football a été rebaptisé « eFootball » par Konami ?|PES (Pro Evolution Soccer)|FIFA|Winning Eleven Pro|Football Manager
+M|Quel accessoire de la Wii a été vendu avec « Wii Fit » ?|La Wii Balance Board|Le Wii Zapper|Le Wii Wheel|Le Nunchuk
+M|Quel jeu Nintendo de 2025 accompagne le lancement de la Switch 2 avec des courses à 24 joueurs ?|Mario Kart World|Mario Kart 9|Mario Kart Live|Mario Kart 8 Deluxe||2025
+M|Quel est le nom de la manette de la Wii ?|La Wiimote|La Joy-Con|La DualShock|Le Wii Pad
+M|Comment s'appellent les manettes détachables de la Nintendo Switch ?|Les Joy-Con|Les Wiimote|Les DualSense|Les Nunchuk
+M|Quel est le nom de la manette de la PlayStation 5 ?|La DualSense|La DualShock 4|La Sixaxis|La Joy-Con
+M|Quels quatre symboles figurent sur les boutons des manettes PlayStation ?|Triangle, rond, croix, carré|A, B, X, Y|Étoile, cercle, croix, carré|Haut, bas, gauche, droite
+M|Quel jeu culte de 1984 a été créé par le Soviétique Alexeï Pajitnov ?|Tetris|Arkanoid|Lemmings|Boulder Dash
+M|Quel jeu de 1991 fait guider des petites créatures aux cheveux verts ?|Lemmings|Pikmin|Worms|The Humans
+M|Quel jeu de stratégie fait s'affronter des vers de terre armés ?|Worms|Lemmings|Liero|Cannon Fodder
+M|Quel jeu de Mojang a été racheté par Microsoft en 2014 ?|Minecraft|Terraria|Roblox|Scrolls||2014
+M|Quel éditeur a été racheté par Microsoft en 2023 pour près de 69 milliards de dollars ?|Activision Blizzard|Electronic Arts|Ubisoft|Take-Two||2023
+M|Quel salon du jeu vidéo se tient chaque année à Cologne ?|La Gamescom|L'E3|Le Tokyo Game Show|La Paris Games Week
+M|Combien de récompenses « Clair Obscur : Expedition 33 » a-t-il remportées aux Game Awards 2025, un record ?|Neuf|Cinq|Sept|Douze||2025
+M|Quel jeu de rôle de 2024 adapte la légende chinoise du Roi Singe ?|Black Myth : Wukong|Wo Long|Genshin Impact|Sifu||2024
+M|Quel jeu de rôle gratuit de miHoYo se déroule dans le monde de Teyvat ?|Genshin Impact|Honkai : Star Rail|Tower of Fantasy|Wuthering Waves
+M|Quel jeu de tir en équipe de Blizzard est sorti en 2016 avec des héros aux pouvoirs variés ?|Overwatch|Paladins|Team Fortress 2|Battleborn
+M|Quel jeu de combat d'arts martiaux de Bandai Namco met en scène la famille Mishima ?|Tekken|Soulcalibur|Dead or Alive|Virtua Fighter
+M|Quel jeu de combat est célèbre pour ses « Fatalities » ?|Mortal Kombat|Street Fighter|Tekken|Killer Instinct
+M|Quel jeu mobile de Supercell fait s'affronter des cartes de troupes pour détruire des tours ?|Clash Royale|Brawl Stars|Hay Day|Boom Beach

@@ -1,0 +1,145 @@
+{
+  "$kit": "Fiche des stores de l'app (KIT.md § 18). Claude la remplit avec l'app ; tu la relis. « node outils/store-app.js » génère tout le reste du dossier store/ et les pages publiques, « node outils/store-visuels.js postgres://…/postgres » les visuels.",
+  "langue": "fr-FR",
+  "identifiant": "fr.techview.doudouzzz",
+  "nom": "Doudouzzz : contes du soir",
+  "sousTitre": "Son doudou, héros du soir",
+  "descriptionCourte": "Contes du soir où son doudou est le héros, lus d'une voix douce, écran sombre.",
+  "description": "Doudouzzz invente chaque soir un conte unique où ton enfant et son doudou sont les héros. Tu choisis le thème et la durée : l'histoire est écrite en quelques secondes, puis lue d'une voix douce, sur un écran sombre qui ne gêne pas l'endormissement.\n\nLES PETITS SOUCIS DU JOUR\nPeur du noir, cauchemar, dispute avec un copain, nouvelle école, grosse colère, jalousie du bébé… Choisis le souci du jour et son émotion : l'histoire aide ton enfant à l'apprivoiser, avec une astuce toute simple qu'il pourra réutiliser.\n\nCE QUE TU PEUX FAIRE\n• Créer le héros : son prénom, son âge et le nom de son doudou\n• Choisir un thème : forêt enchantée, espace, mer, château, dinosaures…\n• Choisir la durée : 3 ou 5 minutes, et 10 ou 15 minutes en Premium\n• Écouter l'histoire lue d'une voix douce, avec l'écran nuit tout noir\n• Lire toi-même, en grand, avec le mode parent\n• Retrouver toutes les histoires et les favoris dans la bibliothèque\n\nSON PRÉNOM RESTE À LA MAISON\nLe prénom de ton enfant et celui de son doudou restent sur ton téléphone : ils ne sont jamais envoyés à nos serveurs ni au service d'intelligence artificielle. La bibliothèque est rangée sur ton téléphone, et tu peux l'enregistrer dans un fichier.\n\nGRATUIT OU PREMIUM\nL'offre Gratuite donne 2 histoires par semaine de 3 ou 5 minutes, pour un héros, avec un bandeau publicitaire discret jamais affiché pendant la lecture. Premium : histoires illimitées, 10 et 15 minutes, un souci écrit avec tes mots, toute la fratrie, sans publicité.\n\nLes histoires sont écrites par une intelligence artificielle, avec des consignes strictes de douceur ; la date et la source sont indiquées sous chaque histoire. Tu peux supprimer ton compte depuis l'app, à tout moment.",
+  "motsCles": [
+    "histoire",
+    "conte",
+    "coucher",
+    "enfant",
+    "dormir",
+    "lecture",
+    "doudou",
+    "soir",
+    "sommeil",
+    "peur du noir"
+  ],
+  "textePromo": "Ce soir, son doudou devient le héros d'un conte inventé rien que pour lui, lu d'une voix douce.",
+  "nouveautes": "Première version de Doudouzzz : histoires personnalisées, petits soucis du jour, lecture vocale douce et bibliothèque.",
+  "categorie": "parents",
+  "categorie2": "livres",
+  "appareils": "iphone-ipad",
+  "prix": "gratuit",
+  "editeur": {
+    "nom": "⟦Ton nom ou ta société⟧",
+    "email": "⟦contact@ton-domaine.fr⟧",
+    "site": "",
+    "telephone": "",
+    "adresse": "⟦Adresse postale (obligatoire pour un compte organisation et pour vendre dans l'UE)⟧",
+    "pays": "France"
+  },
+  "copyright": "2026 ⟦Ton nom ou ta société⟧",
+  "urls": {
+    "app": "⟦https://doudouzzz.onrender.com⟧",
+    "marketing": ""
+  },
+  "soustraitants": [
+    {
+      "nom": "Render",
+      "role": "hébergement de l'app",
+      "pays": "⟦Allemagne, Francfort (Union européenne)⟧"
+    },
+    {
+      "nom": "Neon",
+      "role": "base de données",
+      "pays": "⟦Allemagne, Francfort (Union européenne)⟧"
+    },
+    {
+      "nom": "Google (Gemini API)",
+      "role": "écriture des histoires par l'IA (ne reçoit ni prénom ni identifiant)",
+      "pays": "États-Unis"
+    },
+    {
+      "nom": "Anthropic (Claude API)",
+      "role": "écriture des histoires par l'IA en secours (ne reçoit ni prénom ni identifiant)",
+      "pays": "États-Unis"
+    }
+  ],
+  "public": {
+    "age": "tous",
+    "enfants": false
+  },
+  "contenu": {
+    "violence": false,
+    "peur": false,
+    "sexe": false,
+    "langage": false,
+    "drogues": false,
+    "jeuxArgent": false,
+    "medical": false,
+    "contenusPartages": false,
+    "messagerie": false,
+    "positionPartagee": false,
+    "navigateurWeb": false
+  },
+  "donnees": [
+    {
+      "type": "contenu",
+      "pourquoi": "les choix de chaque histoire demandée (thème, souci du jour, durée), sans prénom ni texte, pour l'offre et les statistiques",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": false,
+      "conservation": "12 mois"
+    },
+    {
+      "type": "interactions",
+      "pourquoi": "le nombre d'histoires demandées par semaine (limite de l'offre Gratuite)",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": false,
+      "conservation": "12 mois"
+    }
+  ],
+  "pub": {
+    "admob": false,
+    "personnalisee": false
+  },
+  "revue": {
+    "compteDemo": "demo@doudouzzz.fr",
+    "notes": "Doudouzzz écrit des contes du soir pour les enfants de 3 à 8 ans ; l'app s'adresse aux parents, qui la manipulent. Toute l'app demande un compte : utilisez le compte de démonstration ci-dessus. Créez un héros (prénom, âge, doudou), puis « Une histoire ce soir » : l'histoire s'écrit en une vingtaine de secondes, puis se lit à voix haute (bouton ▶), avec l'écran nuit et le mode parent. Le prénom et la bibliothèque restent sur l'appareil : le service d'IA ne reçoit que le thème, l'âge approximatif et le type de doudou. Si l'IA ne répond pas, un conte écrit à la main est servi.",
+    "contact": {
+      "prenom": "⟦Prénom⟧",
+      "nom": "⟦Nom⟧",
+      "telephone": "⟦+33 6 00 00 00 00⟧",
+      "email": "⟦contact@ton-domaine.fr⟧"
+    }
+  },
+  "captures": {
+    "$doc": "Compte de démo à l'offre la plus haute (offre), données créées par l'API comme dans l'app ({{garder.chemin}} reprend une réponse, {{jour-3}} une date) ; un écran avec \"compte\": \"gratuit\" est pris avec un compte vide à l'offre gratuite.",
+    "offre": "premium",
+    "donnees": [],
+    "ecrans": [
+      {
+        "route": "#/demo",
+        "legende": "Son doudou devient le héros du soir"
+      },
+      {
+        "route": "#/histoire",
+        "legende": "Choisis le thème et la durée"
+      },
+      {
+        "route": "#/soucis",
+        "legende": "Une histoire pour les petits soucis du jour"
+      },
+      {
+        "route": "#/lecture/derniere",
+        "legende": "Lue d'une voix douce, écran sombre"
+      },
+      {
+        "route": "#/bibliotheque",
+        "legende": "Toutes ses histoires, à relire"
+      },
+      {
+        "route": "#/abonnement",
+        "legende": "2 histoires par semaine, ou Premium illimité",
+        "compte": "gratuit"
+      }
+    ]
+  }
+}

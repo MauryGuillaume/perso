@@ -504,15 +504,15 @@ const defaultPhoto = null
 .avatar-name  { font-size: var(--text-lg); font-weight: 700; color: var(--color-text); }
 .avatar-email { font-size: var(--text-xs); color: var(--color-text-muted); }
 .avatar-role-badge { font-size: var(--text-xs); font-weight: 700; padding: 3px 12px; border-radius: var(--radius-full); }
-.del-photo { font-size: var(--text-xs); color: #dc2626; }
-.del-photo:hover { background: #fef2f2; }
+.del-photo { font-size: var(--text-xs); color: var(--color-error); }
+.del-photo:hover { background: var(--color-error-light); }
 
 .plan-card.card { padding: 20px; }
 .plan-label { font-size: var(--text-xs); font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: var(--color-text-muted); margin-bottom: 6px; }
 .plan-name  { font-size: var(--text-xl); font-weight: 800; margin-bottom: 8px; }
 .plan-desc  { font-size: var(--text-sm); color: var(--color-text-muted); line-height: 1.5; }
 .section-desc { font-size: var(--text-sm); color: var(--color-text-muted); margin-bottom: 16px; margin-top: -10px; }
-.plan-desc--vip { color: #d97706; font-weight: 500; }
+.plan-desc--vip { color: var(--color-warning); font-weight: 500; }
 .plan-desc--pro { color: var(--color-primary); }
 .upgrade-link { color: var(--color-primary); font-weight: 700; }
 .upgrade-link:hover { text-decoration: underline; }
@@ -527,14 +527,14 @@ const defaultPhoto = null
 .form-group { display: flex; flex-direction: column; gap: 6px; }
 .field-readonly { font-size: var(--text-xs); color: var(--color-text-light); font-weight: 400; }
 
-.success-bar { background: #f0fdf4; border: 1px solid #bbf7d0; color: #16a34a; border-radius: var(--radius-md); padding: 10px 14px; font-size: var(--text-sm); margin-bottom: 16px; }
-.error-bar   { background: #fef2f2; border: 1px solid #fca5a5; color: #dc2626; border-radius: var(--radius-md); padding: 10px 14px; font-size: var(--text-sm); margin-bottom: 16px; }
+.success-bar { background: var(--color-success-light); border: 1px solid var(--color-success-border); color: var(--color-success); border-radius: var(--radius-md); padding: 10px 14px; font-size: var(--text-sm); margin-bottom: 16px; }
+.error-bar   { background: var(--color-error-light); border: 1px solid var(--color-error-border); color: var(--color-error); border-radius: var(--radius-md); padding: 10px 14px; font-size: var(--text-sm); margin-bottom: 16px; }
 
 /* 2FA */
 .tfa-status-row { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
 .tfa-badge { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 9999px; font-size: var(--text-sm); font-weight: 600; width: fit-content; }
-.tfa-on  { background: #f0fdf4; color: #16a34a; border: 1px solid #86efac; }
-.tfa-off { background: #fef2f2; color: #dc2626; border: 1px solid #fca5a5; }
+.tfa-on  { background: var(--color-success-light); color: var(--color-success); border: 1px solid var(--color-success-border); }
+.tfa-off { background: var(--color-error-light); color: var(--color-error); border: 1px solid var(--color-error-border); }
 .tfa-hint { font-size: var(--text-sm); color: var(--color-text-muted); margin: 0; }
 
 /* Password strength */

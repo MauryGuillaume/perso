@@ -31,9 +31,13 @@ const NOYAU = [
   { cle: 'MDP_MIN', type: 'entier', defaut: '12', role: 'Longueur minimale des mots de passe' },
   { cle: 'INSCRIPTION_OUVERTE', type: 'booleen', defaut: '0', role: '1 : chacun peut créer son compte ; 0 : comptes créés par un admin' },
   { cle: 'ORIGINES', type: 'liste', role: 'Autres origines autorisées à appeler l’API (séparées par des virgules), en plus de APP_URL : https://…, capacitor://localhost (app mobile), null (aperçu de l’Atelier), * (toutes, ignoré en production)' },
+  { cle: 'CSP_MEDIAS', type: 'liste', role: 'Origines https du stockage de fichiers (S3, R2…) que l’écran peut appeler et afficher (connect-src, img-src, media-src), séparées par des virgules : https://seau.s3.fr-par.scw.cloud ; vide = aucune' },
+  { cle: 'APPAREIL_PERMIS', type: 'liste', role: 'Capteurs du téléphone que l’écran peut demander (Permissions-Policy), séparés par des virgules : geolocation (position), camera (caméra en direct), microphone ; vide = aucun' },
+  { cle: 'QUESTION_SECRETE', type: 'booleen', defaut: '1', role: '1 : chaque compte choisit une question secrète, qui permet de changer un mot de passe oublié sans email (« Mot de passe oublié ? » sur la connexion) ; 0 : mot de passe oublié réinitialisé par l’admin' },
   { cle: 'JETON_SECRET', type: 'texte', secret: true, min: 32, role: 'Signature des jetons de connexion (front séparé, app mobile) ; vide = tirée au hasard à chaque démarrage (reconnexion après un redémarrage). Obligatoire en production si l’app utilise les jetons' },
   { cle: 'JETON_MINUTES', type: 'entier', defaut: '15', role: 'Durée du jeton d’accès, en minutes (renouvelé avec le jeton de renouvellement)' },
   { cle: 'JETON_JOURS', type: 'entier', defaut: '30', role: 'Durée du jeton de renouvellement, en jours (rester connecté)' },
+  { cle: 'JOURNAL_MOIS', type: 'entier', defaut: '12', role: 'Durée de conservation du journal des actions sensibles (adresses IP comprises), en mois : les lignes plus anciennes sont effacées chaque jour ; elle figure dans la politique de confidentialité' },
   { cle: 'REQUETES_PAR_MINUTE', type: 'entier', defaut: '300', role: 'Limite de requêtes par adresse IP et par minute' },
   // Offre commune (KIT.md § 17) : publicité et paiement restent éteints tant qu'ils ne sont pas allumés ici
   { cle: 'PUB_ACTIVE', type: 'booleen', defaut: '0', role: '1 : bandeau de publicité en bas de l’écran pour les paliers « avec pub » (Gratuit) ; 0 : aucune publicité' },
@@ -42,7 +46,7 @@ const NOYAU = [
   { cle: 'PAIEMENT_ACTIF', type: 'booleen', defaut: '0', role: '1 : les paliers payants peuvent s’acheter (Stripe sur le web, stores via RevenueCat sur mobile) ; 0 : écran Abonnement en « bientôt disponible »' },
   { cle: 'STRIPE_SECRET', type: 'texte', secret: true, min: 20, role: 'Clé secrète Stripe (sk_live_… ou sk_test_…) pour l’abonnement sur le web' },
   { cle: 'STRIPE_WEBHOOK_SECRET', type: 'texte', secret: true, min: 20, role: 'Secret de signature du webhook Stripe (whsec_…), adresse : APP_URL/api/offre/stripe' },
-  { cle: 'STRIPE_PRIX', type: 'liste', role: 'Prix Stripe de chaque palier et période : premium_mois=price_…,premium_an=price_…' },
+  { cle: 'STRIPE_PRIX', type: 'liste', role: 'Facultatif : prix Stripe existants par palier et période (premium_mois=price_…,premium_an=price_…) ; sans lui, ou pour un palier dont le prix a été changé dans l’Atelier, le prix est créé à chaque achat au tarif en vigueur' },
   { cle: 'REVENUECAT_WEBHOOK_CLE', type: 'texte', secret: true, min: 20, role: 'Valeur de l’en-tête Authorization du webhook RevenueCat (sans « Bearer »), adresse : APP_URL/api/offre/revenuecat' },
   { cle: 'REVENUECAT_CLE_ANDROID', type: 'texte', role: 'Clé publique du SDK RevenueCat pour Android (goog_…), achats dans l’app mobile' },
   { cle: 'REVENUECAT_CLE_IOS', type: 'texte', role: 'Clé publique du SDK RevenueCat pour iOS (appl_…), achats dans l’app mobile' }

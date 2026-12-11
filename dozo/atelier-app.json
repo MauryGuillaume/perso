@@ -1,0 +1,41 @@
+{
+  "nom": "Dozo",
+  "description": "Dozo : une dose de mieux par jour. Chaque matin, une gélule à ouvrir et un seul mini-défi de 2 minutes (lien, calme, corps, curiosité, maison, planète, audace, gratitude), un pilulier de la semaine, une série qui pardonne, des cures de 7 et 21 jours et des tribus qui font la même dose le même jour.",
+  "version": "1.0.0",
+  "kit": "app-complete",
+  "icone": "mdi-pill",
+  "stack": "HTML, CSS, JavaScript + Node.js + PostgreSQL",
+  "web": "public",
+  "schema": [
+    "noyau/migrations",
+    "db/migrations"
+  ],
+  "admin": {
+    "api": "/api/admin",
+    "cle": "ADMIN_API_KEY"
+  },
+  "env": [
+    { "cle": "DATABASE_URL", "role": "Connexion à la base PostgreSQL", "secret": true },
+    { "cle": "ADMIN_API_KEY", "role": "Clé de gestion depuis l'Atelier (générée par l'Atelier)", "secret": true },
+    { "cle": "APP_URL", "role": "Adresse publique de l'app", "secret": false },
+    { "cle": "APP_ENV", "role": "production en ligne", "secret": false },
+    { "cle": "INSCRIPTION_OUVERTE", "role": "1 en production : chacun crée son compte", "secret": false },
+    { "cle": "PUB_ACTIVE", "role": "1 : bandeau de pub pour le palier Gratuit (0 par défaut, conseillé)", "secret": false },
+    { "cle": "PAIEMENT_ACTIF", "role": "1 : abonnement Premium achetable (0 par défaut)", "secret": false },
+    { "cle": "VAPID_PUBLIQUE", "role": "Clé publique des notifications (npm run vapid)", "secret": false },
+    { "cle": "VAPID_PRIVEE", "role": "Clé privée des notifications (npm run vapid)", "secret": true },
+    { "cle": "VAPID_CONTACT", "role": "Contact des services de notification (mailto:…)", "secret": false }
+  ],
+  "fonctionnalites": [
+    ["Comptes et rôles", "app-complete"],
+    ["Offre Gratuit / Premium (charte commune)", "app-complete"],
+    ["Gélule du jour à ouvrir : un défi tiré dans un catalogue de 226 défis et 8 univers", ""],
+    ["Je le fais / une autre (joker) / pas aujourd'hui / c'est fait, ressenti, note et photo souvenir", ""],
+    ["Pilulier de la semaine et du mois, série qui pardonne une pause par semaine, gélules de secours", ""],
+    ["Collection de gélules et boîte du mois à partager", ""],
+    ["Cures de 7 et 21 jours (Premium)", ""],
+    ["Tribus : la même dose pour tout le groupe, fil du jour, réactions", ""],
+    ["Notifications web push le matin et le soir, sans dépendance", ""]
+  ],
+  "notes": "Liste complète des variables : .env.example. Rôles admin, vip et utilisateur du socle, aucun rôle métier. Offre : Gratuit (5 univers, dose légère, 1 joker par jour, 1 secours par mois, duo, 2 mois d'historique, 10 photos) / Premium 1,99 €/mois ou 14,99 €/an (8 univers, niveaux, cures, 3 jokers, 4 secours, tribus de 10, historique complet). Catalogue dans db/migrations/0002_catalogue.sql, modifiable depuis l'Atelier (Données › defis)."
+}

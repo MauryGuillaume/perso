@@ -1,0 +1,3664 @@
+{
+ "code": "musique",
+ "titre": "Musique",
+ "theme": "Musique",
+ "icone": "musique",
+ "ordre": 3,
+ "description": "Chanson française, tubes internationaux, artistes et instruments.",
+ "questions": [
+  {
+   "cle": "musique-0001",
+   "texte": "Qui chante « Thriller » ?",
+   "choix": [
+    "Prince",
+    "Stevie Wonder",
+    "Michael Jackson",
+    "Lionel Richie"
+   ],
+   "bonne": 2,
+   "difficulte": "facile",
+   "echantillon": true
+  },
+  {
+   "cle": "musique-0002",
+   "texte": "Quel groupe britannique chante « Yesterday » et « Let It Be » ?",
+   "choix": [
+    "Les Rolling Stones",
+    "Queen",
+    "Les Beatles",
+    "The Who"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0003",
+   "texte": "Quel groupe a pour chanteur Freddie Mercury ?",
+   "choix": [
+    "Genesis",
+    "Aerosmith",
+    "Kiss",
+    "Queen"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0004",
+   "texte": "Combien de cordes compte une guitare classique ?",
+   "choix": [
+    "Six",
+    "Quatre",
+    "Cinq",
+    "Huit"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0005",
+   "texte": "Quel instrument de percussion est formé de lames en bois frappées avec des baguettes ?",
+   "choix": [
+    "Le triangle",
+    "Le tambourin",
+    "La caisse claire",
+    "Le xylophone"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0006",
+   "texte": "Quel instrument joue un batteur ?",
+   "choix": [
+    "La basse",
+    "Le clavier",
+    "Le violon",
+    "La batterie"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0007",
+   "texte": "Quelle chanteuse française interprète « La Vie en rose » ?",
+   "choix": [
+    "Édith Piaf",
+    "Dalida",
+    "Barbara",
+    "Mireille Mathieu"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0008",
+   "texte": "Quel compositeur autrichien a écrit « La Flûte enchantée » ?",
+   "choix": [
+    "Beethoven",
+    "Bach",
+    "Mozart",
+    "Vivaldi"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0009",
+   "texte": "Quel compositeur italien a écrit « Les Quatre Saisons » ?",
+   "choix": [
+    "Verdi",
+    "Puccini",
+    "Vivaldi",
+    "Rossini"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0010",
+   "texte": "Quel compositeur est devenu sourd et a pourtant écrit la Neuvième Symphonie ?",
+   "choix": [
+    "Mozart",
+    "Chopin",
+    "Beethoven",
+    "Haydn"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0011",
+   "texte": "Quel est le surnom d'Elvis Presley ?",
+   "choix": [
+    "Le King",
+    "Le Boss",
+    "Le Prince",
+    "Le Duc"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0012",
+   "texte": "Qui est surnommée la « reine de la pop » ?",
+   "choix": [
+    "Beyoncé",
+    "Madonna",
+    "Britney Spears",
+    "Cher"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0013",
+   "texte": "Quelle chanteuse a sorti l'album « 21 » avec « Rolling in the Deep » ?",
+   "choix": [
+    "Amy Winehouse",
+    "Duffy",
+    "Adele",
+    "Lana Del Rey"
+   ],
+   "bonne": 2,
+   "difficulte": "facile",
+   "echantillon": true
+  },
+  {
+   "cle": "musique-0014",
+   "texte": "Quelle chanteuse a pour fans les « Swifties » ?",
+   "choix": [
+    "Ariana Grande",
+    "Taylor Swift",
+    "Selena Gomez",
+    "Katy Perry"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0015",
+   "texte": "Quel chanteur belge a sorti « Alors on danse » ?",
+   "choix": [
+    "Stromae",
+    "Angèle",
+    "Jacques Brel",
+    "Arno"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0016",
+   "texte": "Quelle chanteuse belge a sorti « Balance ton quoi » ?",
+   "choix": [
+    "Lous and the Yakuza",
+    "Lara Fabian",
+    "Selah Sue",
+    "Angèle"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0017",
+   "texte": "Quel duo français de musique électronique portait des casques de robots ?",
+   "choix": [
+    "Justice",
+    "Daft Punk",
+    "Air",
+    "Cassius"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0018",
+   "texte": "Quel DJ français a sorti « Titanium » avec Sia ?",
+   "choix": [
+    "Bob Sinclar",
+    "Martin Solveig",
+    "David Guetta",
+    "DJ Snake"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0019",
+   "texte": "Quel instrument à vent en bois utilise une anche simple et est très utilisé en jazz ?",
+   "choix": [
+    "La trompette",
+    "Le trombone",
+    "Le saxophone",
+    "Le tuba"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0020",
+   "texte": "Quel instrument à vent est en cuivre et possède trois pistons ?",
+   "choix": [
+    "La clarinette",
+    "Le hautbois",
+    "La flûte traversière",
+    "La trompette"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0021",
+   "texte": "Quel instrument est le plus grand de la famille des cordes frottées ?",
+   "choix": [
+    "La contrebasse",
+    "Le violoncelle",
+    "L'alto",
+    "Le violon"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0022",
+   "texte": "Combien de notes compte la gamme de do majeur (sans répéter le do) ?",
+   "choix": [
+    "Cinq",
+    "Huit",
+    "Sept",
+    "Douze"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0023",
+   "texte": "Quelle note vient après « sol » dans la gamme ?",
+   "choix": [
+    "Fa",
+    "Si",
+    "Do",
+    "La"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0024",
+   "texte": "Quel chanteur a fait le « moonwalk » célèbre ?",
+   "choix": [
+    "Michael Jackson",
+    "Prince",
+    "James Brown",
+    "Usher"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0025",
+   "texte": "Quel groupe suédois a remporté l'Eurovision 1974 avec « Waterloo » ?",
+   "choix": [
+    "Roxette",
+    "Ace of Base",
+    "ABBA",
+    "Europe"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0026",
+   "texte": "Quelle comédie musicale française parle de la cathédrale de Paris et de Quasimodo ?",
+   "choix": [
+    "Les Misérables",
+    "Notre-Dame de Paris",
+    "Starmania",
+    "Mozart, l'opéra rock"
+   ],
+   "bonne": 1,
+   "difficulte": "facile",
+   "echantillon": true
+  },
+  {
+   "cle": "musique-0027",
+   "texte": "Quel rappeur américain s'appelle aussi Slim Shady ?",
+   "choix": [
+    "Dr. Dre",
+    "Eminem",
+    "Snoop Dogg",
+    "50 Cent"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0028",
+   "texte": "Qui chante « Shape of You » ?",
+   "choix": [
+    "Sam Smith",
+    "Shawn Mendes",
+    "Ed Sheeran",
+    "Harry Styles"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0029",
+   "texte": "Quel chanteur canadien a été découvert sur YouTube et chante « Baby » ?",
+   "choix": [
+    "Shawn Mendes",
+    "Justin Bieber",
+    "The Weeknd",
+    "Drake"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0030",
+   "texte": "Qui chante « Bad Guy » ?",
+   "choix": [
+    "Olivia Rodrigo",
+    "Dua Lipa",
+    "Billie Eilish",
+    "Doja Cat"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0031",
+   "texte": "Quel groupe de K-pop compte sept membres dont RM, Jin et Jungkook ?",
+   "choix": [
+    "BTS",
+    "BLACKPINK",
+    "EXO",
+    "Stray Kids"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0032",
+   "texte": "Quel groupe féminin de K-pop compte Lisa, Jennie, Rosé et Jisoo ?",
+   "choix": [
+    "BLACKPINK",
+    "TWICE",
+    "Red Velvet",
+    "aespa"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0033",
+   "texte": "Quelle chanson de Rosé et Bruno Mars a été un énorme tube en 2024 ?",
+   "choix": [
+    "Die With a Smile",
+    "APT.",
+    "Espresso",
+    "Flowers"
+   ],
+   "bonne": 1,
+   "difficulte": "facile",
+   "annee": 2024
+  },
+  {
+   "cle": "musique-0034",
+   "texte": "Quelle chanteuse a sorti « Flowers » en 2023 ?",
+   "choix": [
+    "Dua Lipa",
+    "Rihanna",
+    "Shakira",
+    "Miley Cyrus"
+   ],
+   "bonne": 3,
+   "difficulte": "facile",
+   "annee": 2023
+  },
+  {
+   "cle": "musique-0035",
+   "texte": "Quelle chanteuse colombienne chante « Waka Waka » ?",
+   "choix": [
+    "Shakira",
+    "Jennifer Lopez",
+    "Karol G",
+    "Camila Cabello"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0036",
+   "texte": "Quel chanteur jamaïcain est la grande figure du reggae ?",
+   "choix": [
+    "Jimmy Cliff",
+    "Peter Tosh",
+    "Shaggy",
+    "Bob Marley"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0037",
+   "texte": "Quel instrument de musique est associé à Jimi Hendrix ?",
+   "choix": [
+    "Le saxophone",
+    "La guitare électrique",
+    "Le piano",
+    "La batterie"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0038",
+   "texte": "Quel instrument joue principalement Chopin ?",
+   "choix": [
+    "Le violon",
+    "Le piano",
+    "L'orgue",
+    "La harpe"
+   ],
+   "bonne": 1,
+   "difficulte": "facile",
+   "echantillon": true
+  },
+  {
+   "cle": "musique-0039",
+   "texte": "Quel chanteur français est surnommé « l'idole des jeunes » ?",
+   "choix": [
+    "Johnny Hallyday",
+    "Eddy Mitchell",
+    "Claude François",
+    "Michel Sardou"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0040",
+   "texte": "Quel chanteur a créé « Alexandrie Alexandra » ?",
+   "choix": [
+    "Mike Brant",
+    "Joe Dassin",
+    "Claude François",
+    "Michel Delpech"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0041",
+   "texte": "Qui chante « Les Champs-Élysées » ?",
+   "choix": [
+    "Charles Aznavour",
+    "Serge Gainsbourg",
+    "Joe Dassin",
+    "Yves Montand"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0042",
+   "texte": "Quel chanteur a écrit « Ne me quitte pas » ?",
+   "choix": [
+    "Georges Brassens",
+    "Léo Ferré",
+    "Jacques Brel",
+    "Charles Aznavour"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0043",
+   "texte": "Quel chanteur français joue de la guitare avec une pipe et chante « Les Copains d'abord » ?",
+   "choix": [
+    "Renaud",
+    "Maxime Le Forestier",
+    "Jean Ferrat",
+    "Georges Brassens"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0044",
+   "texte": "Quelle chanteuse française chante « Je veux » ?",
+   "choix": [
+    "Louane",
+    "Zaz",
+    "Indila",
+    "Vianney"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0045",
+   "texte": "Qui chante « Dernière danse » ?",
+   "choix": [
+    "Zaz",
+    "Louane",
+    "Indila",
+    "Jain"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0046",
+   "texte": "Quel rappeur français a sorti l'album « Civilisation » ?",
+   "choix": [
+    "Nekfeu",
+    "Orelsan",
+    "Booba",
+    "PNL"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0047",
+   "texte": "Quelle chanteuse française d'origine malienne chante « Djadja » ?",
+   "choix": [
+    "Wejdene",
+    "Imen Es",
+    "Lartiste",
+    "Aya Nakamura"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0048",
+   "texte": "Quelle chanteuse a représenté la France à l'Eurovision 2021 avec « Voilà » ?",
+   "choix": [
+    "La Zarra",
+    "Louane",
+    "Barbara Pravi",
+    "Alma"
+   ],
+   "bonne": 2,
+   "difficulte": "facile",
+   "annee": 2021
+  },
+  {
+   "cle": "musique-0049",
+   "texte": "Quel instrument à cordes est pincé et possède souvent 47 cordes dans un orchestre ?",
+   "choix": [
+    "La guitare",
+    "La lyre",
+    "La mandoline",
+    "La harpe"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0050",
+   "texte": "Comment s'appelle la personne qui dirige un orchestre ?",
+   "choix": [
+    "Le soliste",
+    "Le premier violon",
+    "Le chef d'orchestre",
+    "Le compositeur"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0051",
+   "texte": "Quel type de chanteuse a la voix la plus aiguë ?",
+   "choix": [
+    "Alto",
+    "Soprano",
+    "Mezzo-soprano",
+    "Contralto"
+   ],
+   "bonne": 1,
+   "difficulte": "facile",
+   "echantillon": true
+  },
+  {
+   "cle": "musique-0052",
+   "texte": "Quelle chanteuse américaine a lancé la tournée géante « The Eras Tour » ?",
+   "choix": [
+    "Beyoncé",
+    "Taylor Swift",
+    "Lady Gaga",
+    "Pink"
+   ],
+   "bonne": 1,
+   "difficulte": "facile",
+   "annee": 2023
+  },
+  {
+   "cle": "musique-0053",
+   "texte": "Quel chanteur, ancien membre de One Direction, chante « As It Was » ?",
+   "choix": [
+    "Niall Horan",
+    "Harry Styles",
+    "Louis Tomlinson",
+    "Zayn Malik"
+   ],
+   "bonne": 1,
+   "difficulte": "facile",
+   "annee": 2022
+  },
+  {
+   "cle": "musique-0054",
+   "texte": "Quel artiste chante « Blinding Lights » ?",
+   "choix": [
+    "Drake",
+    "Post Malone",
+    "The Weeknd",
+    "Bruno Mars"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0055",
+   "texte": "Quel groupe britannique chante « Yellow » et « Viva la Vida » ?",
+   "choix": [
+    "Oasis",
+    "Muse",
+    "Coldplay",
+    "Radiohead"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0056",
+   "texte": "Quel groupe des frères Gallagher chante « Wonderwall » ?",
+   "choix": [
+    "Blur",
+    "Oasis",
+    "Pulp",
+    "The Verve"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0057",
+   "texte": "Quel groupe britannique s'est reformé pour une grande tournée mondiale en 2025 ?",
+   "choix": [
+    "Blur",
+    "The Smiths",
+    "Oasis",
+    "Pulp"
+   ],
+   "bonne": 2,
+   "difficulte": "facile",
+   "annee": 2025
+  },
+  {
+   "cle": "musique-0058",
+   "texte": "Quel groupe américain chante « Smells Like Teen Spirit » ?",
+   "choix": [
+    "Pearl Jam",
+    "Green Day",
+    "Metallica",
+    "Nirvana"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0059",
+   "texte": "Quel groupe de hard rock australien chante « Highway to Hell » ?",
+   "choix": [
+    "Guns N' Roses",
+    "AC/DC",
+    "Iron Maiden",
+    "Def Leppard"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0060",
+   "texte": "Quel festival de musique français se tient chaque été à Carhaix en Bretagne ?",
+   "choix": [
+    "Les Eurockéennes",
+    "Rock en Seine",
+    "Les Vieilles Charrues",
+    "Solidays"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0061",
+   "texte": "Quelle fête de la musique a lieu en France chaque 21 juin ?",
+   "choix": [
+    "La Nuit blanche",
+    "Le Printemps de Bourges",
+    "La Fête de la musique",
+    "Les Francofolies"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0062",
+   "texte": "Qui chante « Mistral gagnant » ?",
+   "choix": [
+    "Alain Souchon",
+    "Bénabar",
+    "Renaud",
+    "Francis Cabrel"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0063",
+   "texte": "Qui chante « Je l'aime à mourir » ?",
+   "choix": [
+    "Jean-Jacques Goldman",
+    "Francis Cabrel",
+    "Alain Souchon",
+    "Laurent Voulzy"
+   ],
+   "bonne": 1,
+   "difficulte": "facile",
+   "echantillon": true
+  },
+  {
+   "cle": "musique-0064",
+   "texte": "Quel chanteur a écrit « Envole-moi » et « Quand la musique est bonne » ?",
+   "choix": [
+    "Jean-Jacques Goldman",
+    "Michel Berger",
+    "Daniel Balavoine",
+    "Patrick Bruel"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0065",
+   "texte": "Quelle chanteuse québécoise chante « My Heart Will Go On » ?",
+   "choix": [
+    "Lara Fabian",
+    "Céline Dion",
+    "Isabelle Boulay",
+    "Ginette Reno"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0066",
+   "texte": "Pour quel film Céline Dion chante-t-elle « My Heart Will Go On » ?",
+   "choix": [
+    "Titanic",
+    "Bodyguard",
+    "Pocahontas",
+    "Armageddon"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0067",
+   "texte": "Quelle chanteuse a interprété « I Will Always Love You » dans « Bodyguard » ?",
+   "choix": [
+    "Mariah Carey",
+    "Tina Turner",
+    "Whitney Houston",
+    "Céline Dion"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0068",
+   "texte": "Quelle chanteuse est surnommée « Queen B » ?",
+   "choix": [
+    "Britney Spears",
+    "Billie Eilish",
+    "Bebe Rexha",
+    "Beyoncé"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0069",
+   "texte": "Quel chanteur a sorti « Uptown Funk » avec Mark Ronson ?",
+   "choix": [
+    "Bruno Mars",
+    "Pharrell Williams",
+    "Justin Timberlake",
+    "Usher"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0070",
+   "texte": "Qui chante « Happy » (2013) ?",
+   "choix": [
+    "Bruno Mars",
+    "Robin Thicke",
+    "Will.i.am",
+    "Pharrell Williams"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0071",
+   "texte": "Quelle chanteuse a sorti « Hello » en 2015 ?",
+   "choix": [
+    "Adele",
+    "Sia",
+    "Rihanna",
+    "Sam Smith"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0072",
+   "texte": "Quelle chanteuse barbadienne chante « Umbrella » ?",
+   "choix": [
+    "Nicki Minaj",
+    "Ciara",
+    "Beyoncé",
+    "Rihanna"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0073",
+   "texte": "Quelle chanteuse chante « Poker Face » et « Bad Romance » ?",
+   "choix": [
+    "Lady Gaga",
+    "Katy Perry",
+    "Kesha",
+    "Christina Aguilera"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0074",
+   "texte": "Quelle chanteuse chante « Levitating » et « Houdini » ?",
+   "choix": [
+    "Dua Lipa",
+    "Rita Ora",
+    "Ava Max",
+    "Bebe Rexha"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0075",
+   "texte": "Quelle chanteuse a sorti « Espresso » en 2024 ?",
+   "choix": [
+    "Olivia Rodrigo",
+    "Sabrina Carpenter",
+    "Chappell Roan",
+    "Tate McRae"
+   ],
+   "bonne": 1,
+   "difficulte": "facile",
+   "annee": 2024
+  },
+  {
+   "cle": "musique-0076",
+   "texte": "Quelle chanteuse américaine a eu un tube avec « drivers license » ?",
+   "choix": [
+    "Billie Eilish",
+    "Ariana Grande",
+    "Halsey",
+    "Olivia Rodrigo"
+   ],
+   "bonne": 3,
+   "difficulte": "facile",
+   "annee": 2021,
+   "echantillon": true
+  },
+  {
+   "cle": "musique-0077",
+   "texte": "Quelle danse vient d'Argentine ?",
+   "choix": [
+    "Le tango",
+    "La salsa",
+    "La samba",
+    "Le flamenco"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0078",
+   "texte": "Quel style de musique est né en Jamaïque ?",
+   "choix": [
+    "Le blues",
+    "Le reggae",
+    "La country",
+    "Le zouk"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0079",
+   "texte": "Quel style musical est né à La Nouvelle-Orléans au début du XXe siècle ?",
+   "choix": [
+    "Le rap",
+    "Le rock",
+    "Le jazz",
+    "Le disco"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0080",
+   "texte": "Quel style de musique est associé au Brésil et au carnaval de Rio ?",
+   "choix": [
+    "Le tango",
+    "Le reggaeton",
+    "La cumbia",
+    "La samba"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0081",
+   "texte": "Quelle danse andalouse se pratique avec des castagnettes ?",
+   "choix": [
+    "Le flamenco",
+    "La valse",
+    "Le fado",
+    "La polka"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0082",
+   "texte": "Quel instrument souffle-t-on en Écosse avec un sac ?",
+   "choix": [
+    "La cornemuse",
+    "L'harmonica",
+    "Le cor",
+    "Le didgeridoo"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0083",
+   "texte": "Quel instrument aborigène d'Australie est un long tube en bois ?",
+   "choix": [
+    "Le cor des Alpes",
+    "Le didgeridoo",
+    "Le sitar",
+    "Le cajón"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0084",
+   "texte": "Comment s'appelle le symbole placé au début d'une portée pour indiquer comment lire les notes ?",
+   "choix": [
+    "Le dièse",
+    "Le bémol",
+    "La clé",
+    "Le soupir"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0085",
+   "texte": "Combien de lignes compte une portée musicale ?",
+   "choix": [
+    "Quatre",
+    "Six",
+    "Cinq",
+    "Sept"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0086",
+   "texte": "Quel rappeur marseillais chante « Tchikita » ?",
+   "choix": [
+    "SCH",
+    "Soprano",
+    "Naps",
+    "Jul"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0087",
+   "texte": "Quel chanteur marseillais s'appelle de son vrai nom Saïd M'Roumbaba ?",
+   "choix": [
+    "Soprano",
+    "Jul",
+    "Alonzo",
+    "L'Algérino"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0088",
+   "texte": "Quelle émission de M6 a révélé Amel Bent et Christophe Willem ?",
+   "choix": [
+    "Nouvelle Star",
+    "The Voice",
+    "Star Academy",
+    "Popstars"
+   ],
+   "bonne": 0,
+   "difficulte": "facile",
+   "echantillon": true
+  },
+  {
+   "cle": "musique-0089",
+   "texte": "Quelle émission de TF1 met des élèves chanteurs dans un château ?",
+   "choix": [
+    "The Voice",
+    "Nouvelle Star",
+    "Popstars",
+    "Star Academy"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0090",
+   "texte": "Dans « The Voice », comment les coachs choisissent-ils un candidat lors des auditions à l'aveugle ?",
+   "choix": [
+    "En levant la main",
+    "En sonnant une cloche",
+    "En se retournant",
+    "En votant par SMS"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0091",
+   "texte": "Quel chanteur britannique chante « Rocket Man » et « Your Song » ?",
+   "choix": [
+    "Rod Stewart",
+    "Elton John",
+    "George Michael",
+    "Phil Collins"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0092",
+   "texte": "Quel groupe a chanté « We Will Rock You » ?",
+   "choix": [
+    "Kiss",
+    "Queen",
+    "U2",
+    "Def Leppard"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0093",
+   "texte": "Quel est le groupe irlandais dont le chanteur est Bono ?",
+   "choix": [
+    "The Cranberries",
+    "The Corrs",
+    "Westlife",
+    "U2"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0094",
+   "texte": "Quel chanteur est surnommé « The Boss » ?",
+   "choix": [
+    "Bon Jovi",
+    "Bob Dylan",
+    "Bruce Springsteen",
+    "Tom Petty"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0095",
+   "texte": "Quel musicien anglais était un membre des Beatles avec Paul, George et Ringo ?",
+   "choix": [
+    "Mick Jagger",
+    "Eric Clapton",
+    "David Bowie",
+    "John Lennon"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0096",
+   "texte": "Quel chanteur a incarné Ziggy Stardust ?",
+   "choix": [
+    "Elton John",
+    "David Bowie",
+    "Freddie Mercury",
+    "Iggy Pop"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0097",
+   "texte": "Quel rappeur a fondé le label Death Row avec Suge Knight et a produit « The Chronic » ?",
+   "choix": [
+    "Ice Cube",
+    "Eazy-E",
+    "Dr. Dre",
+    "Snoop Dogg"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0098",
+   "texte": "Quelle chanson de Noël commence par « Petit papa Noël » ?",
+   "choix": [
+    "Petit Papa Noël",
+    "Vive le vent",
+    "Douce nuit",
+    "Mon beau sapin"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0099",
+   "texte": "Quel chanteur interprète « Petit Papa Noël » dans la version la plus célèbre ?",
+   "choix": [
+    "Charles Trenet",
+    "Henri Salvador",
+    "Tino Rossi",
+    "Bourvil"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0100",
+   "texte": "Quel chanteur a gagné « The Voice » en 2014 et chante « Color Gitano » ?",
+   "choix": [
+    "Slimane",
+    "Vianney",
+    "Kendji Girac",
+    "Claudio Capéo"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "musique-0101",
+   "texte": "En quelle année est sorti l'album « Thriller » de Michael Jackson ?",
+   "choix": [
+    "1979",
+    "1982",
+    "1985",
+    "1987"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "echantillon": true
+  },
+  {
+   "cle": "musique-0102",
+   "texte": "Quel album de Michael Jackson contient « Billie Jean » ?",
+   "choix": [
+    "Bad",
+    "Off the Wall",
+    "Thriller",
+    "Dangerous"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0103",
+   "texte": "Quel est le vrai nom de Lady Gaga ?",
+   "choix": [
+    "Alecia Moore",
+    "Stefani Germanotta",
+    "Katheryn Hudson",
+    "Robyn Fenty"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0104",
+   "texte": "Quel est le vrai prénom de Rihanna ?",
+   "choix": [
+    "Ashley",
+    "Robyn",
+    "Destiny",
+    "Onika"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0105",
+   "texte": "Quel est le vrai nom de Stromae ?",
+   "choix": [
+    "Paul Van Haver",
+    "Paul Van Dyck",
+    "Jacques Van Rees",
+    "Pierre Vandermeulen"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0106",
+   "texte": "Quel est le vrai nom de Johnny Hallyday ?",
+   "choix": [
+    "Jean-Pierre Smet",
+    "Jean-Paul Hallyday",
+    "Jean-Philippe Halliday",
+    "Jean-Philippe Smet"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0107",
+   "texte": "Quel chanteur est mort en 1978 électrocuté dans sa baignoire ?",
+   "choix": [
+    "Mike Brant",
+    "Joe Dassin",
+    "Daniel Balavoine",
+    "Claude François"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0108",
+   "texte": "Dans quelle ville est né le groupe des Beatles ?",
+   "choix": [
+    "Manchester",
+    "Londres",
+    "Liverpool",
+    "Birmingham"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0109",
+   "texte": "Quel est le nom du club de Liverpool où les Beatles ont débuté ?",
+   "choix": [
+    "The Marquee",
+    "The Roxy",
+    "The Cavern Club",
+    "The 100 Club"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0110",
+   "texte": "Quel album des Beatles montre les quatre membres traversant un passage piéton ?",
+   "choix": [
+    "Revolver",
+    "Help!",
+    "Let It Be",
+    "Abbey Road"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0111",
+   "texte": "Quel membre des Rolling Stones en est le chanteur ?",
+   "choix": [
+    "Keith Richards",
+    "Charlie Watts",
+    "Ronnie Wood",
+    "Mick Jagger"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0112",
+   "texte": "Quel groupe a sorti l'album « The Dark Side of the Moon » ?",
+   "choix": [
+    "Led Zeppelin",
+    "Genesis",
+    "Yes",
+    "Pink Floyd"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0113",
+   "texte": "Quel groupe a sorti « Stairway to Heaven » ?",
+   "choix": [
+    "Deep Purple",
+    "Black Sabbath",
+    "The Doors",
+    "Led Zeppelin"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "echantillon": true
+  },
+  {
+   "cle": "musique-0114",
+   "texte": "Quelle chanson de Queen dure près de six minutes et mêle opéra et hard rock ?",
+   "choix": [
+    "Somebody to Love",
+    "Radio Ga Ga",
+    "Bohemian Rhapsody",
+    "Don't Stop Me Now"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0115",
+   "texte": "Quel film de 2018 retrace la carrière de Queen ?",
+   "choix": [
+    "Rocketman",
+    "Walk the Line",
+    "Elvis",
+    "Bohemian Rhapsody"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0116",
+   "texte": "Quel acteur incarne Freddie Mercury dans « Bohemian Rhapsody » ?",
+   "choix": [
+    "Taron Egerton",
+    "Austin Butler",
+    "Joseph Fiennes",
+    "Rami Malek"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0117",
+   "texte": "Quel chanteur est au centre du film « Rocketman » (2019) ?",
+   "choix": [
+    "David Bowie",
+    "Elton John",
+    "George Michael",
+    "Rod Stewart"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0118",
+   "texte": "À quel âge sont morts Jimi Hendrix, Janis Joplin, Jim Morrison, Kurt Cobain et Amy Winehouse ?",
+   "choix": [
+    "25 ans",
+    "27 ans",
+    "30 ans",
+    "33 ans"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0119",
+   "texte": "Dans quel cimetière parisien repose Jim Morrison ?",
+   "choix": [
+    "Montparnasse",
+    "Le Père-Lachaise",
+    "Montmartre",
+    "Passy"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0120",
+   "texte": "Quel groupe américain avait Jim Morrison pour chanteur ?",
+   "choix": [
+    "The Byrds",
+    "Jefferson Airplane",
+    "The Velvet Underground",
+    "The Doors"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0121",
+   "texte": "Quelle chanson de Serge Gainsbourg et Jane Birkin a fait scandale en 1969 ?",
+   "choix": [
+    "La Javanaise",
+    "Initials B.B.",
+    "Je t'aime… moi non plus",
+    "Le Poinçonneur des Lilas"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0122",
+   "texte": "Quel chanteur a écrit « La Bohème » ?",
+   "choix": [
+    "Gilbert Bécaud",
+    "Jacques Brel",
+    "Serge Reggiani",
+    "Charles Aznavour"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0123",
+   "texte": "Quelle chanteuse a écrit et interprété « L'Aigle noir » ?",
+   "choix": [
+    "Barbara",
+    "Juliette Gréco",
+    "Anne Sylvestre",
+    "Françoise Hardy"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0124",
+   "texte": "Quelle chanteuse a chanté « Tous les garçons et les filles » en 1962 ?",
+   "choix": [
+    "Françoise Hardy",
+    "Sylvie Vartan",
+    "France Gall",
+    "Sheila"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0125",
+   "texte": "Quelle chanteuse a remporté l'Eurovision 1965 pour le Luxembourg avec « Poupée de cire, poupée de son » ?",
+   "choix": [
+    "Sylvie Vartan",
+    "Sheila",
+    "Nana Mouskouri",
+    "France Gall"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0126",
+   "texte": "Qui a écrit « Poupée de cire, poupée de son » ?",
+   "choix": [
+    "Michel Berger",
+    "Claude François",
+    "Jacques Dutronc",
+    "Serge Gainsbourg"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "echantillon": true
+  },
+  {
+   "cle": "musique-0127",
+   "texte": "Quelle chanteuse a été l'épouse de Michel Berger ?",
+   "choix": [
+    "France Gall",
+    "Véronique Sanson",
+    "Françoise Hardy",
+    "Sheila"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0128",
+   "texte": "Quel opéra-rock de Michel Berger et Luc Plamondon a été créé en 1979 ?",
+   "choix": [
+    "Notre-Dame de Paris",
+    "La Légende de Jimmy",
+    "Émilie Jolie",
+    "Starmania"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0129",
+   "texte": "Quelle chanson de Daniel Balavoine (1985) est une déclaration d'amour contre le racisme ?",
+   "choix": [
+    "Le Chanteur",
+    "SOS d'un terrien en détresse",
+    "Mon fils ma bataille",
+    "L'Aziza"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0130",
+   "texte": "Quel chanteur a fondé les Restos du cœur en 1985 ?",
+   "choix": [
+    "Jean-Jacques Goldman",
+    "Renaud",
+    "Michel Sardou",
+    "Coluche"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0131",
+   "texte": "Qui a écrit la chanson « Les Restos du cœur » de 1985 ?",
+   "choix": [
+    "Coluche",
+    "Jean-Jacques Goldman",
+    "Renaud",
+    "Michel Berger"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0132",
+   "texte": "Quel collectif d'artistes chante chaque année pour les Restos du cœur ?",
+   "choix": [
+    "Les Copains",
+    "Les Bénévoles",
+    "Les Amis du cœur",
+    "Les Enfoirés"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0133",
+   "texte": "Quel genre d'œuvre est « Eine kleine Nachtmusik » de Mozart ?",
+   "choix": [
+    "Un opéra",
+    "Un requiem",
+    "Une messe",
+    "Une sérénade"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0134",
+   "texte": "Quel compositeur a écrit « Le Boléro » ?",
+   "choix": [
+    "Maurice Ravel",
+    "Claude Debussy",
+    "Erik Satie",
+    "Hector Berlioz"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0135",
+   "texte": "Quel compositeur a écrit « Clair de lune » ?",
+   "choix": [
+    "Claude Debussy",
+    "Maurice Ravel",
+    "Gabriel Fauré",
+    "Camille Saint-Saëns"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0136",
+   "texte": "Quel compositeur a écrit « Le Carnaval des animaux » ?",
+   "choix": [
+    "Georges Bizet",
+    "Paul Dukas",
+    "Camille Saint-Saëns",
+    "Darius Milhaud"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0137",
+   "texte": "Quel compositeur a écrit l'opéra « Carmen » ?",
+   "choix": [
+    "Giuseppe Verdi",
+    "Jules Massenet",
+    "Charles Gounod",
+    "Georges Bizet"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0138",
+   "texte": "Quel compositeur russe a écrit « Le Lac des cygnes » ?",
+   "choix": [
+    "Rachmaninov",
+    "Moussorgski",
+    "Tchaïkovski",
+    "Stravinsky"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "echantillon": true
+  },
+  {
+   "cle": "musique-0139",
+   "texte": "Quel compositeur a écrit « Les Gymnopédies » ?",
+   "choix": [
+    "Claude Debussy",
+    "Francis Poulenc",
+    "Maurice Ravel",
+    "Erik Satie"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0140",
+   "texte": "Quel compositeur allemand a écrit les « Concertos brandebourgeois » ?",
+   "choix": [
+    "Haendel",
+    "Jean-Sébastien Bach",
+    "Telemann",
+    "Brahms"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0141",
+   "texte": "Quel compositeur a écrit « La Truite » et « Le Roi des aulnes » ?",
+   "choix": [
+    "Robert Schumann",
+    "Felix Mendelssohn",
+    "Franz Schubert",
+    "Franz Liszt"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0142",
+   "texte": "Quel compositeur italien a écrit « La Traviata » et « Aïda » ?",
+   "choix": [
+    "Giacomo Puccini",
+    "Gioachino Rossini",
+    "Giuseppe Verdi",
+    "Vincenzo Bellini"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0143",
+   "texte": "Quel compositeur a écrit l'« Ode à la joie », hymne de l'Union européenne ?",
+   "choix": [
+    "Beethoven",
+    "Mozart",
+    "Haydn",
+    "Wagner"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0144",
+   "texte": "Quel compositeur allemand a écrit la tétralogie « L'Anneau du Nibelung » ?",
+   "choix": [
+    "Richard Strauss",
+    "Carl Orff",
+    "Richard Wagner",
+    "Gustav Mahler"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0145",
+   "texte": "Combien de symphonies a composé Beethoven ?",
+   "choix": [
+    "Neuf",
+    "Sept",
+    "Douze",
+    "Cinq"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0146",
+   "texte": "À quel âge Mozart est-il mort ?",
+   "choix": [
+    "27 ans",
+    "42 ans",
+    "35 ans",
+    "51 ans"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0147",
+   "texte": "Quel morceau de Carl Orff est souvent utilisé dans les films et pubs, avec « O Fortuna » ?",
+   "choix": [
+    "Carmina Burana",
+    "Le Sacre du printemps",
+    "Requiem",
+    "Les Planètes"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0148",
+   "texte": "Qui a interprété « Rolling in the Deep » ?",
+   "choix": [
+    "Duffy",
+    "Amy Winehouse",
+    "Adele",
+    "Joss Stone"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0149",
+   "texte": "Quelle chanteuse britannique a sorti l'album « Back to Black » ?",
+   "choix": [
+    "Adele",
+    "Lily Allen",
+    "Amy Winehouse",
+    "Florence Welch"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0150",
+   "texte": "Quel rappeur a sorti « Lose Yourself » pour le film « 8 Mile » ?",
+   "choix": [
+    "50 Cent",
+    "Eminem",
+    "Jay-Z",
+    "Kanye West"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0151",
+   "texte": "Quel rappeur a remporté le prix Pulitzer de musique en 2018 ?",
+   "choix": [
+    "Drake",
+    "J. Cole",
+    "Jay-Z",
+    "Kendrick Lamar"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2018,
+   "echantillon": true
+  },
+  {
+   "cle": "musique-0152",
+   "texte": "Quel rappeur a assuré le show de la mi-temps du Super Bowl 2025 ?",
+   "choix": [
+    "Drake",
+    "Eminem",
+    "Kendrick Lamar",
+    "Travis Scott"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "musique-0153",
+   "texte": "Quelle chanson de Kendrick Lamar visant Drake a remporté le Grammy de l'enregistrement de l'année en 2025 ?",
+   "choix": [
+    "Not Like Us",
+    "Euphoria",
+    "Family Matters",
+    "HUMBLE."
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "musique-0154",
+   "texte": "Quel album de Beyoncé a remporté le Grammy de l'album de l'année en 2025 ?",
+   "choix": [
+    "Cowboy Carter",
+    "Renaissance",
+    "Lemonade",
+    "4"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "musique-0155",
+   "texte": "Quelle chanteuse détient le record du nombre de Grammy Awards remportés ?",
+   "choix": [
+    "Taylor Swift",
+    "Adele",
+    "Aretha Franklin",
+    "Beyoncé"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0156",
+   "texte": "Quelle artiste détient le record de quatre Grammy de l'album de l'année ?",
+   "choix": [
+    "Taylor Swift",
+    "Adele",
+    "Beyoncé",
+    "Billie Eilish"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "musique-0157",
+   "texte": "Quel est le nom du rappeur Drake de naissance ?",
+   "choix": [
+    "Aubrey Graham",
+    "Shawn Carter",
+    "Marshall Mathers",
+    "Calvin Broadus"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0158",
+   "texte": "Quel est le vrai nom de Snoop Dogg ?",
+   "choix": [
+    "Calvin Broadus",
+    "O'Shea Jackson",
+    "Andre Young",
+    "Curtis Jackson"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0159",
+   "texte": "Quel rappeur américain s'appelle Shawn Carter ?",
+   "choix": [
+    "Nas",
+    "Jay-Z",
+    "Diddy",
+    "Kanye West"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0160",
+   "texte": "Quel duo de rappeurs français est composé de deux frères de Corbeil-Essonnes ?",
+   "choix": [
+    "PNL",
+    "Bigflo et Oli",
+    "Casseurs Flowters",
+    "Lunatic"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0161",
+   "texte": "Quel duo toulousain de rap est composé de deux frères ?",
+   "choix": [
+    "PNL",
+    "Bigflo et Oli",
+    "Ärsenik",
+    "Casseurs Flowters"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0162",
+   "texte": "Quel rappeur français est l'auteur de l'album « Feu » (2015) ?",
+   "choix": [
+    "Orelsan",
+    "Nekfeu",
+    "Lomepal",
+    "Vald"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0163",
+   "texte": "Quel rappeur caennais a formé Casseurs Flowters avec Gringe ?",
+   "choix": [
+    "Orelsan",
+    "Nekfeu",
+    "Vald",
+    "Lomepal"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "echantillon": true
+  },
+  {
+   "cle": "musique-0164",
+   "texte": "Quel groupe de rap français des années 1990 est composé de Kool Shen et JoeyStarr ?",
+   "choix": [
+    "IAM",
+    "Assassin",
+    "Suprême NTM",
+    "Ministère A.M.E.R."
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0165",
+   "texte": "Quel groupe de rap marseillais a sorti « L'École du micro d'argent » ?",
+   "choix": [
+    "IAM",
+    "Psy 4 de la rime",
+    "Fonky Family",
+    "3e Œil"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0166",
+   "texte": "Quel rappeur français porte le surnom de « Duc de Boulogne » ?",
+   "choix": [
+    "Booba",
+    "Rohff",
+    "Kaaris",
+    "La Fouine"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0167",
+   "texte": "Quel chanteur a représenté la France à l'Eurovision 2024 avec « Mon amour » ?",
+   "choix": [
+    "Amir",
+    "Slimane",
+    "Kendji Girac",
+    "Vianney"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "musique-0168",
+   "texte": "Quel pays a remporté l'Eurovision 2024 avec Nemo ?",
+   "choix": [
+    "La Croatie",
+    "L'Italie",
+    "La Suisse",
+    "La Suède"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "musique-0169",
+   "texte": "Quel pays a remporté l'Eurovision 2025 avec JJ et « Wasted Love » ?",
+   "choix": [
+    "La Suède",
+    "Israël",
+    "L'Autriche",
+    "La France"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "musique-0170",
+   "texte": "Quelle chanteuse a représenté la France à l'Eurovision 2025 avec « Maman » ?",
+   "choix": [
+    "Louane",
+    "Zaho de Sagazan",
+    "Barbara Pravi",
+    "Angèle"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "musique-0171",
+   "texte": "Quelle chanteuse a chanté « La symphonie des éclairs » et a fait sensation aux Victoires de la musique 2024 ?",
+   "choix": [
+    "Clara Luciani",
+    "Zaho de Sagazan",
+    "Juliette Armanet",
+    "Pomme"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "musique-0172",
+   "texte": "Quelle chanteuse française a chanté « Hymne à l'amour » à la cérémonie d'ouverture des JO de Paris 2024 ?",
+   "choix": [
+    "Aya Nakamura",
+    "Céline Dion",
+    "Mylène Farmer",
+    "Juliette Armanet"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "musique-0173",
+   "texte": "Quelle chanteuse a chanté avec la Garde républicaine lors de l'ouverture des JO de Paris 2024 ?",
+   "choix": [
+    "Aya Nakamura",
+    "Lady Gaga",
+    "Céline Dion",
+    "Angèle"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "musique-0174",
+   "texte": "Quelle chanteuse américaine a chanté « Mon truc en plumes » à l'ouverture des JO de Paris 2024 ?",
+   "choix": [
+    "Lady Gaga",
+    "Beyoncé",
+    "Taylor Swift",
+    "Madonna"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "musique-0175",
+   "texte": "Quelle chanteuse française aux cheveux roux est connue pour « Libertine » et « Désenchantée » ?",
+   "choix": [
+    "Patricia Kaas",
+    "Mylène Farmer",
+    "Vanessa Paradis",
+    "Lio"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0176",
+   "texte": "Quelle chanteuse française chante « Joe le taxi » à 14 ans ?",
+   "choix": [
+    "Alizée",
+    "Elsa",
+    "Jeanne Mas",
+    "Vanessa Paradis"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "echantillon": true
+  },
+  {
+   "cle": "musique-0177",
+   "texte": "Qui chante « Moi… Lolita » (2000) ?",
+   "choix": [
+    "Lorie",
+    "Alizée",
+    "Jenifer",
+    "Nolwenn Leroy"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0178",
+   "texte": "Quelle chanteuse a remporté la première édition de la « Star Academy » en 2001 ?",
+   "choix": [
+    "Nolwenn Leroy",
+    "Jenifer",
+    "Elodie Frégé",
+    "Lorie"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2001
+  },
+  {
+   "cle": "musique-0179",
+   "texte": "Qui a remporté la Star Academy relancée par TF1, lors de la finale de février 2024 ?",
+   "choix": [
+    "Pierre Garnier",
+    "Julien Lieb",
+    "Héléna Bailly",
+    "Axel Marbeuf"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "musique-0180",
+   "texte": "Quel chanteur a remporté « The Voice » en France en 2015 ?",
+   "choix": [
+    "Slimane",
+    "Lilian Renaud",
+    "Kendji Girac",
+    "Claudio Capéo"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2015
+  },
+  {
+   "cle": "musique-0181",
+   "texte": "Quel duo a chanté « Dommage » en 2017 ?",
+   "choix": [
+    "PNL",
+    "Casseurs Flowters",
+    "Ofenbach",
+    "Bigflo et Oli"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2017
+  },
+  {
+   "cle": "musique-0182",
+   "texte": "Quel rappeur a fait partie du groupe marseillais Psy 4 de la rime avant sa carrière solo ?",
+   "choix": [
+    "Jul",
+    "Naps",
+    "Soprano",
+    "SCH"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0183",
+   "texte": "Quel guitariste de Queen est aussi docteur en astrophysique ?",
+   "choix": [
+    "Brian May",
+    "Roger Taylor",
+    "John Deacon",
+    "Brian Eno"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0184",
+   "texte": "Quelle chanteuse a sorti l'album « Midnights » en 2022 ?",
+   "choix": [
+    "Taylor Swift",
+    "Lana Del Rey",
+    "Lorde",
+    "Halsey"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2022
+  },
+  {
+   "cle": "musique-0185",
+   "texte": "Quel album de Taylor Swift est sorti en avril 2024 ?",
+   "choix": [
+    "Midnights",
+    "The Tortured Poets Department",
+    "Folklore",
+    "Evermore"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "musique-0186",
+   "texte": "Quel album de Taylor Swift est sorti en octobre 2025 ?",
+   "choix": [
+    "Lover",
+    "Red (Taylor's Version)",
+    "The Life of a Showgirl",
+    "Reputation"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "musique-0187",
+   "texte": "Quel groupe de K-pop a été le premier à atteindre la première place du Billboard Hot 100 avec « Dynamite » ?",
+   "choix": [
+    "BLACKPINK",
+    "BTS",
+    "EXO",
+    "Seventeen"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2020
+  },
+  {
+   "cle": "musique-0188",
+   "texte": "De quel pays vient le groupe ABBA ?",
+   "choix": [
+    "Norvège",
+    "Suède",
+    "Danemark",
+    "Finlande"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "echantillon": true
+  },
+  {
+   "cle": "musique-0189",
+   "texte": "Quel instrument joue Yo-Yo Ma ?",
+   "choix": [
+    "Le violoncelle",
+    "Le violon",
+    "Le piano",
+    "La contrebasse"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0190",
+   "texte": "Quelle clé de lecture utilise le violon ?",
+   "choix": [
+    "La clé de fa",
+    "La clé d'ut",
+    "La clé de sol",
+    "La clé de si"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0191",
+   "texte": "Combien de temps dure une ronde par rapport à une noire ?",
+   "choix": [
+    "Deux fois plus longtemps",
+    "Autant",
+    "Huit fois plus longtemps",
+    "Quatre fois plus longtemps"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0192",
+   "texte": "Comment s'appelle un ensemble de quatre musiciens ?",
+   "choix": [
+    "Un quintette",
+    "Un trio",
+    "Un quatuor",
+    "Un octuor"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0193",
+   "texte": "Quel est le tempo le plus lent parmi ces indications ?",
+   "choix": [
+    "Largo",
+    "Allegro",
+    "Presto",
+    "Andante"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0194",
+   "texte": "Comment s'appelle le signe qui élève une note d'un demi-ton ?",
+   "choix": [
+    "Le bémol",
+    "Le dièse",
+    "Le bécarre",
+    "La pause"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0195",
+   "texte": "Quel instrument de l'orchestre donne le « la » pour accorder les autres ?",
+   "choix": [
+    "Le violon",
+    "Le piano",
+    "La flûte",
+    "Le hautbois"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0196",
+   "texte": "Quel groupe d'électro français a sorti « D.A.N.C.E. » ?",
+   "choix": [
+    "Daft Punk",
+    "Air",
+    "Phoenix",
+    "Justice"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0197",
+   "texte": "Quel album de Daft Punk a remporté le Grammy de l'album de l'année en 2014 ?",
+   "choix": [
+    "Discovery",
+    "Random Access Memories",
+    "Homework",
+    "Human After All"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2014
+  },
+  {
+   "cle": "musique-0198",
+   "texte": "Quel artiste a chanté « Get Lucky » avec Daft Punk ?",
+   "choix": [
+    "Pharrell Williams",
+    "The Weeknd",
+    "Kanye West",
+    "Bruno Mars"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0199",
+   "texte": "Quel chanteur a sorti l'album « Racine carrée » en 2013 ?",
+   "choix": [
+    "Christine and the Queens",
+    "Stromae",
+    "Woodkid",
+    "Benjamin Biolay"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0200",
+   "texte": "Quel artiste a interprété la chanson « Formidable » ?",
+   "choix": [
+    "Stromae",
+    "Angèle",
+    "Maître Gims",
+    "Calogero"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "musique-0201",
+   "texte": "Quel est le vrai nom de Freddie Mercury ?",
+   "choix": [
+    "Frederick Bulsara",
+    "Farid Mercurio",
+    "Fred Bulsar",
+    "Farrokh Bulsara"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0202",
+   "texte": "Dans quel pays est né Freddie Mercury ?",
+   "choix": [
+    "Inde",
+    "Royaume-Uni",
+    "Zanzibar (actuelle Tanzanie)",
+    "Iran"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0203",
+   "texte": "Quel est le vrai nom d'Elton John ?",
+   "choix": [
+    "Robert Dwight",
+    "Richard Jones",
+    "Reginald Dwight",
+    "Ronald Johnson"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0204",
+   "texte": "Quel est le vrai nom de David Bowie ?",
+   "choix": [
+    "David Bowman",
+    "David Jones",
+    "David Brown",
+    "David Johnson"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0205",
+   "texte": "Quel est le vrai nom de Bono ?",
+   "choix": [
+    "Paul Hewson",
+    "Paul Bonovan",
+    "Peter Hewson",
+    "Patrick Bono"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0206",
+   "texte": "Quel est le vrai nom de Sting ?",
+   "choix": [
+    "Gordon Stinger",
+    "George Sumner",
+    "Graham Summers",
+    "Gordon Sumner"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0207",
+   "texte": "Quel est le vrai nom de Bob Dylan ?",
+   "choix": [
+    "Robert Allen",
+    "Bob Dillon",
+    "Robert Zimmerman",
+    "Robert Dylan Thomas"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0208",
+   "texte": "Quel prix Bob Dylan a-t-il reçu en 2016, une première pour un musicien ?",
+   "choix": [
+    "Le prix Pulitzer",
+    "Le prix Goncourt",
+    "Le Polar Music Prize",
+    "Le prix Nobel de littérature"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0209",
+   "texte": "Quel est le vrai nom de Barbara ?",
+   "choix": [
+    "Barbara Brodsky",
+    "Monique Serf",
+    "Simone Kaminker",
+    "Yolanda Gigliotti"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0210",
+   "texte": "Quel est le vrai nom de Dalida ?",
+   "choix": [
+    "Monique Serf",
+    "Yolanda Gigliotti",
+    "Mireille Hartuch",
+    "Lucienne Garcia"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0211",
+   "texte": "Dans quel pays est née Dalida ?",
+   "choix": [
+    "L'Italie",
+    "La Grèce",
+    "L'Égypte",
+    "Le Liban"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0212",
+   "texte": "Quel est le vrai nom de Serge Gainsbourg ?",
+   "choix": [
+    "Serge Ginsberg",
+    "Lucien Ginsburg",
+    "Lucien Gainsbourg",
+    "Serge Gainsberg"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0213",
+   "texte": "Quel est le vrai nom d'Eddy Mitchell ?",
+   "choix": [
+    "Claude Moine",
+    "Claude Michel",
+    "Eddy Moinet",
+    "Michel Claude"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0214",
+   "texte": "Quel est le vrai nom d'Édith Piaf ?",
+   "choix": [
+    "Édith Giovanna Gassion",
+    "Édith Marguerite Piaf",
+    "Édith Gabrielle Gassin",
+    "Édith Louise Piaf"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0215",
+   "texte": "Quel chanteur était surnommé « le Fou chantant » ?",
+   "choix": [
+    "Charles Trenet",
+    "Bourvil",
+    "Maurice Chevalier",
+    "Yves Montand"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0216",
+   "texte": "Quel chanteur a écrit « Douce France » ?",
+   "choix": [
+    "Charles Trenet",
+    "Charles Aznavour",
+    "Maurice Chevalier",
+    "Tino Rossi"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0217",
+   "texte": "Quel chanteur a reçu un hommage national aux Invalides en octobre 2018 ?",
+   "choix": [
+    "Johnny Hallyday",
+    "Michel Legrand",
+    "Charles Aznavour",
+    "Jacques Higelin"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile",
+   "annee": 2018
+  },
+  {
+   "cle": "musique-0218",
+   "texte": "Quel chanteur est mort en 2017 et a reçu un « hommage populaire » sur les Champs-Élysées ?",
+   "choix": [
+    "Charles Aznavour",
+    "Johnny Hallyday",
+    "Michel Delpech",
+    "Jean-Jacques Goldman"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2017
+  },
+  {
+   "cle": "musique-0219",
+   "texte": "Combien de spectateurs a réuni Johnny Hallyday au pied de la tour Eiffel le 15 juin 2000 ?",
+   "choix": [
+    "Environ 50 000",
+    "Environ 100 000",
+    "Environ 2 millions",
+    "Environ 500 000"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0220",
+   "texte": "Quel album de Johnny Hallyday est sorti à titre posthume en 2018 ?",
+   "choix": [
+    "De l'amour",
+    "Rester vivant",
+    "Sang pour sang",
+    "Mon pays c'est l'amour"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2018
+  },
+  {
+   "cle": "musique-0221",
+   "texte": "Quel chanteur québécois a créé le rôle de Quasimodo dans « Notre-Dame de Paris » ?",
+   "choix": [
+    "Bruno Pelletier",
+    "Daniel Lavoie",
+    "Roch Voisine",
+    "Garou"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0222",
+   "texte": "Qui a écrit les paroles de « Notre-Dame de Paris » (1998) ?",
+   "choix": [
+    "Richard Cocciante",
+    "Luc Plamondon",
+    "Michel Berger",
+    "Gérard Presgurvic"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0223",
+   "texte": "Qui a composé la musique de « Notre-Dame de Paris » (1998) ?",
+   "choix": [
+    "Richard Cocciante",
+    "Luc Plamondon",
+    "Michel Legrand",
+    "Pascal Obispo"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0224",
+   "texte": "Quelle comédie musicale française a révélé Damien Sargue et Cécilia Cara en 2001 ?",
+   "choix": [
+    "Les Dix Commandements",
+    "Le Roi Soleil",
+    "Mozart, l'opéra rock",
+    "Roméo et Juliette, de la haine à l'amour"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0225",
+   "texte": "Quel compositeur a écrit l'hymne national français, « La Marseillaise » ?",
+   "choix": [
+    "Hector Berlioz",
+    "Étienne Méhul",
+    "Rouget de Lisle",
+    "François-Joseph Gossec"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0226",
+   "texte": "En quelle année « La Marseillaise » a-t-elle été composée ?",
+   "choix": [
+    "1792",
+    "1789",
+    "1795",
+    "1815"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0227",
+   "texte": "Quel était le titre original de « La Marseillaise » ?",
+   "choix": [
+    "Hymne des fédérés",
+    "Chant du départ",
+    "Chant de guerre pour l'armée du Rhin",
+    "Le Réveil du peuple"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0228",
+   "texte": "Quel compositeur a écrit « Le Sacre du printemps », qui fit scandale à Paris en 1913 ?",
+   "choix": [
+    "Igor Stravinsky",
+    "Sergueï Prokofiev",
+    "Maurice Ravel",
+    "Claude Debussy"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0229",
+   "texte": "Quel compositeur polonais a passé une grande partie de sa vie à Paris et y est enterré ?",
+   "choix": [
+    "Franz Liszt",
+    "Ignacy Paderewski",
+    "Karol Szymanowski",
+    "Frédéric Chopin"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0230",
+   "texte": "Où repose le cœur de Chopin ?",
+   "choix": [
+    "À Paris",
+    "À Vienne",
+    "À Cracovie",
+    "À Varsovie"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0231",
+   "texte": "Quel compositeur a écrit « Pierre et le Loup » ?",
+   "choix": [
+    "Dmitri Chostakovitch",
+    "Nikolaï Rimski-Korsakov",
+    "Sergueï Prokofiev",
+    "Igor Stravinsky"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0232",
+   "texte": "Quel compositeur a écrit « La Moldau » ?",
+   "choix": [
+    "Antonín Dvořák",
+    "Leoš Janáček",
+    "Bedřich Smetana",
+    "Gustav Mahler"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0233",
+   "texte": "Quelle symphonie de Dvořák est surnommée « Du Nouveau Monde » ?",
+   "choix": [
+    "La Cinquième",
+    "La Septième",
+    "La Neuvième",
+    "La Huitième"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0234",
+   "texte": "Quel compositeur a écrit « Les Tableaux d'une exposition » ?",
+   "choix": [
+    "Alexandre Borodine",
+    "Piotr Tchaïkovski",
+    "Mili Balakirev",
+    "Modeste Moussorgski"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0235",
+   "texte": "Quel compositeur a orchestré les « Tableaux d'une exposition » dans leur version la plus jouée ?",
+   "choix": [
+    "Claude Debussy",
+    "Igor Stravinsky",
+    "Maurice Ravel",
+    "Leopold Stokowski"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0236",
+   "texte": "Quel compositeur a écrit la « Symphonie fantastique » ?",
+   "choix": [
+    "César Franck",
+    "Camille Saint-Saëns",
+    "Hector Berlioz",
+    "Georges Bizet"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0237",
+   "texte": "Quel opéra de Mozart met en scène le séducteur Don Juan ?",
+   "choix": [
+    "Les Noces de Figaro",
+    "Don Giovanni",
+    "Così fan tutte",
+    "L'Enlèvement au sérail"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0238",
+   "texte": "Quel compositeur a écrit « Le Barbier de Séville » ?",
+   "choix": [
+    "Gioachino Rossini",
+    "Wolfgang Amadeus Mozart",
+    "Gaetano Donizetti",
+    "Giuseppe Verdi"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0239",
+   "texte": "Quel opéra de Puccini se déroule au Japon ?",
+   "choix": [
+    "Madame Butterfly",
+    "Turandot",
+    "Tosca",
+    "La Bohème"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0240",
+   "texte": "Quel opéra de Puccini contient l'air « Nessun dorma » ?",
+   "choix": [
+    "Tosca",
+    "La Bohème",
+    "Manon Lescaut",
+    "Turandot"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0241",
+   "texte": "Quel ténor italien a rendu « Nessun dorma » populaire lors du Mondial 1990 ?",
+   "choix": [
+    "Andrea Bocelli",
+    "José Carreras",
+    "Luciano Pavarotti",
+    "Plácido Domingo"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0242",
+   "texte": "Quel compositeur baroque a écrit « Le Messie » et son célèbre « Alléluia » ?",
+   "choix": [
+    "Jean-Sébastien Bach",
+    "Georg Friedrich Haendel",
+    "Henry Purcell",
+    "Antonio Vivaldi"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0243",
+   "texte": "Quel compositeur français a écrit « Les Indes galantes » ?",
+   "choix": [
+    "Jean-Baptiste Lully",
+    "François Couperin",
+    "Jean-Philippe Rameau",
+    "Marc-Antoine Charpentier"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0244",
+   "texte": "Quel compositeur était surintendant de la musique de Louis XIV ?",
+   "choix": [
+    "Jean-Philippe Rameau",
+    "Marin Marais",
+    "Jean-Baptiste Lully",
+    "André Campra"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0245",
+   "texte": "Comment est mort Jean-Baptiste Lully ?",
+   "choix": [
+    "Empoisonné",
+    "D'une gangrène après s'être frappé le pied avec son bâton de direction",
+    "Dans un duel",
+    "D'une chute de cheval"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0246",
+   "texte": "Combien de fois se répète le thème du « Boléro » de Ravel, sur un crescendo continu ?",
+   "choix": [
+    "8 fois",
+    "12 fois",
+    "24 fois",
+    "18 fois"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0247",
+   "texte": "Quel instrument a été inventé par Adolphe Sax vers 1840 ?",
+   "choix": [
+    "Le sousaphone",
+    "Le cornet à pistons",
+    "La clarinette basse",
+    "Le saxophone"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0248",
+   "texte": "De quel pays était originaire Adolphe Sax ?",
+   "choix": [
+    "La France",
+    "L'Allemagne",
+    "La Belgique",
+    "Les Pays-Bas"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0249",
+   "texte": "Quel est l'intervalle entre deux notes séparées de huit degrés ?",
+   "choix": [
+    "Une octave",
+    "Une quinte",
+    "Une septième",
+    "Une neuvième"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0250",
+   "texte": "Quel accord est formé des notes do, mi, sol ?",
+   "choix": [
+    "La mineur",
+    "Mi mineur",
+    "Do majeur",
+    "Sol majeur"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0251",
+   "texte": "Combien de dièses compte la tonalité de ré majeur ?",
+   "choix": [
+    "Un",
+    "Trois",
+    "Aucun",
+    "Deux"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0252",
+   "texte": "À quelle fréquence est fixé le « la » de référence (la 3) dans la plupart des orchestres ?",
+   "choix": [
+    "432 Hz",
+    "400 Hz",
+    "440 Hz",
+    "480 Hz"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0253",
+   "texte": "Que signifie l'indication « pianissimo » ?",
+   "choix": [
+    "Très doucement",
+    "Très vite",
+    "En liant les notes",
+    "Très fort"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0254",
+   "texte": "Quel genre musical jamaïcain a précédé le reggae dans les années 1960 ?",
+   "choix": [
+    "Le ska",
+    "Le dub",
+    "Le calypso",
+    "Le dancehall"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0255",
+   "texte": "Quelle ville est considérée comme le berceau de la techno ?",
+   "choix": [
+    "Chicago",
+    "Berlin",
+    "Manchester",
+    "Detroit"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0256",
+   "texte": "Quelle ville américaine est le berceau de la house music ?",
+   "choix": [
+    "Chicago",
+    "Detroit",
+    "New York",
+    "Miami"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0257",
+   "texte": "Dans quel quartier de New York est né le hip-hop dans les années 1970 ?",
+   "choix": [
+    "Brooklyn",
+    "Harlem",
+    "Queens",
+    "Le Bronx"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0258",
+   "texte": "Quel DJ est considéré comme le père fondateur du hip-hop ?",
+   "choix": [
+    "Grandmaster Flash",
+    "DJ Kool Herc",
+    "Afrika Bambaataa",
+    "DJ Premier"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0259",
+   "texte": "Quel festival mythique a eu lieu en août 1969 près de Bethel, dans l'État de New York ?",
+   "choix": [
+    "Monterey Pop",
+    "Altamont",
+    "Woodstock",
+    "Isle of Wight"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0260",
+   "texte": "Quel guitariste a joué l'hymne américain à la guitare électrique à Woodstock ?",
+   "choix": [
+    "Carlos Santana",
+    "Eric Clapton",
+    "Jimi Hendrix",
+    "Jimmy Page"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0261",
+   "texte": "Quel label de Detroit a lancé Stevie Wonder, les Jackson Five et Marvin Gaye ?",
+   "choix": [
+    "Motown",
+    "Stax",
+    "Atlantic",
+    "Def Jam"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0262",
+   "texte": "Quel groupe a sorti l'album « OK Computer » en 1997 ?",
+   "choix": [
+    "Blur",
+    "Muse",
+    "Placebo",
+    "Radiohead"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0263",
+   "texte": "Quel groupe français a sorti « Moon Safari » en 1998 ?",
+   "choix": [
+    "Air",
+    "Daft Punk",
+    "Phoenix",
+    "Cassius"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0264",
+   "texte": "Quel groupe versaillais a remporté le Grammy du meilleur album alternatif en 2010 ?",
+   "choix": [
+    "Air",
+    "Justice",
+    "Phoenix",
+    "M83"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile",
+   "annee": 2010
+  },
+  {
+   "cle": "musique-0265",
+   "texte": "Quel groupe de métal français a joué à la cérémonie d'ouverture des JO de Paris 2024 à la Conciergerie ?",
+   "choix": [
+    "Mass Hysteria",
+    "Shaka Ponk",
+    "Trust",
+    "Gojira"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2024
+  },
+  {
+   "cle": "musique-0266",
+   "texte": "Quel groupe de métal a remporté un Grammy en 2025 pour sa prestation aux JO de Paris ?",
+   "choix": [
+    "Gojira",
+    "Metallica",
+    "Rammstein",
+    "Ghost"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "musique-0267",
+   "texte": "Quel artiste a sorti l'album « Hit Me Hard and Soft » en 2024 ?",
+   "choix": [
+    "Olivia Rodrigo",
+    "Sabrina Carpenter",
+    "Chappell Roan",
+    "Billie Eilish"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2024
+  },
+  {
+   "cle": "musique-0268",
+   "texte": "Quelle chanson de Charles Aznavour évoque Montmartre et les peintres ?",
+   "choix": [
+    "Emmenez-moi",
+    "Hier encore",
+    "La Bohème",
+    "For me formidable"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0269",
+   "texte": "Combien de chansons environ Charles Aznavour a-t-il écrites ?",
+   "choix": [
+    "Environ 200",
+    "Environ 400",
+    "Plus de 1 000",
+    "Environ 5 000"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0270",
+   "texte": "Quelle chanteuse d'Avignon a été révélée en 1965 par l'émission « Le Jeu de la chance » ?",
+   "choix": [
+    "Sheila",
+    "Mireille Mathieu",
+    "Nicoletta",
+    "Dalida"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0271",
+   "texte": "Quel est le prénom du chanteur Christophe, auteur des « Mots bleus » ?",
+   "choix": [
+    "Christophe",
+    "Michel",
+    "Jean",
+    "Daniel"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0272",
+   "texte": "Quel chanteur a écrit et chanté « Le Sud » ?",
+   "choix": [
+    "Michel Fugain",
+    "Michel Delpech",
+    "Nino Ferrer",
+    "Gérard Lenorman"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0273",
+   "texte": "Quel chanteur américain installé en France a chanté « Le Lac Majeur » ?",
+   "choix": [
+    "Joe Dassin",
+    "Mike Brant",
+    "Dave",
+    "Mort Shuman"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0274",
+   "texte": "Quelle chanteuse a enregistré « Mon mec à moi » en 1988 ?",
+   "choix": [
+    "Mylène Farmer",
+    "Elsa",
+    "Patricia Kaas",
+    "Jeanne Mas"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0275",
+   "texte": "Quel groupe a sorti l'album « Tostaky » en 1992 ?",
+   "choix": [
+    "Noir Désir",
+    "Téléphone",
+    "Indochine",
+    "Louise Attaque"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0276",
+   "texte": "Quel est le chanteur d'Indochine ?",
+   "choix": [
+    "Bertrand Cantat",
+    "Jean-Louis Aubert",
+    "Nicola Sirkis",
+    "Daniel Darc"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0277",
+   "texte": "Quel groupe français des années 1980 était mené par Jean-Louis Aubert ?",
+   "choix": [
+    "Trust",
+    "Indochine",
+    "Téléphone",
+    "Les Rita Mitsouko"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0278",
+   "texte": "Quel duo formaient Catherine Ringer et Fred Chichin ?",
+   "choix": [
+    "Les Rita Mitsouko",
+    "Niagara",
+    "Elli et Jacno",
+    "Les Négresses vertes"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0279",
+   "texte": "Quel groupe français a chanté « J't'emmène au vent » en 1997 ?",
+   "choix": [
+    "Tryo",
+    "Louise Attaque",
+    "Les Wriggles",
+    "Matmatah"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0280",
+   "texte": "Quel groupe breton a chanté « L'Apologie » en 1998 ?",
+   "choix": [
+    "Tryo",
+    "Louise Attaque",
+    "Merzhin",
+    "Matmatah"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0281",
+   "texte": "Quel est le vrai nom du chanteur -M- ?",
+   "choix": [
+    "Mathias Malzieu",
+    "Marc Lavoine",
+    "Matthieu Chedid",
+    "Mathieu Boogaerts"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0282",
+   "texte": "Quel est le nom du père de -M-, lui aussi chanteur ?",
+   "choix": [
+    "Andrée Chedid",
+    "Joseph Chedid",
+    "Anna Chedid",
+    "Louis Chedid"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0283",
+   "texte": "Quel chanteur malien aveugle forme un duo célèbre avec Mariam ?",
+   "choix": [
+    "Salif Keita",
+    "Ali Farka Touré",
+    "Toumani Diabaté",
+    "Amadou"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0284",
+   "texte": "Quelle chanteuse capverdienne était surnommée « la diva aux pieds nus » ?",
+   "choix": [
+    "Miriam Makeba",
+    "Cesária Évora",
+    "Angélique Kidjo",
+    "Oumou Sangaré"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0285",
+   "texte": "Quelle chanteuse sud-africaine était surnommée « Mama Africa » ?",
+   "choix": [
+    "Brenda Fassie",
+    "Miriam Makeba",
+    "Cesária Évora",
+    "Angélique Kidjo"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0286",
+   "texte": "Quel genre musical portugais est associé à Amália Rodrigues ?",
+   "choix": [
+    "Le flamenco",
+    "La morna",
+    "Le fado",
+    "Le tango"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0287",
+   "texte": "Quel genre musical est associé à Cuba et au Buena Vista Social Club ?",
+   "choix": [
+    "La bossa nova",
+    "Le merengue",
+    "La bachata",
+    "Le son cubain"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0288",
+   "texte": "Quel genre musical brésilien est né à la fin des années 1950 avec João Gilberto ?",
+   "choix": [
+    "La bossa nova",
+    "La samba",
+    "La lambada",
+    "Le forró"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0289",
+   "texte": "Quelle chanson de Tom Jobim et Vinícius de Moraes est l'une des plus reprises au monde ?",
+   "choix": [
+    "La Fille d'Ipanema",
+    "Mas que nada",
+    "Aquarela do Brasil",
+    "Tico-Tico"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0290",
+   "texte": "Quel saxophoniste de jazz était surnommé « Bird » ?",
+   "choix": [
+    "John Coltrane",
+    "Sonny Rollins",
+    "Charlie Parker",
+    "Lester Young"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0291",
+   "texte": "Quel trompettiste a enregistré « Kind of Blue » en 1959 ?",
+   "choix": [
+    "Dizzy Gillespie",
+    "Chet Baker",
+    "Miles Davis",
+    "Louis Armstrong"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0292",
+   "texte": "Quel jazzman était surnommé « Satchmo » ?",
+   "choix": [
+    "Duke Ellington",
+    "Count Basie",
+    "Fats Waller",
+    "Louis Armstrong"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0293",
+   "texte": "Quel guitariste de jazz manouche belge a joué avec seulement deux doigts valides à la main gauche ?",
+   "choix": [
+    "Biréli Lagrène",
+    "Stéphane Grappelli",
+    "Django Reinhardt",
+    "Thomas Dutronc"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0294",
+   "texte": "Quelle chanteuse de jazz était surnommée « Lady Day » ?",
+   "choix": [
+    "Ella Fitzgerald",
+    "Billie Holiday",
+    "Sarah Vaughan",
+    "Nina Simone"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0295",
+   "texte": "Quel est le single le plus vendu de tous les temps selon le Guinness ?",
+   "choix": [
+    "White Christmas de Bing Crosby",
+    "Candle in the Wind 1997 d'Elton John",
+    "Thriller de Michael Jackson",
+    "Shape of You d'Ed Sheeran"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0296",
+   "texte": "Quel album est considéré comme le plus vendu de tous les temps ?",
+   "choix": [
+    "Back in Black",
+    "Thriller",
+    "The Dark Side of the Moon",
+    "Bad"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0297",
+   "texte": "Quelle chanson est la plus écoutée de l'histoire de Spotify en 2025 ?",
+   "choix": [
+    "Shape of You",
+    "Blinding Lights",
+    "Someone You Loved",
+    "Sunflower"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "musique-0298",
+   "texte": "Quel est le nom de scène de la chanteuse Héloïse Letissier ?",
+   "choix": [
+    "Jain",
+    "Fishbach",
+    "Christine and the Queens",
+    "Pomme"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0299",
+   "texte": "Quel compositeur a écrit la « Lettre à Élise » ?",
+   "choix": [
+    "Mozart",
+    "Schubert",
+    "Beethoven",
+    "Schumann"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "musique-0300",
+   "texte": "Quel violoniste et compositeur italien était surnommé « le violoniste du diable » ?",
+   "choix": [
+    "Arcangelo Corelli",
+    "Giuseppe Tartini",
+    "Antonio Vivaldi",
+    "Niccolò Paganini"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  }
+ ]
+}

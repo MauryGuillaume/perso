@@ -1,0 +1,100 @@
+F|Quelle créatrice française a popularisé la « petite robe noire » ?|Coco Chanel|Jeanne Lanvin|Elsa Schiaparelli|Madeleine Vionnet
+F|Quel parfum de Chanel porte un numéro célèbre ?|N° 5|N° 7|N° 9|N° 3
+F|Quelle maison de luxe a pour logo deux C entrelacés ?|Chanel|Céline|Cartier|Courrèges
+F|Quelle maison française est célèbre pour son monogramme « LV » ?|Louis Vuitton|Lanvin|Longchamp|Lacoste
+F|Quel animal est le logo de la marque Lacoste ?|Un crocodile|Un tigre|Un cheval|Un aigle
+F|Quel animal figure sur le logo de Ralph Lauren ?|Un joueur de polo à cheval|Un crocodile|Un aigle|Un lion
+F|Quelle marque de sport a pour logo une virgule ?|Nike|Adidas|Puma|Reebok
+F|Quelle marque de sport a pour logo trois bandes ?|Adidas|Nike|Puma|Le Coq sportif
+F|Quel animal est le logo de la marque Puma ?|Un félin|Un loup|Un aigle|Un taureau
+F|Quel animal figure sur le logo de la marque Le Coq sportif ?|Un coq|Un crocodile|Un aigle|Un lion
+F|Dans quelle ville se déroule la Fashion Week la plus célèbre de France ?|Paris|Lyon|Cannes|Nice
+F|Quelles sont les quatre grandes capitales de la mode ?|Paris, Milan, Londres et New York|Paris, Rome, Tokyo et Los Angeles|Milan, Berlin, Madrid et Paris|Londres, Moscou, Séoul et Paris
+F|Comment appelle-t-on une personne qui présente des vêtements lors d'un défilé ?|Un mannequin|Un styliste|Un couturier|Un modiste
+F|Comment appelle-t-on la piste où défilent les mannequins ?|Le podium|Le plateau|La scène|Le couloir
+F|Quel tissu est fabriqué à partir de la laine d'une chèvre d'Asie ?|Le cachemire|Le lin|La soie|Le coton
+F|Quel insecte produit la soie ?|Le ver à soie|L'araignée|L'abeille|La mite
+F|De quelle plante tire-t-on le jean (denim) ?|Du coton|Du lin|Du chanvre|De la soie
+F|Quelle marque a inventé le jean à rivets avec Jacob Davis ?|Levi's|Lee|Wrangler|Diesel
+F|Quel vêtement porte-t-on sur la tête pour se protéger du soleil, avec une visière ?|Une casquette|Un béret|Une écharpe|Un bonnet
+F|Quel chapeau est associé à la France et aux artistes ?|Le béret|Le borsalino|Le panama|Le stetson
+F|Quel chapeau de paille vient en réalité d'Équateur ?|Le panama|Le canotier|Le sombrero|Le fedora
+F|Quel accessoire noue-t-on autour du cou avec un costume ?|Une cravate|Une ceinture|Une écharpe|Un foulard
+F|Quel accessoire noué en forme de papillon se porte avec un smoking ?|Le nœud papillon|La lavallière|La cravate|L'ascot
+F|Quelle chaussure à talon très fin et haut porte un nom italien ?|L'escarpin stiletto|La ballerine|Le mocassin|La sandale
+F|Quel créateur français est célèbre pour ses semelles rouges ?|Christian Louboutin|Christian Dior|Jean Paul Gaultier|Roger Vivier
+F|Quel créateur français est connu pour ses marinières et le parfum « Le Mâle » ?|Jean Paul Gaultier|Yves Saint Laurent|Kenzo Takada|Christian Lacroix
+F|Quel vêtement à rayures bleues et blanches est associé aux marins bretons ?|La marinière|Le caban|Le ciré|Le kilt
+F|Quel vêtement est une jupe portée par les hommes en Écosse ?|Le kilt|Le sarong|Le pagne|La toge
+F|Quel vêtement traditionnel japonais se ferme avec une large ceinture appelée obi ?|Le kimono|Le hanbok|Le sari|Le qipao
+F|Quel vêtement traditionnel indien est une longue étoffe drapée ?|Le sari|Le kimono|Le kaftan|Le poncho
+F|Quel vêtement de pluie est souvent jaune et associé aux pêcheurs ?|Le ciré|Le caban|Le trench|Le duffle-coat
+F|Quel manteau beige à ceinture a été créé pour les soldats britanniques par Burberry ?|Le trench-coat|Le caban|La parka|Le duffle-coat
+F|Quelle marque britannique est célèbre pour son motif à carreaux beige, noir et rouge ?|Burberry|Barbour|Paul Smith|Mulberry
+F|Quel imprimé reproduit le pelage d'un félin tacheté ?|L'imprimé léopard|L'imprimé zèbre|Le pied-de-poule|Le tartan
+F|Comment s'appelle le motif écossais à carreaux ?|Le tartan|Le pied-de-poule|Le prince-de-galles|Le vichy
+F|Comment appelle-t-on le motif à petits carreaux blancs et colorés, souvent rose ou bleu ?|Le vichy|Le tartan|Le paisley|Le chevron
+F|Quel vêtement d'été couvre les jambes jusqu'au-dessus du genou ?|Le short|Le legging|Le jogging|Le pantacourt
+F|Quelle pièce de lingerie est souvent appelée « soutien-gorge » ?|Le soutien-gorge|La guêpière|Le body|La nuisette
+F|Quel vêtement de sport ample se porte avec une capuche ?|Le sweat à capuche|Le blazer|Le gilet|Le polo
+F|Quelle marque suédoise de prêt-à-porter a pour sigle deux lettres séparées par « & » ?|H&M|C&A|M&S|A&F
+F|Quelle marque espagnole de prêt-à-porter appartient au groupe Inditex ?|Zara|Mango|Desigual|Primark
+F|Quelle marque japonaise vend des vêtements basiques comme la doudoune ultra-légère ?|Uniqlo|Muji|Kenzo|Comme des Garçons
+F|Quelle marque chinoise de mode ultra-rapide vend surtout en ligne à très bas prix ?|Shein|Temu|AliExpress|Zalando
+F|Comment appelle-t-on la mode produite très vite et à bas prix ?|La fast fashion|La haute couture|Le slow wear|Le vintage
+F|Comment appelle-t-on les vêtements d'occasion d'une autre époque recherchés pour leur style ?|Le vintage|Le neuf|La haute couture|Le prêt-à-porter
+F|Quelle application très populaire permet de revendre ses vêtements entre particuliers ?|Vinted|Le Bon Coin|Depop|Vestiaire Collective
+F|De quel pays vient l'application Vinted ?|La Lituanie|La France|La Suède|L'Allemagne
+F|Quelle plateforme française de revente de luxe d'occasion est connue ?|Vestiaire Collective|Vinted|Zalando|Veepee
+F|Quelle marque française de baskets écoresponsables a le « V » pour logo ?|Veja|Vans|Victoria|Vuitton
+F|Quelle marque de baskets a pour modèle culte la « Stan Smith » ?|Adidas|Nike|Puma|Reebok
+F|Quel modèle de basket Nike est associé à Michael Jordan ?|Air Jordan|Air Max|Air Force 1|Cortez
+F|Quelle marque de chaussures en toile a le modèle « Chuck Taylor All Star » ?|Converse|Vans|Keds|Superga
+F|Quelle marque de skate a un damier noir et blanc emblématique ?|Vans|Converse|DC Shoes|Etnies
+F|Quelle marque allemande de sandales est célèbre pour ses semelles en liège ?|Birkenstock|Crocs|Teva|Havaianas
+F|Quelle marque de sabots en mousse colorés à trous est devenue culte ?|Crocs|Birkenstock|UGG|Havaianas
+F|Quelle marque australienne de bottes fourrées en peau de mouton est célèbre ?|UGG|Timberland|Dr. Martens|Sorel
+F|Quelle marque britannique de bottes à semelle jaune cousue est culte ?|Dr. Martens|Clarks|Timberland|Church's
+F|Quelle marque américaine de bottes jaunes de travail est connue pour son arbre ?|Timberland|Caterpillar|Red Wing|Dr. Martens
+F|Quelle marque de tongs brésilienne est mondialement connue ?|Havaianas|Ipanema|Rider|Crocs
+F|Quelle maison italienne est célèbre pour sa tête de Méduse ?|Versace|Gucci|Prada|Armani
+F|Quelle maison italienne a pour logo deux G entrelacés ?|Gucci|Givenchy|Guess|Galliano
+F|Quelle maison de luxe italienne a pour logo un triangle inversé ?|Prada|Moschino|Fendi|Valentino
+F|Quel créateur italien a fondé une maison célèbre pour ses costumes épurés et son style « Emporio » ?|Giorgio Armani|Gianni Versace|Valentino Garavani|Ermenegildo Zegna
+F|Quel couturier italien, fondateur d'une maison célèbre, est mort en septembre 2025 ?|Giorgio Armani|Valentino Garavani|Domenico Dolce|Miuccia Prada||2025
+F|Quelle maison de mode a pour fondateurs Domenico et Stefano ?|Dolce & Gabbana|Versace|Moschino|Missoni
+F|Quel couturier français a créé le « New Look » en 1947 ?|Christian Dior|Yves Saint Laurent|Pierre Balmain|Hubert de Givenchy
+F|Quel couturier a créé le smoking pour femme en 1966 ?|Yves Saint Laurent|Christian Dior|Pierre Cardin|André Courrèges
+F|Quel couturier français est célèbre pour ses vêtements futuristes et a vécu jusqu'à 98 ans ?|Pierre Cardin|André Courrèges|Paco Rabanne|Pierre Balmain
+F|Quelle maison française est réputée pour ses sacs Kelly et Birkin ?|Hermès|Chanel|Louis Vuitton|Dior
+F|Quel accessoire de soie Hermès est mondialement connu ?|Le carré (foulard)|La cravate|L'éventail|Le gant
+F|Quelle actrice a donné son nom au sac Birkin d'Hermès ?|Jane Birkin|Grace Kelly|Catherine Deneuve|Brigitte Bardot
+F|Quelle princesse a donné son nom au sac Kelly d'Hermès ?|Grace Kelly|Diana|Caroline|Stéphanie
+F|Quelle princesse a donné son nom à un sac de Dior, le « Lady Dior » ?|Diana|Grace|Caroline|Charlotte
+F|Quel métier consiste à créer des chapeaux ?|Modiste|Maroquinier|Bottier|Tailleur
+F|Comment appelle-t-on l'artisan qui fabrique des chaussures sur mesure ?|Un bottier|Un modiste|Un tailleur|Un plumassier
+F|Comment appelle-t-on un artisan qui fabrique des sacs et objets en cuir ?|Un maroquinier|Un tanneur|Un tapissier|Un bourrelier
+F|Quelle grande école de mode parisienne porte le sigle IFM ?|L'Institut français de la mode|L'École Boulle|Les Beaux-Arts|La Fémis
+F|Quel magazine de mode américain est dirigé pendant des décennies par Anna Wintour ?|Vogue|Elle|Harper's Bazaar|Marie Claire
+F|Quel magazine de mode français a été créé en 1945 ?|Elle|Vogue|Marie Claire|Grazia
+F|Quel film de 2006 suit l'assistante d'une rédactrice en chef tyrannique de magazine de mode ?|Le diable s'habille en Prada|Confessions d'une accro du shopping|Zoolander|Coco avant Chanel
+F|Quelle actrice joue Miranda Priestly dans « Le diable s'habille en Prada » ?|Meryl Streep|Glenn Close|Helen Mirren|Judi Dench
+F|Quel film de 2009 raconte la jeunesse de Coco Chanel avec Audrey Tautou ?|Coco avant Chanel|Coco Chanel et Igor Stravinsky|Chanel N° 5|Mademoiselle C
+F|Quel film de 2014 retrace la vie d'Yves Saint Laurent avec Pierre Niney ?|Yves Saint Laurent|Saint Laurent|Le Couturier|YSL
+F|Quel accessoire de mode protège les yeux du soleil ?|Les lunettes de soleil|Le chapeau|Le bandeau|Le monocle
+F|Quelle marque américaine de lunettes a créé le modèle « Aviator » ?|Ray-Ban|Persol|Oakley|Gucci
+F|Quel type de lunettes de soleil a été créé pour les pilotes de l'armée américaine ?|L'aviateur|Le wayfarer|Le papillon|Le pantos
+F|Quelle maison est célèbre pour ses montres « Tank » et ses bijoux « Love » ?|Cartier|Van Cleef & Arpels|Chaumet|Boucheron
+F|Quel pays est réputé pour ses montres de luxe comme Rolex et Patek Philippe ?|La Suisse|L'Allemagne|Le Japon|L'Italie
+F|Quelle marque de montres suisse a pour logo une couronne ?|Rolex|Omega|Tag Heuer|Swatch
+F|Quelle pierre précieuse est la plus dure ?|Le diamant|Le rubis|Le saphir|L'émeraude
+F|Quel accessoire tenu à la main sert à se rafraîchir et était très à la mode au XVIIIe siècle ?|L'éventail|L'ombrelle|Le manchon|La canne
+F|De quelle couleur est un rubis ?|Rouge|Vert|Bleu|Jaune
+F|Quelle couleur Pantone a été désignée couleur de l'année 2025 ?|Mocha Mousse|Peach Fuzz|Viva Magenta|Very Peri||2025
+F|Quelle partie du vêtement sert à le fermer avec des dents qui s'emboîtent ?|La fermeture éclair|Le bouton|La pression|Le velcro
+F|Quel tissu doux et côtelé est utilisé pour les pantalons « velours côtelé » ?|Le velours|Le satin|Le tweed|La flanelle
+F|Quelle matière synthétique élastique est utilisée dans les leggings ?|L'élasthanne|La laine|Le lin|Le coton bio
+F|Quelle ancienne Spice Girl a lancé sa propre maison de mode en 2008 ?|Victoria Beckham|Geri Halliwell|Mel B|Emma Bunton
+F|Quel vêtement en jean à bretelles est porté par les ouvriers et les enfants ?|La salopette|La combinaison|Le bleu de travail|Le kimono
+F|Quelle couleur est traditionnellement portée par la mariée en Occident ?|Le blanc|Le rouge|Le noir|Le bleu
+F|Quel accessoire en cuir se porte à la taille pour tenir le pantalon ?|La ceinture|Le foulard|Le nœud|La broche

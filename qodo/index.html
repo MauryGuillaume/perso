@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; media-src 'self' blob: mediastream:; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
+  <title>Qodo</title>
+  <meta name="description" content="Qodo — Vos QR codes, simples et sûrs. Scanner qui montre l'adresse réelle avant de l'ouvrir, et créateur de QR codes statiques.">
+  <meta name="theme-color" content="#EFF9F8">
+  <meta name="apple-mobile-web-app-title" content="Qodo">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icone.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icone-180.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="charte-commune.css">
+</head>
+<body>
+  <header class="barre"><img class="barre-logo" src="icone.svg" alt=""><span class="barre-titre" id="titre">Qodo</span></header>
+  <main id="vue" class="vue" tabindex="-1"></main>
+  <nav class="onglets" id="onglets" aria-label="Navigation principale"></nav>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="lib/qrcode.js"></script>
+  <script src="qodo-icones.js"></script>
+  <script src="qodo-donnees.js"></script>
+  <script src="qodo-analyse.js"></script>
+  <script src="qodo-qr.js"></script>
+  <script src="ecran-scanner.js"></script>
+  <script src="ecran-resultat.js"></script>
+  <script src="ecran-creer.js"></script>
+  <script src="ecran-historique.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -281,9 +281,9 @@ const doDelete = () => {
 
 <style scoped>
 /* Plan */
-.plan-counter { font-size: var(--text-xs); font-weight: 600; padding: 4px 12px; border-radius: var(--radius-full); background: #f1f5f9; color: #475569; border: 1px solid #e2e8f0; }
-.plan-counter.warn { background: #fef3c7; color: #d97706; border-color: #fde68a; }
-.plan-counter.full { background: #fee2e2; color: #dc2626; border-color: #fca5a5; }
+.plan-counter { font-size: var(--text-xs); font-weight: 600; padding: 4px 12px; border-radius: var(--radius-full); background: var(--color-surface-alt); color: var(--color-text-muted); border: 1px solid var(--color-border); }
+.plan-counter.warn { background: var(--color-warning-light); color: var(--color-warning); border-color: var(--color-warning-border); }
+.plan-counter.full { background: var(--color-error-light); color: var(--color-error); border-color: var(--color-error-border); }
 .upgrade-link { color: var(--color-primary); font-weight: 700; }
 .upgrade-link:hover { text-decoration: underline; }
 .limit-banner { background: #fff7ed; border: 1px solid #fed7aa; border-radius: var(--radius-lg); padding: 12px 16px; font-size: var(--text-sm); color: #9a3412; margin-bottom: var(--space-lg); display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
@@ -328,7 +328,7 @@ const doDelete = () => {
 .patients-list { display: flex; flex-direction: column; gap: var(--space-xs); }
 .patient-row {
   display: flex; align-items: center; gap: var(--space-md);
-  background: var(--color-surface); border: 1px solid var(--color-border);
+  background: var(--color-surface); border: none; box-shadow: var(--shadow-sm);
   border-radius: var(--radius-lg); padding: var(--space-md) var(--space-lg);
   cursor: pointer; transition: all var(--transition-fast); box-shadow: var(--shadow-sm);
 }
@@ -352,7 +352,7 @@ const doDelete = () => {
 /* Grid view */
 .patients-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: var(--space-md); }
 .patient-card {
-  background: var(--color-surface); border: 1px solid var(--color-border);
+  background: var(--color-surface); border: none; box-shadow: var(--shadow-sm);
   border-radius: var(--radius-xl); padding: var(--space-lg);
   cursor: pointer; transition: all var(--transition-fast);
   display: flex; flex-direction: column; align-items: center; text-align: center; gap: var(--space-sm);

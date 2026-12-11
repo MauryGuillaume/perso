@@ -1,0 +1,3627 @@
+{
+ "code": "culture-generale",
+ "titre": "Culture générale",
+ "theme": "Culture G",
+ "icone": "etoile",
+ "ordre": 1,
+ "description": "Un peu de tout, pour toute la famille : sciences, nature, langue, inventions…",
+ "questions": [
+  {
+   "cle": "culture-generale-0001",
+   "texte": "Combien de pattes a une araignée ?",
+   "choix": [
+    "6",
+    "10",
+    "12",
+    "8"
+   ],
+   "bonne": 3,
+   "difficulte": "facile",
+   "echantillon": true
+  },
+  {
+   "cle": "culture-generale-0002",
+   "texte": "Quelle est la couleur obtenue en mélangeant du bleu et du jaune ?",
+   "choix": [
+    "Violet",
+    "Vert",
+    "Orange",
+    "Marron"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0003",
+   "texte": "Combien y a-t-il de jours dans une année bissextile ?",
+   "choix": [
+    "365",
+    "366",
+    "364",
+    "360"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0004",
+   "texte": "Quel animal est surnommé le roi de la jungle ?",
+   "choix": [
+    "Le tigre",
+    "L'éléphant",
+    "Le gorille",
+    "Le lion"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0005",
+   "texte": "Quel est le continent le plus peuplé ?",
+   "choix": [
+    "L'Asie",
+    "L'Afrique",
+    "L'Europe",
+    "L'Amérique"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0006",
+   "texte": "Quelle planète est surnommée la planète rouge ?",
+   "choix": [
+    "Vénus",
+    "Mars",
+    "Jupiter",
+    "Mercure"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0007",
+   "texte": "Combien de côtés a un hexagone ?",
+   "choix": [
+    "6",
+    "5",
+    "7",
+    "8"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0008",
+   "texte": "Quel est le plus grand océan du monde ?",
+   "choix": [
+    "Le Pacifique",
+    "L'Atlantique",
+    "L'Indien",
+    "L'Arctique"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0009",
+   "texte": "Quel est l'organe qui pompe le sang dans le corps ?",
+   "choix": [
+    "Le cœur",
+    "Le foie",
+    "Les poumons",
+    "Les reins"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0010",
+   "texte": "Combien de minutes y a-t-il dans une heure ?",
+   "choix": [
+    "100",
+    "30",
+    "90",
+    "60"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0011",
+   "texte": "De quelle couleur est une émeraude ?",
+   "choix": [
+    "Rouge",
+    "Bleue",
+    "Verte",
+    "Jaune"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0012",
+   "texte": "Quel animal produit le miel ?",
+   "choix": [
+    "La guêpe",
+    "Le bourdon",
+    "La fourmi",
+    "L'abeille"
+   ],
+   "bonne": 3,
+   "difficulte": "facile",
+   "echantillon": true
+  },
+  {
+   "cle": "culture-generale-0013",
+   "texte": "Quel est le contraire de « chaud » ?",
+   "choix": [
+    "Tiède",
+    "Brûlant",
+    "Froid",
+    "Doux"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0014",
+   "texte": "Combien de joueurs compte une équipe de football sur le terrain ?",
+   "choix": [
+    "11",
+    "10",
+    "12",
+    "9"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0015",
+   "texte": "Quel fruit est traditionnellement associé à Isaac Newton et à la gravité ?",
+   "choix": [
+    "La pomme",
+    "La poire",
+    "L'orange",
+    "La banane"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0016",
+   "texte": "Quel est le premier mois de l'année ?",
+   "choix": [
+    "Février",
+    "Décembre",
+    "Mars",
+    "Janvier"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0017",
+   "texte": "Combien d'heures compte une journée ?",
+   "choix": [
+    "12",
+    "48",
+    "20",
+    "24"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0018",
+   "texte": "Quel est le plus grand mammifère du monde ?",
+   "choix": [
+    "L'éléphant d'Afrique",
+    "La girafe",
+    "La baleine bleue",
+    "Le cachalot"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0019",
+   "texte": "Dans quel pays se trouve la tour Eiffel ?",
+   "choix": [
+    "Italie",
+    "Belgique",
+    "Suisse",
+    "France"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0020",
+   "texte": "Quel est le symbole chimique de l'eau ?",
+   "choix": [
+    "CO2",
+    "O2",
+    "H2O",
+    "NaCl"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0021",
+   "texte": "Combien de couleurs compte un arc-en-ciel ?",
+   "choix": [
+    "7",
+    "5",
+    "6",
+    "8"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0022",
+   "texte": "Quel animal est connu pour changer de couleur ?",
+   "choix": [
+    "Le lézard vert",
+    "Le caméléon",
+    "La grenouille",
+    "Le serpent"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0023",
+   "texte": "Quelle est la capitale de l'Italie ?",
+   "choix": [
+    "Milan",
+    "Venise",
+    "Rome",
+    "Naples"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0024",
+   "texte": "Combien de dents a un adulte en général (dents de sagesse comprises) ?",
+   "choix": [
+    "28",
+    "32",
+    "30",
+    "36"
+   ],
+   "bonne": 1,
+   "difficulte": "facile",
+   "echantillon": true
+  },
+  {
+   "cle": "culture-generale-0025",
+   "texte": "Quel est le légume préféré des lapins dans les dessins animés ?",
+   "choix": [
+    "Le poireau",
+    "La carotte",
+    "Le navet",
+    "La salade"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0026",
+   "texte": "Quelle saison suit l'été ?",
+   "choix": [
+    "L'automne",
+    "Le printemps",
+    "L'hiver",
+    "La mousson"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0027",
+   "texte": "Combien font 7 × 8 ?",
+   "choix": [
+    "54",
+    "64",
+    "48",
+    "56"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0028",
+   "texte": "Quel instrument a des touches noires et blanches ?",
+   "choix": [
+    "La guitare",
+    "La flûte",
+    "Le violon",
+    "Le piano"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0029",
+   "texte": "Quel est le plus long fleuve de France ?",
+   "choix": [
+    "La Seine",
+    "Le Rhône",
+    "La Loire",
+    "La Garonne"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0030",
+   "texte": "Quel gaz respirons-nous pour vivre ?",
+   "choix": [
+    "L'oxygène",
+    "L'azote",
+    "L'hélium",
+    "Le gaz carbonique"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0031",
+   "texte": "Quel est l'animal le plus rapide sur terre ?",
+   "choix": [
+    "Le lion",
+    "L'antilope",
+    "Le cheval",
+    "Le guépard"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0032",
+   "texte": "Combien de semaines y a-t-il dans une année ?",
+   "choix": [
+    "52",
+    "48",
+    "50",
+    "56"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0033",
+   "texte": "Quel est le cri du chat ?",
+   "choix": [
+    "Il miaule",
+    "Il aboie",
+    "Il hennit",
+    "Il beugle"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0034",
+   "texte": "Quelle est la monnaie utilisée en France ?",
+   "choix": [
+    "Le franc",
+    "La livre",
+    "L'euro",
+    "Le dollar"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0035",
+   "texte": "Combien de faces a un cube ?",
+   "choix": [
+    "6",
+    "4",
+    "8",
+    "12"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0036",
+   "texte": "Quelle est la capitale de l'Espagne ?",
+   "choix": [
+    "Barcelone",
+    "Madrid",
+    "Séville",
+    "Valence"
+   ],
+   "bonne": 1,
+   "difficulte": "facile",
+   "echantillon": true
+  },
+  {
+   "cle": "culture-generale-0037",
+   "texte": "Quel est le nom du satellite naturel de la Terre ?",
+   "choix": [
+    "Phobos",
+    "Titan",
+    "Europe",
+    "La Lune"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0038",
+   "texte": "Combien de roues a un tricycle ?",
+   "choix": [
+    "2",
+    "4",
+    "3",
+    "1"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0039",
+   "texte": "Quel oiseau est le symbole de la paix ?",
+   "choix": [
+    "La colombe",
+    "L'aigle",
+    "Le corbeau",
+    "Le cygne"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0040",
+   "texte": "À quelle température l'eau bout-elle au niveau de la mer ?",
+   "choix": [
+    "90 °C",
+    "120 °C",
+    "80 °C",
+    "100 °C"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0041",
+   "texte": "Quel est le métal précieux de couleur jaune ?",
+   "choix": [
+    "L'argent",
+    "Le cuivre",
+    "L'or",
+    "Le platine"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0042",
+   "texte": "Combien d'ailes a un papillon ?",
+   "choix": [
+    "2",
+    "6",
+    "4",
+    "8"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0043",
+   "texte": "Quel est l'animal emblème de la France ?",
+   "choix": [
+    "Le coq",
+    "Le lion",
+    "L'aigle",
+    "L'ours"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0044",
+   "texte": "Quelle est la forme d'un panneau « stop » ?",
+   "choix": [
+    "Un triangle",
+    "Un octogone",
+    "Un cercle",
+    "Un carré"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0045",
+   "texte": "Combien de secondes y a-t-il dans une minute ?",
+   "choix": [
+    "100",
+    "30",
+    "120",
+    "60"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0046",
+   "texte": "Quel est le plus haut sommet des Alpes ?",
+   "choix": [
+    "Le Cervin",
+    "Le mont Rose",
+    "Le mont Blanc",
+    "La Meije"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0047",
+   "texte": "Quel est le féminin de « cheval » ?",
+   "choix": [
+    "Chevale",
+    "Chevrette",
+    "Jument",
+    "Pouliche"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0048",
+   "texte": "Qui a écrit « Les Misérables » ?",
+   "choix": [
+    "Émile Zola",
+    "Victor Hugo",
+    "Alexandre Dumas",
+    "Gustave Flaubert"
+   ],
+   "bonne": 1,
+   "difficulte": "facile",
+   "echantillon": true
+  },
+  {
+   "cle": "culture-generale-0049",
+   "texte": "Quel est le petit de la vache ?",
+   "choix": [
+    "Le poulain",
+    "L'agneau",
+    "Le chevreau",
+    "Le veau"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0050",
+   "texte": "Combien d'yeux a une personne ?",
+   "choix": [
+    "1",
+    "3",
+    "4",
+    "2"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0051",
+   "texte": "Quel fruit sert à faire le vin ?",
+   "choix": [
+    "Le raisin",
+    "La pomme",
+    "La cerise",
+    "La prune"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0052",
+   "texte": "Quelle est la couleur du ciel par beau temps ?",
+   "choix": [
+    "Vert",
+    "Gris",
+    "Bleu",
+    "Violet"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0053",
+   "texte": "Dans quel sport utilise-t-on une raquette et un volant ?",
+   "choix": [
+    "Le tennis",
+    "Le badminton",
+    "Le squash",
+    "Le ping-pong"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0054",
+   "texte": "Combien de mois compte une année ?",
+   "choix": [
+    "10",
+    "12",
+    "11",
+    "13"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0055",
+   "texte": "Quel est l'animal qui a une trompe ?",
+   "choix": [
+    "Le rhinocéros",
+    "L'éléphant",
+    "L'hippopotame",
+    "Le tapir"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0056",
+   "texte": "Quel jour vient après le mercredi ?",
+   "choix": [
+    "Jeudi",
+    "Mardi",
+    "Vendredi",
+    "Samedi"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0057",
+   "texte": "Quelle est la capitale du Royaume-Uni ?",
+   "choix": [
+    "Londres",
+    "Manchester",
+    "Liverpool",
+    "Édimbourg"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0058",
+   "texte": "Quel est le contraire de « grand » ?",
+   "choix": [
+    "Haut",
+    "Large",
+    "Long",
+    "Petit"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0059",
+   "texte": "Combien font 12 + 15 ?",
+   "choix": [
+    "25",
+    "28",
+    "37",
+    "27"
+   ],
+   "bonne": 3,
+   "difficulte": "facile",
+   "echantillon": true
+  },
+  {
+   "cle": "culture-generale-0060",
+   "texte": "Quelle est la partie de la plante qui se trouve sous la terre ?",
+   "choix": [
+    "La tige",
+    "La feuille",
+    "La racine",
+    "La fleur"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0061",
+   "texte": "Quel est le mammifère qui vole ?",
+   "choix": [
+    "L'écureuil volant",
+    "Le pingouin",
+    "Le colibri",
+    "La chauve-souris"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0062",
+   "texte": "Quel est l'aliment principal du panda ?",
+   "choix": [
+    "L'eucalyptus",
+    "Les fruits",
+    "Le poisson",
+    "Le bambou"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0063",
+   "texte": "Combien de cordes a une guitare classique ?",
+   "choix": [
+    "4",
+    "6",
+    "5",
+    "8"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0064",
+   "texte": "Quel astre nous éclaire le jour ?",
+   "choix": [
+    "Le Soleil",
+    "La Lune",
+    "Vénus",
+    "L'étoile Polaire"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0065",
+   "texte": "Combien de pattes a un insecte ?",
+   "choix": [
+    "8",
+    "4",
+    "10",
+    "6"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0066",
+   "texte": "Quelle est la capitale de l'Allemagne ?",
+   "choix": [
+    "Munich",
+    "Berlin",
+    "Francfort",
+    "Hambourg"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0067",
+   "texte": "Quel est le contraire de « jour » ?",
+   "choix": [
+    "Soir",
+    "Nuit",
+    "Matin",
+    "Midi"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0068",
+   "texte": "Quel est le plus petit des nombres premiers ?",
+   "choix": [
+    "1",
+    "3",
+    "0",
+    "2"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0069",
+   "texte": "Dans quelle ville se trouve le musée du Louvre ?",
+   "choix": [
+    "Paris",
+    "Lyon",
+    "Lille",
+    "Marseille"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0070",
+   "texte": "Quel animal est réputé pour sa mémoire ?",
+   "choix": [
+    "L'éléphant",
+    "Le poisson rouge",
+    "La girafe",
+    "Le hibou"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0071",
+   "texte": "Combien de doigts a une main ?",
+   "choix": [
+    "4",
+    "5",
+    "6",
+    "10"
+   ],
+   "bonne": 1,
+   "difficulte": "facile",
+   "echantillon": true
+  },
+  {
+   "cle": "culture-generale-0072",
+   "texte": "Quel est le nom de la fête du 25 décembre ?",
+   "choix": [
+    "Pâques",
+    "La Toussaint",
+    "L'Épiphanie",
+    "Noël"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0073",
+   "texte": "Quelle est la plus grande planète du système solaire ?",
+   "choix": [
+    "Saturne",
+    "Jupiter",
+    "La Terre",
+    "Neptune"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0074",
+   "texte": "Quel est le métier de la personne qui soigne les animaux ?",
+   "choix": [
+    "Pédiatre",
+    "Dentiste",
+    "Pharmacien",
+    "Vétérinaire"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0075",
+   "texte": "Quelle couleur obtient-on en mélangeant du rouge et du blanc ?",
+   "choix": [
+    "Orange",
+    "Violet",
+    "Rose",
+    "Beige"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0076",
+   "texte": "Combien de zéros y a-t-il dans un million ?",
+   "choix": [
+    "5",
+    "7",
+    "6",
+    "9"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0077",
+   "texte": "Quel animal pond des œufs et dit « cot cot » ?",
+   "choix": [
+    "La cane",
+    "L'oie",
+    "La poule",
+    "La dinde"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0078",
+   "texte": "Quelle est la capitale de la Belgique ?",
+   "choix": [
+    "Anvers",
+    "Liège",
+    "Bruges",
+    "Bruxelles"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0079",
+   "texte": "Que mesure un thermomètre ?",
+   "choix": [
+    "La température",
+    "La pression",
+    "Le poids",
+    "La vitesse"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0080",
+   "texte": "Quel est le principal ingrédient du guacamole ?",
+   "choix": [
+    "La tomate",
+    "Le concombre",
+    "L'avocat",
+    "Le poivron"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0081",
+   "texte": "Combien de joueurs y a-t-il dans une équipe de basket sur le terrain ?",
+   "choix": [
+    "5",
+    "6",
+    "7",
+    "4"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0082",
+   "texte": "Quel est le plus grand désert chaud du monde ?",
+   "choix": [
+    "Le Sahara",
+    "Le Gobi",
+    "Le Kalahari",
+    "L'Atacama"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0083",
+   "texte": "Quel est le nom du bonhomme fait de neige ?",
+   "choix": [
+    "Un yéti",
+    "Un igloo",
+    "Un flocon",
+    "Un bonhomme de neige"
+   ],
+   "bonne": 3,
+   "difficulte": "facile",
+   "echantillon": true
+  },
+  {
+   "cle": "culture-generale-0084",
+   "texte": "Quel organe permet de respirer ?",
+   "choix": [
+    "L'estomac",
+    "Les poumons",
+    "Le cœur",
+    "Le foie"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0085",
+   "texte": "Combien de pieds a un alexandrin ?",
+   "choix": [
+    "12",
+    "10",
+    "8",
+    "14"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0086",
+   "texte": "Quelle est la couleur du sang ?",
+   "choix": [
+    "Bleu",
+    "Vert",
+    "Noir",
+    "Rouge"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0087",
+   "texte": "Quel animal fait sa toile pour attraper ses proies ?",
+   "choix": [
+    "La chenille",
+    "Le scarabée",
+    "La mouche",
+    "L'araignée"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0088",
+   "texte": "Quelle est la capitale du Portugal ?",
+   "choix": [
+    "Porto",
+    "Lisbonne",
+    "Faro",
+    "Coimbra"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0089",
+   "texte": "Combien de faces a un dé classique ?",
+   "choix": [
+    "6",
+    "4",
+    "8",
+    "12"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0090",
+   "texte": "Quel est le nom de l'étoile la plus proche de la Terre ?",
+   "choix": [
+    "Le Soleil",
+    "Proxima du Centaure",
+    "Sirius",
+    "Bételgeuse"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0091",
+   "texte": "Quel légume fait pleurer quand on le coupe ?",
+   "choix": [
+    "L'oignon",
+    "La carotte",
+    "Le poireau",
+    "La courgette"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0092",
+   "texte": "Quel est le métal liquide à température ambiante ?",
+   "choix": [
+    "Le plomb",
+    "L'étain",
+    "Le zinc",
+    "Le mercure"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0093",
+   "texte": "Combien d'années y a-t-il dans un siècle ?",
+   "choix": [
+    "1000",
+    "50",
+    "100",
+    "10"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0094",
+   "texte": "Qui vit dans une ruche ?",
+   "choix": [
+    "Les fourmis",
+    "Les guêpes",
+    "Les abeilles",
+    "Les termites"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0095",
+   "texte": "Quel pays a la forme d'une botte ?",
+   "choix": [
+    "L'Italie",
+    "L'Espagne",
+    "La Grèce",
+    "Le Portugal"
+   ],
+   "bonne": 0,
+   "difficulte": "facile",
+   "echantillon": true
+  },
+  {
+   "cle": "culture-generale-0096",
+   "texte": "Combien de temps dure un match de football (hors prolongations) ?",
+   "choix": [
+    "60 minutes",
+    "80 minutes",
+    "100 minutes",
+    "90 minutes"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0097",
+   "texte": "Quel animal est surnommé « le meilleur ami de l'homme » ?",
+   "choix": [
+    "Le chien",
+    "Le chat",
+    "Le cheval",
+    "Le perroquet"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0098",
+   "texte": "Combien de lettres compte l'alphabet français ?",
+   "choix": [
+    "24",
+    "25",
+    "26",
+    "28"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0099",
+   "texte": "Quel est le symbole chimique de l'or ?",
+   "choix": [
+    "Or",
+    "Au",
+    "Ag",
+    "Go"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0100",
+   "texte": "Combien d'os compte le squelette d'un adulte ?",
+   "choix": [
+    "186",
+    "226",
+    "306",
+    "206"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0101",
+   "texte": "Qui a peint « La Joconde » ?",
+   "choix": [
+    "Michel-Ange",
+    "Léonard de Vinci",
+    "Raphaël",
+    "Botticelli"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0102",
+   "texte": "Quelle est la langue la plus parlée au monde en nombre de locuteurs natifs ?",
+   "choix": [
+    "Le mandarin",
+    "L'anglais",
+    "L'espagnol",
+    "L'hindi"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0103",
+   "texte": "Quelle est la capitale du Canada ?",
+   "choix": [
+    "Toronto",
+    "Montréal",
+    "Vancouver",
+    "Ottawa"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0104",
+   "texte": "Quel scientifique a formulé la théorie de la relativité ?",
+   "choix": [
+    "Isaac Newton",
+    "Albert Einstein",
+    "Niels Bohr",
+    "Max Planck"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0105",
+   "texte": "Combien de cœurs a une pieuvre ?",
+   "choix": [
+    "1",
+    "3",
+    "2",
+    "4"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0106",
+   "texte": "Quel est le plus petit pays du monde ?",
+   "choix": [
+    "Monaco",
+    "Saint-Marin",
+    "Le Liechtenstein",
+    "Le Vatican"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "echantillon": true
+  },
+  {
+   "cle": "culture-generale-0107",
+   "texte": "Quelle est la vitesse de la lumière dans le vide, environ ?",
+   "choix": [
+    "30 000 km/s",
+    "300 000 km/s",
+    "3 000 km/s",
+    "3 millions de km/s"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0108",
+   "texte": "Qui a écrit « Le Petit Prince » ?",
+   "choix": [
+    "Jules Verne",
+    "Albert Camus",
+    "Antoine de Saint-Exupéry",
+    "Marcel Pagnol"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0109",
+   "texte": "Quel est le plus long fleuve d'Afrique ?",
+   "choix": [
+    "Le Nil",
+    "Le Congo",
+    "Le Niger",
+    "Le Zambèze"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0110",
+   "texte": "Combien de chromosomes possède une cellule humaine ordinaire ?",
+   "choix": [
+    "23",
+    "48",
+    "44",
+    "46"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0111",
+   "texte": "En quelle unité mesure-t-on la puissance électrique ?",
+   "choix": [
+    "Le watt",
+    "Le volt",
+    "L'ampère",
+    "L'ohm"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0112",
+   "texte": "Quel peintre s'est coupé une partie de l'oreille ?",
+   "choix": [
+    "Vincent van Gogh",
+    "Paul Gauguin",
+    "Claude Monet",
+    "Edgar Degas"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0113",
+   "texte": "Quelle est la capitale de l'Australie ?",
+   "choix": [
+    "Sydney",
+    "Melbourne",
+    "Canberra",
+    "Perth"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0114",
+   "texte": "Quel est l'élément chimique le plus abondant dans l'univers ?",
+   "choix": [
+    "L'hélium",
+    "L'oxygène",
+    "Le carbone",
+    "L'hydrogène"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0115",
+   "texte": "Combien de touches compte un piano standard ?",
+   "choix": [
+    "88",
+    "76",
+    "92",
+    "64"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0116",
+   "texte": "Qui a inventé l'imprimerie à caractères mobiles en Europe ?",
+   "choix": [
+    "Léonard de Vinci",
+    "Galilée",
+    "Pascal",
+    "Gutenberg"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0117",
+   "texte": "Quel est l'arbre dont la feuille figure sur le drapeau du Canada ?",
+   "choix": [
+    "Le chêne",
+    "Le bouleau",
+    "L'érable",
+    "Le sapin"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0118",
+   "texte": "Quel est le plus grand organe du corps humain ?",
+   "choix": [
+    "Le foie",
+    "La peau",
+    "Le cerveau",
+    "L'intestin"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "echantillon": true
+  },
+  {
+   "cle": "culture-generale-0119",
+   "texte": "Combien de pays partagent une frontière terrestre avec la France métropolitaine ?",
+   "choix": [
+    "6",
+    "8",
+    "7",
+    "9"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0120",
+   "texte": "Qui a composé « Les Quatre Saisons » ?",
+   "choix": [
+    "Mozart",
+    "Bach",
+    "Beethoven",
+    "Vivaldi"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0121",
+   "texte": "Quelle est la monnaie du Japon ?",
+   "choix": [
+    "Le yen",
+    "Le yuan",
+    "Le won",
+    "Le baht"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0122",
+   "texte": "Quel est le nom du célèbre détective créé par Arthur Conan Doyle ?",
+   "choix": [
+    "Hercule Poirot",
+    "Sherlock Holmes",
+    "Arsène Lupin",
+    "Maigret"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0123",
+   "texte": "Combien de temps la lumière du Soleil met-elle pour atteindre la Terre, environ ?",
+   "choix": [
+    "8 minutes",
+    "8 secondes",
+    "1 heure",
+    "1 jour"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0124",
+   "texte": "Quel est le nom scientifique de l'être humain ?",
+   "choix": [
+    "Homo erectus",
+    "Homo sapiens",
+    "Homo habilis",
+    "Homo faber"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0125",
+   "texte": "Quelle est la plus haute montagne du monde ?",
+   "choix": [
+    "Le K2",
+    "Le Kilimandjaro",
+    "L'Everest",
+    "Le Mont Blanc"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0126",
+   "texte": "Quel philosophe a dit « Je pense, donc je suis » ?",
+   "choix": [
+    "Pascal",
+    "Descartes",
+    "Voltaire",
+    "Rousseau"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0127",
+   "texte": "Quel est le nom du plus grand récif corallien du monde ?",
+   "choix": [
+    "Le récif de Belize",
+    "Le lagon de Nouvelle-Calédonie",
+    "La Grande Barrière de corail",
+    "La mer Rouge"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0128",
+   "texte": "Combien de faces a un dodécaèdre ?",
+   "choix": [
+    "10",
+    "20",
+    "8",
+    "12"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0129",
+   "texte": "Qui était le dieu des mers dans la mythologie grecque ?",
+   "choix": [
+    "Zeus",
+    "Hadès",
+    "Poséidon",
+    "Apollon"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0130",
+   "texte": "Quel est le pH de l'eau pure ?",
+   "choix": [
+    "0",
+    "14",
+    "5",
+    "7"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "echantillon": true
+  },
+  {
+   "cle": "culture-generale-0131",
+   "texte": "De quel pays la pizza margherita est-elle originaire ?",
+   "choix": [
+    "Grèce",
+    "Espagne",
+    "États-Unis",
+    "Italie"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0132",
+   "texte": "Quel est l'auteur de « Germinal » ?",
+   "choix": [
+    "Émile Zola",
+    "Victor Hugo",
+    "Honoré de Balzac",
+    "Guy de Maupassant"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0133",
+   "texte": "Quelle est la capitale du Brésil ?",
+   "choix": [
+    "Brasilia",
+    "Rio de Janeiro",
+    "São Paulo",
+    "Salvador"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0134",
+   "texte": "Quel est le seul mammifère capable de vraiment voler ?",
+   "choix": [
+    "L'écureuil volant",
+    "Le phalanger",
+    "La chauve-souris",
+    "Le galéopithèque"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0135",
+   "texte": "Quel est le gaz principal de l'atmosphère terrestre ?",
+   "choix": [
+    "L'azote",
+    "L'oxygène",
+    "Le gaz carbonique",
+    "L'argon"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0136",
+   "texte": "Combien de joueurs compte une équipe de rugby à XV sur le terrain ?",
+   "choix": [
+    "15",
+    "13",
+    "11",
+    "7"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0137",
+   "texte": "Qui a peint le plafond de la chapelle Sixtine ?",
+   "choix": [
+    "Raphaël",
+    "Le Caravage",
+    "Titien",
+    "Michel-Ange"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0138",
+   "texte": "Quelle est la capitale de la Suisse ?",
+   "choix": [
+    "Genève",
+    "Zurich",
+    "Berne",
+    "Lausanne"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0139",
+   "texte": "Quel animal a la plus longue gestation ?",
+   "choix": [
+    "La baleine bleue",
+    "La girafe",
+    "Le rhinocéros",
+    "L'éléphant"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0140",
+   "texte": "Quel est le symbole chimique du fer ?",
+   "choix": [
+    "Fe",
+    "Fr",
+    "Fi",
+    "Ir"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0141",
+   "texte": "Combien de cases compte un échiquier ?",
+   "choix": [
+    "81",
+    "64",
+    "100",
+    "49"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0142",
+   "texte": "Qui a écrit « Roméo et Juliette » ?",
+   "choix": [
+    "William Shakespeare",
+    "Molière",
+    "Racine",
+    "Goethe"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "echantillon": true
+  },
+  {
+   "cle": "culture-generale-0143",
+   "texte": "Quel est le plus grand pays du monde par la superficie ?",
+   "choix": [
+    "La Russie",
+    "Le Canada",
+    "La Chine",
+    "Les États-Unis"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0144",
+   "texte": "Quelle vitamine le corps fabrique-t-il grâce au soleil ?",
+   "choix": [
+    "La vitamine D",
+    "La vitamine C",
+    "La vitamine A",
+    "La vitamine B12"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0145",
+   "texte": "Dans quelle ville se trouve la statue du Christ Rédempteur ?",
+   "choix": [
+    "Lisbonne",
+    "Buenos Aires",
+    "Mexico",
+    "Rio de Janeiro"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0146",
+   "texte": "Quel est le nom de la galaxie qui contient le système solaire ?",
+   "choix": [
+    "La Voie lactée",
+    "Andromède",
+    "Le Triangle",
+    "Le Grand Nuage de Magellan"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0147",
+   "texte": "Qui a découvert la pénicilline ?",
+   "choix": [
+    "Louis Pasteur",
+    "Marie Curie",
+    "Robert Koch",
+    "Alexander Fleming"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0148",
+   "texte": "Combien de temps dure environ une révolution de la Terre autour du Soleil ?",
+   "choix": [
+    "24 heures",
+    "365 jours",
+    "30 jours",
+    "12 ans"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0149",
+   "texte": "Quel est le nom de la monnaie du Royaume-Uni ?",
+   "choix": [
+    "La livre sterling",
+    "L'euro",
+    "Le shilling",
+    "Le dollar"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0150",
+   "texte": "Quel compositeur est devenu sourd à la fin de sa vie ?",
+   "choix": [
+    "Mozart",
+    "Chopin",
+    "Haydn",
+    "Beethoven"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0151",
+   "texte": "Quelle est la capitale de la Turquie ?",
+   "choix": [
+    "Istanbul",
+    "Izmir",
+    "Ankara",
+    "Antalya"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0152",
+   "texte": "Combien de litres de sang contient en moyenne un adulte ?",
+   "choix": [
+    "2 litres",
+    "5 litres",
+    "10 litres",
+    "8 litres"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0153",
+   "texte": "Quelle langue parle-t-on officiellement au Brésil ?",
+   "choix": [
+    "L'espagnol",
+    "Le brésilien",
+    "L'anglais",
+    "Le portugais"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "echantillon": true
+  },
+  {
+   "cle": "culture-generale-0154",
+   "texte": "Qui a écrit « Les Fables » mettant en scène le corbeau et le renard ?",
+   "choix": [
+    "Charles Perrault",
+    "Ésope",
+    "Molière",
+    "Jean de La Fontaine"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0155",
+   "texte": "Quel est le point d'ébullition de l'eau en degrés Fahrenheit ?",
+   "choix": [
+    "100 °F",
+    "212 °F",
+    "180 °F",
+    "250 °F"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0156",
+   "texte": "Combien de satellites naturels possède la Terre ?",
+   "choix": [
+    "2",
+    "0",
+    "3",
+    "1"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0157",
+   "texte": "Quel est l'os le plus long du corps humain ?",
+   "choix": [
+    "Le tibia",
+    "Le fémur",
+    "L'humérus",
+    "Le péroné"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0158",
+   "texte": "Quel peintre est célèbre pour ses « Nymphéas » ?",
+   "choix": [
+    "Claude Monet",
+    "Auguste Renoir",
+    "Édouard Manet",
+    "Paul Cézanne"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0159",
+   "texte": "Quelle est la capitale de l'Égypte ?",
+   "choix": [
+    "Le Caire",
+    "Alexandrie",
+    "Louxor",
+    "Gizeh"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0160",
+   "texte": "Combien de degrés compte un angle droit ?",
+   "choix": [
+    "180",
+    "45",
+    "90",
+    "360"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0161",
+   "texte": "Quelle est la plus grande île du monde ?",
+   "choix": [
+    "Madagascar",
+    "Bornéo",
+    "La Nouvelle-Guinée",
+    "Le Groenland"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0162",
+   "texte": "Qui a peint « Guernica » ?",
+   "choix": [
+    "Pablo Picasso",
+    "Salvador Dalí",
+    "Joan Miró",
+    "Francisco Goya"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0163",
+   "texte": "Quel est le nom du papier-monnaie des États-Unis ?",
+   "choix": [
+    "Le peso",
+    "Le dollar",
+    "L'euro",
+    "La livre"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0164",
+   "texte": "Combien de planètes compte le système solaire ?",
+   "choix": [
+    "9",
+    "7",
+    "10",
+    "8"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0165",
+   "texte": "Quel est l'ingrédient principal du houmous ?",
+   "choix": [
+    "La lentille",
+    "Le pois chiche",
+    "Le haricot blanc",
+    "La fève"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "echantillon": true
+  },
+  {
+   "cle": "culture-generale-0166",
+   "texte": "De quel instrument jouait Jimi Hendrix ?",
+   "choix": [
+    "La batterie",
+    "La guitare",
+    "Le saxophone",
+    "La basse"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0167",
+   "texte": "Quel animal est le plus grand oiseau vivant ?",
+   "choix": [
+    "L'émeu",
+    "L'autruche",
+    "Le condor",
+    "L'albatros"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0168",
+   "texte": "Quelle ville est surnommée « la Ville éternelle » ?",
+   "choix": [
+    "Athènes",
+    "Rome",
+    "Jérusalem",
+    "Paris"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0169",
+   "texte": "Combien de secondes compte une heure ?",
+   "choix": [
+    "6 000",
+    "360",
+    "1 440",
+    "3 600"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0170",
+   "texte": "Qui a écrit « Vingt mille lieues sous les mers » ?",
+   "choix": [
+    "H. G. Wells",
+    "Alexandre Dumas",
+    "Jules Verne",
+    "Victor Hugo"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0171",
+   "texte": "Quel est l'organe qui filtre le sang pour produire l'urine ?",
+   "choix": [
+    "Le foie",
+    "La rate",
+    "Le pancréas",
+    "Les reins"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0172",
+   "texte": "Quelle est la mer la plus salée du monde, connue pour qu'on y flotte facilement ?",
+   "choix": [
+    "La mer Morte",
+    "La mer Rouge",
+    "La mer Noire",
+    "La mer Caspienne"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0173",
+   "texte": "Quel scientifique a été la première femme à recevoir un prix Nobel ?",
+   "choix": [
+    "Rosalind Franklin",
+    "Ada Lovelace",
+    "Marie Curie",
+    "Irène Joliot-Curie"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0174",
+   "texte": "Quel est le nom du dieu romain de la guerre ?",
+   "choix": [
+    "Mars",
+    "Jupiter",
+    "Mercure",
+    "Neptune"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0175",
+   "texte": "Combien de cordes a un violon ?",
+   "choix": [
+    "4",
+    "5",
+    "6",
+    "3"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0176",
+   "texte": "Quelle est la capitale de la Grèce ?",
+   "choix": [
+    "Athènes",
+    "Thessalonique",
+    "Sparte",
+    "Corinthe"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0177",
+   "texte": "Quel est le symbole chimique du sodium ?",
+   "choix": [
+    "Na",
+    "So",
+    "Sd",
+    "S"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "echantillon": true
+  },
+  {
+   "cle": "culture-generale-0178",
+   "texte": "Quel pays a offert la statue de la Liberté aux États-Unis ?",
+   "choix": [
+    "Le Royaume-Uni",
+    "La France",
+    "L'Espagne",
+    "Les Pays-Bas"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0179",
+   "texte": "Combien de joueurs compte une équipe de volley-ball sur le terrain ?",
+   "choix": [
+    "5",
+    "7",
+    "8",
+    "6"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0180",
+   "texte": "Quel est le nom de l'écriture des aveugles ?",
+   "choix": [
+    "Le morse",
+    "Le cunéiforme",
+    "La sténographie",
+    "Le braille"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0181",
+   "texte": "Quelle planète est célèbre pour ses anneaux ?",
+   "choix": [
+    "Mars",
+    "Saturne",
+    "Mercure",
+    "Vénus"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0182",
+   "texte": "Qui a sculpté « Le Penseur » ?",
+   "choix": [
+    "Auguste Rodin",
+    "Camille Claudel",
+    "Michel-Ange",
+    "Aristide Maillol"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0183",
+   "texte": "Quel est le plus grand lac d'Afrique ?",
+   "choix": [
+    "Le lac Tanganyika",
+    "Le lac Victoria",
+    "Le lac Tchad",
+    "Le lac Malawi"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0184",
+   "texte": "Combien d'années dure un mandat de président de la République française ?",
+   "choix": [
+    "7 ans",
+    "5 ans",
+    "4 ans",
+    "6 ans"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0185",
+   "texte": "Quelle est la capitale de l'Argentine ?",
+   "choix": [
+    "Santiago",
+    "Buenos Aires",
+    "Montevideo",
+    "Lima"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0186",
+   "texte": "Quel métal est le meilleur conducteur d'électricité ?",
+   "choix": [
+    "Le cuivre",
+    "L'argent",
+    "L'or",
+    "L'aluminium"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0187",
+   "texte": "Qui a écrit « L'Étranger » ?",
+   "choix": [
+    "Jean-Paul Sartre",
+    "André Gide",
+    "Marcel Proust",
+    "Albert Camus"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0188",
+   "texte": "Combien d'étoiles figurent sur le drapeau européen ?",
+   "choix": [
+    "15",
+    "27",
+    "10",
+    "12"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0189",
+   "texte": "Quel animal est représenté sur le logo du WWF ?",
+   "choix": [
+    "Le tigre",
+    "Le panda géant",
+    "L'ours polaire",
+    "Le koala"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "echantillon": true
+  },
+  {
+   "cle": "culture-generale-0190",
+   "texte": "Quelle est la capitale de la Russie ?",
+   "choix": [
+    "Saint-Pétersbourg",
+    "Moscou",
+    "Kiev",
+    "Novossibirsk"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0191",
+   "texte": "De quelle couleur est la boîte noire d'un avion ?",
+   "choix": [
+    "Orange",
+    "Noire",
+    "Rouge",
+    "Jaune"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0192",
+   "texte": "Quel est le nom de la plus haute distinction honorifique française ?",
+   "choix": [
+    "L'ordre du Mérite",
+    "La Légion d'honneur",
+    "La croix de guerre",
+    "Les Palmes académiques"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0193",
+   "texte": "Combien de grammes y a-t-il dans un kilogramme ?",
+   "choix": [
+    "100",
+    "10 000",
+    "1 000",
+    "10"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0194",
+   "texte": "Quel est l'animal national de l'Australie le plus connu, qui porte son petit dans une poche ?",
+   "choix": [
+    "Le koala",
+    "L'émeu",
+    "L'ornithorynque",
+    "Le kangourou"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0195",
+   "texte": "Qui a inventé le téléphone (brevet de 1876) ?",
+   "choix": [
+    "Thomas Edison",
+    "Alexander Graham Bell",
+    "Nikola Tesla",
+    "Guglielmo Marconi"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0196",
+   "texte": "Quel est le symbole chimique du potassium ?",
+   "choix": [
+    "P",
+    "Po",
+    "Pt",
+    "K"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0197",
+   "texte": "En quelle année l'homme a-t-il marché sur la Lune pour la première fois ?",
+   "choix": [
+    "1969",
+    "1965",
+    "1972",
+    "1959"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0198",
+   "texte": "Quel est le nom de la peur des araignées ?",
+   "choix": [
+    "L'agoraphobie",
+    "L'arachnophobie",
+    "La claustrophobie",
+    "L'acrophobie"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0199",
+   "texte": "Combien de muscles environ compte le corps humain ?",
+   "choix": [
+    "Plus de 600",
+    "Environ 200",
+    "Environ 1 500",
+    "Environ 100"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0200",
+   "texte": "Quel est le seul nombre premier pair ?",
+   "choix": [
+    "0",
+    "4",
+    "1",
+    "2"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0201",
+   "texte": "Quel est l'auteur de « À la recherche du temps perdu » ?",
+   "choix": [
+    "André Gide",
+    "Marcel Proust",
+    "Gustave Flaubert",
+    "Stendhal"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0202",
+   "texte": "Quel est l'élément chimique de numéro atomique 1 ?",
+   "choix": [
+    "L'hydrogène",
+    "L'hélium",
+    "Le lithium",
+    "Le carbone"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0203",
+   "texte": "Quelle est la capitale de la Nouvelle-Zélande ?",
+   "choix": [
+    "Auckland",
+    "Christchurch",
+    "Wellington",
+    "Queenstown"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0204",
+   "texte": "Combien de temps faut-il à la Lune pour faire le tour de la Terre, environ ?",
+   "choix": [
+    "7 jours",
+    "365 jours",
+    "14 jours",
+    "27 jours"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0205",
+   "texte": "Quel est le plus petit os du corps humain ?",
+   "choix": [
+    "L'étrier",
+    "Le marteau",
+    "L'enclume",
+    "Le coccyx"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0206",
+   "texte": "Qui a écrit « Le Rouge et le Noir » ?",
+   "choix": [
+    "Stendhal",
+    "Balzac",
+    "Flaubert",
+    "Zola"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0207",
+   "texte": "Quel est le nom du supercontinent qui regroupait toutes les terres émergées il y a environ 300 millions d'années ?",
+   "choix": [
+    "Le Gondwana",
+    "La Pangée",
+    "La Laurasia",
+    "La Rodinia"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0208",
+   "texte": "Quel savant grec aurait crié « Eurêka ! » ?",
+   "choix": [
+    "Pythagore",
+    "Euclide",
+    "Thalès",
+    "Archimède"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0209",
+   "texte": "Quelle est la valeur de pi arrondie au centième ?",
+   "choix": [
+    "3,16",
+    "3,12",
+    "3,41",
+    "3,14"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0210",
+   "texte": "Combien de valves compte le cœur humain ?",
+   "choix": [
+    "4",
+    "2",
+    "3",
+    "6"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0211",
+   "texte": "Dans quel pays se trouve le site de Petra ?",
+   "choix": [
+    "Égypte",
+    "Syrie",
+    "Liban",
+    "Jordanie"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0212",
+   "texte": "Quelle est la capitale du Kenya ?",
+   "choix": [
+    "Mombasa",
+    "Kampala",
+    "Nairobi",
+    "Addis-Abeba"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0213",
+   "texte": "Qui a composé « La Flûte enchantée » ?",
+   "choix": [
+    "Haydn",
+    "Schubert",
+    "Mozart",
+    "Wagner"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0214",
+   "texte": "Quel est le nom du processus par lequel les plantes fabriquent leur nourriture grâce à la lumière ?",
+   "choix": [
+    "La respiration",
+    "La photosynthèse",
+    "La transpiration",
+    "La germination"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0215",
+   "texte": "Quelle est la plus grande lune du système solaire ?",
+   "choix": [
+    "Titan",
+    "Ganymède",
+    "Callisto",
+    "Io"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0216",
+   "texte": "Combien de carats compte l'or pur ?",
+   "choix": [
+    "18",
+    "22",
+    "24",
+    "14"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0217",
+   "texte": "Quel peintre a réalisé « La Nuit étoilée » ?",
+   "choix": [
+    "Edvard Munch",
+    "Gustav Klimt",
+    "Paul Signac",
+    "Vincent van Gogh"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0218",
+   "texte": "De quoi la phobie appelée acrophobie est-elle la peur ?",
+   "choix": [
+    "Du vide et des hauteurs",
+    "De la foule",
+    "Des espaces clos",
+    "Du noir"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0219",
+   "texte": "Quel est le nom de la ligne imaginaire qui sépare la Terre en hémisphères Nord et Sud ?",
+   "choix": [
+    "Le méridien de Greenwich",
+    "L'équateur",
+    "Le tropique du Cancer",
+    "Le cercle polaire"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0220",
+   "texte": "Quel est l'auteur du « Discours de la méthode » ?",
+   "choix": [
+    "Blaise Pascal",
+    "Montaigne",
+    "René Descartes",
+    "Spinoza"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0221",
+   "texte": "Quel est le nom de l'unité de mesure de la fréquence ?",
+   "choix": [
+    "Le newton",
+    "Le pascal",
+    "Le joule",
+    "Le hertz"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0222",
+   "texte": "Quel animal possède le cerveau le plus lourd ?",
+   "choix": [
+    "L'éléphant d'Afrique",
+    "La baleine bleue",
+    "L'être humain",
+    "Le cachalot"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0223",
+   "texte": "Quelle est la langue officielle de l'Iran ?",
+   "choix": [
+    "L'arabe",
+    "Le turc",
+    "L'ourdou",
+    "Le persan"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0224",
+   "texte": "Qui a écrit « 1984 » ?",
+   "choix": [
+    "Aldous Huxley",
+    "Ray Bradbury",
+    "George Orwell",
+    "H. G. Wells"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0225",
+   "texte": "Quel est le plus long os du bras ?",
+   "choix": [
+    "L'humérus",
+    "Le radius",
+    "Le cubitus",
+    "La clavicule"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0226",
+   "texte": "Quel élément chimique a pour symbole « W » ?",
+   "choix": [
+    "Le tantale",
+    "Le vanadium",
+    "Le tungstène",
+    "Le xénon"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0227",
+   "texte": "Quel est le nom du célèbre théorème sur les triangles rectangles : a² + b² = c² ?",
+   "choix": [
+    "Le théorème de Pythagore",
+    "Le théorème de Thalès",
+    "Le théorème de Fermat",
+    "Le théorème d'Euclide"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0228",
+   "texte": "Quelle est la capitale du Maroc ?",
+   "choix": [
+    "Casablanca",
+    "Marrakech",
+    "Fès",
+    "Rabat"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0229",
+   "texte": "Quel est le nom de la plus haute chute d'eau du monde ?",
+   "choix": [
+    "Les chutes Victoria",
+    "Les chutes du Niagara",
+    "Le Salto Ángel",
+    "Les chutes d'Iguazú"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0230",
+   "texte": "Combien d'atomes d'oxygène y a-t-il dans une molécule d'ozone ?",
+   "choix": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0231",
+   "texte": "Qui a peint « Le Radeau de La Méduse » ?",
+   "choix": [
+    "Eugène Delacroix",
+    "Jacques-Louis David",
+    "Théodore Géricault",
+    "Gustave Courbet"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0232",
+   "texte": "Quel est le nom grec de la déesse de la sagesse ?",
+   "choix": [
+    "Aphrodite",
+    "Héra",
+    "Athéna",
+    "Artémis"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0233",
+   "texte": "Quel organe produit l'insuline ?",
+   "choix": [
+    "Le pancréas",
+    "Le foie",
+    "La thyroïde",
+    "Les reins"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0234",
+   "texte": "Combien de pièces compte un jeu d'échecs complet (les deux camps) ?",
+   "choix": [
+    "16",
+    "32",
+    "24",
+    "36"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0235",
+   "texte": "Quelle est la capitale de la Norvège ?",
+   "choix": [
+    "Bergen",
+    "Stockholm",
+    "Copenhague",
+    "Oslo"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0236",
+   "texte": "Qui a formulé les trois lois du mouvement ?",
+   "choix": [
+    "Isaac Newton",
+    "Galilée",
+    "Johannes Kepler",
+    "Copernic"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0237",
+   "texte": "Quel est le nom du mouvement artistique de Salvador Dalí ?",
+   "choix": [
+    "Le cubisme",
+    "L'impressionnisme",
+    "Le fauvisme",
+    "Le surréalisme"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0238",
+   "texte": "Combien de temps dure une olympiade ?",
+   "choix": [
+    "2 ans",
+    "4 ans",
+    "1 an",
+    "5 ans"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0239",
+   "texte": "Quel architecte a conçu la pyramide du Louvre ?",
+   "choix": [
+    "Jean Nouvel",
+    "Ieoh Ming Pei",
+    "Renzo Piano",
+    "Frank Gehry"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0240",
+   "texte": "Quel est le nom du célèbre carnet de croquis et d'inventions de Léonard de Vinci conservé par Bill Gates ?",
+   "choix": [
+    "Le Codex Atlanticus",
+    "Le Codex Leicester",
+    "Le Codex Arundel",
+    "Le Codex Madrid"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0241",
+   "texte": "Quelle est la capitale de l'Islande ?",
+   "choix": [
+    "Reykjavik",
+    "Akureyri",
+    "Nuuk",
+    "Tórshavn"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0242",
+   "texte": "Quel gaz les plantes absorbent-elles pour la photosynthèse ?",
+   "choix": [
+    "L'oxygène",
+    "L'azote",
+    "Le dioxyde de carbone",
+    "L'hydrogène"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0243",
+   "texte": "Combien de symphonies Beethoven a-t-il achevées ?",
+   "choix": [
+    "5",
+    "9",
+    "12",
+    "7"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0244",
+   "texte": "Qui a écrit « Les Fleurs du mal » ?",
+   "choix": [
+    "Arthur Rimbaud",
+    "Paul Verlaine",
+    "Stéphane Mallarmé",
+    "Charles Baudelaire"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0245",
+   "texte": "Quelle est l'unité de mesure de la résistance électrique ?",
+   "choix": [
+    "L'ohm",
+    "Le volt",
+    "Le watt",
+    "Le coulomb"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0246",
+   "texte": "Quel est le nom de la plus grande forêt tropicale du monde ?",
+   "choix": [
+    "Le bassin du Congo",
+    "Bornéo",
+    "L'Amazonie",
+    "La Daintree"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0247",
+   "texte": "Combien de kilomètres mesure un marathon, environ ?",
+   "choix": [
+    "40 km",
+    "45 km",
+    "38,5 km",
+    "42,195 km"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0248",
+   "texte": "Quelle est la capitale de la Colombie ?",
+   "choix": [
+    "Medellín",
+    "Cali",
+    "Bogota",
+    "Carthagène"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0249",
+   "texte": "Quel est le nom du langage des signaux composés de points et de traits ?",
+   "choix": [
+    "Le morse",
+    "Le braille",
+    "Le sémaphore",
+    "Le binaire"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0250",
+   "texte": "Dans quel organe se trouve l'hypophyse ?",
+   "choix": [
+    "Le cœur",
+    "Le foie",
+    "Le cerveau",
+    "Les reins"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0251",
+   "texte": "Quel est le nom de la fusée qui a emmené les astronautes d'Apollo 11 ?",
+   "choix": [
+    "Ariane 5",
+    "Soyouz",
+    "Atlas",
+    "Saturn V"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0252",
+   "texte": "Qui a écrit « Madame Bovary » ?",
+   "choix": [
+    "Guy de Maupassant",
+    "George Sand",
+    "Émile Zola",
+    "Gustave Flaubert"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0253",
+   "texte": "Quel est le plus grand désert du monde, tous types confondus ?",
+   "choix": [
+    "Le Sahara",
+    "L'Antarctique",
+    "L'Arctique",
+    "Le Gobi"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0254",
+   "texte": "Combien de kilomètres mesure environ la circonférence de la Terre à l'équateur ?",
+   "choix": [
+    "40 000 km",
+    "20 000 km",
+    "100 000 km",
+    "12 000 km"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0255",
+   "texte": "Quel est le nom du compositeur du « Boléro » ?",
+   "choix": [
+    "Claude Debussy",
+    "Erik Satie",
+    "Maurice Ravel",
+    "Hector Berlioz"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0256",
+   "texte": "Quel est l'animal terrestre le plus lourd ?",
+   "choix": [
+    "L'éléphant d'Afrique",
+    "L'hippopotame",
+    "Le rhinocéros blanc",
+    "La girafe"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0257",
+   "texte": "Quelle est la capitale du Vietnam ?",
+   "choix": [
+    "Hô Chi Minh-Ville",
+    "Hué",
+    "Da Nang",
+    "Hanoï"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0258",
+   "texte": "Quel physicien a découvert la radioactivité naturelle en 1896 ?",
+   "choix": [
+    "Pierre Curie",
+    "Ernest Rutherford",
+    "Wilhelm Röntgen",
+    "Henri Becquerel"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0259",
+   "texte": "Quel est le nom du plus long fleuve d'Europe ?",
+   "choix": [
+    "Le Danube",
+    "La Volga",
+    "Le Rhin",
+    "Le Dniepr"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0260",
+   "texte": "Quel est le pluriel de « œil » ?",
+   "choix": [
+    "Yeux",
+    "Œils",
+    "Œuils",
+    "Yeuxs"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0261",
+   "texte": "Quel est le nom de l'ère géologique des dinosaures ?",
+   "choix": [
+    "Le Mésozoïque",
+    "Le Paléozoïque",
+    "Le Cénozoïque",
+    "Le Précambrien"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0262",
+   "texte": "Combien de pattes a un homard ?",
+   "choix": [
+    "10",
+    "8",
+    "6",
+    "12"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0263",
+   "texte": "Qui a peint « Le Déjeuner sur l'herbe » (1863) ?",
+   "choix": [
+    "Édouard Manet",
+    "Claude Monet",
+    "Auguste Renoir",
+    "Camille Pissarro"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0264",
+   "texte": "Quelle est la capitale de la Finlande ?",
+   "choix": [
+    "Turku",
+    "Helsinki",
+    "Tallinn",
+    "Tampere"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0265",
+   "texte": "Quel est le nom de l'instrument qui mesure la pression atmosphérique ?",
+   "choix": [
+    "L'hygromètre",
+    "L'anémomètre",
+    "Le baromètre",
+    "Le sismographe"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0266",
+   "texte": "Quel écrivain a créé le personnage de Gargantua ?",
+   "choix": [
+    "François Rabelais",
+    "Montaigne",
+    "Voltaire",
+    "Cyrano de Bergerac"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0267",
+   "texte": "Quel est le nom du point le plus profond des océans ?",
+   "choix": [
+    "La fosse de Porto Rico",
+    "La fosse des Tonga",
+    "La fosse des Mariannes",
+    "La fosse du Japon"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0268",
+   "texte": "Combien de dimensions a un tesseract ?",
+   "choix": [
+    "3",
+    "5",
+    "6",
+    "4"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0269",
+   "texte": "Quelle est la capitale du Pérou ?",
+   "choix": [
+    "Cuzco",
+    "Quito",
+    "La Paz",
+    "Lima"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0270",
+   "texte": "Quel scientifique a proposé la théorie de l'évolution par la sélection naturelle ?",
+   "choix": [
+    "Jean-Baptiste de Lamarck",
+    "Gregor Mendel",
+    "Alfred Wegener",
+    "Charles Darwin"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0271",
+   "texte": "Quel est le nom de la membrane qui sépare le thorax de l'abdomen ?",
+   "choix": [
+    "La plèvre",
+    "Le péritoine",
+    "Le péricarde",
+    "Le diaphragme"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0272",
+   "texte": "Combien de cordes compte une harpe de concert, environ ?",
+   "choix": [
+    "22",
+    "36",
+    "47",
+    "60"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0273",
+   "texte": "Qui a écrit « Candide » ?",
+   "choix": [
+    "Rousseau",
+    "Diderot",
+    "Voltaire",
+    "Montesquieu"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0274",
+   "texte": "Quel est le nom de la constellation qui contient l'étoile Polaire ?",
+   "choix": [
+    "La Grande Ourse",
+    "Orion",
+    "La Petite Ourse",
+    "Cassiopée"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0275",
+   "texte": "Quel métal a pour symbole chimique « Pb » ?",
+   "choix": [
+    "Le platine",
+    "Le plomb",
+    "Le palladium",
+    "Le phosphore"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0276",
+   "texte": "Quelle est la capitale de l'Indonésie (jusqu'au transfert vers Nusantara) ?",
+   "choix": [
+    "Bali",
+    "Jakarta",
+    "Surabaya",
+    "Bandung"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0277",
+   "texte": "Quel est le nom du premier satellite artificiel lancé en 1957 ?",
+   "choix": [
+    "Spoutnik 1",
+    "Explorer 1",
+    "Vostok 1",
+    "Telstar"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0278",
+   "texte": "Combien d'os compose la colonne vertébrale humaine (vertèbres) en général ?",
+   "choix": [
+    "24",
+    "33",
+    "28",
+    "40"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0279",
+   "texte": "Qui a écrit « Cyrano de Bergerac » ?",
+   "choix": [
+    "Molière",
+    "Pierre Corneille",
+    "Alfred de Musset",
+    "Edmond Rostand"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0280",
+   "texte": "Quelle est la température du zéro absolu en degrés Celsius ?",
+   "choix": [
+    "−273,15 °C",
+    "−100 °C",
+    "−459,67 °C",
+    "−200 °C"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0281",
+   "texte": "Quel est le nom de l'énergie produite par le noyau des atomes ?",
+   "choix": [
+    "L'énergie nucléaire",
+    "L'énergie cinétique",
+    "L'énergie potentielle",
+    "L'énergie thermique"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0282",
+   "texte": "Quelle est la capitale des Philippines ?",
+   "choix": [
+    "Manille",
+    "Cebu",
+    "Davao",
+    "Quezon City"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0283",
+   "texte": "Quel est le nom du dieu égyptien du soleil ?",
+   "choix": [
+    "Râ",
+    "Osiris",
+    "Anubis",
+    "Horus"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0284",
+   "texte": "Combien de sonnets a écrit Shakespeare, environ ?",
+   "choix": [
+    "154",
+    "54",
+    "254",
+    "100"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0285",
+   "texte": "Quel peintre espagnol a réalisé « Les Ménines » ?",
+   "choix": [
+    "Francisco Goya",
+    "El Greco",
+    "Diego Velázquez",
+    "Bartolomé Murillo"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0286",
+   "texte": "Quel est le nom de la particule de charge négative de l'atome ?",
+   "choix": [
+    "Le proton",
+    "Le neutron",
+    "L'électron",
+    "Le photon"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0287",
+   "texte": "Quelle est la plus grande ville du Canada en population ?",
+   "choix": [
+    "Montréal",
+    "Vancouver",
+    "Ottawa",
+    "Toronto"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0288",
+   "texte": "Quel est le nom de la célèbre pierre qui a permis de déchiffrer les hiéroglyphes ?",
+   "choix": [
+    "La pierre de Gizeh",
+    "La pierre de Rosette",
+    "La stèle de Mesha",
+    "La pierre de Palerme"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0289",
+   "texte": "Qui a découvert la loi de la gravitation universelle ?",
+   "choix": [
+    "Albert Einstein",
+    "Isaac Newton",
+    "Galilée",
+    "Kepler"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0290",
+   "texte": "Combien de temps dure environ une journée sur Mars ?",
+   "choix": [
+    "10 heures",
+    "58 jours",
+    "24 h 37 min",
+    "36 heures"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0291",
+   "texte": "Quel est le nom de l'écrivain des « Trois Mousquetaires » ?",
+   "choix": [
+    "Alexandre Dumas",
+    "Victor Hugo",
+    "Eugène Sue",
+    "Théophile Gautier"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0292",
+   "texte": "Quelle est la capitale du Chili ?",
+   "choix": [
+    "Valparaíso",
+    "Lima",
+    "Santiago",
+    "Buenos Aires"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0293",
+   "texte": "Quel est le nom du groupe sanguin dit « donneur universel » ?",
+   "choix": [
+    "AB positif",
+    "A négatif",
+    "O négatif",
+    "B positif"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0294",
+   "texte": "Quel animal a le plus long cou ?",
+   "choix": [
+    "Le chameau",
+    "La girafe",
+    "L'autruche",
+    "Le lama"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0295",
+   "texte": "Combien de jours compte le mois de février d'une année non bissextile ?",
+   "choix": [
+    "29",
+    "30",
+    "28",
+    "31"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "culture-generale-0296",
+   "texte": "Quel est le nom de l'institution qui rédige le dictionnaire de la langue française depuis 1635 ?",
+   "choix": [
+    "L'Académie française",
+    "La Sorbonne",
+    "Le Collège de France",
+    "L'Institut Pasteur"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0297",
+   "texte": "Combien de côtés a un pentagone ?",
+   "choix": [
+    "6",
+    "7",
+    "8",
+    "5"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0298",
+   "texte": "Quelle mer borde la côte de Marseille ?",
+   "choix": [
+    "La Manche",
+    "La Méditerranée",
+    "La mer du Nord",
+    "La mer Baltique"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "culture-generale-0299",
+   "texte": "Quel est le nom du mathématicien français connu pour son « dernier théorème » démontré seulement en 1994 ?",
+   "choix": [
+    "Pierre de Fermat",
+    "Blaise Pascal",
+    "Évariste Galois",
+    "Henri Poincaré"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "culture-generale-0300",
+   "texte": "Quelle est la capitale de l'Éthiopie ?",
+   "choix": [
+    "Asmara",
+    "Addis-Abeba",
+    "Nairobi",
+    "Khartoum"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  }
+ ]
+}

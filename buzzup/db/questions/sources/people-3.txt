@@ -1,0 +1,100 @@
+D|Quel est le nom complet du prince William depuis 2022 ?|William, prince de Galles|William, duc de Sussex|William, duc d'York|William, prince d'Édimbourg||2022
+D|Comment s'appelle la fille du prince William ?|Charlotte|Lilibet|Beatrice|Eugenie
+D|Comment s'appelle le plus jeune fils du prince William ?|Louis|Archie|George|Henry
+D|Quel titre portent Harry et Meghan ?|Duc et duchesse de Sussex|Duc et duchesse de Cambridge|Duc et duchesse d'York|Duc et duchesse de Kent
+D|Dans quel pays vivent Harry et Meghan depuis 2020 ?|Les États-Unis (Californie)|Le Canada|Le Royaume-Uni|L'Australie||2020
+D|Quel était le nom de famille de jeune fille de Diana ?|Spencer|Windsor|Mountbatten|Middleton
+D|En quelle année Charles et Diana se sont-ils mariés ?|1981|1979|1985|1989
+D|Quel est le nom de la résidence royale écossaise où est morte Élisabeth II ?|Balmoral|Holyrood|Sandringham|Windsor||2022
+D|Quel est le prénom de l'époux d'Élisabeth II, mort en 2021 ?|Philip|Charles|Edward|Andrew||2021
+D|Quel roi règne sur l'Espagne depuis 2014 ?|Felipe VI|Juan Carlos Ier|Carlos IV|Alfonso XIV||2014
+D|Comment s'appelle l'héritière du trône d'Espagne ?|Leonor|Sofía|Letizia|Elena
+D|Quel roi règne sur le Danemark depuis 2024 ?|Frederik X|Christian X|Joachim Ier|Henrik II||2024
+D|Quel roi règne sur la Belgique depuis 2013 ?|Philippe|Albert II|Baudouin|Laurent||2013
+D|Comment s'appelle l'héritière du trône de Belgique ?|Élisabeth|Mathilde|Astrid|Éléonore
+D|Quel roi règne sur les Pays-Bas depuis 2013 ?|Willem-Alexander|Beatrix|Juliana|Claus||2013
+D|Quelle reine des Pays-Bas est d'origine argentine ?|Máxima|Beatrix|Juliana|Mathilde
+D|Quel souverain règne sur la Suède ?|Carl XVI Gustaf|Gustav VI Adolf|Victoria|Harald V||2025
+D|Quel souverain du Royaume-Uni a régné le plus longtemps après Élisabeth II ?|Victoria|George III|Henri III|Édouard III
+D|Combien d'enfants ont le prince Albert II de Monaco et la princesse Charlène ?|Deux (des jumeaux)|Un|Trois|Quatre
+D|Comment s'appellent les jumeaux de la famille princière de Monaco ?|Jacques et Gabriella|Pierre et Charlotte|Louis et Grace|Albert et Caroline
+D|Quelle fille de Caroline de Monaco est cavalière et ambassadrice Chanel ?|Charlotte Casiraghi|Alexandra de Hanovre|Pauline Ducruet|Camille Gottlieb
+D|Quelle mannequin a prêté ses traits au buste de Marianne en 2000 ?|Laetitia Casta|Inès de La Fressange|Sophie Marceau|Catherine Deneuve
+D|Quelle chanteuse a été le modèle du buste de Marianne en 1978 ?|Mireille Mathieu|Sylvie Vartan|Dalida|France Gall
+D|Quelle actrice a été en 1969 la première célébrité à servir de modèle au buste de Marianne ?|Brigitte Bardot|Catherine Deneuve|Michèle Morgan|Jeanne Moreau
+D|Quelle actrice a été le modèle du buste de Marianne en 1985 ?|Catherine Deneuve|Brigitte Bardot|Mireille Mathieu|Inès de La Fressange
+D|Quel était le vrai nom de Jean Gabin ?|Jean-Alexis Moncorgé|Jean Gabin Moreau|Jean-Pierre Gabin|Jean Mongabin
+D|Quel est le vrai nom de Bourvil ?|André Raimbourg|André Bourvil|Robert Raimbourg|Henri Bourvil
+D|Quel est le vrai nom de Coluche ?|Michel Colucci|Michel Coluchini|Marcel Colucci|Michel Colle
+D|Quel est le vrai nom de Fernandel ?|Fernand Contandin|Fernand Delon|Ferdinand Contandin|Fernand Dellan
+D|Quel est le vrai nom de Pierre Richard ?|Pierre Richard Defays|Pierre Richardin|Richard Pierreux|Pierre Defaure
+D|Quel est le vrai nom de Mylène Farmer ?|Mylène Gautier|Mylène Fermier|Marie-Hélène Farmer|Mylène Gauthier
+D|Quel est le vrai nom de Patrick Bruel ?|Patrick Benguigui|Patrick Bruelle|Patrick Bensoussan|Patrick Bruehl
+D|Quel est le vrai nom de Renaud ?|Renaud Séchan|Renaud Sechaud|Renaud Seguin|Renaud Séchard
+D|Quel est le vrai nom de Dany Boon ?|Daniel Hamidou|Daniel Bounoua|Dany Boonen|Daniel Bonheur
+D|Quel est le vrai nom de Kad Merad ?|Kaddour Merad|Kader Merad|Kamel Merad|Karim Merad
+D|Quel est le vrai nom de Jean Reno ?|Juan Moreno y Herrera-Jiménez|Jean Renaud|Juan Reno Martinez|Jean Moreno
+D|Quel est le vrai nom de Yves Montand ?|Ivo Livi|Yves Montanari|Ivo Montand|Yvan Livi
+D|Quel est le vrai nom de Johnny Depp ?|John Christopher Depp II|Johnny Deppard|Jonathan Depp|John Depp Wilson
+D|Quel est le vrai nom de Whoopi Goldberg ?|Caryn Johnson|Whitney Goldberg|Carrie Jones|Caryn Goldberg
+D|Quel est le vrai nom de Natalie Portman ?|Natalie Hershlag|Natalie Portmann|Natasha Hershlag|Nathalie Porter
+D|Quel est le vrai nom de Tom Cruise ?|Thomas Cruise Mapother IV|Thomas Cruz|Tom Mapother Cruise|Thomas Crews
+D|Quel est le vrai nom de Michael Caine ?|Maurice Micklewhite|Michael White|Maurice Caine|Michael Mickle
+D|Quel est le vrai nom de Marilyn Monroe ?|Norma Jeane Mortenson|Marilyn Baker|Norma Monroe|Jeane Monroe
+D|Quel acteur américain est le neveu de Francis Ford Coppola ?|Nicolas Cage|Jason Schwartzman|Sofia Coppola|Robert Schwartzman
+D|Quel était le métier d'Harrison Ford avant de percer comme acteur ?|Charpentier|Boulanger|Mécanicien|Pilote de ligne
+D|Quel acteur américain a été gouverneur de Californie de 2003 à 2011 ?|Arnold Schwarzenegger|Clint Eastwood|Kevin Costner|Sylvester Stallone
+D|Quel acteur américain a été maire de Carmel-by-the-Sea ?|Clint Eastwood|Kevin Costner|Robert Redford|Gene Hackman
+D|Quel acteur a reçu le plus d'Oscars d'interprétation chez les hommes ?|Daniel Day-Lewis|Jack Nicholson|Marlon Brando|Tom Hanks
+D|Quelle actrice détient le record de nominations aux Oscars ?|Meryl Streep|Katharine Hepburn|Bette Davis|Cate Blanchett
+D|Quel acteur a reçu l'Oscar à titre posthume pour « The Dark Knight » ?|Heath Ledger|Peter Finch|James Dean|Chadwick Boseman
+D|Quel acteur de « Black Panther » est mort en 2020 ?|Chadwick Boseman|Michael B. Jordan|Daniel Kaluuya|Winston Duke||2020
+D|Quel acteur de « Fast and Furious » est mort dans un accident de voiture en 2013 ?|Paul Walker|Vin Diesel|Tyrese Gibson|Sung Kang||2013
+D|Quel est le nom de la fille de Paul Walker, mannequin ?|Meadow|Hailey|Kaia|Lila
+D|Quelle mannequin est la fille de Cindy Crawford ?|Kaia Gerber|Gigi Hadid|Bella Hadid|Lily-Rose Depp
+D|Quelle actrice franco-américaine est la fille de Johnny Depp et Vanessa Paradis ?|Lily-Rose Depp|Lou Doillon|Kaia Gerber|Ella Purnell
+D|Dans quelle série d'HBO de 2023 Lily-Rose Depp a-t-elle joué avec The Weeknd ?|The Idol|Euphoria|Succession|The Last of Us||2023
+D|Quelle sœur de Kim Kardashian a fondé « Kylie Cosmetics » ?|Kylie Jenner|Kendall Jenner|Khloé Kardashian|Kourtney Kardashian
+D|Quel champion olympique du décathlon en 1976 est le parent de Kendall et Kylie Jenner ?|Caitlyn Jenner|Carl Lewis|Daley Thompson|Mark Spitz
+D|Quel rappeur a été marié à Kim Kardashian de 2014 à 2022 ?|Kanye West|Drake|Travis Scott|Tyga||2022
+D|Combien d'enfants ont Kim Kardashian et Kanye West ?|Quatre|Deux|Trois|Cinq
+D|Quel acteur a été marié à Jennifer Aniston de 2000 à 2005 ?|Brad Pitt|Justin Theroux|David Schwimmer|Matthew Perry
+D|Quelle avocate a épousé George Clooney en 2014 ?|Amal Clooney|Stacy Keibler|Sandra Bullock|Julia Roberts||2014
+D|Dans quel pays européen George Clooney a-t-il une célèbre villa au bord d'un lac ?|L'Italie (lac de Côme)|La Suisse (lac Léman)|L'Autriche|La France (lac d'Annecy)
+D|Quel acteur hollywoodien est associé au domaine viticole de Miraval, en Provence ?|Brad Pitt|George Clooney|Johnny Depp|Leonardo DiCaprio
+D|Quelle actrice a été l'épouse de Benjamin Biolay de 2002 à 2009 ?|Chiara Mastroianni|Vanessa Paradis|Charlotte Gainsbourg|Keren Ann
+D|Quelle actrice est la fille de Catherine Deneuve et Marcello Mastroianni ?|Chiara Mastroianni|Eva Green|Léa Seydoux|Clotilde Courau
+D|Quelle actrice est la fille de Marlène Jobert ?|Eva Green|Léa Seydoux|Chiara Mastroianni|Sara Forestier
+D|Quel lien Léa Seydoux a-t-elle avec le groupe Pathé ?|Elle est la petite-fille de son président|Elle est la fille de son fondateur|Elle est la nièce du patron de Gaumont|Aucun lien
+D|Quel chanteur est le fils de Julio Iglesias ?|Enrique Iglesias|Luis Fonsi|Alejandro Sanz|Ricky Martin
+D|Quelle journaliste est la nièce de Michel Drucker ?|Marie Drucker|Anne-Claire Coudray|Léa Salamé|Laurence Ferrari
+D|Quelle journaliste présente le 20 heures de France 2 depuis septembre 2025 ?|Léa Salamé|Anne-Sophie Lapix|Laurent Delahousse|Marie-Sophie Lacarrau||2025
+D|Quel journaliste présente le 20 heures de TF1 en semaine depuis 2012 ?|Gilles Bouleau|Anne-Claire Coudray|Julien Arnaud|Jacques Legros||2025
+D|Qui a créé l'émission « Les Grosses Têtes » en 1977 ?|Philippe Bouvard|Jacques Martin|Laurent Ruquier|Guy Lux
+D|Quel animateur a créé « L'École des fans » ?|Jacques Martin|Michel Drucker|Pascal Sevran|Guy Lux
+D|Quel animateur présentait « Questions pour un champion » de 1988 à 2015 ?|Julien Lepers|Samuel Étienne|Nagui|Pierre Bellemare||2015
+D|Quel animateur présente « Questions pour un champion » depuis 2016 ?|Samuel Étienne|Julien Lepers|Cyril Féraud|Laurent Romejko||2025
+D|Quel animateur présente « Slam » et « Duels en familles » ?|Cyril Féraud|Laurent Romejko|Nagui|Jean-Luc Reichmann
+D|Quelle animatrice présentait « Le Maillon faible » sur TF1 ?|Laurence Boccolini|Évelyne Thomas|Flavie Flament|Sophie Davant
+D|Quel est le nom du célèbre « maître du jeu » de « Fort Boyard » ?|Le Père Fouras|La Boule|Félindra|Passe-Partout
+D|Quel est le vrai nom de Mister V ?|Yvick Letexier|Victor Martin|Yvan Vernet|Vincent Letellier
+D|Quel est le vrai nom de Cyprien ?|Cyprien Iov|Cyprien Lemaire|Cyprien Dubois|Cyprien Lovato
+D|Quel est le vrai nom de Norman (Norman fait des vidéos) ?|Norman Thavaud|Norman Thibaud|Norman Thevenot|Norman Tardieu
+D|Quel est le vrai nom de Black M ?|Alpha Diallo|Mamadou Diallo|Alpha Barry|Moussa Diallo
+D|Quel est le vrai nom de Vald ?|Valentin Le Du|Valentin Dumas|Valérian Ledu|Valentin Lefort
+D|Quel est le vrai nom de Louane ?|Anne Peichert|Louane Emera|Louane Martin|Anne Emery
+D|Quel est le vrai nom d'Indila ?|Adila Sedraïa|Indila Benali|Adila Sedira|Lila Sedraoui
+D|Quel est le vrai nom de Zaz ?|Isabelle Geffroy|Isabelle Zazou|Zazie Geffroy|Isabelle Garnier
+D|Quel est le vrai nom de Zazie ?|Isabelle de Truchis de Varennes|Isabelle Geffroy|Zazie Duval|Isabelle Truchet
+D|Quel est le vrai nom de Pomme ?|Claire Pommet|Pauline Pommier|Claire Pomeroy|Camille Pommet
+D|Quel est le vrai nom d'Amir ?|Amir Haddad|Amir Hamdi|Amir Sabbagh|Amir Halimi
+D|Quel est le vrai nom de Slimane ?|Slimane Nebchi|Slimane Benali|Slimane Nachi|Slimane Hamdi
+D|Quels sont les noms de scène des deux frères du groupe PNL ?|Ademo et N.O.S|Ademo et Nekfeu|N.O.S et Ninho|Ademo et Sofiane
+D|Quel est le vrai nom de Ninho ?|William Nzobazola|William Nzinga|Ninho Mbappé|Willy Nzobazola
+D|Quel animateur a présenté « Qui veut gagner des millions ? » sur TF1 à partir de 2000 ?|Jean-Pierre Foucault|Jean-Luc Reichmann|Christophe Dechavanne|Arthur
+D|Quel animateur a présenté « Ça se discute » sur France 2 ?|Jean-Luc Delarue|Marc-Olivier Fogiel|Thierry Ardisson|Mireille Dumas
+D|Quel est le vrai nom d'Aya Nakamura ?|Aya Danioko|Aya Diakité|Aya Nakamoto|Aya Sangaré
+D|Quel est le vrai nom de Christine and the Queens (Chris) ?|Héloïse Letissier|Christine Letissier|Héloïse Lefèvre|Chris Lemoine
+D|Quel est le vrai nom de Jain ?|Jeanne Galice|Jeanne Jain|Jane Gallice|Jeanne Gallois
+D|Quel est le nom de famille des frères Bigflo et Oli ?|Ordonez|Martinez|Garcia|Lopez
+D|Quel groupe de rap Gims a-t-il fondé avant sa carrière solo ?|La Sexion d'Assaut|Le 113|IAM|Bisso Na Bisso

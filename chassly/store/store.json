@@ -1,0 +1,224 @@
+{
+  "langue": "fr-FR",
+  "identifiant": "fr.techview.chassly",
+  "nom": "Chassly",
+  "sousTitre": "Abonnements sous contrôle",
+  "descriptionCourte": "Vos abonnements, leur coût réel, et un rappel avant chaque prélèvement.",
+  "description": "Simple, rapide, toujours avec vous. Streaming, musique, box, forfait mobile, salle de sport… Chassly rassemble tous vos abonnements et vous montre ce qu'ils vous coûtent vraiment, par mois et par an.\n\nAJOUTEZ VOS ABONNEMENTS EN QUELQUES SECONDES\n• Choisissez dans le catalogue des services connus, le prix habituel est déjà rempli\n• Ou ajoutez n'importe quel abonnement à la main\n• Premium : importez le relevé CSV de votre banque, Chassly repère les prélèvements récurrents\n\nSACHEZ OÙ PART VOTRE ARGENT\n• Total mensuel et annuel\n• Répartition par catégorie\n• Les prochaines échéances et les fins d'essai gratuit\n\nNE PAYEZ PLUS POUR RIEN\n• Rappel par e-mail avant chaque prélèvement et chaque fin d'essai\n• Lien direct vers la page de résiliation du service\n• Premium : lettre de résiliation prête à envoyer, en PDF\n\nGRATUIT OU PREMIUM\nL'offre Gratuite suit jusqu'à 8 abonnements, avec un bandeau publicitaire discret. Premium (1,99 € par mois ou 14,99 € par an, 7 jours d'essai) : abonnements illimités, import de relevé, lettre de résiliation, délai de rappel réglable, sans publicité.\n\nVOS DONNÉES\nChassly ne se connecte jamais à votre banque : le relevé importé est lu puis oublié, jamais conservé. Vos données ne sont pas revendues, et vous pouvez supprimer votre compte à tout moment depuis l'app.",
+  "motsCles": [
+    "abonnement",
+    "budget",
+    "dépenses",
+    "prélèvement",
+    "résiliation",
+    "streaming",
+    "rappel",
+    "essai gratuit",
+    "économies"
+  ],
+  "textePromo": "Découvrez combien vos abonnements vous coûtent vraiment par an, et soyez prévenu avant chaque prélèvement.",
+  "nouveautes": "Première version d'Chassly.",
+  "categorie": "finance",
+  "categorie2": "productivite",
+  "appareils": "iphone-ipad",
+  "prix": "gratuit",
+  "editeur": {
+    "nom": "⟦Ton nom ou ta société⟧",
+    "email": "⟦contact@ton-domaine.fr⟧",
+    "site": "",
+    "telephone": "",
+    "adresse": "⟦Adresse postale⟧",
+    "pays": "France"
+  },
+  "copyright": "2026 ⟦Ton nom ou ta société⟧",
+  "urls": {
+    "app": "⟦https://chassly.onrender.com⟧",
+    "marketing": ""
+  },
+  "soustraitants": [
+    {
+      "nom": "Render",
+      "role": "hébergement de l'app",
+      "pays": "⟦États-Unis (serveurs dans l’Union européenne, région Francfort)⟧"
+    },
+    {
+      "nom": "Neon",
+      "role": "base de données de l'app",
+      "pays": "⟦États-Unis (serveurs dans l’Union européenne, région Francfort)⟧"
+    },
+    {
+      "nom": "Brevo",
+      "role": "envoi des e-mails de rappel (votre adresse e-mail et le nom de l'abonnement concerné)",
+      "pays": "France (Union européenne)"
+    }
+  ],
+  "public": {
+    "age": "18+",
+    "enfants": false
+  },
+  "contenu": {
+    "violence": false,
+    "peur": false,
+    "sexe": false,
+    "langage": false,
+    "drogues": false,
+    "jeuxArgent": false,
+    "medical": false,
+    "contenusPartages": false,
+    "messagerie": false,
+    "positionPartagee": false,
+    "navigateurWeb": false
+  },
+  "donnees": [
+    {
+      "type": "finances",
+      "pourquoi": "vos abonnements suivis : nom, montant, périodicité, échéances, fins d'essai",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": false,
+      "conservation": "tant que le compte existe ; supprimés avec le compte"
+    },
+    {
+      "type": "email",
+      "pourquoi": "les rappels avant chaque prélèvement et fin d'essai",
+      "finalites": [
+        "fonctionnement",
+        "communications"
+      ],
+      "facultatif": false,
+      "conservation": "jusqu'à la suppression du compte"
+    },
+    {
+      "type": "fichiers",
+      "pourquoi": "le relevé bancaire CSV importé (Premium), lu en mémoire puis oublié : seul le nombre de lignes et d'abonnements trouvés est gardé",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": true,
+      "conservation": "jamais conservé (trace de l'import : 12 mois)"
+    }
+  ],
+  "pub": {
+    "admob": true,
+    "personnalisee": false
+  },
+  "revue": {
+    "compteDemo": "demo@chassly.fr",
+    "notes": "Chassly aide à suivre ses abonnements (streaming, box, téléphone, sport…) : coût mensuel et annuel, rappels par e-mail avant chaque prélèvement, liens et lettre de résiliation. L'app ne se connecte à aucune banque : l'import de relevé (Premium) lit un fichier CSV choisi par l'utilisateur. Le compte de démonstration contient déjà des abonnements.",
+    "contact": {
+      "prenom": "⟦Prénom⟧",
+      "nom": "⟦Nom⟧",
+      "telephone": "⟦+33 6 00 00 00 00⟧",
+      "email": "⟦contact@ton-domaine.fr⟧"
+    }
+  },
+  "captures": {
+    "offre": "premium",
+    "donnees": [
+      {
+        "methode": "POST",
+        "chemin": "/api/abonnements",
+        "corps": {
+          "libelle": "Plateforme vidéo",
+          "categorie": "video",
+          "montant": "13,49",
+          "periodicite": "mensuelle",
+          "prochaine_echeance": "{{jour+3}}"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/abonnements",
+        "corps": {
+          "libelle": "Musique en ligne",
+          "categorie": "musique",
+          "montant": "11,99",
+          "periodicite": "mensuelle",
+          "prochaine_echeance": "{{jour+9}}"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/abonnements",
+        "corps": {
+          "libelle": "Box internet",
+          "categorie": "box_internet",
+          "montant": "29,99",
+          "periodicite": "mensuelle",
+          "prochaine_echeance": "{{jour+12}}"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/abonnements",
+        "corps": {
+          "libelle": "Forfait mobile",
+          "categorie": "telephone",
+          "montant": "9,99",
+          "periodicite": "mensuelle",
+          "prochaine_echeance": "{{jour+18}}"
+        }
+      },
+      {
+        "garder": "sport",
+        "methode": "POST",
+        "chemin": "/api/abonnements",
+        "corps": {
+          "libelle": "Salle de sport",
+          "categorie": "sport",
+          "montant": "34,90",
+          "periodicite": "mensuelle",
+          "prochaine_echeance": "{{jour+5}}"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/abonnements",
+        "corps": {
+          "libelle": "Journal en ligne",
+          "categorie": "presse",
+          "montant": "1",
+          "periodicite": "mensuelle",
+          "prochaine_echeance": "{{jour+6}}",
+          "essai_fin": "{{jour+6}}"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/abonnements",
+        "corps": {
+          "libelle": "Stockage en ligne",
+          "categorie": "cloud",
+          "montant": "29,99",
+          "periodicite": "annuelle",
+          "prochaine_echeance": "{{jour+140}}"
+        }
+      }
+    ],
+    "ecrans": [
+      {
+        "route": "#/accueil",
+        "legende": "Ce que vos abonnements coûtent vraiment"
+      },
+      {
+        "route": "#/abonnements",
+        "legende": "Toutes vos échéances, au même endroit"
+      },
+      {
+        "route": "#/ajouter",
+        "legende": "Ajoutés en quelques secondes"
+      },
+      {
+        "route": "#/abonnements/{{sport.abonnement.id}}/resilier",
+        "legende": "Résiliez sans chercher"
+      },
+      {
+        "route": "#/abonnement",
+        "legende": "7 jours de Premium offerts",
+        "compte": "gratuit"
+      }
+    ]
+  },
+  "$kit": "Fiche des stores de l'app (KIT.md § 18). Claude la remplit avec l'app ; tu la relis. « node outils/store-app.js » génère tout le reste du dossier store/ et les pages publiques, « node outils/store-visuels.js postgres://…/postgres » les visuels."
+}

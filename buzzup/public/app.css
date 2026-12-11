@@ -1,0 +1,143 @@
+/* app.css — mise en page des écrans de jeu de Buzzup (hôte et joueurs). Uniquement les jetons d'univers.css (règle 24). */
+
+/* Code du salon et QR */
+.salon-code { text-align: center; }
+.salon-code .code-grand { display: block; font-size: calc(var(--t-grand-titre) * 2.4); font-weight: 800; letter-spacing: 0.18em; line-height: 1.05;
+  color: var(--primaire); font-variant-numeric: tabular-nums; margin: var(--e2) 0; }
+.salon-code > .qr { display: block; width: 168px; height: 168px; margin: var(--e3) auto; padding: var(--e2); background: var(--carte); color: var(--texte); border-radius: var(--rayon-champ); }
+.qr svg { width: 100%; height: 100%; display: block; padding: 0; }
+.qr .qr-fond { fill: var(--carte); }
+.qr .qr-modules { fill: var(--texte); }
+.salon-lien { word-break: break-all; }
+
+/* Joueurs du salon */
+.joueurs { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: var(--e3); margin: 0 0 var(--e4); padding: 0; list-style: none; }
+.joueurs li { text-align: center; font-size: var(--t-petit); font-weight: 600; }
+.joueurs button { all: unset; cursor: pointer; display: block; width: 100%; min-height: 44px; border-radius: var(--rayon-champ); }
+.joueurs button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.joueur-avatar, .classe-avatar, .marche-avatar { font-style: normal; line-height: 1; }
+.joueur-avatar { display: grid; place-items: center; width: 58px; height: 58px; margin: 0 auto var(--e1); border-radius: 50%; font-size: 30px;
+  background: var(--degrade-teinte); border: 3px solid var(--accent); }
+.joueur-hote .joueur-avatar { border-color: var(--primaire); }
+.joueur-arrive { animation: arrive var(--duree) var(--courbe) both; }
+@keyframes arrive { from { transform: scale(0.6); opacity: 0; } }
+
+/* Équipes : 4 couleurs prises dans la palette */
+.equipe-1 { background: var(--primaire); color: var(--sur-primaire); }
+.equipe-2 { background: var(--succes); color: var(--sur-primaire); }
+.equipe-3 { background: var(--alerte); color: var(--sur-primaire); }
+.equipe-4 { background: var(--texte); color: var(--carte); }
+.equipes { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: var(--e3); margin: var(--e3) 0 var(--e4); }
+.equipe { display: flex; flex-direction: column; gap: 2px; border-top: 6px solid var(--bordure); }
+.equipe-fond-1 { border-top-color: var(--primaire); }
+.equipe-fond-2 { border-top-color: var(--succes); }
+.equipe-fond-3 { border-top-color: var(--alerte); }
+.equipe-fond-4 { border-top-color: var(--texte); }
+.equipe-rang { font-size: var(--t-petit); color: var(--doux); font-weight: 700; }
+.colonnes-equipes { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--e3); }
+.colonnes-equipes h3 { margin: 0 0 var(--e2); }
+
+/* Question */
+.question-haut { display: flex; align-items: center; justify-content: space-between; gap: var(--e2); }
+.chrono { font-weight: 800; font-size: var(--t-titre); font-variant-numeric: tabular-nums; color: var(--primaire); }
+.chrono-barre { height: 12px; }
+.question-texte { font-size: calc(var(--t-titre) * 1.25); line-height: 1.3; margin: var(--e3) 0 var(--e4); }
+.compteur-reponses { text-align: center; color: var(--doux); font-weight: 600; }
+
+/* Réponses A B C D : grandes, faciles à toucher */
+.reponses { display: grid; grid-template-columns: 1fr; gap: var(--e3); margin: 0 0 var(--e4); }
+@media (min-width: 640px) { .reponses { grid-template-columns: 1fr 1fr; } }
+.reponse { display: flex; align-items: center; gap: var(--e3); min-height: 64px; padding: var(--e3) var(--e4); border: 0; border-radius: var(--rayon);
+  font: inherit; font-size: var(--t-titre); font-weight: 700; text-align: left; color: var(--sur-primaire); box-shadow:var(--ombre);
+  transition: transform var(--duree) var(--courbe), opacity var(--duree); }
+button.reponse { cursor: pointer; }
+button.reponse:active { transform: scale(0.97); }
+.rep-0 { background: var(--primaire); }
+.rep-1 { background: var(--succes); }
+.rep-2 { background: var(--alerte); }
+.rep-3 { background: var(--texte); }
+.rep-lettre { display: grid; place-items: center; flex: none; width: 36px; height: 36px; border-radius: 50%; background: var(--carte); color: var(--texte); font-weight: 800; }
+.rep-texte { flex: 1; }
+.rep-moi { font-size: var(--t-petit); font-weight: 700; background: var(--carte); color: var(--texte); border-radius: var(--rayon-pastille); padding: 2px var(--e2); }
+.rep-fausse { opacity: 0.4; }
+.rep-bonne { transform: scale(1.02); outline: 5px solid var(--succes); outline-offset: 3px; box-shadow:var(--ombre-forte); }
+.rep-bonne .rep-lettre::after { content: "✓"; }
+.rep-bonne .rep-lettre { font-size: 0; }
+.rep-bonne .rep-lettre::after { font-size: var(--t-titre); }
+
+/* Buzzer */
+.buzzer { display: grid; place-items: center; width: min(70vw, 240px); aspect-ratio: 1; margin: var(--e4) auto; border: 0; border-radius: 50%;
+  background: var(--degrade-primaire); color: var(--sur-primaire); font: inherit; font-size: calc(var(--t-grand-titre) * 1.1); font-weight: 800;
+  box-shadow:var(--btn-ombre); outline: 10px solid var(--teinte); cursor: pointer; transition: transform var(--duree) var(--courbe); }
+.buzzer:active { transform: scale(0.94); }
+.buzzer[disabled] { opacity: 0.45; cursor: default; }
+.buzz-annonce { text-align: center; font-size: var(--t-titre); font-weight: 700; }
+
+/* Retour après réponse */
+.verdict { text-align: center; padding: var(--e4); }
+.verdict .chiffre-cle { margin: var(--e2) 0; }
+.verdict-juste .chiffre-cle { color: var(--succes); }
+.verdict-faux .chiffre-cle { color: var(--danger); }
+
+/* Classement animé */
+.classement { list-style: none; margin: 0 0 var(--e4); padding: 0; display: grid; gap: 6px; }
+.classement li { background: var(--carte); border-radius: var(--rayon-champ); padding: var(--e2) var(--e3); box-shadow:var(--ombre); }
+.classe-glisse { transition: transform 400ms var(--courbe); }
+.classe-rang { flex: none; width: 28px; font-weight: 800; color: var(--doux); text-align: center; }
+.classe-avatar { font-size: 26px; flex: none; }
+.classe-score { font-weight: 800; font-variant-numeric: tabular-nums; }
+.classe-gain { font-size: var(--t-petit); font-weight: 700; color: var(--succes); }
+.classe-perte { color: var(--danger); }
+.classe-moi { outline: 3px solid var(--accent); }
+.classement .pastille { font-size: 12px; }
+
+/* Podium */
+.podium { display: grid; grid-template-columns: 1fr 1fr 1fr; align-items: end; gap: var(--e2); margin: var(--e4) 0; }
+.marche { display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; animation: monte var(--duree) var(--courbe) both; }
+.marche-1 { animation-delay: 300ms; }
+.marche-3 { animation-delay: 100ms; }
+@keyframes monte { from { transform: translateY(24px); opacity: 0; } }
+.marche-avatar { font-size: 44px; }
+.marche-1 .marche-avatar { font-size: 58px; }
+.marche-socle { display: grid; place-items: center; width: 100%; margin-top: var(--e1); border-radius: var(--rayon-champ) var(--rayon-champ) 0 0;
+  background: var(--teinte); color: var(--texte); font-size: var(--t-grand-titre); font-weight: 800; }
+.marche-1 .marche-socle { height: 120px; background: var(--couleur-3); }
+.marche-2 .marche-socle { height: 90px; }
+.marche-3 .marche-socle { height: 64px; background: var(--couleur-2); }
+.gagnante { font-size: var(--t-titre); }
+
+/* Accueil : cartes des dernières parties dans .photos */
+.photos .partie-tuile { display: flex; flex-direction: column; justify-content: flex-end; padding: var(--e2) var(--e3); color: var(--texte); text-decoration: none; background: var(--degrade-teinte); }
+.photos .partie-tuile:first-child { background: var(--couleur-3); }
+.partie-tuile .tuile-avatars { font-size: 24px; letter-spacing: 2px; }
+.partie-tuile:first-child .tuile-avatars { font-size: 40px; }
+.partie-tuile strong { font-size: var(--t-petit); line-height: 1.2; }
+.partie-tuile span.doux { font-size: 12.5px; }
+.cercles .verrou i { opacity: 0.55; }
+
+/* Thèmes (packs) */
+.themes { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--e3); }
+.theme-icone { font-size: 34px; display: block; line-height: 1.1; margin-bottom: var(--e1); }
+.choix-quiz { display: grid; gap: var(--e2); margin: 0 0 var(--e4); }
+.choix-quiz label { display: flex; align-items: center; gap: var(--e3); min-height: 52px; padding: var(--e2) var(--e3); border-radius: var(--rayon-champ); background: var(--carte); box-shadow:var(--ombre); cursor: pointer; }
+.choix-quiz input { width: 20px; height: 20px; accent-color: var(--accent); }
+.choix-quiz .pousse { flex: 1; }
+
+/* Éditeur de question */
+.choix-edition { display: grid; gap: var(--e2); margin: 0 0 var(--e3); }
+.choix-edition .ligne { gap: var(--e2); }
+.choix-edition input[type=radio] { width: 22px; height: 22px; accent-color: var(--succes); flex: none; }
+.question-carte .rep-bonne-texte { color: var(--succes); font-weight: 700; }
+
+/* Page des joueurs */
+.jouer-pseudo-avatars { display: grid; grid-template-columns: repeat(6, 1fr); gap: var(--e2); margin: 0 0 var(--e4); }
+.jouer-pseudo-avatars button { min-height: 48px; border: 0; border-radius: var(--rayon-champ); background: var(--champ-fond); font-size: 26px; cursor: pointer; }
+.jouer-pseudo-avatars [aria-pressed="true"] { background: var(--teinte); outline: 3px solid var(--accent); }
+.champ-code input { font-size: calc(var(--t-grand-titre) * 1.2); font-weight: 800; letter-spacing: 0.3em; text-align: center; font-variant-numeric: tabular-nums; }
+.attente-moi { text-align: center; }
+.attente-moi .joueur-avatar { width: 92px; height: 92px; font-size: 52px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .joueur-arrive, .marche { animation: none; }
+  .classe-glisse, .reponse, .buzzer { transition: none; }
+}

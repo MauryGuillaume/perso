@@ -1,0 +1,100 @@
+F|Quel est le nom du sorcier à lunettes créé par J. K. Rowling ?|Harry Potter|Merlin|Gandalf|Dumbledore
+F|Dans « Le Roi Lion », comment s'appelle le jeune lion héros du film ?|Simba|Mufasa|Scar|Nala
+F|Quel acteur incarne Jack dans « Titanic » (1997) ?|Leonardo DiCaprio|Brad Pitt|Matt Damon|Johnny Depp
+F|Quel est le nom du cow-boy dans « Toy Story » ?|Woody|Buzz|Rex|Jessie
+F|Dans « La Reine des neiges », comment s'appelle le bonhomme de neige ?|Olaf|Sven|Kristoff|Hans
+F|Quel extraterrestre veut « téléphoner maison » ?|E.T.|Alf|Stitch|Yoda
+F|Quel super-héros porte une cape et vient de la planète Krypton ?|Superman|Batman|Spider-Man|Iron Man
+F|Dans quelle ville se déroule principalement « Ratatouille » ?|Paris|Lyon|Marseille|Rome
+F|Quel petit poisson orange cherche son père dans un film Pixar ?|Nemo|Dory|Marin|Bubulle
+F|Quel est le nom de l'ogre vert de DreamWorks ?|Shrek|Hulk|Grinch|Fiona
+F|Quel personnage dit « Je suis ton père » dans « Star Wars » ?|Dark Vador|Obi-Wan Kenobi|Yoda|L'Empereur
+F|Quel super-héros est surnommé « l'homme-araignée » ?|Spider-Man|Ant-Man|Batman|Daredevil
+F|Comment s'appelle la souris la plus célèbre de Disney ?|Mickey|Minnie|Jerry|Speedy
+F|Dans « Le Livre de la jungle », comment s'appelle le petit garçon ?|Mowgli|Tarzan|Bagheera|Baloo
+F|Quel dinosaure est le plus célèbre de « Jurassic Park » ?|Le tyrannosaure|Le stégosaure|Le diplodocus|Le ptérodactyle
+F|Dans « Aladdin », quel personnage sort de la lampe ?|Le génie|Jafar|Abu|Iago
+F|Comment s'appellent les petits personnages jaunes de « Moi, moche et méchant » ?|Les Minions|Les Schtroumpfs|Les Oompa-Loompas|Les Lapins crétins
+F|Quel est le nom du célèbre agent secret 007 ?|James Bond|Jason Bourne|Ethan Hunt|Jack Ryan
+F|Dans quel film un requin terrorise-t-il la station balnéaire d'Amity ?|Les Dents de la mer|Abyss|Le Grand Bleu|En eaux troubles
+F|Quelle princesse Disney perd sa pantoufle de verre ?|Cendrillon|Blanche-Neige|Aurore|Belle
+F|Quel héros de Disney a une queue de poisson et rêve de vivre sur terre ?|Ariel|Vaiana|Raiponce|Pocahontas
+F|Dans « Les Indestructibles », quel est le nom de famille des héros ?|Parr|Smith|Incredible|Hero
+F|Quelle est la couleur du sabre laser de Dark Vador ?|Rouge|Bleu|Vert|Violet
+F|Quel personnage est un archéologue aventurier au chapeau et au fouet ?|Indiana Jones|Lara Croft|Allan Quatermain|Benjamin Gates
+F|Qui est le meilleur ami de Shrek, un âne bavard ?|L'Âne|Le Chat Potté|Pinocchio|Ti-Biscuit
+F|Comment s'appelle le chien dans « La Belle et le Clochard » ?|Clochard|Pongo|Rantanplan|Pluto
+F|Quel film d'animation raconte l'histoire d'un robot qui nettoie la Terre ?|WALL-E|Robots|Big Hero 6|Le Géant de fer
+F|Dans « Harry Potter », quel est le nom de l'école de sorcellerie ?|Poudlard|Beauxbâtons|Durmstrang|Ilvermorny
+F|Quelle actrice joue Hermione dans les films « Harry Potter » ?|Emma Watson|Emma Stone|Keira Knightley|Natalie Portman
+F|Quel panda maladroit devient maître du kung-fu chez DreamWorks ?|Po|Shifu|Tigresse|Oogway
+F|Dans quel film d'animation une jeune fille a-t-elle de très longs cheveux magiques ?|Raiponce|Rebelle|Encanto|Coco
+F|Quel super-héros vert devient énorme quand il se met en colère ?|Hulk|Shrek|Groot|Thanos
+F|Comment s'appelle le chat orange paresseux qui adore les lasagnes ?|Garfield|Grosminet|Tom|Félix
+F|Quel film met en scène des jouets qui prennent vie quand les humains s'absentent ?|Toy Story|Small Soldiers|Les Mondes de Ralph|Monstres & Cie
+F|Quel est le nom de la jeune fille qui part au Pays des merveilles ?|Alice|Wendy|Dorothy|Lucy
+F|Dans « Peter Pan », comment s'appelle la petite fée ?|Fée Clochette|Marraine la bonne fée|Flora|Bella
+F|Quel acteur joue Jack Sparrow dans « Pirates des Caraïbes » ?|Johnny Depp|Orlando Bloom|Geoffrey Rush|Hugh Jackman
+F|Quel est le métier de Ratatouille, le rat de Pixar ?|Cuisinier|Musicien|Peintre|Détective
+F|Dans « Monstres & Cie », comment s'appelle le grand monstre bleu à poils ?|Sulli|Bob|Randall|Bouh
+F|Quel est le prénom de la petite fille dans « Le Voyage de Chihiro » ?|Chihiro|Totoro|Ponyo|Kiki
+F|Quel animal est Bambi ?|Un faon|Un lapin|Un écureuil|Un renard
+F|Dans « Les 101 Dalmatiens », comment s'appelle la méchante ?|Cruella|Ursula|Maléfique|Médusa
+F|Quel personnage a un nez qui s'allonge quand il ment ?|Pinocchio|Gepetto|Jiminy Cricket|Peter Pan
+F|Quel film raconte l'histoire d'un homme qui ne vit que dans une émission de télé sans le savoir ?|The Truman Show|Matrix|Inception|Big Fish
+F|Dans quel film Tom Hanks dit-il « La vie, c'est comme une boîte de chocolats » ?|Forrest Gump|Big|Seul au monde|Philadelphia
+F|Comment s'appelle le panda maître du kung-fu chez DreamWorks ?|Po|Shifu|Tigresse|Oogway
+F|Quel est le nom de la petite sirène de Disney ?|Ariel|Elsa|Mulan|Jasmine
+F|Quel film met en scène un parc d'attractions peuplé de dinosaures ?|Jurassic Park|King Kong|Le Monde perdu de Sherlock|Godzilla
+F|Quel héros masqué protège Gotham City ?|Batman|Superman|Zorro|Le Frelon vert
+F|Qui est l'ennemi juré de Harry Potter ?|Voldemort|Drago Malefoy|Rogue|Sirius Black
+F|Comment s'appelle le dragon noir dans « Dragons » (2010) ?|Krokmou|Smaug|Mushu|Elliott
+F|Quelle comédie française raconte le séjour d'un directeur de poste muté dans le Nord ?|Bienvenue chez les Ch'tis|Les Visiteurs|Le Dîner de cons|Intouchables
+F|Quel acteur joue Driss dans « Intouchables » ?|Omar Sy|Jamel Debbouze|Gad Elmaleh|Kad Merad
+F|Dans « Les Visiteurs », quel est le nom du chevalier joué par Jean Reno ?|Godefroy de Montmirail|Jacquouille la Fripouille|Lancelot|Perceval
+F|Quel film d'animation Disney se déroule au Mexique pendant le jour des Morts ?|Coco|Encanto|Vaiana|Soul
+F|Quel personnage de Disney est une jeune Chinoise qui se déguise en homme pour partir à la guerre ?|Mulan|Pocahontas|Jasmine|Tiana
+F|Dans « La Belle et la Bête », comment s'appelle l'héroïne ?|Belle|Aurore|Blanche|Rose
+F|Quel acteur incarne Iron Man dans l'univers Marvel ?|Robert Downey Jr.|Chris Evans|Chris Hemsworth|Mark Ruffalo
+F|Quel est le nom du marteau de Thor ?|Mjöllnir|Excalibur|Stormbreaker|Gungnir
+F|Quel film d'animation montre les émotions dans la tête d'une petite fille, Riley ?|Vice-versa|Soul|Luca|En avant
+F|Quel est le nom du hobbit qui porte l'Anneau dans « Le Seigneur des anneaux » ?|Frodon|Bilbon|Sam|Pippin
+F|Quel petit personnage vert et sage enseigne la Force dans « Star Wars » ?|Yoda|Chewbacca|R2-D2|Jabba
+F|Quel robot doré parle plus de six millions de formes de communication dans « Star Wars » ?|C-3PO|R2-D2|BB-8|K-2SO
+F|Quel film met en scène des enfants qui découvrent un monde magique à travers une armoire ?|Le Monde de Narnia|Le Labyrinthe de Pan|Coraline|Hook
+F|Comment s'appelle la poupée blonde qui a eu son film en 2023 ?|Barbie|Polly Pocket|Bratz|Sindy
+F|Quel héros dit « Vers l'infini et au-delà ! » ?|Buzz l'Éclair|Woody|Superman|Captain Marvel
+F|Dans « Le Roi Lion », qui est le méchant oncle de Simba ?|Scar|Rafiki|Zazu|Shenzi
+F|Quelle actrice joue Mary Poppins dans le film de 1964 ?|Julie Andrews|Audrey Hepburn|Judy Garland|Emily Blunt
+F|Dans quel film un petit garçon oublié par sa famille défend-il sa maison contre des cambrioleurs ?|Maman, j'ai raté l'avion|Le Grinch|Beethoven|Richie Rich
+F|Qui chante « Libérée, délivrée » dans « La Reine des neiges » (version française) ?|Elsa|Anna|Olaf|Raiponce
+F|Quel est le nom du raton laveur dans « Les Gardiens de la Galaxie » ?|Rocket|Groot|Drax|Yondu
+F|Quel personnage est un arbre qui ne dit que « Je s'appelle Groot » ?|Groot|Sylvebarbe|Treebeard|Rocket
+F|Quel méchant de Marvel veut rassembler les Pierres d'Infinité ?|Thanos|Loki|Ultron|Le Bouffon vert
+F|Dans quel pays se déroule l'histoire de « Vaiana » ?|En Polynésie|À Hawaï|Au Japon|En Australie
+F|Quel acteur joue Rocky Balboa ?|Sylvester Stallone|Arnold Schwarzenegger|Bruce Willis|Jean-Claude Van Damme
+F|Quelle phrase célèbre prononce Terminator ?|« I'll be back »|« Hasta la vista, baby »|« Yippee-ki-yay »|« May the Force be with you »
+F|Quel film d'animation met en scène des animaux dans une ville moderne avec une lapine policière ?|Zootopie|Madagascar|Comme des bêtes|Tous en scène
+F|Quel est le nom du clown terrifiant de « Ça » ?|Grippe-Sou|Joker|Krusty|Ronald
+F|Comment s'appelle le vaisseau de Han Solo ?|Le Faucon Millenium|L'Étoile de la Mort|L'Enterprise|Le Nostromo
+F|Dans « Matrix », quelle pilule Neo choisit-il ?|La rouge|La bleue|La verte|La blanche
+F|Quel animal est Dumbo ?|Un éléphant|Un hippopotame|Un rhinocéros|Un mammouth
+F|Dans « Cars », comment s'appelle la voiture de course rouge ?|Flash McQueen|Martin|Doc Hudson|Sally
+F|Quel film raconte la rencontre entre un homme riche tétraplégique et son auxiliaire de vie ?|Intouchables|Le Fabuleux Destin d'Amélie Poulain|La Famille Bélier|Qu'est-ce qu'on a fait au Bon Dieu ?
+F|Comment s'appelle la petite fille qui vit avec son grand-père dans les montagnes suisses ?|Heidi|Annie|Matilda|Pollyanna
+F|Quel héros vit dans un ananas sous la mer ?|Bob l'éponge|Patrick|Nemo|Sébastien
+F|Quel film d'horreur de 1996 met en scène un tueur au masque blanc appelé Ghostface ?|Scream|Halloween|Vendredi 13|Les Griffes de la nuit
+F|Dans « Madagascar », quel animal est Alex ?|Un lion|Un zèbre|Une girafe|Un hippopotame
+F|Quel film Disney raconte l'histoire d'une famille colombienne aux pouvoirs magiques ?|Encanto|Coco|Vaiana|Wish
+F|Quel magicien est le directeur de Poudlard dans les premiers films ?|Albus Dumbledore|Severus Rogue|Gandalf|Merlin
+F|Quel est le nom du célèbre requin de Pixar dans « Le Monde de Nemo » qui ne mange plus de poissons ?|Bruce|Jaws|Requinou|Dory
+F|Quel personnage de Disney a un ami cricket nommé Jiminy ?|Pinocchio|Peter Pan|Aladdin|Hercule
+F|Dans « Spider-Man », qui est la tante de Peter Parker ?|Tante May|Tante Agathe|Tante Marge|Tante Pétunia
+F|Quel film d'animation japonais met en scène une grosse créature grise de la forêt ?|Mon voisin Totoro|Ponyo|Le Château ambulant|Princesse Mononoké
+F|Comment s'appelle le chien de Tintin ?|Milou|Idéfix|Rantanplan|Pif
+F|Quel est le nom du chat d'Alice au Pays des merveilles qui sourit ?|Le chat du Cheshire|Le chat botté|Le chat Lucifer|Figaro
+F|Quel acteur incarne Wolverine dans « X-Men » ?|Hugh Jackman|Ryan Reynolds|Patrick Stewart|Ian McKellen
+F|Dans quel film d'animation un poisson-clown cherche-t-il son fils ?|Le Monde de Nemo|Gang de requins|La Petite Sirène|Les Nouveaux Héros
+F|Quel réalisateur a signé « Les Dents de la mer » et « E.T. » ?|Steven Spielberg|George Lucas|James Cameron|Ridley Scott
+F|Quel film de 1997 raconte le naufrage d'un célèbre paquebot ?|Titanic|Poséidon|Le Grand Bleu|Waterworld
+F|Comment s'appelle le cowboy jouet dans « Toy Story » ?|Woody|Buzz|Jessie|Zig-Zag

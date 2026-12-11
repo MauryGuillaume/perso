@@ -277,6 +277,8 @@ function routes(r, app) {
     const u = await base.une('select mdp_hash from utilisateurs where id = $1', [ctx.utilisateur.id]);
     if (!(await verifier(String(ctx.corps.ancien || ''), u.mdp_hash))) throw erreur(400, 'Mot de passe actuel incorrect.');
     controlerMdp(ctx.corps.nouveau);
+    // confirmation facultative (fronts séparés, apps mobiles) ; quand elle est envoyée, elle doit être identique
+    if (ctx.corps.confirmation !== undefined && ctx.corps.confirmation !== ctx.corps.nouveau) throw erreur(400, 'Les deux nouveaux mots de passe ne correspondent pas.');
     if (ctx.corps.nouveau === ctx.corps.ancien) throw erreur(400, 'Le nouveau mot de passe doit être différent.');
     await base.requete('update utilisateurs set mdp_hash = $2, mdp_a_changer = false where id = $1', [ctx.utilisateur.id, await hacher(ctx.corps.nouveau)]);
     await base.requete('delete from sessions where utilisateur_id = $1', [ctx.utilisateur.id]);
@@ -313,4 +315,4 @@ async function nomApp(app) {
 
 module.exports = { auth, routes, hacher, verifier, controlerMdp, controlerEmail, mdpProvisoire, annoncerInstallation, installationAFaire,
   enregistrerReglage, nomApp, adminDefautActif, rolesDe, PUBLIC_UTILISATEUR, egal,
-  signerJeton, lireJeton, ouvrirJetons, renouvelerJetons, fermerJetons, verifierConnexion, bloque, noterEchec, ADMIN_DEFAUT };
+  signerJeton, lireJeton, ouvrirJetons, renouvelerJetons, fermerJetons, verifierConnexion, bloque, noterEchec, cookieSession, ADMIN_DEFAUT };

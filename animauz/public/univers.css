@@ -1,0 +1,98 @@
+/* univers.css — couleurs et ambiance de Animauz : ambiance « Famille et souvenirs », couleurs #1E3A8A et #C04A1C.
+   Généré par l'Atelier de Blocs (charte commune v2). PROPRE À L'APP : les valeurs se changent, les noms restent (verifier-app.js, règle 24).
+   Pour changer les couleurs : Atelier › l'app › Nom, logo et charte (2 couleurs), tout le reste est recalculé. Voir UNIVERS.md. */
+:root {
+  --univers: famille;
+  /* Couleurs, calculées depuis les 2 couleurs de l’app (contraste 4,5:1 contrôlé, règle 24) */
+  --primaire: #1E3A8A;
+  --sur-primaire: #FFFFFF;
+  --accent: #B94413;
+  --sur-accent: #FFFFFF;
+  --fond: #F3F7FE;
+  --carte: #FDFDFF;
+  --texte: #161A25;
+  --doux: #626977;
+  --bordure: #D8DEEA;
+  --teinte: #FFE9E2;
+  --couleur-2: #DEE8FE;
+  --couleur-3: #FFE8C4;
+  --danger: #BD3933;
+  --succes: #187A3B;
+  --alerte: #985B0C;
+  --champ-fond: #ECF0FA;
+  /* Dégradés et fonds */
+  --degrade-primaire: linear-gradient(135deg, #1E3A8A 0%, #583E96 100%);
+  --degrade-accent: linear-gradient(135deg, #B94413 0%, #9C6003 100%);
+  --degrade-teinte: linear-gradient(160deg, #FFE9E2 0%, #FDFDFF 85%);
+  --degrade-fond: radial-gradient(120% 60% at 100% 0%, #FFE9E2 0%, transparent 60%), radial-gradient(90% 50% at 0% 100%, #DEE8FE 0%, transparent 65%), #F3F7FE;
+  --barre-fond: linear-gradient(135deg, #1E3A8A 0%, #583E96 100%);
+  --btn-fond: #B94413;
+  --fond-page: radial-gradient(120% 60% at 100% 0%, #FFE9E2 0%, transparent 60%), radial-gradient(90% 50% at 0% 100%, #DEE8FE 0%, transparent 65%), #F3F7FE;
+  /* Relief (ombres diffuses communes) et illustration des écrans vides */
+  --ombre: 0 6px 20px -6px rgba(22, 26, 37, 0.12);
+  --ombre-forte: 0 14px 30px -8px rgba(22, 26, 37, 0.18);
+  --btn-ombre: 0 6px 14px -6px rgba(185, 68, 19, 0.9);
+  --motif: none;
+  --motif-taille: 32px;
+  --fond-motif: none;
+  --illustration: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20240%20180%27%3E%3Ccircle%20cx%3D%27120%27%20cy%3D%2790%27%20r%3D%2762%27%20fill%3D%27%23DEE8FE%27%2F%3E%3Cpath%20d%3D%27M120%20132%20C92%20112%2080%2098%2080%2082%20A20%2020%200%200%201%20120%2074%20A20%2020%200%200%201%20160%2082%20C160%2098%20148%20112%20120%20132%20Z%27%20fill%3D%27%231E3A8A%27%2F%3E%3Cpath%20d%3D%27M176%2040%20l3%208%208%203%20-8%203%20-3%208%20-3%20-8%20-8%20-3%208%20-3%20Z%27%20fill%3D%27%23B94413%27%2F%3E%3C%2Fsvg%3E");
+  /* Typographie (Inter, fichier public/polices/inter.woff2 ; jamais de CDN : la CSP les bloque) */
+  --police: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --police-titres: var(--police);
+  --graisse-titres: 800;
+  --casse-titres: none;
+  --lettrage-titres: -0.02em;
+  --style-titres: normal;
+  --t-petit: 14px;
+  --t-normal: 16px;
+  --t-titre: 18px;
+  --t-grand-titre: 28px;
+  --t-chiffre: 26px;
+  /* Formes, mouvement et rythme (base commune, réglée par l’ambiance) */
+  --rayon: 22px;
+  --rayon-btn: 999px;
+  --rayon-champ: 12px;
+  --rayon-pastille: 999px;
+  --trait: 1px;
+  --duree: 300ms;
+  --courbe: cubic-bezier(.34, 1.4, .64, 1);
+  --e1: 4px;
+  --e2: 8px;
+  --e3: 12px;
+  --e4: 18px;
+  --e5: 24px;
+  --e6: 32px;
+}
+/* Mode sombre : suit le réglage de l'appareil */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primaire: #182A5A;
+    --sur-primaire: #FFFFFF;
+    --accent: #F77C51;
+    --sur-accent: #0C0F16;
+    --fond: #0C0F16;
+    --carte: #161921;
+    --texte: #ECEEF4;
+    --doux: #A0A5AE;
+    --bordure: #2B303B;
+    --teinte: #442013;
+    --couleur-2: #1D2C50;
+    --couleur-3: #3E2900;
+    --danger: #F47C70;
+    --succes: #6CC581;
+    --alerte: #EEB154;
+    --champ-fond: #1D222A;
+    --degrade-primaire: linear-gradient(135deg, #182A5A 0%, #382A5E 100%);
+    --degrade-accent: linear-gradient(135deg, #F77C51 0%, #F39A1A 100%);
+    --degrade-teinte: linear-gradient(160deg, #442013 0%, #161921 85%);
+    --degrade-fond: radial-gradient(120% 60% at 100% 0%, #442013 0%, transparent 60%), radial-gradient(90% 50% at 0% 100%, #1D2C50 0%, transparent 65%), #0C0F16;
+    --barre-fond: linear-gradient(135deg, #182A5A 0%, #382A5E 100%);
+    --btn-fond: #F77C51;
+    --fond-page: radial-gradient(120% 60% at 100% 0%, #442013 0%, transparent 60%), radial-gradient(90% 50% at 0% 100%, #1D2C50 0%, transparent 65%), #0C0F16;
+    --ombre: 0 6px 20px -6px rgba(0, 0, 0, 0.36);
+    --ombre-forte: 0 14px 30px -8px rgba(0, 0, 0, 0.54);
+    --btn-ombre: 0 6px 14px -6px rgba(247, 124, 81, 0.6);
+    --illustration: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20240%20180%27%3E%3Ccircle%20cx%3D%27120%27%20cy%3D%2790%27%20r%3D%2762%27%20fill%3D%27%231D2C50%27%2F%3E%3Cpath%20d%3D%27M120%20132%20C92%20112%2080%2098%2080%2082%20A20%2020%200%200%201%20120%2074%20A20%2020%200%200%201%20160%2082%20C160%2098%20148%20112%20120%20132%20Z%27%20fill%3D%27%23182A5A%27%2F%3E%3Cpath%20d%3D%27M176%2040%20l3%208%208%203%20-8%203%20-3%208%20-3%20-8%20-8%20-3%208%20-3%20Z%27%20fill%3D%27%23F77C51%27%2F%3E%3C%2Fsvg%3E");
+    color-scheme: dark;
+  }
+}

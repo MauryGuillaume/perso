@@ -1,0 +1,3674 @@
+{
+ "code": "people",
+ "titre": "People",
+ "theme": "People",
+ "icone": "people",
+ "ordre": 9,
+ "description": "Célébrités, stars et personnalités (faits datés, à partir de 2026).",
+ "questions": [
+  {
+   "cle": "people-0001",
+   "texte": "Quel prince britannique a épousé Kate Middleton en 2011 ?",
+   "choix": [
+    "Le prince Harry",
+    "Le prince Edward",
+    "Le prince William",
+    "Le prince Andrew"
+   ],
+   "bonne": 2,
+   "difficulte": "facile",
+   "annee": 2011
+  },
+  {
+   "cle": "people-0002",
+   "texte": "Quelle actrice américaine a épousé le prince Harry en 2018 ?",
+   "choix": [
+    "Kate Middleton",
+    "Meghan Markle",
+    "Emma Watson",
+    "Jennifer Lawrence"
+   ],
+   "bonne": 1,
+   "difficulte": "facile",
+   "annee": 2018
+  },
+  {
+   "cle": "people-0003",
+   "texte": "Qui est le roi du Royaume-Uni depuis septembre 2022 ?",
+   "choix": [
+    "William V",
+    "Édouard VIII",
+    "George VII",
+    "Charles III"
+   ],
+   "bonne": 3,
+   "difficulte": "facile",
+   "annee": 2022
+  },
+  {
+   "cle": "people-0004",
+   "texte": "Quelle reine a régné 70 ans sur le Royaume-Uni ?",
+   "choix": [
+    "Victoria",
+    "Élisabeth Ire",
+    "Anne",
+    "Élisabeth II"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0005",
+   "texte": "Quelle chanteuse américaine est en couple avec le joueur de football américain Travis Kelce ?",
+   "choix": [
+    "Selena Gomez",
+    "Ariana Grande",
+    "Taylor Swift",
+    "Dua Lipa"
+   ],
+   "bonne": 2,
+   "difficulte": "facile",
+   "annee": 2025
+  },
+  {
+   "cle": "people-0006",
+   "texte": "Quel footballeur anglais est marié à l'ancienne Spice Girl Victoria ?",
+   "choix": [
+    "Wayne Rooney",
+    "David Beckham",
+    "Steven Gerrard",
+    "Frank Lampard"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0007",
+   "texte": "Quel était le surnom de Victoria Beckham dans les Spice Girls ?",
+   "choix": [
+    "Baby Spice",
+    "Scary Spice",
+    "Sporty Spice",
+    "Posh Spice"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0008",
+   "texte": "Quelle famille de téléréalité américaine est célèbre grâce à Kim, Khloé et Kourtney ?",
+   "choix": [
+    "Les Kardashian",
+    "Les Hilton",
+    "Les Osbourne",
+    "Les Beckham"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0009",
+   "texte": "Quel milliardaire dirige Tesla et SpaceX ?",
+   "choix": [
+    "Jeff Bezos",
+    "Elon Musk",
+    "Bill Gates",
+    "Mark Zuckerberg"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0010",
+   "texte": "Quel milliardaire a fondé Amazon ?",
+   "choix": [
+    "Jeff Bezos",
+    "Elon Musk",
+    "Bill Gates",
+    "Larry Page"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0011",
+   "texte": "Quel entrepreneur a fondé Facebook ?",
+   "choix": [
+    "Jack Dorsey",
+    "Mark Zuckerberg",
+    "Evan Spiegel",
+    "Larry Page"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0012",
+   "texte": "Quel cofondateur de Microsoft est devenu un grand philanthrope ?",
+   "choix": [
+    "Steve Jobs",
+    "Bill Gates",
+    "Paul Allen",
+    "Larry Ellison"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0013",
+   "texte": "Quel cofondateur d'Apple présentait les produits en col roulé noir ?",
+   "choix": [
+    "Tim Cook",
+    "Steve Jobs",
+    "Steve Wozniak",
+    "Jony Ive"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0014",
+   "texte": "Quel youtubeur français est connu pour ses vidéos de musculation et son physique ?",
+   "choix": [
+    "Squeezie",
+    "Michou",
+    "Tibo InShape",
+    "Inoxtag"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0015",
+   "texte": "Quel youtubeur belge est connu pour ses vidéos de défis avec ses amis et son équipe ?",
+   "choix": [
+    "Michou",
+    "Squeezie",
+    "Amixem",
+    "Joyca"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0016",
+   "texte": "Quel humoriste français a présenté des spectacles comme « Tout est possible » et joué dans « Intouchables » ?",
+   "choix": [
+    "Omar Sy",
+    "Jamel Debbouze",
+    "Gad Elmaleh",
+    "Kev Adams"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0017",
+   "texte": "Quel humoriste français a fondé le Marrakech du rire ?",
+   "choix": [
+    "Gad Elmaleh",
+    "Malik Bentalha",
+    "Jamel Debbouze",
+    "Djamel Bouras"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0018",
+   "texte": "Quelle actrice française est l'épouse de Jamel Debbouze ?",
+   "choix": [
+    "Louane",
+    "Alice Taglioni",
+    "Élodie Bouchez",
+    "Mélissa Theuriau"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0019",
+   "texte": "Quel animateur de TF1 a présenté le « Journal de 13 heures » pendant plus de 30 ans ?",
+   "choix": [
+    "Patrick Poivre d'Arvor",
+    "Gilles Bouleau",
+    "Jean-Pierre Pernaut",
+    "Claire Chazal"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0020",
+   "texte": "Quel animateur présente « Touche pas à mon poste ! » ?",
+   "choix": [
+    "Arthur",
+    "Nagui",
+    "Cyril Hanouna",
+    "Christophe Dechavanne"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0021",
+   "texte": "Quel animateur présente « N'oubliez pas les paroles ! » ?",
+   "choix": [
+    "Cyril Hanouna",
+    "Nagui",
+    "Jean-Luc Reichmann",
+    "Arthur"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0022",
+   "texte": "Quel animateur présente « Les 12 coups de midi » ?",
+   "choix": [
+    "Jean-Luc Reichmann",
+    "Nagui",
+    "Cyril Féraud",
+    "Laurence Boccolini"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0023",
+   "texte": "Quel animateur présente « Quotidien » sur TMC ?",
+   "choix": [
+    "Yann Barthès",
+    "Cyril Hanouna",
+    "Laurent Ruquier",
+    "Thierry Ardisson"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0024",
+   "texte": "Quel animateur présente « Koh-Lanta » ?",
+   "choix": [
+    "Christophe Beaugrand",
+    "Stéphane Rotenberg",
+    "Jean-Luc Reichmann",
+    "Denis Brogniart"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0025",
+   "texte": "Quel animateur présente « Fort Boyard » depuis 2003 ?",
+   "choix": [
+    "Patrice Laffont",
+    "Cyril Féraud",
+    "Olivier Minne",
+    "Denis Brogniart"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0026",
+   "texte": "Quelle émission de M6 suit des agriculteurs qui cherchent l'amour ?",
+   "choix": [
+    "Mariés au premier regard",
+    "Qui veut épouser mon fils ?",
+    "L'amour est dans le pré",
+    "Bachelor"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0027",
+   "texte": "Quelle animatrice présente « L'amour est dans le pré » ?",
+   "choix": [
+    "Laurence Boccolini",
+    "Sophie Davant",
+    "Karine Le Marchand",
+    "Faustine Bollaert"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0028",
+   "texte": "Quelle chanteuse américaine est surnommée « Queen B » et est mariée à Jay-Z ?",
+   "choix": [
+    "Rihanna",
+    "Nicki Minaj",
+    "Alicia Keys",
+    "Beyoncé"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0029",
+   "texte": "Quel couple d'acteurs était surnommé « Brangelina » ?",
+   "choix": [
+    "Ben Affleck et Jennifer Lopez",
+    "Tom Cruise et Katie Holmes",
+    "Brad Pitt et Angelina Jolie",
+    "Johnny Depp et Amber Heard"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0030",
+   "texte": "Quel footballeur portugais a la plus grande communauté sur Instagram ?",
+   "choix": [
+    "Bruno Fernandes",
+    "Cristiano Ronaldo",
+    "João Félix",
+    "Pepe"
+   ],
+   "bonne": 1,
+   "difficulte": "facile",
+   "annee": 2025
+  },
+  {
+   "cle": "people-0031",
+   "texte": "Quelle chanteuse a le prénom de famille Germanotta ?",
+   "choix": [
+    "Madonna",
+    "Pink",
+    "Lady Gaga",
+    "Cher"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0032",
+   "texte": "Quelle chanteuse française d'origine malienne est la plus écoutée dans le monde parmi les artistes francophones ?",
+   "choix": [
+    "Angèle",
+    "Louane",
+    "Aya Nakamura",
+    "Indila"
+   ],
+   "bonne": 2,
+   "difficulte": "facile",
+   "annee": 2024
+  },
+  {
+   "cle": "people-0033",
+   "texte": "Quel chanteur et acteur français était surnommé « Johnny » ?",
+   "choix": [
+    "Eddy Mitchell",
+    "Michel Polnareff",
+    "Johnny Hallyday",
+    "Dick Rivers"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0034",
+   "texte": "Quel acteur français, star du « Samouraï » et de « Plein soleil », est mort en 2024 ?",
+   "choix": [
+    "Alain Delon",
+    "Jean-Paul Belmondo",
+    "Michel Piccoli",
+    "Philippe Noiret"
+   ],
+   "bonne": 0,
+   "difficulte": "facile",
+   "annee": 2024
+  },
+  {
+   "cle": "people-0035",
+   "texte": "Quel acteur français surnommé « Bébel » est mort en 2021 ?",
+   "choix": [
+    "Alain Delon",
+    "Jean Rochefort",
+    "Jean-Paul Belmondo",
+    "Pierre Richard"
+   ],
+   "bonne": 2,
+   "difficulte": "facile",
+   "annee": 2021
+  },
+  {
+   "cle": "people-0036",
+   "texte": "Quel chanteur français est surnommé « Calo » ?",
+   "choix": [
+    "Christophe Maé",
+    "M. Pokora",
+    "Marc Lavoine",
+    "Calogero"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0037",
+   "texte": "Quel chanteur français est surnommé « Matt » et a été révélé par Popstars avec le groupe Linkup ?",
+   "choix": [
+    "Christophe Willem",
+    "M. Pokora",
+    "Kendji Girac",
+    "Slimane"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0038",
+   "texte": "Quelle chanteuse est l'épouse de M. Pokora ?",
+   "choix": [
+    "Tal",
+    "Jenifer",
+    "Christina Milian",
+    "Nabilla"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0039",
+   "texte": "Quelle star de téléréalité française a dit « Allô, non mais allô, quoi ! » ?",
+   "choix": [
+    "Zahia",
+    "Nabilla",
+    "Loana",
+    "Kim Glow"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0040",
+   "texte": "Quelle candidate a remporté la première saison du « Loft Story » en 2001 ?",
+   "choix": [
+    "Jenifer",
+    "Loana",
+    "Nabilla",
+    "Kenza"
+   ],
+   "bonne": 1,
+   "difficulte": "facile",
+   "annee": 2001
+  },
+  {
+   "cle": "people-0041",
+   "texte": "Quelle émission de télé-réalité a lancé la mode en France en 2001 ?",
+   "choix": [
+    "Star Academy",
+    "Secret Story",
+    "Loft Story",
+    "Koh-Lanta"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0042",
+   "texte": "Quelle chanteuse québécoise est née à Charlemagne, près de Montréal ?",
+   "choix": [
+    "Lara Fabian",
+    "Céline Dion",
+    "Isabelle Boulay",
+    "Ginette Reno"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0043",
+   "texte": "Quelle chanteuse s'est fiancée avec le producteur Benny Blanco fin 2024 ?",
+   "choix": [
+    "Ariana Grande",
+    "Billie Eilish",
+    "Selena Gomez",
+    "Dua Lipa"
+   ],
+   "bonne": 2,
+   "difficulte": "facile",
+   "annee": 2024
+  },
+  {
+   "cle": "people-0044",
+   "texte": "Quel acteur de « Twilight » a joué Batman en 2022 ?",
+   "choix": [
+    "Taylor Lautner",
+    "Kristen Stewart",
+    "Kellan Lutz",
+    "Robert Pattinson"
+   ],
+   "bonne": 3,
+   "difficulte": "facile",
+   "annee": 2022
+  },
+  {
+   "cle": "people-0045",
+   "texte": "Quelle actrice a incarné Bella dans « Twilight » ?",
+   "choix": [
+    "Emma Stone",
+    "Dakota Johnson",
+    "Kristen Stewart",
+    "Anne Hathaway"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0046",
+   "texte": "Quel acteur incarne Spider-Man dans le MCU et est en couple avec Zendaya ?",
+   "choix": [
+    "Andrew Garfield",
+    "Tom Holland",
+    "Tobey Maguire",
+    "Jacob Batalon"
+   ],
+   "bonne": 1,
+   "difficulte": "facile",
+   "annee": 2025
+  },
+  {
+   "cle": "people-0047",
+   "texte": "Quelle actrice et chanteuse a joué Rue dans « Euphoria » ?",
+   "choix": [
+    "Zendaya",
+    "Sydney Sweeney",
+    "Hunter Schafer",
+    "Alexa Demie"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0048",
+   "texte": "Quel acteur incarne Wolverine et est un ami proche de Ryan Reynolds ?",
+   "choix": [
+    "Hugh Jackman",
+    "Chris Hemsworth",
+    "Mark Ruffalo",
+    "Jake Gyllenhaal"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0049",
+   "texte": "Quel acteur canadien incarne Deadpool ?",
+   "choix": [
+    "Ryan Reynolds",
+    "Ryan Gosling",
+    "Keanu Reeves",
+    "Seth Rogen"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0050",
+   "texte": "Quelle actrice est l'épouse de Ryan Reynolds ?",
+   "choix": [
+    "Scarlett Johansson",
+    "Blake Lively",
+    "Margot Robbie",
+    "Anna Kendrick"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0051",
+   "texte": "Quel acteur australien joue Thor et a deux frères acteurs ?",
+   "choix": [
+    "Chris Pratt",
+    "Chris Pine",
+    "Chris Hemsworth",
+    "Chris Evans"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0052",
+   "texte": "Quelle actrice australienne incarne Barbie (2023) et Harley Quinn ?",
+   "choix": [
+    "Nicole Kidman",
+    "Cate Blanchett",
+    "Margot Robbie",
+    "Naomi Watts"
+   ],
+   "bonne": 2,
+   "difficulte": "facile",
+   "annee": 2023
+  },
+  {
+   "cle": "people-0053",
+   "texte": "Quel acteur américain d'origine française joue Paul Atréides dans « Dune » ?",
+   "choix": [
+    "Louis Garrel",
+    "Pierre Niney",
+    "Tahar Rahim",
+    "Timothée Chalamet"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0054",
+   "texte": "Quel chanteur a incarné Bob Dylan dans « Un parfait inconnu » (2024) ?",
+   "choix": [
+    "Austin Butler",
+    "Timothée Chalamet",
+    "Harry Styles",
+    "Rami Malek"
+   ],
+   "bonne": 1,
+   "difficulte": "facile",
+   "annee": 2024
+  },
+  {
+   "cle": "people-0055",
+   "texte": "Quelle actrice française a joué dans « Amélie Poulain » et « Da Vinci Code » ?",
+   "choix": [
+    "Marion Cotillard",
+    "Léa Seydoux",
+    "Eva Green",
+    "Audrey Tautou"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0056",
+   "texte": "Quelle actrice française a été James Bond girl dans « Spectre » et « Mourir peut attendre » ?",
+   "choix": [
+    "Léa Seydoux",
+    "Eva Green",
+    "Sophie Marceau",
+    "Bérénice Marlohe"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0057",
+   "texte": "Quelle actrice française a été révélée par « La Boum » en 1980 ?",
+   "choix": [
+    "Isabelle Adjani",
+    "Emmanuelle Béart",
+    "Sophie Marceau",
+    "Charlotte Gainsbourg"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0058",
+   "texte": "Quelle actrice est la fille de Jane Birkin et de Serge Gainsbourg ?",
+   "choix": [
+    "Lou Doillon",
+    "Kate Barry",
+    "Charlotte Gainsbourg",
+    "Vanessa Paradis"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0059",
+   "texte": "Quel acteur américain a partagé la vie de Vanessa Paradis pendant quatorze ans ?",
+   "choix": [
+    "Lenny Kravitz",
+    "Johnny Depp",
+    "Brad Pitt",
+    "Benjamin Biolay"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0060",
+   "texte": "Quel réalisateur Vanessa Paradis a-t-elle épousé en 2018 ?",
+   "choix": [
+    "Samuel Benchetrit",
+    "Guillaume Canet",
+    "Benjamin Biolay",
+    "Cédric Klapisch"
+   ],
+   "bonne": 0,
+   "difficulte": "facile",
+   "annee": 2018
+  },
+  {
+   "cle": "people-0061",
+   "texte": "Quel acteur et réalisateur est en couple avec Marion Cotillard depuis 2007 ?",
+   "choix": [
+    "Jean Dujardin",
+    "Guillaume Canet",
+    "Gilles Lellouche",
+    "Romain Duris"
+   ],
+   "bonne": 1,
+   "difficulte": "facile",
+   "annee": 2007
+  },
+  {
+   "cle": "people-0062",
+   "texte": "Quel ancien footballeur français, champion du monde en 1998, est surnommé « Titi » ?",
+   "choix": [
+    "Thierry Lhermitte",
+    "Thierry Omeyer",
+    "Thierry Dusautoir",
+    "Thierry Henry"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0063",
+   "texte": "Quel footballeur français a été surnommé « Zizou » ?",
+   "choix": [
+    "Youri Djorkaeff",
+    "Robert Pirès",
+    "Zinédine Zidane",
+    "Christophe Dugarry"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0064",
+   "texte": "Quel footballeur français joue au Real Madrid et a la plus grosse communauté française sur Instagram ?",
+   "choix": [
+    "Kylian Mbappé",
+    "Antoine Griezmann",
+    "Karim Benzema",
+    "Paul Pogba"
+   ],
+   "bonne": 0,
+   "difficulte": "facile",
+   "annee": 2025
+  },
+  {
+   "cle": "people-0065",
+   "texte": "Quel joueur de tennis suisse a pris sa retraite en 2022 après 20 titres du Grand Chelem ?",
+   "choix": [
+    "Stan Wawrinka",
+    "Novak Djokovic",
+    "Andy Murray",
+    "Roger Federer"
+   ],
+   "bonne": 3,
+   "difficulte": "facile",
+   "annee": 2022
+  },
+  {
+   "cle": "people-0066",
+   "texte": "Quel joueur espagnol a pris sa retraite en novembre 2024 ?",
+   "choix": [
+    "Carlos Alcaraz",
+    "Rafael Nadal",
+    "David Ferrer",
+    "Feliciano López"
+   ],
+   "bonne": 1,
+   "difficulte": "facile",
+   "annee": 2024
+  },
+  {
+   "cle": "people-0067",
+   "texte": "Quelle championne de gymnastique a fait son retour aux JO de Paris 2024 en gagnant trois titres ?",
+   "choix": [
+    "Gabby Douglas",
+    "Suni Lee",
+    "Simone Biles",
+    "Rebeca Andrade"
+   ],
+   "bonne": 2,
+   "difficulte": "facile",
+   "annee": 2024
+  },
+  {
+   "cle": "people-0068",
+   "texte": "Quelle célèbre première dame américaine a publié le livre « Devenir » ?",
+   "choix": [
+    "Hillary Clinton",
+    "Michelle Obama",
+    "Melania Trump",
+    "Jill Biden"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0069",
+   "texte": "Quelle personnalité est l'épouse du président Emmanuel Macron ?",
+   "choix": [
+    "Brigitte Macron",
+    "Carla Bruni",
+    "Valérie Trierweiler",
+    "Julie Gayet"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0070",
+   "texte": "Quelle chanteuse et mannequin a été l'épouse de Nicolas Sarkozy ?",
+   "choix": [
+    "Laetitia Casta",
+    "Carla Bruni",
+    "Inès de La Fressange",
+    "Vanessa Paradis"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0071",
+   "texte": "Quel prince monégasque règne sur Monaco depuis 2005 ?",
+   "choix": [
+    "Rainier III",
+    "Pierre Casiraghi",
+    "Andrea Casiraghi",
+    "Albert II"
+   ],
+   "bonne": 3,
+   "difficulte": "facile",
+   "annee": 2005
+  },
+  {
+   "cle": "people-0072",
+   "texte": "Quelle actrice américaine est devenue princesse de Monaco en 1956 ?",
+   "choix": [
+    "Audrey Hepburn",
+    "Marilyn Monroe",
+    "Elizabeth Taylor",
+    "Grace Kelly"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0073",
+   "texte": "Quelle princesse de Monaco est l'épouse du prince Albert II ?",
+   "choix": [
+    "Charlène",
+    "Caroline",
+    "Stéphanie",
+    "Charlotte"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0074",
+   "texte": "Quelle princesse britannique est morte dans un accident à Paris en 1997 ?",
+   "choix": [
+    "Anne",
+    "Margaret",
+    "Diana",
+    "Sarah Ferguson"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0075",
+   "texte": "Comment s'appelle le fils aîné du prince William ?",
+   "choix": [
+    "George",
+    "Louis",
+    "Archie",
+    "Charles"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0076",
+   "texte": "Quel est le titre de Kate Middleton depuis 2022 ?",
+   "choix": [
+    "Duchesse de Sussex",
+    "Reine consort",
+    "Princesse de Galles",
+    "Duchesse d'York"
+   ],
+   "bonne": 2,
+   "difficulte": "facile",
+   "annee": 2022
+  },
+  {
+   "cle": "people-0077",
+   "texte": "Quel titre porte Camilla depuis le couronnement de Charles III ?",
+   "choix": [
+    "Reine",
+    "Princesse de Galles",
+    "Duchesse de Cornouailles",
+    "Lady Camilla"
+   ],
+   "bonne": 0,
+   "difficulte": "facile",
+   "annee": 2023
+  },
+  {
+   "cle": "people-0078",
+   "texte": "Comment s'appellent les enfants du prince Harry ?",
+   "choix": [
+    "Archie et Lilibet",
+    "George et Charlotte",
+    "Louis et Lilibet",
+    "Archie et Charlotte"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0079",
+   "texte": "Quelle chanteuse est surnommée « RiRi » ?",
+   "choix": [
+    "Rita Ora",
+    "Rosalía",
+    "Rihanna",
+    "Rachel Platten"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0080",
+   "texte": "Quelle marque de cosmétiques a fondée Rihanna ?",
+   "choix": [
+    "Rare Beauty",
+    "Kylie Cosmetics",
+    "Haus Labs",
+    "Fenty Beauty"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0081",
+   "texte": "Quelle marque de maquillage a fondée Selena Gomez ?",
+   "choix": [
+    "Rare Beauty",
+    "Fenty Beauty",
+    "r.e.m. beauty",
+    "Kylie Cosmetics"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0082",
+   "texte": "Quel rappeur américain a fondé la marque Yeezy ?",
+   "choix": [
+    "Jay-Z",
+    "Kanye West",
+    "Drake",
+    "Travis Scott"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0083",
+   "texte": "Quelle chanteuse a été la première artiste milliardaire grâce à sa musique uniquement, selon Forbes ?",
+   "choix": [
+    "Beyoncé",
+    "Rihanna",
+    "Madonna",
+    "Taylor Swift"
+   ],
+   "bonne": 3,
+   "difficulte": "facile",
+   "annee": 2023
+  },
+  {
+   "cle": "people-0084",
+   "texte": "Quel acteur a reçu l'Oscar en 2016 après de nombreuses nominations ?",
+   "choix": [
+    "Brad Pitt",
+    "Johnny Depp",
+    "Tom Cruise",
+    "Leonardo DiCaprio"
+   ],
+   "bonne": 3,
+   "difficulte": "facile",
+   "annee": 2016
+  },
+  {
+   "cle": "people-0085",
+   "texte": "Quel acteur de « Fast and Furious » est surnommé « The Rock » ?",
+   "choix": [
+    "Vin Diesel",
+    "Dwayne Johnson",
+    "Jason Statham",
+    "John Cena"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0086",
+   "texte": "Quel chanteur britannique a fait partie de One Direction avant une carrière solo et joué dans « Dunkerque » ?",
+   "choix": [
+    "Niall Horan",
+    "Louis Tomlinson",
+    "Zayn Malik",
+    "Harry Styles"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0087",
+   "texte": "Quel youtubeur français a fait connaître la chaîne « Norman fait des vidéos » ?",
+   "choix": [
+    "Cyprien",
+    "Norman",
+    "Squeezie",
+    "Mister V"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0088",
+   "texte": "Quel footballeur espagnol a partagé la vie de Shakira de 2011 à 2022 ?",
+   "choix": [
+    "Sergio Ramos",
+    "Andrés Iniesta",
+    "Gerard Piqué",
+    "Xavi"
+   ],
+   "bonne": 2,
+   "difficulte": "facile",
+   "annee": 2022
+  },
+  {
+   "cle": "people-0089",
+   "texte": "Quelle chanteuse américaine a joué dans « A Star Is Born » avec Bradley Cooper ?",
+   "choix": [
+    "Beyoncé",
+    "Ariana Grande",
+    "Lady Gaga",
+    "Taylor Swift"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0090",
+   "texte": "Quelle chanteuse joue Glinda dans le film « Wicked » ?",
+   "choix": [
+    "Cynthia Erivo",
+    "Sabrina Carpenter",
+    "Ariana Grande",
+    "Dove Cameron"
+   ],
+   "bonne": 2,
+   "difficulte": "facile",
+   "annee": 2024
+  },
+  {
+   "cle": "people-0091",
+   "texte": "Quel acteur incarne Edward aux mains d'argent et Willy Wonka chez Tim Burton ?",
+   "choix": [
+    "Timothée Chalamet",
+    "Christopher Walken",
+    "Michael Keaton",
+    "Johnny Depp"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0092",
+   "texte": "Quel chanteur français a chanté « Je te promets », « Que je t'aime » et « Allumer le feu » ?",
+   "choix": [
+    "Florent Pagny",
+    "Garou",
+    "Johnny Hallyday",
+    "Patrick Fiori"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0093",
+   "texte": "Quel chanteur français a sorti « Ma liberté de penser » en 2003 ?",
+   "choix": [
+    "Florent Pagny",
+    "Garou",
+    "Pascal Obispo",
+    "Patrick Fiori"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0094",
+   "texte": "Quel chanteur britannique d'origine libanaise a été coach de « The Voice » en France ?",
+   "choix": [
+    "Sting",
+    "Robbie Williams",
+    "Mika",
+    "James Blunt"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0095",
+   "texte": "Quel chef cuisinier est juré de « Top Chef » depuis plusieurs saisons et a un restaurant étoilé à Paris ?",
+   "choix": [
+    "Paul Bocuse",
+    "Joël Robuchon",
+    "Hélène Darroze",
+    "Gordon Ramsay"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0096",
+   "texte": "Quel chef britannique est célèbre pour ses colères dans « Cauchemar en cuisine » ?",
+   "choix": [
+    "Gordon Ramsay",
+    "Jamie Oliver",
+    "Heston Blumenthal",
+    "Nigella Lawson"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0097",
+   "texte": "Quel chef français a présenté la version française de « Cauchemar en cuisine » ?",
+   "choix": [
+    "Philippe Etchebest",
+    "Cyril Lignac",
+    "Thierry Marx",
+    "Christian Constant"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0098",
+   "texte": "Quel chef est juré du « Meilleur Pâtissier » aux côtés de Mercotte ?",
+   "choix": [
+    "Cyril Lignac",
+    "Philippe Etchebest",
+    "Christophe Michalak",
+    "Pierre Hermé"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0099",
+   "texte": "Quelle animatrice a présenté « Le Meilleur Pâtissier » sur M6 ?",
+   "choix": [
+    "Karine Le Marchand",
+    "Sophie Davant",
+    "Laurence Boccolini",
+    "Faustine Bollaert"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0100",
+   "texte": "Quel ancien président américain était acteur à Hollywood ?",
+   "choix": [
+    "Richard Nixon",
+    "Gerald Ford",
+    "Jimmy Carter",
+    "Ronald Reagan"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "people-0101",
+   "texte": "Quel est le prénom de la fille de Beyoncé et Jay-Z, née en 2012 ?",
+   "choix": [
+    "Rumi",
+    "Stormi",
+    "North",
+    "Blue Ivy"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0102",
+   "texte": "Quel est le vrai prénom de Katy Perry ?",
+   "choix": [
+    "Kathleen",
+    "Kaitlyn",
+    "Karen",
+    "Katheryn"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0103",
+   "texte": "Quel est le vrai nom de Bruno Mars ?",
+   "choix": [
+    "Bruno Hernandez",
+    "Peter Mars",
+    "Bruno Martinez",
+    "Peter Hernandez"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0104",
+   "texte": "Quel est le vrai nom de The Weeknd ?",
+   "choix": [
+    "Aubrey Graham",
+    "Shawn Mendes",
+    "Austin Post",
+    "Abel Tesfaye"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0105",
+   "texte": "Quel est le vrai nom de Post Malone ?",
+   "choix": [
+    "Austin Post",
+    "Malcolm Post",
+    "Austin Malone",
+    "Post Austin"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0106",
+   "texte": "Quel est le vrai nom d'Angèle ?",
+   "choix": [
+    "Angèle Lambert",
+    "Angèle Dubois",
+    "Angèle Gillet",
+    "Angèle Van Laeken"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0107",
+   "texte": "Quel est le vrai nom de Soprano ?",
+   "choix": [
+    "Saïd Ahamada",
+    "Saïd Ben Ali",
+    "Saïd Mohamed",
+    "Saïd M'Roumbaba"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0108",
+   "texte": "Quel est le vrai nom de Squeezie ?",
+   "choix": [
+    "Lucas Hauchecorne",
+    "Lucas Squelini",
+    "Louis Hauchard",
+    "Lucas Hauchard"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0109",
+   "texte": "Quel est le vrai nom d'Inoxtag ?",
+   "choix": [
+    "Inès Benazzouz",
+    "Anis Benazzouz",
+    "Idris Benazzouz",
+    "Ilyes Benazzouz"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0110",
+   "texte": "Quel est le vrai nom de Gims ?",
+   "choix": [
+    "Gandhi Ndoye",
+    "Mohamed Djuna",
+    "Gandhi Djuna",
+    "Gandhi Mbappé"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0111",
+   "texte": "Quel est le vrai nom de Vianney ?",
+   "choix": [
+    "Vianney Lefèvre",
+    "Vianney Bureau",
+    "Vianney Martin",
+    "Vianney Duval"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0112",
+   "texte": "Quel est le vrai nom du chanteur Kendji Girac ?",
+   "choix": [
+    "Kendji Gitano",
+    "Kendji Garcia",
+    "Kendji Reyes",
+    "Kendji Maillé"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0113",
+   "texte": "Quel est le vrai nom de Jul ?",
+   "choix": [
+    "Julien Marin",
+    "Julien Martin",
+    "Julien Mari",
+    "Jules Marie"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0114",
+   "texte": "Quel est le vrai nom de Booba ?",
+   "choix": [
+    "Élie Yaffé",
+    "Élie Yaffa",
+    "Élie Bouba",
+    "Babacar Yaffa"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0115",
+   "texte": "Quel est le vrai nom de Nekfeu ?",
+   "choix": [
+    "Ken Samara",
+    "Kenny Samaras",
+    "Ken Samaras",
+    "Ken Saramas"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0116",
+   "texte": "Quel est le vrai nom d'Orelsan ?",
+   "choix": [
+    "Aurélien Coutances",
+    "Aurélien Constant",
+    "Aurélien Cotentin",
+    "Aurélien Cottin"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0117",
+   "texte": "Quelle actrice et chanteuse a lancé la marque de maquillage « r.e.m. beauty » ?",
+   "choix": [
+    "Selena Gomez",
+    "Hailey Bieber",
+    "Kylie Jenner",
+    "Ariana Grande"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0118",
+   "texte": "Quel est le vrai nom de Madonna ?",
+   "choix": [
+    "Madonna Louise Ciccone",
+    "Madonna Ciconne",
+    "Maria Ciccone",
+    "Louise Madonna"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0119",
+   "texte": "Quel est le vrai nom de Cher ?",
+   "choix": [
+    "Cheryl Sarkis",
+    "Cherie Bono",
+    "Cherilyn Bonovski",
+    "Cherilyn Sarkisian"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0120",
+   "texte": "Quel est le vrai nom de Rihanna ?",
+   "choix": [
+    "Rihanna Robyn",
+    "Robyn Fenton",
+    "Rianna Fenty",
+    "Robyn Rihanna Fenty"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0121",
+   "texte": "Quel est le nom de la marque de soins lancée par Hailey Bieber ?",
+   "choix": [
+    "Rhode",
+    "Rare Beauty",
+    "Glossier",
+    "Summer Fridays"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0122",
+   "texte": "Quel DJ écossais s'appelle de son vrai nom Adam Wiles ?",
+   "choix": [
+    "Calvin Harris",
+    "David Guetta",
+    "Avicii",
+    "Kygo"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0123",
+   "texte": "Quel est le vrai nom du DJ Avicii ?",
+   "choix": [
+    "Tim Bergling",
+    "Tim Bergman",
+    "Tom Bergling",
+    "Tim Berglund"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0124",
+   "texte": "Quel est le vrai nom de Vin Diesel ?",
+   "choix": [
+    "Vincent Diesel",
+    "Mark Sinclair",
+    "Mark Vincent",
+    "Mike Sinclair"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0125",
+   "texte": "Quel mannequin est l'épouse de Justin Bieber ?",
+   "choix": [
+    "Hailey Bieber",
+    "Gigi Hadid",
+    "Kendall Jenner",
+    "Bella Hadid"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0126",
+   "texte": "Dans quelle ville est né Kylian Mbappé ?",
+   "choix": [
+    "Bondy",
+    "Paris",
+    "Marseille",
+    "Lyon"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0127",
+   "texte": "Dans quelle ville a grandi Kylian Mbappé ?",
+   "choix": [
+    "Paris",
+    "Bondy",
+    "Créteil",
+    "Saint-Denis"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0128",
+   "texte": "Dans quel club Antoine Griezmann a-t-il commencé sa carrière professionnelle ?",
+   "choix": [
+    "L'Atlético de Madrid",
+    "La Real Sociedad",
+    "L'Olympique lyonnais",
+    "Mâcon"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0129",
+   "texte": "Quel acteur français a épousé en 2018 la patineuse Nathalie Péchalat ?",
+   "choix": [
+    "Jean Dujardin",
+    "Gilles Lellouche",
+    "Guillaume Canet",
+    "Kad Merad"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2018
+  },
+  {
+   "cle": "people-0130",
+   "texte": "Quelle actrice a été l'épouse de Jean Dujardin de 2009 à 2014 ?",
+   "choix": [
+    "Mélanie Laurent",
+    "Marion Cotillard",
+    "Virginie Efira",
+    "Alexandra Lamy"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0131",
+   "texte": "Quelle actrice belge a été « Nouvelle Star » présentatrice puis actrice dans « Elle » et « Benedetta » ?",
+   "choix": [
+    "Virginie Efira",
+    "Cécile de France",
+    "Émilie Dequenne",
+    "Déborah François"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0132",
+   "texte": "Quelle actrice française a joué dans « Inglourious Basterds » et réalisé « Respire » ?",
+   "choix": [
+    "Léa Seydoux",
+    "Diane Kruger",
+    "Clémence Poésy",
+    "Mélanie Laurent"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0133",
+   "texte": "Quelle actrice belge a reçu le César de la meilleure actrice en 2023 pour « Revoir Paris » ?",
+   "choix": [
+    "Cécile de France",
+    "Virginie Efira",
+    "Émilie Dequenne",
+    "Lubna Azabal"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2023
+  },
+  {
+   "cle": "people-0134",
+   "texte": "Quel acteur joue Edmond Dantès dans « Le Comte de Monte-Cristo » (2024) ?",
+   "choix": [
+    "Romain Duris",
+    "Vincent Cassel",
+    "François Civil",
+    "Pierre Niney"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "people-0135",
+   "texte": "Quel acteur joue d'Artagnan dans « Les Trois Mousquetaires » (2023) ?",
+   "choix": [
+    "François Civil",
+    "Pierre Niney",
+    "Vincent Cassel",
+    "Romain Duris"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2023
+  },
+  {
+   "cle": "people-0136",
+   "texte": "Quelle actrice joue Milady dans « Les Trois Mousquetaires » (2023) ?",
+   "choix": [
+    "Eva Green",
+    "Léa Seydoux",
+    "Vicky Krieps",
+    "Marion Cotillard"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2023
+  },
+  {
+   "cle": "people-0137",
+   "texte": "Quel acteur français a été compagnon de Monica Bellucci et joue dans « La Haine » ?",
+   "choix": [
+    "Mathieu Kassovitz",
+    "Saïd Taghmaoui",
+    "Hubert Koundé",
+    "Vincent Cassel"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0138",
+   "texte": "Quel acteur américain incarne Captain America ?",
+   "choix": [
+    "Chris Evans",
+    "Chris Pratt",
+    "Chris Hemsworth",
+    "Chris Pine"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0139",
+   "texte": "Quel acteur incarne Star-Lord dans « Les Gardiens de la Galaxie » ?",
+   "choix": [
+    "Chris Evans",
+    "Chris Pine",
+    "Chris O'Dowd",
+    "Chris Pratt"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0140",
+   "texte": "Quel acteur incarne le capitaine Kirk dans les « Star Trek » depuis 2009 ?",
+   "choix": [
+    "Chris Pratt",
+    "Chris Pine",
+    "Chris Evans",
+    "Zachary Quinto"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0141",
+   "texte": "Quelle actrice joue Black Widow dans le MCU ?",
+   "choix": [
+    "Scarlett Johansson",
+    "Elizabeth Olsen",
+    "Brie Larson",
+    "Natalie Portman"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0142",
+   "texte": "Quelle actrice joue la Sorcière rouge dans le MCU ?",
+   "choix": [
+    "Scarlett Johansson",
+    "Zoe Saldaña",
+    "Elizabeth Olsen",
+    "Karen Gillan"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0143",
+   "texte": "De quelles jumelles célèbres Elizabeth Olsen est-elle la petite sœur ?",
+   "choix": [
+    "Brie et Nikki Bella",
+    "Les jumelles Sprouse",
+    "Mary-Kate et Ashley Olsen",
+    "Lisa et Lena"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0144",
+   "texte": "Quel acteur britannique joue Loki dans le MCU ?",
+   "choix": [
+    "Benedict Cumberbatch",
+    "Tom Hardy",
+    "Eddie Redmayne",
+    "Tom Hiddleston"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0145",
+   "texte": "Quel acteur britannique joue Doctor Strange ?",
+   "choix": [
+    "Tom Hiddleston",
+    "Jude Law",
+    "Benedict Cumberbatch",
+    "Paul Bettany"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0146",
+   "texte": "Quel acteur britannique joue Venom et Mad Max ?",
+   "choix": [
+    "Tom Hiddleston",
+    "Tom Hardy",
+    "Charlie Hunnam",
+    "Henry Cavill"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0147",
+   "texte": "Quel acteur a incarné Superman de 2013 à 2017 ?",
+   "choix": [
+    "Brandon Routh",
+    "Henry Cavill",
+    "David Corenswet",
+    "Tom Welling"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0148",
+   "texte": "Quel acteur incarne Superman dans le film de James Gunn sorti en 2025 ?",
+   "choix": [
+    "Henry Cavill",
+    "Nicholas Hoult",
+    "Jacob Elordi",
+    "David Corenswet"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "people-0149",
+   "texte": "Quel acteur incarne Batman dans « The Batman » (2022) ?",
+   "choix": [
+    "Ben Affleck",
+    "Robert Pattinson",
+    "Christian Bale",
+    "Michael Keaton"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2022
+  },
+  {
+   "cle": "people-0150",
+   "texte": "Quel acteur a incarné James Bond de 2006 à 2021 ?",
+   "choix": [
+    "Pierce Brosnan",
+    "Daniel Craig",
+    "Idris Elba",
+    "Tom Hardy"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2021
+  },
+  {
+   "cle": "people-0151",
+   "texte": "Quel chanteur a fait le show du Super Bowl 2026 ?",
+   "choix": [
+    "Kendrick Lamar",
+    "Taylor Swift",
+    "Bad Bunny",
+    "The Weeknd"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2026
+  },
+  {
+   "cle": "people-0152",
+   "texte": "De quel pays est originaire le chanteur Bad Bunny ?",
+   "choix": [
+    "Le Mexique",
+    "La Colombie",
+    "Porto Rico",
+    "L'Espagne"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0153",
+   "texte": "De quel pays est originaire Shakira ?",
+   "choix": [
+    "Le Mexique",
+    "La Colombie",
+    "L'Argentine",
+    "L'Espagne"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0154",
+   "texte": "De quel pays est originaire Rosalía ?",
+   "choix": [
+    "Le Mexique",
+    "L'Argentine",
+    "Cuba",
+    "L'Espagne"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0155",
+   "texte": "De quel pays est originaire la chanteuse Karol G ?",
+   "choix": [
+    "La Colombie",
+    "Le Venezuela",
+    "Porto Rico",
+    "Le Chili"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0156",
+   "texte": "De quelle île est originaire Rihanna ?",
+   "choix": [
+    "La Jamaïque",
+    "Trinité-et-Tobago",
+    "La Barbade",
+    "Sainte-Lucie"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0157",
+   "texte": "De quel pays est originaire Céline Dion ?",
+   "choix": [
+    "Le Canada",
+    "La France",
+    "La Belgique",
+    "La Suisse"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0158",
+   "texte": "De quel pays est originaire Stromae ?",
+   "choix": [
+    "La France",
+    "La Suisse",
+    "La Belgique",
+    "Le Rwanda"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0159",
+   "texte": "Quelle nationalité a la chanteuse Dua Lipa, d'origine kosovare ?",
+   "choix": [
+    "Allemande",
+    "Britannique",
+    "Suédoise",
+    "Américaine"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0160",
+   "texte": "Quel acteur est l'ami d'enfance de Ben Affleck, avec qui il a écrit « Will Hunting » ?",
+   "choix": [
+    "Casey Affleck",
+    "Matt Damon",
+    "Jimmy Kimmel",
+    "Chris Evans"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0161",
+   "texte": "Quelle actrice américaine a lancé la marque « Goop » ?",
+   "choix": [
+    "Gwyneth Paltrow",
+    "Jessica Alba",
+    "Reese Witherspoon",
+    "Jennifer Aniston"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0162",
+   "texte": "Quelle actrice a lancé la marque « The Honest Company » ?",
+   "choix": [
+    "Gwyneth Paltrow",
+    "Jessica Alba",
+    "Kristen Bell",
+    "Blake Lively"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0163",
+   "texte": "Quelle chanteuse a lancé la marque de lingerie « Savage X Fenty » ?",
+   "choix": [
+    "Beyoncé",
+    "Kim Kardashian",
+    "Rihanna",
+    "Lizzo"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0164",
+   "texte": "Quelle star de téléréalité a lancé la marque de gaine « Skims » ?",
+   "choix": [
+    "Kim Kardashian",
+    "Khloé Kardashian",
+    "Kylie Jenner",
+    "Paris Hilton"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0165",
+   "texte": "Quelle star a été en 2019 la plus jeune milliardaire « self-made » selon Forbes, avant que le titre ne soit contesté ?",
+   "choix": [
+    "Kim Kardashian",
+    "Taylor Swift",
+    "Selena Gomez",
+    "Kylie Jenner"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2019
+  },
+  {
+   "cle": "people-0166",
+   "texte": "Quelle héritière d'une chaîne hôtelière est devenue célèbre dans « The Simple Life » ?",
+   "choix": [
+    "Nicole Richie",
+    "Paris Hilton",
+    "Kim Kardashian",
+    "Lindsay Lohan"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0167",
+   "texte": "Quel milliardaire français est à la tête du groupe LVMH ?",
+   "choix": [
+    "François Pinault",
+    "Xavier Niel",
+    "Bernard Arnault",
+    "Vincent Bolloré"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0168",
+   "texte": "Quel entrepreneur français a fondé Free ?",
+   "choix": [
+    "Patrick Drahi",
+    "Xavier Niel",
+    "Martin Bouygues",
+    "Stéphane Richard"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0169",
+   "texte": "Quelle marque de luxe appartient au groupe Kering de la famille Pinault ?",
+   "choix": [
+    "Gucci",
+    "Louis Vuitton",
+    "Dior",
+    "Chanel"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0170",
+   "texte": "Quelle chanteuse et actrice est la fille de Jane Birkin et du réalisateur Jacques Doillon ?",
+   "choix": [
+    "Charlotte Gainsbourg",
+    "Lou Doillon",
+    "Kate Barry",
+    "Lou de Laâge"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0171",
+   "texte": "Quel est le prénom du fils de Johnny Hallyday et Sylvie Vartan ?",
+   "choix": [
+    "Laurent",
+    "David",
+    "Thomas",
+    "Marc"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0172",
+   "texte": "Quelle actrice est la fille de Johnny Hallyday et Nathalie Baye ?",
+   "choix": [
+    "Jade Hallyday",
+    "Laura Smet",
+    "Joy Hallyday",
+    "Lou Doillon"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0173",
+   "texte": "Quel acteur et chanteur est le fils de Michel Sardou ?",
+   "choix": [
+    "Thomas Dutronc",
+    "Arthur H",
+    "Louis Bertignac",
+    "Davy Sardou"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0174",
+   "texte": "Quel chanteur est le fils de Jacques Dutronc et Françoise Hardy ?",
+   "choix": [
+    "Matthieu Chedid",
+    "Arthur H",
+    "Thomas Dutronc",
+    "Julien Doré"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0175",
+   "texte": "Quelle chanteuse française, figure des années 1960, est décédée en juin 2024 ?",
+   "choix": [
+    "Sylvie Vartan",
+    "Sheila",
+    "Françoise Hardy",
+    "France Gall"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "people-0176",
+   "texte": "Quel chanteur est le fils du chanteur Louis Chedid ?",
+   "choix": [
+    "Thomas Dutronc",
+    "Arthur H",
+    "-M- (Matthieu Chedid)",
+    "Benjamin Biolay"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0177",
+   "texte": "Quel humoriste a écrit et joué « Les Bronzés » avec la troupe du Splendid ?",
+   "choix": [
+    "Jamel Debbouze",
+    "Michel Blanc",
+    "Dany Boon",
+    "Florence Foresti"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0178",
+   "texte": "Quel acteur du Splendid est mort en octobre 2024 ?",
+   "choix": [
+    "Gérard Jugnot",
+    "Thierry Lhermitte",
+    "Michel Blanc",
+    "Christian Clavier"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "people-0179",
+   "texte": "Quelle humoriste française a créé le spectacle « Épilogue » et présenté les César ?",
+   "choix": [
+    "Blanche Gardin",
+    "Élodie Poux",
+    "Florence Foresti",
+    "Muriel Robin"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0180",
+   "texte": "Quel humoriste a réalisé et joué dans « Bienvenue chez les Ch'tis » ?",
+   "choix": [
+    "Kad Merad",
+    "Dany Boon",
+    "Franck Dubosc",
+    "Kev Adams"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0181",
+   "texte": "Quel humoriste joue « Camping » et le personnage de Patrick Chirac ?",
+   "choix": [
+    "Dany Boon",
+    "Franck Dubosc",
+    "Michaël Youn",
+    "Gérard Lanvin"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0182",
+   "texte": "Quel humoriste a créé « La Bande à Fifi » et réalisé « Babysitting » ?",
+   "choix": [
+    "Kev Adams",
+    "Tarek Boudali",
+    "Philippe Lacheau",
+    "Julien Arruti"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0183",
+   "texte": "Quel humoriste anime « Les Grosses Têtes » sur RTL ?",
+   "choix": [
+    "Laurent Ruquier",
+    "Philippe Bouvard",
+    "Cyril Hanouna",
+    "Thierry Ardisson"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0184",
+   "texte": "Quel animateur a présenté « Les Grosses Têtes » pendant plus de 30 ans ?",
+   "choix": [
+    "Laurent Ruquier",
+    "Philippe Bouvard",
+    "Jacques Martin",
+    "Michel Drucker"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0185",
+   "texte": "Quel animateur présente « Vivement dimanche » depuis 1998 ?",
+   "choix": [
+    "Patrick Sébastien",
+    "Laurent Ruquier",
+    "Jacques Chancel",
+    "Michel Drucker"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0186",
+   "texte": "Quelle animatrice a présenté le journal de TF1 le week-end pendant plus de 20 ans ?",
+   "choix": [
+    "Anne-Claire Coudray",
+    "Laurence Ferrari",
+    "Claire Chazal",
+    "Marie-Sophie Lacarrau"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0187",
+   "texte": "Quel journaliste a présenté le 20 heures de TF1 de 1987 à 2008 ?",
+   "choix": [
+    "Gilles Bouleau",
+    "Jean-Pierre Pernaut",
+    "Patrick Poivre d'Arvor",
+    "David Pujadas"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0188",
+   "texte": "Quel acteur américain a épousé l'actrice Rita Wilson et joue Forrest Gump ?",
+   "choix": [
+    "Tom Hanks",
+    "Tom Cruise",
+    "Kevin Costner",
+    "Bill Murray"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0189",
+   "texte": "Quel acteur a été marié à Nicole Kidman de 1990 à 2001 ?",
+   "choix": [
+    "Keith Urban",
+    "Hugh Jackman",
+    "Ewan McGregor",
+    "Tom Cruise"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0190",
+   "texte": "Quel chanteur country Nicole Kidman a-t-elle épousé en 2006 ?",
+   "choix": [
+    "Blake Shelton",
+    "Tim McGraw",
+    "Garth Brooks",
+    "Keith Urban"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2006
+  },
+  {
+   "cle": "people-0191",
+   "texte": "Quel acteur américain a fondé le festival de Sundance ?",
+   "choix": [
+    "Robert Redford",
+    "Clint Eastwood",
+    "Paul Newman",
+    "Warren Beatty"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0192",
+   "texte": "Quel acteur américain, star de « Butch Cassidy et le Kid », est mort en septembre 2025 ?",
+   "choix": [
+    "Paul Newman",
+    "Robert Redford",
+    "Gene Hackman",
+    "Jack Nicholson"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "people-0193",
+   "texte": "Quel acteur a reçu l'Oscar du meilleur acteur en 2024 pour « Oppenheimer » ?",
+   "choix": [
+    "Robert Downey Jr.",
+    "Paul Giamatti",
+    "Bradley Cooper",
+    "Cillian Murphy"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "people-0194",
+   "texte": "Quelle actrice a reçu l'Oscar de la meilleure actrice en 2024 pour « Pauvres Créatures » ?",
+   "choix": [
+    "Lily Gladstone",
+    "Sandra Hüller",
+    "Margot Robbie",
+    "Emma Stone"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "people-0195",
+   "texte": "Quel acteur de « Friends » est mort en octobre 2023 ?",
+   "choix": [
+    "Matt LeBlanc",
+    "Matthew Perry",
+    "David Schwimmer",
+    "Paul Rudd"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2023
+  },
+  {
+   "cle": "people-0196",
+   "texte": "Quel personnage Matthew Perry incarnait-il dans « Friends » ?",
+   "choix": [
+    "Joey Tribbiani",
+    "Ross Geller",
+    "Gunther",
+    "Chandler Bing"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0197",
+   "texte": "Quelle chanteuse britannique a été mariée au réalisateur Guy Ritchie ?",
+   "choix": [
+    "Kylie Minogue",
+    "Geri Halliwell",
+    "Madonna",
+    "Lily Allen"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0198",
+   "texte": "Sous quel nom Beyoncé et Jay-Z ont-ils sorti un album en duo en 2018 ?",
+   "choix": [
+    "The Knowles",
+    "The Jays",
+    "The Carters",
+    "The Throne"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2018
+  },
+  {
+   "cle": "people-0199",
+   "texte": "Quel ancien membre des Spice Girls a été jurée de « X Factor » au Royaume-Uni ?",
+   "choix": [
+    "Victoria Beckham",
+    "Emma Bunton",
+    "Mel B",
+    "Geri Halliwell"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "people-0200",
+   "texte": "Quelle reine du Danemark a abdiqué en janvier 2024 ?",
+   "choix": [
+    "Mary",
+    "Ingrid",
+    "Alexandrine",
+    "Margrethe II"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "people-0201",
+   "texte": "Quel est le nom complet du prince William depuis 2022 ?",
+   "choix": [
+    "William, duc de Sussex",
+    "William, prince de Galles",
+    "William, duc d'York",
+    "William, prince d'Édimbourg"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2022
+  },
+  {
+   "cle": "people-0202",
+   "texte": "Comment s'appelle la fille du prince William ?",
+   "choix": [
+    "Charlotte",
+    "Lilibet",
+    "Beatrice",
+    "Eugenie"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0203",
+   "texte": "Comment s'appelle le plus jeune fils du prince William ?",
+   "choix": [
+    "Archie",
+    "George",
+    "Henry",
+    "Louis"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0204",
+   "texte": "Quel titre portent Harry et Meghan ?",
+   "choix": [
+    "Duc et duchesse de Cambridge",
+    "Duc et duchesse d'York",
+    "Duc et duchesse de Sussex",
+    "Duc et duchesse de Kent"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0205",
+   "texte": "Dans quel pays vivent Harry et Meghan depuis 2020 ?",
+   "choix": [
+    "Les États-Unis (Californie)",
+    "Le Canada",
+    "Le Royaume-Uni",
+    "L'Australie"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2020
+  },
+  {
+   "cle": "people-0206",
+   "texte": "Quel était le nom de famille de jeune fille de Diana ?",
+   "choix": [
+    "Windsor",
+    "Mountbatten",
+    "Spencer",
+    "Middleton"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0207",
+   "texte": "En quelle année Charles et Diana se sont-ils mariés ?",
+   "choix": [
+    "1979",
+    "1985",
+    "1989",
+    "1981"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0208",
+   "texte": "Quel est le nom de la résidence royale écossaise où est morte Élisabeth II ?",
+   "choix": [
+    "Holyrood",
+    "Sandringham",
+    "Balmoral",
+    "Windsor"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile",
+   "annee": 2022
+  },
+  {
+   "cle": "people-0209",
+   "texte": "Quel est le prénom de l'époux d'Élisabeth II, mort en 2021 ?",
+   "choix": [
+    "Philip",
+    "Charles",
+    "Edward",
+    "Andrew"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2021
+  },
+  {
+   "cle": "people-0210",
+   "texte": "Quel roi règne sur l'Espagne depuis 2014 ?",
+   "choix": [
+    "Juan Carlos Ier",
+    "Carlos IV",
+    "Alfonso XIV",
+    "Felipe VI"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2014
+  },
+  {
+   "cle": "people-0211",
+   "texte": "Comment s'appelle l'héritière du trône d'Espagne ?",
+   "choix": [
+    "Sofía",
+    "Letizia",
+    "Elena",
+    "Leonor"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0212",
+   "texte": "Quel roi règne sur le Danemark depuis 2024 ?",
+   "choix": [
+    "Christian X",
+    "Joachim Ier",
+    "Henrik II",
+    "Frederik X"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2024
+  },
+  {
+   "cle": "people-0213",
+   "texte": "Quel roi règne sur la Belgique depuis 2013 ?",
+   "choix": [
+    "Philippe",
+    "Albert II",
+    "Baudouin",
+    "Laurent"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2013
+  },
+  {
+   "cle": "people-0214",
+   "texte": "Comment s'appelle l'héritière du trône de Belgique ?",
+   "choix": [
+    "Élisabeth",
+    "Mathilde",
+    "Astrid",
+    "Éléonore"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0215",
+   "texte": "Quel roi règne sur les Pays-Bas depuis 2013 ?",
+   "choix": [
+    "Beatrix",
+    "Juliana",
+    "Willem-Alexander",
+    "Claus"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile",
+   "annee": 2013
+  },
+  {
+   "cle": "people-0216",
+   "texte": "Quelle reine des Pays-Bas est d'origine argentine ?",
+   "choix": [
+    "Beatrix",
+    "Juliana",
+    "Máxima",
+    "Mathilde"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0217",
+   "texte": "Quel souverain règne sur la Suède ?",
+   "choix": [
+    "Carl XVI Gustaf",
+    "Gustav VI Adolf",
+    "Victoria",
+    "Harald V"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "people-0218",
+   "texte": "Quel souverain du Royaume-Uni a régné le plus longtemps après Élisabeth II ?",
+   "choix": [
+    "George III",
+    "Henri III",
+    "Victoria",
+    "Édouard III"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0219",
+   "texte": "Combien d'enfants ont le prince Albert II de Monaco et la princesse Charlène ?",
+   "choix": [
+    "Un",
+    "Trois",
+    "Quatre",
+    "Deux (des jumeaux)"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0220",
+   "texte": "Comment s'appellent les jumeaux de la famille princière de Monaco ?",
+   "choix": [
+    "Pierre et Charlotte",
+    "Louis et Grace",
+    "Jacques et Gabriella",
+    "Albert et Caroline"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0221",
+   "texte": "Quelle fille de Caroline de Monaco est cavalière et ambassadrice Chanel ?",
+   "choix": [
+    "Alexandra de Hanovre",
+    "Pauline Ducruet",
+    "Charlotte Casiraghi",
+    "Camille Gottlieb"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0222",
+   "texte": "Quelle mannequin a prêté ses traits au buste de Marianne en 2000 ?",
+   "choix": [
+    "Inès de La Fressange",
+    "Sophie Marceau",
+    "Catherine Deneuve",
+    "Laetitia Casta"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0223",
+   "texte": "Quelle chanteuse a été le modèle du buste de Marianne en 1978 ?",
+   "choix": [
+    "Sylvie Vartan",
+    "Mireille Mathieu",
+    "Dalida",
+    "France Gall"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0224",
+   "texte": "Quelle actrice a été en 1969 la première célébrité à servir de modèle au buste de Marianne ?",
+   "choix": [
+    "Catherine Deneuve",
+    "Michèle Morgan",
+    "Brigitte Bardot",
+    "Jeanne Moreau"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0225",
+   "texte": "Quelle actrice a été le modèle du buste de Marianne en 1985 ?",
+   "choix": [
+    "Brigitte Bardot",
+    "Mireille Mathieu",
+    "Inès de La Fressange",
+    "Catherine Deneuve"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0226",
+   "texte": "Quel était le vrai nom de Jean Gabin ?",
+   "choix": [
+    "Jean Gabin Moreau",
+    "Jean-Alexis Moncorgé",
+    "Jean-Pierre Gabin",
+    "Jean Mongabin"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0227",
+   "texte": "Quel est le vrai nom de Bourvil ?",
+   "choix": [
+    "André Bourvil",
+    "André Raimbourg",
+    "Robert Raimbourg",
+    "Henri Bourvil"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0228",
+   "texte": "Quel est le vrai nom de Coluche ?",
+   "choix": [
+    "Michel Coluchini",
+    "Marcel Colucci",
+    "Michel Colucci",
+    "Michel Colle"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0229",
+   "texte": "Quel est le vrai nom de Fernandel ?",
+   "choix": [
+    "Fernand Contandin",
+    "Fernand Delon",
+    "Ferdinand Contandin",
+    "Fernand Dellan"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0230",
+   "texte": "Quel est le vrai nom de Pierre Richard ?",
+   "choix": [
+    "Pierre Richardin",
+    "Richard Pierreux",
+    "Pierre Defaure",
+    "Pierre Richard Defays"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0231",
+   "texte": "Quel est le vrai nom de Mylène Farmer ?",
+   "choix": [
+    "Mylène Gautier",
+    "Mylène Fermier",
+    "Marie-Hélène Farmer",
+    "Mylène Gauthier"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0232",
+   "texte": "Quel est le vrai nom de Patrick Bruel ?",
+   "choix": [
+    "Patrick Benguigui",
+    "Patrick Bruelle",
+    "Patrick Bensoussan",
+    "Patrick Bruehl"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0233",
+   "texte": "Quel est le vrai nom de Renaud ?",
+   "choix": [
+    "Renaud Sechaud",
+    "Renaud Seguin",
+    "Renaud Séchan",
+    "Renaud Séchard"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0234",
+   "texte": "Quel est le vrai nom de Dany Boon ?",
+   "choix": [
+    "Daniel Bounoua",
+    "Dany Boonen",
+    "Daniel Hamidou",
+    "Daniel Bonheur"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0235",
+   "texte": "Quel est le vrai nom de Kad Merad ?",
+   "choix": [
+    "Kaddour Merad",
+    "Kader Merad",
+    "Kamel Merad",
+    "Karim Merad"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0236",
+   "texte": "Quel est le vrai nom de Jean Reno ?",
+   "choix": [
+    "Jean Renaud",
+    "Juan Moreno y Herrera-Jiménez",
+    "Juan Reno Martinez",
+    "Jean Moreno"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0237",
+   "texte": "Quel est le vrai nom de Yves Montand ?",
+   "choix": [
+    "Yves Montanari",
+    "Ivo Livi",
+    "Ivo Montand",
+    "Yvan Livi"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0238",
+   "texte": "Quel est le vrai nom de Johnny Depp ?",
+   "choix": [
+    "Johnny Deppard",
+    "John Christopher Depp II",
+    "Jonathan Depp",
+    "John Depp Wilson"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0239",
+   "texte": "Quel est le vrai nom de Whoopi Goldberg ?",
+   "choix": [
+    "Whitney Goldberg",
+    "Carrie Jones",
+    "Caryn Johnson",
+    "Caryn Goldberg"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0240",
+   "texte": "Quel est le vrai nom de Natalie Portman ?",
+   "choix": [
+    "Natalie Hershlag",
+    "Natalie Portmann",
+    "Natasha Hershlag",
+    "Nathalie Porter"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0241",
+   "texte": "Quel est le vrai nom de Tom Cruise ?",
+   "choix": [
+    "Thomas Cruise Mapother IV",
+    "Thomas Cruz",
+    "Tom Mapother Cruise",
+    "Thomas Crews"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0242",
+   "texte": "Quel est le vrai nom de Michael Caine ?",
+   "choix": [
+    "Maurice Micklewhite",
+    "Michael White",
+    "Maurice Caine",
+    "Michael Mickle"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0243",
+   "texte": "Quel est le vrai nom de Marilyn Monroe ?",
+   "choix": [
+    "Norma Jeane Mortenson",
+    "Marilyn Baker",
+    "Norma Monroe",
+    "Jeane Monroe"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0244",
+   "texte": "Quel acteur américain est le neveu de Francis Ford Coppola ?",
+   "choix": [
+    "Jason Schwartzman",
+    "Nicolas Cage",
+    "Sofia Coppola",
+    "Robert Schwartzman"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0245",
+   "texte": "Quel était le métier d'Harrison Ford avant de percer comme acteur ?",
+   "choix": [
+    "Boulanger",
+    "Charpentier",
+    "Mécanicien",
+    "Pilote de ligne"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0246",
+   "texte": "Quel acteur américain a été gouverneur de Californie de 2003 à 2011 ?",
+   "choix": [
+    "Arnold Schwarzenegger",
+    "Clint Eastwood",
+    "Kevin Costner",
+    "Sylvester Stallone"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0247",
+   "texte": "Quel acteur américain a été maire de Carmel-by-the-Sea ?",
+   "choix": [
+    "Kevin Costner",
+    "Robert Redford",
+    "Clint Eastwood",
+    "Gene Hackman"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0248",
+   "texte": "Quel acteur a reçu le plus d'Oscars d'interprétation chez les hommes ?",
+   "choix": [
+    "Daniel Day-Lewis",
+    "Jack Nicholson",
+    "Marlon Brando",
+    "Tom Hanks"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0249",
+   "texte": "Quelle actrice détient le record de nominations aux Oscars ?",
+   "choix": [
+    "Katharine Hepburn",
+    "Bette Davis",
+    "Cate Blanchett",
+    "Meryl Streep"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0250",
+   "texte": "Quel acteur a reçu l'Oscar à titre posthume pour « The Dark Knight » ?",
+   "choix": [
+    "Peter Finch",
+    "James Dean",
+    "Heath Ledger",
+    "Chadwick Boseman"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0251",
+   "texte": "Quel acteur de « Black Panther » est mort en 2020 ?",
+   "choix": [
+    "Michael B. Jordan",
+    "Chadwick Boseman",
+    "Daniel Kaluuya",
+    "Winston Duke"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2020
+  },
+  {
+   "cle": "people-0252",
+   "texte": "Quel acteur de « Fast and Furious » est mort dans un accident de voiture en 2013 ?",
+   "choix": [
+    "Paul Walker",
+    "Vin Diesel",
+    "Tyrese Gibson",
+    "Sung Kang"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2013
+  },
+  {
+   "cle": "people-0253",
+   "texte": "Quel est le nom de la fille de Paul Walker, mannequin ?",
+   "choix": [
+    "Meadow",
+    "Hailey",
+    "Kaia",
+    "Lila"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0254",
+   "texte": "Quelle mannequin est la fille de Cindy Crawford ?",
+   "choix": [
+    "Gigi Hadid",
+    "Kaia Gerber",
+    "Bella Hadid",
+    "Lily-Rose Depp"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0255",
+   "texte": "Quelle actrice franco-américaine est la fille de Johnny Depp et Vanessa Paradis ?",
+   "choix": [
+    "Lou Doillon",
+    "Kaia Gerber",
+    "Ella Purnell",
+    "Lily-Rose Depp"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0256",
+   "texte": "Dans quelle série d'HBO de 2023 Lily-Rose Depp a-t-elle joué avec The Weeknd ?",
+   "choix": [
+    "Euphoria",
+    "Succession",
+    "The Last of Us",
+    "The Idol"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2023
+  },
+  {
+   "cle": "people-0257",
+   "texte": "Quelle sœur de Kim Kardashian a fondé « Kylie Cosmetics » ?",
+   "choix": [
+    "Kylie Jenner",
+    "Kendall Jenner",
+    "Khloé Kardashian",
+    "Kourtney Kardashian"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0258",
+   "texte": "Quel champion olympique du décathlon en 1976 est le parent de Kendall et Kylie Jenner ?",
+   "choix": [
+    "Carl Lewis",
+    "Daley Thompson",
+    "Mark Spitz",
+    "Caitlyn Jenner"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0259",
+   "texte": "Quel rappeur a été marié à Kim Kardashian de 2014 à 2022 ?",
+   "choix": [
+    "Drake",
+    "Travis Scott",
+    "Kanye West",
+    "Tyga"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile",
+   "annee": 2022
+  },
+  {
+   "cle": "people-0260",
+   "texte": "Combien d'enfants ont Kim Kardashian et Kanye West ?",
+   "choix": [
+    "Quatre",
+    "Deux",
+    "Trois",
+    "Cinq"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0261",
+   "texte": "Quel acteur a été marié à Jennifer Aniston de 2000 à 2005 ?",
+   "choix": [
+    "Justin Theroux",
+    "David Schwimmer",
+    "Brad Pitt",
+    "Matthew Perry"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0262",
+   "texte": "Quelle avocate a épousé George Clooney en 2014 ?",
+   "choix": [
+    "Amal Clooney",
+    "Stacy Keibler",
+    "Sandra Bullock",
+    "Julia Roberts"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2014
+  },
+  {
+   "cle": "people-0263",
+   "texte": "Dans quel pays européen George Clooney a-t-il une célèbre villa au bord d'un lac ?",
+   "choix": [
+    "La Suisse (lac Léman)",
+    "L'Autriche",
+    "L'Italie (lac de Côme)",
+    "La France (lac d'Annecy)"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0264",
+   "texte": "Quel acteur hollywoodien est associé au domaine viticole de Miraval, en Provence ?",
+   "choix": [
+    "George Clooney",
+    "Johnny Depp",
+    "Brad Pitt",
+    "Leonardo DiCaprio"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0265",
+   "texte": "Quelle actrice a été l'épouse de Benjamin Biolay de 2002 à 2009 ?",
+   "choix": [
+    "Vanessa Paradis",
+    "Charlotte Gainsbourg",
+    "Chiara Mastroianni",
+    "Keren Ann"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0266",
+   "texte": "Quelle actrice est la fille de Catherine Deneuve et Marcello Mastroianni ?",
+   "choix": [
+    "Eva Green",
+    "Léa Seydoux",
+    "Chiara Mastroianni",
+    "Clotilde Courau"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0267",
+   "texte": "Quelle actrice est la fille de Marlène Jobert ?",
+   "choix": [
+    "Léa Seydoux",
+    "Chiara Mastroianni",
+    "Sara Forestier",
+    "Eva Green"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0268",
+   "texte": "Quel lien Léa Seydoux a-t-elle avec le groupe Pathé ?",
+   "choix": [
+    "Elle est la fille de son fondateur",
+    "Elle est la nièce du patron de Gaumont",
+    "Elle est la petite-fille de son président",
+    "Aucun lien"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0269",
+   "texte": "Quel chanteur est le fils de Julio Iglesias ?",
+   "choix": [
+    "Luis Fonsi",
+    "Alejandro Sanz",
+    "Ricky Martin",
+    "Enrique Iglesias"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0270",
+   "texte": "Quelle journaliste est la nièce de Michel Drucker ?",
+   "choix": [
+    "Marie Drucker",
+    "Anne-Claire Coudray",
+    "Léa Salamé",
+    "Laurence Ferrari"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0271",
+   "texte": "Quelle journaliste présente le 20 heures de France 2 depuis septembre 2025 ?",
+   "choix": [
+    "Anne-Sophie Lapix",
+    "Léa Salamé",
+    "Laurent Delahousse",
+    "Marie-Sophie Lacarrau"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "people-0272",
+   "texte": "Quel journaliste présente le 20 heures de TF1 en semaine depuis 2012 ?",
+   "choix": [
+    "Gilles Bouleau",
+    "Anne-Claire Coudray",
+    "Julien Arnaud",
+    "Jacques Legros"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "people-0273",
+   "texte": "Qui a créé l'émission « Les Grosses Têtes » en 1977 ?",
+   "choix": [
+    "Jacques Martin",
+    "Philippe Bouvard",
+    "Laurent Ruquier",
+    "Guy Lux"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0274",
+   "texte": "Quel animateur a créé « L'École des fans » ?",
+   "choix": [
+    "Michel Drucker",
+    "Pascal Sevran",
+    "Jacques Martin",
+    "Guy Lux"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0275",
+   "texte": "Quel animateur présentait « Questions pour un champion » de 1988 à 2015 ?",
+   "choix": [
+    "Samuel Étienne",
+    "Nagui",
+    "Julien Lepers",
+    "Pierre Bellemare"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile",
+   "annee": 2015
+  },
+  {
+   "cle": "people-0276",
+   "texte": "Quel animateur présente « Questions pour un champion » depuis 2016 ?",
+   "choix": [
+    "Julien Lepers",
+    "Cyril Féraud",
+    "Samuel Étienne",
+    "Laurent Romejko"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "people-0277",
+   "texte": "Quel animateur présente « Slam » et « Duels en familles » ?",
+   "choix": [
+    "Cyril Féraud",
+    "Laurent Romejko",
+    "Nagui",
+    "Jean-Luc Reichmann"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0278",
+   "texte": "Quelle animatrice présentait « Le Maillon faible » sur TF1 ?",
+   "choix": [
+    "Évelyne Thomas",
+    "Laurence Boccolini",
+    "Flavie Flament",
+    "Sophie Davant"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0279",
+   "texte": "Quel est le nom du célèbre « maître du jeu » de « Fort Boyard » ?",
+   "choix": [
+    "La Boule",
+    "Le Père Fouras",
+    "Félindra",
+    "Passe-Partout"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0280",
+   "texte": "Quel est le vrai nom de Mister V ?",
+   "choix": [
+    "Victor Martin",
+    "Yvan Vernet",
+    "Vincent Letellier",
+    "Yvick Letexier"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0281",
+   "texte": "Quel est le vrai nom de Cyprien ?",
+   "choix": [
+    "Cyprien Lemaire",
+    "Cyprien Dubois",
+    "Cyprien Lovato",
+    "Cyprien Iov"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0282",
+   "texte": "Quel est le vrai nom de Norman (Norman fait des vidéos) ?",
+   "choix": [
+    "Norman Thibaud",
+    "Norman Thevenot",
+    "Norman Tardieu",
+    "Norman Thavaud"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0283",
+   "texte": "Quel est le vrai nom de Black M ?",
+   "choix": [
+    "Alpha Diallo",
+    "Mamadou Diallo",
+    "Alpha Barry",
+    "Moussa Diallo"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0284",
+   "texte": "Quel est le vrai nom de Vald ?",
+   "choix": [
+    "Valentin Dumas",
+    "Valérian Ledu",
+    "Valentin Le Du",
+    "Valentin Lefort"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0285",
+   "texte": "Quel est le vrai nom de Louane ?",
+   "choix": [
+    "Louane Emera",
+    "Louane Martin",
+    "Anne Emery",
+    "Anne Peichert"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0286",
+   "texte": "Quel est le vrai nom d'Indila ?",
+   "choix": [
+    "Indila Benali",
+    "Adila Sedraïa",
+    "Adila Sedira",
+    "Lila Sedraoui"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0287",
+   "texte": "Quel est le vrai nom de Zaz ?",
+   "choix": [
+    "Isabelle Zazou",
+    "Zazie Geffroy",
+    "Isabelle Garnier",
+    "Isabelle Geffroy"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0288",
+   "texte": "Quel est le vrai nom de Zazie ?",
+   "choix": [
+    "Isabelle Geffroy",
+    "Zazie Duval",
+    "Isabelle Truchet",
+    "Isabelle de Truchis de Varennes"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0289",
+   "texte": "Quel est le vrai nom de Pomme ?",
+   "choix": [
+    "Pauline Pommier",
+    "Claire Pomeroy",
+    "Claire Pommet",
+    "Camille Pommet"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0290",
+   "texte": "Quel est le vrai nom d'Amir ?",
+   "choix": [
+    "Amir Hamdi",
+    "Amir Haddad",
+    "Amir Sabbagh",
+    "Amir Halimi"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0291",
+   "texte": "Quel est le vrai nom de Slimane ?",
+   "choix": [
+    "Slimane Benali",
+    "Slimane Nachi",
+    "Slimane Hamdi",
+    "Slimane Nebchi"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0292",
+   "texte": "Quels sont les noms de scène des deux frères du groupe PNL ?",
+   "choix": [
+    "Ademo et Nekfeu",
+    "N.O.S et Ninho",
+    "Ademo et N.O.S",
+    "Ademo et Sofiane"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0293",
+   "texte": "Quel est le vrai nom de Ninho ?",
+   "choix": [
+    "William Nzinga",
+    "Ninho Mbappé",
+    "William Nzobazola",
+    "Willy Nzobazola"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0294",
+   "texte": "Quel animateur a présenté « Qui veut gagner des millions ? » sur TF1 à partir de 2000 ?",
+   "choix": [
+    "Jean-Pierre Foucault",
+    "Jean-Luc Reichmann",
+    "Christophe Dechavanne",
+    "Arthur"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0295",
+   "texte": "Quel animateur a présenté « Ça se discute » sur France 2 ?",
+   "choix": [
+    "Marc-Olivier Fogiel",
+    "Thierry Ardisson",
+    "Jean-Luc Delarue",
+    "Mireille Dumas"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0296",
+   "texte": "Quel est le vrai nom d'Aya Nakamura ?",
+   "choix": [
+    "Aya Diakité",
+    "Aya Nakamoto",
+    "Aya Danioko",
+    "Aya Sangaré"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0297",
+   "texte": "Quel est le vrai nom de Christine and the Queens (Chris) ?",
+   "choix": [
+    "Christine Letissier",
+    "Héloïse Letissier",
+    "Héloïse Lefèvre",
+    "Chris Lemoine"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0298",
+   "texte": "Quel est le vrai nom de Jain ?",
+   "choix": [
+    "Jeanne Jain",
+    "Jeanne Galice",
+    "Jane Gallice",
+    "Jeanne Gallois"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0299",
+   "texte": "Quel est le nom de famille des frères Bigflo et Oli ?",
+   "choix": [
+    "Martinez",
+    "Ordonez",
+    "Garcia",
+    "Lopez"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "people-0300",
+   "texte": "Quel groupe de rap Gims a-t-il fondé avant sa carrière solo ?",
+   "choix": [
+    "La Sexion d'Assaut",
+    "Le 113",
+    "IAM",
+    "Bisso Na Bisso"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  }
+ ]
+}

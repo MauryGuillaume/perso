@@ -1,0 +1,44 @@
+Apogée 1.0.0 — recette du 11/12/2026
+
+1. node outils/verifier-pwa.js .
+
+   Recette PWA — /home/user/apogee
+   
+     ✓ 01 index.html à la racine
+     ✓ 02 Langue française (<html lang="fr">)
+     ✓ 03 Balise viewport pour mobile
+     ✓ 04 Titre et description
+     ✓ 05 Couleur du thème (theme-color)
+     ✓ 06 Manifeste lié et valide
+     ✓ 07 Manifeste : name, short_name, start_url, display standalone
+     ✓ 08 Icônes 192 et 512 (ou SVG « any »)
+     ✓ 09 Les fichiers d’icônes existent
+     ✓ 10 Manifeste en français (lang)
+     ✓ 11 Service worker enregistré
+     ✓ 12 Le fichier du service worker existe
+     ✓ 13 Service worker versionné (cache nommé avec une version)
+     ✓ 14 Le service worker ne met pas l’API en cache
+     ✓ 15 Tous les fichiers liés existent
+     ✓ 16 Vanilla : pas de framework ni de build
+     ✓ 17 Pas de gestionnaire d’événement dans le HTML (onclick=…), compatible CSP
+     ✓ 18 CSP déclarée (meta ou en-têtes de l’hébergeur)
+     ✓ 19 Chemins d’API relatifs (/api/…), pas d’adresse de serveur en dur
+     ✓ 20 Valeurs échappées avant innerHTML (fonction esc)
+     ✓ 21 Scripts externes en version fixe
+   
+   Conforme (teste ensuite sur téléphone, hors ligne et dans la console : KIT.md § 7).
+
+2. Tests à la main (KIT.md § 7.2), faits dans Chromium à 390 × 844 (Playwright, parcours scriptés)
+   [x] Parcours complet : créer un casier 5 × 7 et une zone libre ; ajouter un vin avec photo d'étiquette, cadeau,
+       rangé dans le casier ; 14 autres vins ; accueil (12 mois, 3 ans, toute la cave) ; recherche dans la cave ;
+       plan coloré ; ranger une bouteille non rangée dans une case ; fiche ; « Me conseiller des plats » et
+       « Autres idées » ; boire une bouteille avec note, ressenti et plat ; accords (par plat, par vin) ;
+       fenêtres de garde (liste et détail) ; réglages.
+   [x] Sauvegarde JSON (15 vins, photo comprise), inventaire CSV (séparateur « ; », UTF-8 avec BOM pour Excel),
+       rappels .ics (dates, alarme à 10 h, lien vers les 3 plats) ; tout effacer puis restaurer : 15 vins et la photo reviennent.
+   [x] Console sans erreur ni avertissement sur tous les écrans.
+   [x] Pas de défilement horizontal à 390 px sur tous les écrans (le plan défile dans sa carte si la grille est très large).
+   [x] Hors ligne après une première visite : rechargement en mode avion, l'app s'ouvre (« Votre cave »).
+   [x] Nouvelle livraison : VERSION changée dans sw.js et config.js → la nouvelle version s'affiche à la réouverture.
+   [ ] À faire sur un vrai téléphone (iOS Safari et Android Chrome) : installation sur l'écran d'accueil, appareil
+       photo, ouverture du fichier .ics dans l'agenda, pastille sur l'icône (Android et iPhone installé, iOS 16.4+).

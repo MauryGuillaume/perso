@@ -1,0 +1,21 @@
+/* app.css — mise en page des écrans de Relevo. Uniquement les jetons d'univers.css (règle 24) : aucune couleur en dur. */
+.grille-2 { display: grid; gap: var(--e3); grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.chiffre { font: 700 var(--t-grand-titre)/1.2 var(--police-titres); margin: var(--e1) 0; }
+.chiffre small { font-size: var(--t-normal); font-weight: 400; color: var(--doux); }
+.hausse { color: var(--danger); font-weight: 600; }
+.baisse { color: var(--succes); font-weight: 600; }
+.graphe { width: 100%; height: auto; display: block; margin: var(--e3) 0; }
+.graphe .barre-n { fill: var(--primaire); }
+.graphe .barre-n1 { fill: var(--accent); }
+.graphe .barre-vide { fill: var(--bordure); }
+.graphe .axe { stroke: var(--bordure); stroke-width: 1; }
+.graphe text { fill: var(--doux); font-size: 11px; }
+.legende { display: flex; gap: var(--e4); flex-wrap: wrap; color: var(--doux); font-size: var(--t-petit); }
+.legende span::before { content: ""; display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: var(--e1); vertical-align: -1px; }
+.legende .l-n::before { background: var(--primaire); }
+.legende .l-n1::before { background: var(--accent); }
+.option-tarif.meilleure { border: 2px solid var(--succes); }
+.cases { display: flex; gap: var(--e4); flex-wrap: wrap; margin-bottom: var(--e3); }
+.cases label { display: flex; align-items: center; gap: var(--e2); min-height: 44px; }
+.non-lue { border-left: 4px solid var(--accent); }
+.ligne-releve form { display: flex; gap: var(--e2); flex-wrap: wrap; align-items: flex-end; width: 100%; }

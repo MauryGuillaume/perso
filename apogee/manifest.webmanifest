@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "Apogée – Quand boire mes vins",
+  "short_name": "Apogée",
+  "description": "Boire chaque vin à son meilleur moment : fenêtre de garde, liste à boire, alertes d’apogée et plan de la cave. Hors ligne, sans compte.",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FDF4F7",
+  "theme_color": "#3B1225",
+  "categories": ["food", "lifestyle", "productivity"],
+  "icons": [
+    { "src": "icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icone-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Ajouter une bouteille", "url": "./#/ajouter", "icons": [{ "src": "icone-192.png", "sizes": "192x192" }] },
+    { "name": "À boire cette année", "url": "./#/a-boire", "icons": [{ "src": "icone-192.png", "sizes": "192x192" }] }
+  ]
+}

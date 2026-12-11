@@ -1,0 +1,109 @@
+{
+  "nom": "Mémoires",
+  "description": "Un proche pose des questions à son grand-parent, en direct ou par message ; ses réponses (texte ou audio) et les photos de famille deviennent un livre (PDF).",
+  "version": "1.0.0",
+  "kit": "app-complete",
+  "icone": "mdi-book-open-page-variant",
+  "stack": "HTML, CSS, JavaScript + Node.js + PostgreSQL",
+  "web": "public",
+  "schema": [
+    "noyau/migrations",
+    "db/migrations"
+  ],
+  "admin": {
+    "api": "/api/admin",
+    "cle": "ADMIN_API_KEY"
+  },
+  "env": [
+    {
+      "cle": "DATABASE_URL",
+      "role": "Connexion à la base PostgreSQL",
+      "secret": true
+    },
+    {
+      "cle": "ADMIN_API_KEY",
+      "role": "Clé de gestion depuis l'Atelier (générée par l'Atelier)",
+      "secret": true
+    },
+    {
+      "cle": "APP_URL",
+      "role": "Adresse publique de l'app",
+      "secret": false
+    },
+    {
+      "cle": "APP_ENV",
+      "role": "production en ligne",
+      "secret": false
+    },
+    {
+      "cle": "PUB_ACTIVE",
+      "role": "1 : bandeau de pub pour le palier Gratuit (0 par défaut)",
+      "secret": false
+    },
+    {
+      "cle": "PAIEMENT_ACTIF",
+      "role": "1 : abonnement Premium achetable (0 par défaut)",
+      "secret": false
+    },
+    {
+      "cle": "INSCRIPTION_OUVERTE",
+      "role": "1 : chacun peut créer son compte (à mettre à 1 en ligne)",
+      "secret": false
+    },
+    {
+      "cle": "TRANSCRIPTION_URL",
+      "role": "API de transcription au format Whisper (vide = éteinte)",
+      "secret": false
+    },
+    {
+      "cle": "TRANSCRIPTION_CLE",
+      "role": "Clé de l'API de transcription",
+      "secret": true
+    },
+    {
+      "cle": "TRANSCRIPTION_MODELE",
+      "role": "Modèle de transcription (voxtral-mini-latest par défaut)",
+      "secret": false
+    },
+    {
+      "cle": "AUDIO_MINUTES_MAX",
+      "role": "Durée maximale d'un audio (20 minutes)",
+      "secret": false
+    }
+  ],
+  "fonctionnalites": [
+    [
+      "Comptes et rôles",
+      "app-complete"
+    ],
+    [
+      "Offre Gratuit / Premium (charte commune)",
+      "app-complete"
+    ],
+    [
+      "Livres et banque de questions par thème",
+      ""
+    ],
+    [
+      "Questions posées en direct ou par message (partage)",
+      ""
+    ],
+    [
+      "Réponses en texte, audio importé ou enregistré",
+      ""
+    ],
+    [
+      "Transcription automatique (facultative)",
+      ""
+    ],
+    [
+      "Relecture, photos et légendes",
+      ""
+    ],
+    [
+      "Aperçu et export PDF du livre",
+      ""
+    ]
+  ],
+  "notes": "Liste complète des variables : .env.example. Rôles admin, vip et utilisateur du socle, aucun rôle métier. Offre : Gratuit (pub, 1 livre, 10 transcriptions et 30 photos par livre) / Premium 2,99 €/mois ou 24,99 €/an. Audio et photos stockés dans la base (table fichiers). Enregistrement direct : s'allume quand le kit autorise le micro (MICRO_WEB, kit 1.6.1)."
+}

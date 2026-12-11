@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; font-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
+  <title>Apogée</title>
+  <meta name="description" content="Boire chaque vin à son meilleur moment. Votre cave en photos, la fenêtre de garde de chaque bouteille, la liste à boire cette année, les alertes d’apogée et le plan de la cave. Hors ligne, sans compte.">
+  <meta name="theme-color" content="#3B1225">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Apogée">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icone.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icone-180.png">
+  <link rel="preload" href="/polices/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="univers.css">
+  <link rel="stylesheet" href="charte.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="barre"><span class="barre-logo"><img src="icone-180.png" alt=""></span><span class="barre-titre">Apogée</span></header>
+  <main id="vue" class="vue" tabindex="-1"></main>
+  <nav class="onglets" id="onglets" aria-label="Navigation principale"></nav>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><p class="vide">Apogée a besoin de JavaScript.</p></noscript>
+  <script src="config.js"></script>
+  <script src="garde.js"></script>
+  <script src="accords.js"></script>
+  <script src="apogee-donnees.js"></script>
+  <script src="apogee-garde.js"></script>
+  <script src="apogee-photo.js"></script>
+  <script src="apogee-sauvegarde.js"></script>
+  <script src="ecran-commun.js"></script>
+  <script src="ecran-accueil.js"></script>
+  <script src="ecran-cave.js"></script>
+  <script src="ecran-vin.js"></script>
+  <script src="ecran-a-boire.js"></script>
+  <script src="ecran-accords.js"></script>
+  <script src="ecran-garde.js"></script>
+  <script src="ecran-reglages.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

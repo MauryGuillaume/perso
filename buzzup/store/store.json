@@ -1,0 +1,342 @@
+{
+  "$kit": "Fiche des stores de l'app (KIT.md § 18). Claude la remplit avec l'app ; tu la relis. « node outils/store-app.js » génère tout le reste du dossier store/ et les pages publiques, « node outils/store-visuels.js postgres://…/postgres » les visuels.",
+  "langue": "fr-FR",
+  "identifiant": "fr.techview.buzzup",
+  "nom": "Buzzup",
+  "sousTitre": "Quiz en direct entre amis",
+  "descriptionCourte": "Le quiz en direct qui réveille vos soirées : un code et tout le monde joue !",
+  "description": "Le quiz en direct qui réveille vos soirées. Buzzup transforme n'importe quelle soirée en jeu télé. Tu lances une partie, tes amis rejoignent avec un code à 4 chiffres sur leur téléphone, sans rien installer ni créer de compte, et les questions arrivent en direct pour tout le monde.\n\nCOMMENT ÇA MARCHE\n• Choisis un thème, la difficulté et le nombre de questions\n• Affiche le code ou le QR code : chacun rejoint avec un pseudo et un avatar\n• Les questions s'affichent en même temps chez tous les joueurs, avec un chrono\n• Plus on répond vite, plus on gagne de points\n• Le classement s'anime après chaque question, jusqu'au podium final\n\nPOUR VARIER LES PLAISIRS\n• Jouez en équipes, de 2 à 4, avec le score moyen de chaque équipe\n• Passez en mode buzzer : le premier qui buzze répond, gare aux erreurs\n• Rejouez en un geste avec les mêmes joueurs\n• Partagez l'image du podium à la fin de la partie\n\n10 THÈMES, 3 000 QUESTIONS\nCulture générale, Cinéma, Musique, Séries TV, Animé et manga, Sport, Histoire et Géographie, Jeux vidéo, People et Mode : 300 questions par thème, de facile à difficile, revues et enrichies régulièrement.\n\nGRATUIT OU PREMIUM\nL'offre Gratuite, sans publicité, donne accès à 3 thèmes (Culture générale, Cinéma, Musique) avec un échantillon de 50 questions et des parties de 10 questions. Premium ouvre les 10 thèmes et leurs 3 000 questions, des parties jusqu'à 30 questions et la création de vos propres quiz. Seul l'organisateur de la partie a besoin d'un compte ; les joueurs jouent gratuitement.\n\nVOS DONNÉES\nPas de publicité et aucune donnée revendue. Les joueurs ne donnent qu'un pseudo. Les parties sont effacées automatiquement au bout de 90 jours, et vous pouvez supprimer votre compte et toutes vos données depuis l'app, à tout moment.",
+  "motsCles": [
+    "quiz",
+    "jeu",
+    "soirée",
+    "amis",
+    "buzzer",
+    "culture générale",
+    "questions",
+    "équipe",
+    "famille",
+    "blind test"
+  ],
+  "textePromo": "Le quiz en direct qui réveille vos soirées. Un code à 4 chiffres, des questions en direct, un podium animé : la soirée quiz commence en 10 secondes.",
+  "nouveautes": "Première version de Buzzup : 10 thèmes à jouer seuls ou mélangés, 3 000 questions, équipes, buzzer et partage du podium.",
+  "categorie": "divertissement",
+  "categorie2": "evenements",
+  "appareils": "iphone-ipad",
+  "prix": "gratuit",
+  "editeur": {
+    "nom": "⟦Ton nom ou ta société⟧",
+    "email": "⟦contact@ton-domaine.fr⟧",
+    "site": "",
+    "telephone": "",
+    "adresse": "⟦Adresse postale (obligatoire pour un compte organisation et pour vendre dans l’UE)⟧",
+    "pays": "France"
+  },
+  "copyright": "2026 ⟦Ton nom ou ta société⟧",
+  "urls": {
+    "app": "⟦https://buzzup.ton-domaine.fr⟧",
+    "marketing": ""
+  },
+  "soustraitants": [
+    {
+      "nom": "⟦Hébergeur (Render, Scalingo…)⟧",
+      "role": "hébergement de l'app et de sa base de données",
+      "pays": "⟦Union européenne ou États-Unis selon l’hébergeur⟧"
+    }
+  ],
+  "public": {
+    "age": "13+",
+    "enfants": false
+  },
+  "contenu": {
+    "violence": false,
+    "peur": false,
+    "sexe": false,
+    "langage": false,
+    "drogues": false,
+    "jeuxArgent": false,
+    "medical": false,
+    "contenusPartages": true,
+    "messagerie": false,
+    "positionPartagee": false,
+    "navigateurWeb": false
+  },
+  "donnees": [
+    {
+      "type": "contenu",
+      "pourquoi": "les quiz et les questions que vous créez (Premium)",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": true,
+      "conservation": "tant que le compte existe"
+    },
+    {
+      "type": "contenu",
+      "pourquoi": "l'historique des parties que vous organisez (quiz, réglages, scores)",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": false,
+      "conservation": "90 jours après la partie"
+    },
+    {
+      "type": "nom",
+      "pourquoi": "le pseudo et l’avatar choisis par chaque joueur, affichés dans le salon et le classement",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": false,
+      "conservation": "90 jours après la partie"
+    },
+    {
+      "type": "identifiant",
+      "pourquoi": "un jeton aléatoire (cookie) qui reconnaît le joueur pendant la partie, conservé sous forme chiffrée",
+      "finalites": [
+        "fonctionnement",
+        "securite"
+      ],
+      "facultatif": false,
+      "conservation": "90 jours après la partie"
+    },
+    {
+      "type": "interactions",
+      "pourquoi": "les réponses données et leur temps, pour calculer les points",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": false,
+      "conservation": "90 jours après la partie"
+    },
+    {
+      "type": "interactions",
+      "pourquoi": "le nombre de quiz proposés par l'IA chaque jour, si l'IA est activée (limite quotidienne)",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": true,
+      "conservation": "13 mois"
+    }
+  ],
+  "pub": {
+    "admob": false,
+    "personnalisee": false
+  },
+  "revue": {
+    "compteDemo": "⟦demo@ton-domaine.fr⟧",
+    "notes": "Buzzup est un jeu de quiz en direct. L'organisateur se connecte avec le compte de démonstration (offre Premium), lance une partie depuis l'Accueil, puis les joueurs rejoignent SANS compte avec le code à 4 chiffres affiché, sur la page /jouer.html (ou en scannant le QR code). Pour tester seul : lancez une partie, ouvrez /jouer.html dans un autre navigateur ou appareil, saisissez le code et un pseudo, puis cliquez sur « Lancer » côté organisateur. L'organisateur peut exclure un joueur du salon à tout moment. Il n'y a ni publicité ni messagerie. L'abonnement Premium est hebdomadaire (4 € par semaine), sans essai gratuit.",
+    "contact": {
+      "prenom": "⟦Prénom⟧",
+      "nom": "⟦Nom⟧",
+      "telephone": "⟦+33 6 00 00 00 00⟧",
+      "email": "⟦contact@ton-domaine.fr⟧"
+    }
+  },
+  "captures": {
+    "$doc": "Compte de démo à l'offre la plus haute (offre), données créées par l'API comme dans l'app ({{garder.chemin}} reprend une réponse, {{jour-3}} une date) ; un écran avec \"compte\": \"gratuit\" est pris avec un compte vide à l'offre gratuite.",
+    "offre": "premium",
+    "nom": "Camille",
+    "donnees": [
+      {
+        "garder": "q1",
+        "methode": "POST",
+        "chemin": "/api/quiz",
+        "corps": {
+          "titre": "Anniversaire de Mamie",
+          "theme": "Famille",
+          "icone": "coeur",
+          "description": "Le quiz surprise pour ses 80 ans"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/quiz/{{q1.quiz.id}}/questions",
+        "corps": {
+          "texte": "Dans quelle ville Mamie est-elle née ?",
+          "choix": [
+            "Annecy",
+            "Lyon",
+            "Grenoble",
+            "Chambéry"
+          ],
+          "bonne": 0,
+          "difficulte": "facile"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/quiz/{{q1.quiz.id}}/questions",
+        "corps": {
+          "texte": "Quel est son plat préféré ?",
+          "choix": [
+            "La tartiflette",
+            "Le pot-au-feu",
+            "La blanquette",
+            "Les lasagnes"
+          ],
+          "bonne": 2,
+          "difficulte": "moyen"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/quiz/{{q1.quiz.id}}/questions",
+        "corps": {
+          "texte": "En quelle année s’est-elle mariée ?",
+          "choix": [
+            "1965",
+            "1968",
+            "1971",
+            "1974"
+          ],
+          "bonne": 1,
+          "difficulte": "difficile"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/quiz/{{q1.quiz.id}}/questions",
+        "corps": {
+          "texte": "Quelle chanson chante-t-elle à chaque repas de famille ?",
+          "choix": [
+            "La Bohème",
+            "Les Champs-Élysées",
+            "La Vie en rose",
+            "Douce France"
+          ],
+          "bonne": 2,
+          "difficulte": "moyen"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/quiz/{{q1.quiz.id}}/questions",
+        "corps": {
+          "texte": "Combien de petits-enfants a Mamie ?",
+          "choix": [
+            "5",
+            "7",
+            "8",
+            "10"
+          ],
+          "bonne": 1,
+          "difficulte": "facile"
+        }
+      },
+      {
+        "garder": "packs",
+        "methode": "GET",
+        "chemin": "/api/packs"
+      },
+      {
+        "garder": "p1",
+        "methode": "POST",
+        "chemin": "/api/parties",
+        "corps": {
+          "quiz_id": "{{packs.packs.0.id}}",
+          "nb_questions": 10,
+          "duree_s": 20,
+          "nb_equipes": 2
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/salons/{{p1.partie.code}}/rejoindre",
+        "corps": {
+          "pseudo": "Léa",
+          "avatar": "renard"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/salons/{{p1.partie.code}}/rejoindre",
+        "corps": {
+          "pseudo": "Hugo",
+          "avatar": "panda"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/salons/{{p1.partie.code}}/rejoindre",
+        "corps": {
+          "pseudo": "Inès",
+          "avatar": "chat"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/salons/{{p1.partie.code}}/rejoindre",
+        "corps": {
+          "pseudo": "Nathan",
+          "avatar": "lion"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/salons/{{p1.partie.code}}/rejoindre",
+        "corps": {
+          "pseudo": "Jade",
+          "avatar": "koala"
+        }
+      },
+      {
+        "garder": "p2",
+        "methode": "POST",
+        "chemin": "/api/parties",
+        "corps": {
+          "quiz_id": "{{q1.quiz.id}}",
+          "nb_questions": 10,
+          "duree_s": 60,
+          "nb_equipes": 0
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/salons/{{p2.partie.code}}/rejoindre",
+        "corps": {
+          "pseudo": "Léa",
+          "avatar": "renard"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/salons/{{p2.partie.code}}/rejoindre",
+        "corps": {
+          "pseudo": "Hugo",
+          "avatar": "panda"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/parties/{{p2.partie.id}}/demarrer"
+      }
+    ],
+    "ecrans": [
+      {
+        "route": "#/partie/{{p1.partie.id}}",
+        "legende": "Tes amis rejoignent avec un code à 4 chiffres"
+      },
+      {
+        "route": "#/partie/{{p2.partie.id}}",
+        "legende": "Questions en direct, chrono et points de vitesse"
+      },
+      {
+        "route": "#/packs",
+        "legende": "10 thèmes et 3 000 questions"
+      },
+      {
+        "route": "#/lancer/{{packs.packs.0.id}}",
+        "legende": "Mélange les thèmes, joue en équipes ou au buzzer"
+      },
+      {
+        "route": "#/quiz/{{q1.quiz.id}}",
+        "legende": "Crée tes propres quiz"
+      },
+      {
+        "route": "#/abonnement",
+        "legende": "Gratuit sans pub, Premium pour tout débloquer",
+        "compte": "gratuit"
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+/* ============================================================
+   KAPSULE – Ambiances de série (cf services/ambiance.js)
+   L'app se transforme un peu plus à chaque jour chargé d'affilée, jusqu'au Mode Orage :
+   Fond : il s'assombrit un peu plus chaque jour, du jour 1 au jour 7 (bloc « Fond jour par jour »)
+   niv-1 : la série et le halo de l'éclair s'allument
+   niv-2 : l'éclair crépite (EclairCharge)
+   niv-3 : Étincelle, halo chaud sur toute l'app, frise en néon
+   niv-4 : cartes à contour électrique (intensité --i-neon qui monte jusqu'au jour 7)
+   niv-5 : palette orageuse sombre + éclairs en filigrane (--i-orage qui monte jusqu'au jour 7)
+   niv-6 : titres électriques, courant sur la barre du bas
+   niv-7 : semaine 1, Mode Orage complet (+ flash à l'ouverture, orages réguliers : components/Meteo.vue)
+   niv-8 : semaine 2, Tempête (éclairs plus fréquents, parfois doubles)
+   niv-9 : semaine 3, Haute tension (éclairs en fourche, particules, boutons qui crépitent)
+   niv-10 : semaine 4, Survolté, le maximum (or blanc, éclairs dorés en continu)
+   La décharge (série cassée) redescend les niveaux sur 2 jours.
+   ============================================================ */
+
+:root { --intensite: 0; --i-halo: 0; --i-neon: 0; --i-orage: 0; --eclair-bas: #D02526; --eclair-milieu: #F08A1C; --eclair-haut: #F5C518; --neon: 245, 197, 24; }
+
+/* ── Jour 1 : la série s'allume ── */
+:root.niv-1 .serie-chip { background: rgba(245, 197, 24, 0.22); color: #FFE27A; box-shadow: 0 0 calc(18px * var(--i-halo)) rgba(245, 197, 24, 0.5); }
+
+/* ── Jour 3 : halo chaud sur toute l'app (quel que soit le thème) ── */
+:root.niv-3 body::after {
+  content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(80% 40% at 100% 0%, rgba(208, 37, 38, calc(0.28 * var(--i-halo))) 0%, transparent 65%),
+    radial-gradient(60% 35% at 0% 100%, rgba(245, 197, 24, calc(0.22 * var(--i-halo))) 0%, transparent 65%);
+}
+:root.niv-3 .semaine-jour--charge .semaine-barre { box-shadow: 0 0 14px rgba(245, 197, 24, 0.85); }
+
+/* ── Jour 4 : contour électrique des cartes (plus fort chaque jour) ── */
+:root.niv-4 .card {
+  box-shadow: 0 0 0 1px rgba(var(--neon), calc(0.35 * var(--i-neon))), 0 0 22px -10px rgba(var(--neon), calc(0.8 * var(--i-neon))), var(--shadow-sm);
+  animation: neon 3.6s ease-in-out infinite;
+}
+@keyframes neon {
+  50% { box-shadow: 0 0 0 1px rgba(var(--neon), calc(0.55 * var(--i-neon))), 0 0 28px -8px rgba(var(--neon), var(--i-neon)), var(--shadow-sm); }
+}
+
+/* ── Jour 5 : l'app passe dans le noir orageux, quel que soit le thème ── */
+:root.niv-5 {
+  --color-bg: #121110;
+  --color-surface: #1C1B18;
+  --color-surface-sunken: #262420;
+  --color-border: #3A372F;
+  --color-ink: #F4F1E8;
+  --color-ink-soft: #D2CDBF;
+  --color-ink-faint: #ABA596;
+  --color-night: #1A1916;
+  --color-on-night-soft: #C9C3B3;
+  --gradient-night: linear-gradient(135deg, #1A1916 0%, #2E2B24 100%);
+  --color-accent: #FF6B5B;
+  --color-accent-strong: #FF8A7C;
+  --color-accent-soft: #47201B;
+  --color-accent-ink: #FFB24A;
+  --color-on-accent: #121110;
+  --gradient-accent: linear-gradient(135deg, #FF5A4A 0%, #FFD23F 100%);
+  --gradient-page:
+    radial-gradient(90% 45% at 100% 0%, rgba(208, 37, 38, calc(0.15 + 0.2 * var(--i-orage))) 0%, transparent 60%),
+    radial-gradient(70% 40% at 0% 100%, rgba(245, 197, 24, calc(0.06 + 0.1 * var(--i-orage))) 0%, transparent 65%),
+    var(--color-bg);
+  --color-game: #FF6B5B;
+  --color-game-soft: #47201B;
+  --color-gold: #FFD23F;
+  --color-gold-soft: #3A2F0E;
+  --color-gold-ink: #FFD23F;
+  --color-ok: #6CC581; --color-ok-soft: #15291C; --color-ok-ink: #8EDCA1;
+  --color-danger-ink: #F8A49B; --color-danger-soft: #331A19;
+  --color-warn-ink: #F3C98A; --color-warn-soft: #2E2414;
+  --shadow-sm: 0 6px 20px -6px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 10px 26px -8px rgba(0, 0, 0, 0.6);
+  --shadow-lg: 0 14px 30px -8px rgba(0, 0, 0, 0.7);
+  --shadow-game: 0 0 18px -2px rgba(var(--neon), calc(0.55 * var(--i-orage))), 0 8px 18px -8px rgba(255, 90, 74, 0.7);
+  color-scheme: dark;
+}
+
+/* ── Fond jour par jour : de plus en plus sombre du jour 1 au jour 7 ──
+   Jours 1 à 4 : le fond clair se grise puis se fonce (le texte reste foncé, les cartes claires).
+   Jour 5 : bascule dans la palette orageuse, puis le noir se creuse aux jours 6 et 7. */
+:root.niv-1:not(.niv-5) { --color-bg: #ECE8DF; }
+:root.niv-2:not(.niv-5) { --color-bg: #DFD9CC; --color-surface-sunken: #E8E4DA; --color-border: #D2CBBC; }
+:root.niv-3:not(.niv-5) { --color-bg: #CEC6B6; --color-surface: #FCFBF7; --color-surface-sunken: #E4DFD3; --color-border: #C3BBAA; --color-ink-faint: #5A5750; }
+:root.niv-4:not(.niv-5) { --color-bg: #B3AA97; --color-surface: #F6F3EB; --color-surface-sunken: #E0DACD; --color-border: #A69D89; --color-ink-soft: #33312C; --color-ink-faint: #4C4943; }
+:root.niv-1:not(.niv-5) {
+  --gradient-page: radial-gradient(120% 50% at 100% 0%, rgba(245, 197, 24, 0.14) 0%, transparent 60%), var(--color-bg);
+}
+:root.niv-5 { --color-bg: #2C2823; --color-surface: #37332C; --color-surface-sunken: #423D35; --color-border: #544E44; }
+:root.niv-6 { --color-bg: #1A1815; --color-surface: #26241F; --color-surface-sunken: #312E28; --color-border: #45413A; }
+:root.niv-7 { --color-bg: #0B0A09; --color-surface: #1A1916; --color-surface-sunken: #24221E; --color-border: #3A372F; }
+
+/* Appareil en mode sombre : le fond part déjà du sombre et descend jusqu'au noir */
+@media (prefers-color-scheme: dark) {
+  :root.niv-1:not(.niv-5) { --color-bg: #13120F; }
+  :root.niv-2:not(.niv-5) { --color-bg: #11100E; --color-surface-sunken: #292824; --color-border: #3A3833; }
+  :root.niv-3:not(.niv-5) { --color-bg: #0F0E0C; --color-surface: #201F1C; --color-surface-sunken: #292824; --color-border: #3A3833; --color-ink-faint: #A9A59C; }
+  :root.niv-4:not(.niv-5) { --color-bg: #0D0C0B; --color-surface: #201F1C; --color-surface-sunken: #292824; --color-border: #3A3833; --color-ink-soft: #CECAC1; }
+  :root.niv-1:not(.niv-5) {
+    --gradient-page: radial-gradient(120% 50% at 100% 0%, #2B1A12 0%, transparent 60%), var(--color-bg);
+  }
+  :root.niv-5 { --color-bg: #0B0A09; --color-surface: #1F1D1A; --color-surface-sunken: #292824; --color-border: #3A3833; }
+  :root.niv-6 { --color-bg: #080707; --color-surface: #1C1B18; --color-surface-sunken: #262420; }
+  :root.niv-7 { --color-bg: #050404; --color-surface: #1A1916; --color-surface-sunken: #24221E; }
+}
+
+/* Éclairs en filigrane sur tout le fond (de plus en plus visibles jusqu'au jour 7) */
+:root.niv-5 body::before {
+  content: '';
+  position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  opacity: calc(0.03 + 0.07 * var(--i-orage));
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cg fill='none' stroke='%23F5C518' stroke-width='2' stroke-linejoin='round'%3E%3Cpolygon points='38,8 18,44 31,44 25,70 48,32 34,32 44,8'/%3E%3Cpolygon points='118,86 102,114 112,114 107,136 126,105 115,105 123,86' transform='rotate(12 114 110)'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 160px 160px;
+  animation: filigrane 40s linear infinite;
+}
+@keyframes filigrane { to { background-position: 160px 320px; } }
+
+/* ── Jour 6 : titres électriques ── */
+:root.niv-6 h1 {
+  background: linear-gradient(90deg, #FF5A4A, #FF9A3C 45%, #FFD23F 70%, #FFF6C9 85%, #FFD23F);
+  background-size: 220% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: courant 4s linear infinite;
+  filter: drop-shadow(0 0 calc(10px * var(--i-orage)) rgba(var(--neon), 0.45));
+}
+@keyframes courant { to { background-position: -220% 0; } }
+
+/* Courant qui court le long de la barre du bas (jour 6 discret, jour 7 complet) */
+:root.niv-6 .bottom-nav::before {
+  content: '';
+  position: absolute; left: 0; right: 0; top: 0; height: 2px;
+  background: linear-gradient(90deg, transparent 0%, rgba(var(--neon), 0.2) 30%, #fff 45%, rgb(var(--neon)) 50%, rgba(var(--neon), 0.2) 70%, transparent 100%);
+  background-size: 60% 100%; background-repeat: no-repeat;
+  opacity: calc(0.4 + 0.6 * (var(--i-orage) - 0.67) * 3);
+  animation: trait 2.6s cubic-bezier(0.6, 0, 0.4, 1) infinite;
+  filter: drop-shadow(0 0 6px rgba(var(--neon), 0.9));
+}
+@keyframes trait { from { background-position: -80% 0; } to { background-position: 180% 0; } }
+:root.niv-7 .bottom-nav { box-shadow: 0 -12px 30px -14px rgba(var(--neon), 0.35); }
+
+/* ── Semaine 3, Haute tension : boutons qui crépitent ── */
+:root.niv-9 .btn-primary::after,
+:root.niv-9 .btn-game::after {
+  content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: linear-gradient(105deg, transparent 35%, rgba(255, 255, 255, 0.7) 48%, transparent 60%);
+  background-size: 250% 100%;
+  animation: crepite 2.2s ease-in-out infinite;
+}
+@keyframes crepite { 0%, 55% { background-position: 150% 0; } 100% { background-position: -100% 0; } }
+:root.niv-9 .btn:active:not(:disabled) { filter: brightness(1.3) drop-shadow(0 0 10px rgba(var(--neon), 0.9)); }
+
+/* ── Semaine 4, Survolté : l'orage passe en or blanc ── */
+:root.niv-10 {
+  --neon: 255, 236, 160;
+  --eclair-bas: #F5C518; --eclair-milieu: #FFE27A; --eclair-haut: #FFFFFF;
+  --color-accent: #FFD23F;
+  --color-accent-ink: #FFE27A;
+  --gradient-accent: linear-gradient(135deg, #F5C518 0%, #FFF6C9 100%);
+  --gradient-brand: linear-gradient(90deg, #F5C518 0%, #FFE27A 55%, #FFFFFF 100%);
+}
+:root.niv-10 h1 { background-image: linear-gradient(90deg, #F5C518, #FFF6C9 45%, #FFFFFF 60%, #F5C518); }
+
+/* Décharge : l'ambiance pâlit, les animations ralentissent */
+:root.ambiance-decharge .card, :root.ambiance-decharge h1, :root.ambiance-decharge .bottom-nav::before { animation-duration: 9s; }
+
+@media (prefers-reduced-motion: reduce) {
+  :root body::before, :root .card, :root h1,
+  :root .bottom-nav::before, :root .btn::after { animation: none !important; }
+}

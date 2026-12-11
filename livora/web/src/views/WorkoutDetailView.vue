@@ -216,7 +216,7 @@ function applyAlternative(ex, alt) {
 .demo-link { display: inline-block; margin-top: var(--space-sm); font-size: var(--text-sm); font-weight: 600; color: var(--color-accent-ink); text-decoration: underline; }
 .log-form { display: flex; align-items: flex-end; gap: 8px; margin-top: var(--space-md); flex-wrap: wrap; }
 .log-field { display: flex; flex-direction: column; gap: 4px; font-size: var(--text-xs); font-weight: 700; color: var(--color-ink-soft); }
-.log-field input { width: 96px; padding: 8px 10px; border: 2px solid var(--color-border); border-radius: var(--radius-sm); background: var(--color-surface); color: var(--color-ink); font-size: var(--text-sm); }
+.log-field input { width: 96px; padding: 8px 10px; border: 1.5px solid transparent; border-radius: var(--radius-sm); background: var(--color-surface-sunken); color: var(--color-ink); font-size: var(--text-sm); }
 .log-record { margin-top: 6px; font-size: var(--text-sm); color: var(--color-ink-soft); }
 
 .alternatives { margin-top: var(--space-md); }

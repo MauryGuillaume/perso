@@ -1,0 +1,110 @@
+{
+  "nom": "Doudouzzz",
+  "description": "Contes du soir personnalisés (héros, doudou, thème, petits soucis du jour) écrits par l’IA, lus d’une voix douce avec écran nuit, gardés dans la bibliothèque de l’enfant.",
+  "version": "1.0.1",
+  "kit": "app-complete",
+  "icone": "mdi-weather-night",
+  "stack": "HTML, CSS, JavaScript + Node.js + PostgreSQL",
+  "web": "public",
+  "schema": [
+    "noyau/migrations",
+    "db/migrations"
+  ],
+  "admin": {
+    "api": "/api/admin",
+    "cle": "ADMIN_API_KEY"
+  },
+  "env": [
+    {
+      "cle": "DATABASE_URL",
+      "role": "Connexion à la base PostgreSQL",
+      "secret": true
+    },
+    {
+      "cle": "ADMIN_API_KEY",
+      "role": "Clé de gestion depuis l'Atelier (générée par l'Atelier)",
+      "secret": true
+    },
+    {
+      "cle": "APP_URL",
+      "role": "Adresse publique de l'app",
+      "secret": false
+    },
+    {
+      "cle": "APP_ENV",
+      "role": "production en ligne",
+      "secret": false
+    },
+    {
+      "cle": "PUB_ACTIVE",
+      "role": "1 : bandeau de pub pour le palier Gratuit (0 par défaut)",
+      "secret": false
+    },
+    {
+      "cle": "PAIEMENT_ACTIF",
+      "role": "1 : abonnement Premium achetable (0 par défaut)",
+      "secret": false
+    },
+    {
+      "cle": "INSCRIPTION_OUVERTE",
+      "role": "1 : chaque parent crée son compte (indispensable en ligne)",
+      "secret": false
+    },
+    {
+      "cle": "IA_FOURNISSEUR",
+      "role": "gemini ou claude : IA appelée en premier",
+      "secret": false
+    },
+    {
+      "cle": "GEMINI_CLE",
+      "role": "Clé API Google AI Studio",
+      "secret": true
+    },
+    {
+      "cle": "GEMINI_MODELE",
+      "role": "Modèle Gemini (gemini-3.1-flash-lite par défaut)",
+      "secret": false
+    },
+    {
+      "cle": "CLAUDE_CLE",
+      "role": "Clé API Anthropic (facultative, secours)",
+      "secret": true
+    },
+    {
+      "cle": "CLAUDE_MODELE",
+      "role": "Modèle Claude",
+      "secret": false
+    }
+  ],
+  "fonctionnalites": [
+    [
+      "Comptes et rôles",
+      "app-complete"
+    ],
+    [
+      "Offre Gratuit / Premium (charte commune)",
+      "app-complete"
+    ],
+    [
+      "Histoire personnalisée",
+      ""
+    ],
+    [
+      "Petits soucis du jour",
+      ""
+    ],
+    [
+      "Lecture vocale douce, écran nuit, mode parent",
+      ""
+    ],
+    [
+      "Bibliothèque des histoires (sur le téléphone)",
+      ""
+    ],
+    [
+      "Relais IA Gemini / Claude, cache et histoires de secours",
+      ""
+    ]
+  ],
+  "notes": "Liste complète des variables : .env.example. Aucun prénom d'enfant ni texte d'histoire lié à un compte sur le serveur : héros et bibliothèque dans IndexedDB. Rôles admin, vip et utilisateur du socle, aucun rôle métier. Offre : Gratuit (pub, 2 histoires/semaine de 3 ou 5 min, 1 héros) / Premium 5 €/mois ou 45 €/an."
+}

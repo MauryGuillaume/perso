@@ -1,0 +1,240 @@
+{
+ "$kit": "Fiche des stores de l'app (KIT.md § 18). Claude la remplit avec l'app ; tu la relis. « node outils/store-app.js » génère tout le reste du dossier store/ et les pages publiques, « node outils/store-visuels.js postgres://…/postgres » les visuels.",
+ "langue": "fr-FR",
+ "identifiant": "fr.techview.relevo",
+ "nom": "Relevo",
+ "sousTitre": "Compteurs, conso et tarifs",
+ "descriptionCourte": "Vos relevés de compteurs, vos graphiques de conso et le tarif le moins cher.",
+ "description": "Relevo vous aide à suivre l'électricité, le gaz, l'eau et votre production solaire, sans tableur.\n\nNotez l'index de vos compteurs en quelques secondes, ou importez le fichier de consommation téléchargé depuis votre espace client : Relevo calcule votre consommation par jour et par mois et la met en graphique.\n\nCE QUE VOUS POUVEZ FAIRE\n• Suivre vos compteurs : électricité, gaz, eau, production solaire\n• Saisir un relevé en quelques secondes, avec un rappel quand vous oubliez\n• Voir votre consommation par jour et par mois\n• Comparer Base et Heures creuses et savoir combien vous pourriez économiser\n• Importer votre courbe de charge ou votre consommation journalière (Premium)\n• Comparer avec l'an dernier, corrigé de la météo : un hiver plus froid compte pour ce qu'il est (Premium)\n• Simuler l'option Tempo (Premium)\n• Être prévenu d'une consommation anormale ou d'une fuite d'eau la nuit (Premium)\n\nPOUR QUI\nTous les foyers, en particulier avec une pompe à chaleur, une voiture électrique ou des panneaux solaires.\n\nGRATUIT OU PREMIUM\nL'offre Gratuite suit un logement et trois compteurs, avec un bandeau publicitaire discret. Premium lève les limites, retire la publicité et ajoute l'import, la comparaison météo, Tempo et les alertes.\n\nVOS DONNÉES\nVos relevés restent les vôtres : ils ne sont jamais revendus, et vous pouvez supprimer votre compte et toutes vos données depuis l'app, à tout moment. Les prix des tarifs sont indicatifs.",
+ "motsCles": [
+  "electricite",
+  "compteur",
+  "linky",
+  "conso",
+  "heures creuses",
+  "tempo",
+  "energie",
+  "eau",
+  "gaz",
+  "economies"
+ ],
+ "textePromo": "Heures creuses ou Base ? Relevo calcule l'option la moins chère à partir de vos vrais relevés.",
+ "nouveautes": "Première version de Relevo : relevés, graphiques, simulateur de tarifs, import CSV, comparaison météo et alertes.",
+ "categorie": "maison",
+ "categorie2": "outils",
+ "appareils": "iphone-ipad",
+ "prix": "gratuit",
+ "editeur": {
+  "nom": "⟦Ton nom ou ta société⟧",
+  "email": "⟦contact@ton-domaine.fr⟧",
+  "site": "",
+  "telephone": "",
+  "adresse": "⟦Adresse postale (obligatoire pour un compte organisation et pour vendre dans l'UE)⟧",
+  "pays": "France"
+ },
+ "copyright": "2026 ⟦Ton nom ou ta société⟧",
+ "urls": {
+  "app": "⟦https://relevo.ton-domaine.fr⟧",
+  "marketing": ""
+ },
+ "soustraitants": [
+  {
+   "nom": "⟦Hébergeur (Scalingo, Render…)⟧",
+   "role": "hébergement de l'app et de sa base de données",
+   "pays": "⟦France (Union européenne)⟧"
+  },
+  {
+   "nom": "Open-Meteo",
+   "role": "températures du jour par code postal (seul le centre de la commune est envoyé, jamais de donnée du compte)",
+   "pays": "Suisse / Union européenne"
+  },
+  {
+   "nom": "API Géo (État français, geo.api.gouv.fr)",
+   "role": "coordonnées de la commune à partir du code postal",
+   "pays": "France"
+  }
+ ],
+ "public": {
+  "age": "18+",
+  "enfants": false
+ },
+ "contenu": {
+  "violence": false,
+  "peur": false,
+  "sexe": false,
+  "langage": false,
+  "drogues": false,
+  "jeuxArgent": false,
+  "medical": false,
+  "contenusPartages": false,
+  "messagerie": false,
+  "positionPartagee": false,
+  "navigateurWeb": false
+ },
+ "donnees": [
+  {
+   "type": "adresse",
+   "pourquoi": "le code postal du logement, pour la météo",
+   "finalites": [
+    "fonctionnement"
+   ],
+   "facultatif": true,
+   "conservation": "tant que le compte existe ; effacé avec le compte"
+  },
+  {
+   "type": "infosPerso",
+   "pourquoi": "la description du logement (surface, chauffage, équipements)",
+   "finalites": [
+    "fonctionnement"
+   ],
+   "facultatif": true,
+   "conservation": "tant que le compte existe ; effacé avec le compte"
+  },
+  {
+   "type": "contenu",
+   "pourquoi": "les compteurs, relevés, fichiers importés et alertes",
+   "finalites": [
+    "fonctionnement"
+   ],
+   "facultatif": false,
+   "conservation": "tant que le compte existe ; effacés avec le compte"
+  }
+ ],
+ "pub": {
+  "admob": false,
+  "personnalisee": false
+ },
+ "revue": {
+  "compteDemo": "demo@relevo.fr",
+  "notes": "Relevo aide les foyers à suivre leurs compteurs (électricité, gaz, eau, production solaire) à partir de relevés saisis à la main ou d'un fichier CSV exporté par l'utilisateur depuis son espace client. L'app ne se connecte à aucun compteur ni à aucun fournisseur. Toute l'app demande un compte : utilisez le compte de démonstration ci-dessus, qui contient déjà un logement, deux compteurs et plus d'un an de consommation. Les prix des tarifs sont indicatifs et présentés comme tels.",
+  "contact": {
+   "prenom": "⟦Prénom⟧",
+   "nom": "⟦Nom⟧",
+   "telephone": "⟦+33 6 00 00 00 00⟧",
+   "email": "⟦contact@ton-domaine.fr⟧"
+  }
+ },
+ "captures": {
+  "$doc": "Compte de démo à l'offre la plus haute (offre), données créées par l'API comme dans l'app ({{garder.chemin}} reprend une réponse, {{jour-3}} une date) ; un écran avec \"compte\": \"gratuit\" est pris avec un compte vide à l'offre gratuite.",
+  "offre": "premium",
+  "donnees": [
+   {
+    "garder": "l1",
+    "methode": "POST",
+    "chemin": "/api/logements",
+    "corps": {
+     "nom": "Maison",
+     "code_postal": "44000",
+     "surface": 95,
+     "chauffage": "pac",
+     "vehicule_electrique": true,
+     "panneaux_solaires": false
+    }
+   },
+   {
+    "garder": "c1",
+    "methode": "POST",
+    "chemin": "/api/compteurs",
+    "corps": {
+     "logement_id": "{{l1.logement.id}}",
+     "type": "electricite",
+     "nom": "Compteur électrique",
+     "option_tarifaire": "base",
+     "puissance_kva": 9,
+     "plages_hc": "22:00-06:00"
+    }
+   },
+   {
+    "garder": "c2",
+    "methode": "POST",
+    "chemin": "/api/compteurs",
+    "corps": {
+     "logement_id": "{{l1.logement.id}}",
+     "type": "eau",
+     "nom": "Eau"
+    }
+   },
+   {
+    "methode": "POST",
+    "chemin": "/api/compteurs/{{c1.compteur.id}}/import",
+    "corps": {
+     "nom_fichier": "consommation-journaliere.csv",
+     "contenu": "Date;Consommation (kWh)\n{{jour-420}};26,3\n{{jour-419}};23,5\n{{jour-418}};22,7\n{{jour-417}};27,8\n{{jour-416}};23,0\n{{jour-415}};22,2\n{{jour-414}};27,4\n{{jour-413}};22,6\n{{jour-412}};23,7\n{{jour-411}};26,9\n{{jour-410}};22,1\n{{jour-409}};23,3\n{{jour-408}};26,4\n{{jour-407}};23,6\n{{jour-406}};22,8\n{{jour-405}};25,9\n{{jour-404}};23,1\n{{jour-403}};22,3\n{{jour-402}};27,4\n{{jour-401}};22,6\n{{jour-400}};21,7\n{{jour-399}};26,9\n{{jour-398}};22,0\n{{jour-397}};23,2\n{{jour-396}};26,3\n{{jour-395}};21,5\n{{jour-394}};22,6\n{{jour-393}};25,8\n{{jour-392}};22,9\n{{jour-391}};22,1\n{{jour-390}};25,2\n{{jour-389}};22,3\n{{jour-388}};21,5\n{{jour-387}};26,6\n{{jour-386}};21,7\n{{jour-385}};20,9\n{{jour-384}};26,0\n{{jour-383}};21,1\n{{jour-382}};22,3\n{{jour-381}};25,4\n{{jour-380}};20,5\n{{jour-379}};21,6\n{{jour-378}};24,7\n{{jour-377}};21,9\n{{jour-376}};21,0\n{{jour-375}};24,1\n{{jour-374}};21,2\n{{jour-373}};20,3\n{{jour-372}};25,5\n{{jour-371}};20,6\n{{jour-370}};19,7\n{{jour-369}};24,8\n{{jour-368}};19,9\n{{jour-367}};21,0\n{{jour-366}};24,1\n{{jour-365}};19,2\n{{jour-364}};20,3\n{{jour-363}};23,4\n{{jour-362}};20,5\n{{jour-361}};19,6\n{{jour-360}};22,8\n{{jour-359}};19,9\n{{jour-358}};19,0\n{{jour-357}};24,1\n{{jour-356}};19,2\n{{jour-355}};18,3\n{{jour-354}};23,4\n{{jour-353}};18,4\n{{jour-352}};19,5\n{{jour-351}};22,6\n{{jour-350}};17,7\n{{jour-349}};18,8\n{{jour-348}};21,9\n{{jour-347}};19,0\n{{jour-346}};18,1\n{{jour-345}};21,2\n{{jour-344}};18,3\n{{jour-343}};17,4\n{{jour-342}};22,5\n{{jour-341}};17,6\n{{jour-340}};16,7\n{{jour-339}};21,8\n{{jour-338}};16,9\n{{jour-337}};18,0\n{{jour-336}};21,0\n{{jour-335}};16,1\n{{jour-334}};17,2\n{{jour-333}};20,3\n{{jour-332}};17,4\n{{jour-331}};16,5\n{{jour-330}};19,6\n{{jour-329}};16,7\n{{jour-328}};15,8\n{{jour-327}};20,9\n{{jour-326}};16,0\n{{jour-325}};15,1\n{{jour-324}};20,1\n{{jour-323}};15,2\n{{jour-322}};16,3\n{{jour-321}};19,4\n{{jour-320}};14,5\n{{jour-319}};15,6\n{{jour-318}};18,7\n{{jour-317}};15,8\n{{jour-316}};14,9\n{{jour-315}};18,0\n{{jour-314}};15,1\n{{jour-313}};14,2\n{{jour-312}};19,3\n{{jour-311}};14,4\n{{jour-310}};13,5\n{{jour-309}};18,6\n{{jour-308}};13,7\n{{jour-307}};14,8\n{{jour-306}};17,9\n{{jour-305}};13,0\n{{jour-304}};14,1\n{{jour-303}};17,2\n{{jour-302}};14,3\n{{jour-301}};13,4\n{{jour-300}};16,5\n{{jour-299}};13,7\n{{jour-298}};12,8\n{{jour-297}};17,9\n{{jour-296}};13,0\n{{jour-295}};12,1\n{{jour-294}};17,2\n{{jour-293}};12,3\n{{jour-292}};13,5\n{{jour-291}};16,6\n{{jour-290}};11,7\n{{jour-289}};12,8\n{{jour-288}};15,9\n{{jour-287}};13,1\n{{jour-286}};12,2\n{{jour-285}};15,3\n{{jour-284}};12,4\n{{jour-283}};11,6\n{{jour-282}};16,7\n{{jour-281}};11,8\n{{jour-280}};11,0\n{{jour-279}};16,1\n{{jour-278}};11,2\n{{jour-277}};12,4\n{{jour-276}};15,5\n{{jour-275}};10,7\n{{jour-274}};11,8\n{{jour-273}};14,9\n{{jour-272}};12,1\n{{jour-271}};11,2\n{{jour-270}};14,4\n{{jour-269}};11,5\n{{jour-268}};10,7\n{{jour-267}};15,9\n{{jour-266}};11,0\n{{jour-265}};10,2\n{{jour-264}};15,3\n{{jour-263}};10,5\n{{jour-262}};11,7\n{{jour-261}};14,8\n{{jour-260}};10,0\n{{jour-259}};11,2\n{{jour-258}};14,3\n{{jour-257}};11,5\n{{jour-256}};10,7\n{{jour-255}};13,8\n{{jour-254}};11,0\n{{jour-253}};10,2\n{{jour-252}};15,4\n{{jour-251}};10,6\n{{jour-250}};9,8\n{{jour-249}};14,9\n{{jour-248}};10,1\n{{jour-247}};11,3\n{{jour-246}};14,5\n{{jour-245}};9,7\n{{jour-244}};10,9\n{{jour-243}};14,1\n{{jour-242}};11,3\n{{jour-241}};10,5\n{{jour-240}};13,7\n{{jour-239}};10,9\n{{jour-238}};10,1\n{{jour-237}};15,3\n{{jour-236}};10,5\n{{jour-235}};9,8\n{{jour-234}};15,0\n{{jour-233}};10,2\n{{jour-232}};11,4\n{{jour-231}};14,6\n{{jour-230}};9,8\n{{jour-229}};11,1\n{{jour-228}};14,3\n{{jour-227}};11,5\n{{jour-226}};10,8\n{{jour-225}};14,0\n{{jour-224}};11,2\n{{jour-223}};10,5\n{{jour-222}};15,7\n{{jour-221}};10,9\n{{jour-220}};10,2\n{{jour-219}};15,4\n{{jour-218}};10,7\n{{jour-217}};11,9\n{{jour-216}};15,1\n{{jour-215}};10,4\n{{jour-214}};11,6\n{{jour-213}};14,9\n{{jour-212}};12,1\n{{jour-211}};11,4\n{{jour-210}};14,7\n{{jour-209}};11,9\n{{jour-208}};11,2\n{{jour-207}};16,4\n{{jour-206}};11,7\n{{jour-205}};11,0\n{{jour-204}};16,2\n{{jour-203}};11,5\n{{jour-202}};12,8\n{{jour-201}};16,0\n{{jour-200}};11,3\n{{jour-199}};12,6\n{{jour-198}};15,9\n{{jour-197}};13,1\n{{jour-196}};12,4\n{{jour-195}};15,7\n{{jour-194}};13,0\n{{jour-193}};12,3\n{{jour-192}};17,5\n{{jour-191}};12,8\n{{jour-190}};12,1\n{{jour-189}};17,4\n{{jour-188}};12,7\n{{jour-187}};14,0\n{{jour-186}};17,3\n{{jour-185}};12,5\n{{jour-184}};13,8\n{{jour-183}};17,1\n{{jour-182}};14,4\n{{jour-181}};13,7\n{{jour-180}};17,0\n{{jour-179}};14,3\n{{jour-178}};13,6\n{{jour-177}};18,9\n{{jour-176}};14,2\n{{jour-175}};13,5\n{{jour-174}};18,8\n{{jour-173}};14,1\n{{jour-172}};15,4\n{{jour-171}};18,7\n{{jour-170}};14,0\n{{jour-169}};15,3\n{{jour-168}};18,6\n{{jour-167}};15,9\n{{jour-166}};15,2\n{{jour-165}};18,5\n{{jour-164}};15,8\n{{jour-163}};15,1\n{{jour-162}};20,4\n{{jour-161}};15,7\n{{jour-160}};15,1\n{{jour-159}};20,4\n{{jour-158}};15,7\n{{jour-157}};17,0\n{{jour-156}};20,3\n{{jour-155}};15,6\n{{jour-154}};16,9\n{{jour-153}};20,2\n{{jour-152}};17,5\n{{jour-151}};16,8\n{{jour-150}};20,1\n{{jour-149}};17,4\n{{jour-148}};16,8\n{{jour-147}};22,1\n{{jour-146}};17,4\n{{jour-145}};16,7\n{{jour-144}};22,0\n{{jour-143}};17,3\n{{jour-142}};18,6\n{{jour-141}};21,9\n{{jour-140}};17,2\n{{jour-139}};18,5\n{{jour-138}};21,8\n{{jour-137}};19,1\n{{jour-136}};18,4\n{{jour-135}};21,7\n{{jour-134}};19,0\n{{jour-133}};18,3\n{{jour-132}};23,6\n{{jour-131}};19,0\n{{jour-130}};18,3\n{{jour-129}};23,6\n{{jour-128}};18,9\n{{jour-127}};20,2\n{{jour-126}};23,5\n{{jour-125}};18,8\n{{jour-124}};20,0\n{{jour-123}};23,3\n{{jour-122}};20,6\n{{jour-121}};19,9\n{{jour-120}};23,2\n{{jour-119}};20,5\n{{jour-118}};19,8\n{{jour-117}};25,1\n{{jour-116}};20,4\n{{jour-115}};19,7\n{{jour-114}};25,0\n{{jour-113}};20,3\n{{jour-112}};21,5\n{{jour-111}};24,8\n{{jour-110}};20,1\n{{jour-109}};21,4\n{{jour-108}};24,7\n{{jour-107}};21,9\n{{jour-106}};21,2\n{{jour-105}};24,5\n{{jour-104}};21,8\n{{jour-103}};21,1\n{{jour-102}};26,3\n{{jour-101}};21,6\n{{jour-100}};20,9\n{{jour-99}};26,1\n{{jour-98}};21,4\n{{jour-97}};22,7\n{{jour-96}};25,9\n{{jour-95}};21,2\n{{jour-94}};22,5\n{{jour-93}};25,7\n{{jour-92}};23,0\n{{jour-91}};22,2\n{{jour-90}};25,5\n{{jour-89}};22,7\n{{jour-88}};22,0\n{{jour-87}};27,2\n{{jour-86}};22,5\n{{jour-85}};21,7\n{{jour-84}};27,0\n{{jour-83}};22,2\n{{jour-82}};23,5\n{{jour-81}};26,7\n{{jour-80}};21,9\n{{jour-79}};23,2\n{{jour-78}};26,4\n{{jour-77}};23,6\n{{jour-76}};22,9\n{{jour-75}};26,1\n{{jour-74}};23,3\n{{jour-73}};22,5\n{{jour-72}};27,8\n{{jour-71}};23,0\n{{jour-70}};22,2\n{{jour-69}};27,4\n{{jour-68}};22,6\n{{jour-67}};23,9\n{{jour-66}};27,1\n{{jour-65}};22,3\n{{jour-64}};23,5\n{{jour-63}};26,7\n{{jour-62}};23,9\n{{jour-61}};23,1\n{{jour-60}};26,3\n{{jour-59}};23,5\n{{jour-58}};22,7\n{{jour-57}};27,9\n{{jour-56}};23,1\n{{jour-55}};22,3\n{{jour-54}};27,5\n{{jour-53}};22,7\n{{jour-52}};23,8\n{{jour-51}};27,0\n{{jour-50}};22,2\n{{jour-49}};23,4\n{{jour-48}};26,6\n{{jour-47}};23,7\n{{jour-46}};22,9\n{{jour-45}};26,1\n{{jour-44}};23,3\n{{jour-43}};22,4\n{{jour-42}};27,6\n{{jour-41}};22,8\n{{jour-40}};21,9\n{{jour-39}};27,1\n{{jour-38}};22,3\n{{jour-37}};23,4\n{{jour-36}};26,6\n{{jour-35}};21,7\n{{jour-34}};22,9\n{{jour-33}};26,0\n{{jour-32}};23,2\n{{jour-31}};22,3\n{{jour-30}};25,5\n{{jour-29}};22,6\n{{jour-28}};21,8\n{{jour-27}};26,9\n{{jour-26}};22,1\n{{jour-25}};21,2\n{{jour-24}};26,3\n{{jour-23}};21,5\n{{jour-22}};22,6\n{{jour-21}};25,7\n{{jour-20}};20,9\n{{jour-19}};22,0\n{{jour-18}};25,1\n{{jour-17}};22,3\n{{jour-16}};21,4\n{{jour-15}};24,5\n{{jour-14}};21,6\n{{jour-13}};20,7\n{{jour-12}};25,9\n{{jour-11}};21,0\n{{jour-10}};20,1\n{{jour-9}};25,2\n{{jour-8}};20,3\n{{jour-7}};21,5\n{{jour-6}};24,6\n{{jour-5}};19,7\n{{jour-4}};20,8\n{{jour-3}};23,9\n{{jour-2}};21,0\n{{jour-1}};20,1\n",
+     "format": "auto"
+    }
+   },
+   {
+    "methode": "POST",
+    "chemin": "/api/releves",
+    "corps": {
+     "compteur_id": "{{c2.compteur.id}}",
+     "horodatage": "{{jour-90}}T08:30:00+01:00",
+     "valeur": 812.0
+    }
+   },
+   {
+    "methode": "POST",
+    "chemin": "/api/releves",
+    "corps": {
+     "compteur_id": "{{c2.compteur.id}}",
+     "horodatage": "{{jour-60}}T08:30:00+01:00",
+     "valeur": 821.8
+    }
+   },
+   {
+    "methode": "POST",
+    "chemin": "/api/releves",
+    "corps": {
+     "compteur_id": "{{c2.compteur.id}}",
+     "horodatage": "{{jour-30}}T08:30:00+01:00",
+     "valeur": 832.2
+    }
+   },
+   {
+    "methode": "POST",
+    "chemin": "/api/releves",
+    "corps": {
+     "compteur_id": "{{c2.compteur.id}}",
+     "horodatage": "{{jour-15}}T08:30:00+01:00",
+     "valeur": 837.3
+    }
+   },
+   {
+    "methode": "POST",
+    "chemin": "/api/releves",
+    "corps": {
+     "compteur_id": "{{c2.compteur.id}}",
+     "horodatage": "{{jour-2}}T08:30:00+01:00",
+     "valeur": 841.9
+    }
+   }
+  ],
+  "ecrans": [
+   {
+    "route": "#/accueil",
+    "legende": "Votre consommation du mois, d'un coup d'œil"
+   },
+   {
+    "route": "#/mes-compteurs/{{c1.compteur.id}}",
+    "legende": "Par jour, par mois, et face à l'an dernier"
+   },
+   {
+    "route": "#/releve/{{c2.compteur.id}}",
+    "legende": "Un relevé en quelques secondes"
+   },
+   {
+    "route": "#/tarifs/{{c1.compteur.id}}",
+    "legende": "L'option tarifaire la moins chère pour vous"
+   },
+   {
+    "route": "#/import/{{c1.compteur.id}}",
+    "legende": "Tout votre historique en un import"
+   },
+   {
+    "route": "#/abonnement",
+    "legende": "Gratuit pour commencer, Premium sans limite",
+    "compte": "gratuit"
+   }
+  ]
+ }
+}

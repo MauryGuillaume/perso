@@ -1,0 +1,106 @@
+Recette de Scoreo 1.0.0 — 27/11/2026
+
+1. Outil du kit : node outils/verifier-pwa.js .
+
+Recette PWA — scoreo
+
+  ✓ 01 index.html à la racine
+  ✓ 02 Langue française (<html lang="fr">)
+  ✓ 03 Balise viewport pour mobile
+  ✓ 04 Titre et description
+  ✓ 05 Couleur du thème (theme-color)
+  ✓ 06 Manifeste lié et valide
+  ✓ 07 Manifeste : name, short_name, start_url, display standalone
+  ✓ 08 Icônes 192 et 512 (ou SVG « any »)
+  ✓ 09 Les fichiers d’icônes existent
+  ✓ 10 Manifeste en français (lang)
+  ✓ 11 Service worker enregistré
+  ✓ 12 Le fichier du service worker existe
+  ✓ 13 Service worker versionné (cache nommé avec une version)
+  ✓ 14 Le service worker ne met pas l’API en cache
+  ✓ 15 Tous les fichiers liés existent
+  ✓ 16 Vanilla : pas de framework ni de build
+  ✓ 17 Pas de gestionnaire d’événement dans le HTML (onclick=…), compatible CSP
+  ✓ 18 CSP déclarée (meta ou en-têtes de l’hébergeur)
+  ✓ 19 Chemins d’API relatifs (/api/…), pas d’adresse de serveur en dur
+  ✓ 20 Valeurs échappées avant innerHTML (fonction esc)
+  ✓ 21 Scripts externes en version fixe
+
+Conforme (teste ensuite sur téléphone, hors ligne et dans la console : KIT.md § 7).
+
+2. Règles de calcul : node outils/tester-regles.js
+   41 réussis, 0 en échec (tarot 3/4/5 joueurs, appelé, seul, demi-points, petit au bout, poignée, chelem ; belote réussie,
+   dedans, arrondi, litige et réserve, capot, fin à 1000 ; coinche réussie, coinchée, surcoinchée, capot ; défausse ;
+   cartes à retourner (doublé) ; rami ; président ; pétanque ; quilles (50 pile, retour à 25, élimination) ; fléchettes
+   501/301 (volée annulée) ; 5 dés (bonus 35, valeur impossible, grille pleine) ; libre ; règles perso ; correction d'une manche).
+
+3. Parcours automatisés dans Chrome (moteur de Chrome Android), 390 × 844, écran tactile, fr-FR, Europe/Paris :
+  ✓ 5 joueurs ajoutés
+  ✓ pas de défilement horizontal : accueil
+  ✓ pas de défilement horizontal : nouvelle partie
+  ✓ partie de tarot créée
+  ✓ pas de défilement horizontal : saisie tarot
+  ✓ aperçu tarot
+  ✓ totaux tarot
+  ✓ pas de défilement horizontal : feuille tarot
+  ✓ annuler la dernière manche
+  ✓ rétablir la manche
+  ✓ correction manche 1 (garde, 2 bouts, 56 → (25+15)×2 = 80 ×3)
+  ✓ mode table affiché
+  ✓ pas de défilement horizontal : saisie belote
+  ✓ belote arrondie (90+20 / 70+20)
+  ✓ belote dedans
+  ✓ coinche coinchée réussie
+  ✓ libre terminé, le plus bas gagne (Zoé)
+  ✓ 5 dés : Léa six 18, Tom full 25
+  ✓ pas de défilement horizontal : grille dés
+  ✓ président
+  ✓ défausse : Tom ramasse 30 + 55
+  ✓ pas de défilement horizontal : règle perso
+  ✓ règle perso enregistrée → nouvelle partie
+  ✓ règle perso : dépasse 21 → 11
+  ✓ pétanque
+  ✓ pas de défilement horizontal : historique
+  ✓ pas de défilement horizontal : joueurs
+  ✓ pas de défilement horizontal : fiche joueur
+  ✓ stats de Zoé : 1 victoire
+  ✓ pas de défilement horizontal : accueil rempli
+  ✓ pas de défilement horizontal : onglet partie
+  ✓ message : il faut 4 joueurs
+  ✓ s’ouvre hors ligne
+  ✓ tarot à 5 avec appelé
+  ✓ tarot à 5 seul, demi-point (40,5 → écart 10,5 arrondi 11)
+  ✓ quilles : Léa éliminée
+  ✓ quilles : plus de champ pour l’éliminée
+  ✓ quilles : 48 + 3 → retour à 25
+  ✓ quilles : 13 refusé (12 au plus)
+  ✓ fléchettes 301 : volée trop forte annulée
+  ✓ fléchettes : Hugo gagne à 0
+  ✓ pas de défilement horizontal : fléchettes terminée
+  ✓ retourner : Léa doublée
+  ✓ rami
+  ✓ coinche capot (250 + 162)
+  ✓ belote litige signalé
+  ✓ terminer la partie
+  ✓ reprendre la partie
+  ✓ supprimer → historique
+  ✓ annuler la suppression
+  ✓ renommer un joueur
+  ✓ supprimer un joueur
+  ✓ annuler la suppression du joueur
+  ✓ refus d’un doublon
+  ✓ règle adaptée de la belote
+  ✓ règle adaptée : façon de compter gardée
+  ✓ jouer la règle adaptée
+  ✓ supprimer la règle
+  ✓ règle sans nom refusée
+  ✓ règle 3 équipes créée
+  ✓ sauvegarde téléchargée
+  ✓ restauration sur un autre appareil
+  ✓ focus visible au clavier : contour de 3 px couleur accent sur boutons et liens ; bordure accent + halo sur les champs
+    (le test automatique cherchait un contour sur la liste « Jeu » de l'historique, qui montre son focus par la bordure)
+  ✓ Console sans erreur ni avertissement sur tous les écrans des deux parcours
+
+4. À faire sur un vrai téléphone (KIT.md § 7.2), après déploiement en HTTPS :
+  ○ installation sur l'écran d'accueil (iPhone et Android), mode table avec écran maintenu allumé
+  ○ nouvelle livraison : la nouvelle version s'affiche après réouverture (VERSION = scoreo-v1.0.0 dans sw.js)

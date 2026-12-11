@@ -28,7 +28,8 @@ module.exports = {
       { id: 'gratuit', libelle: 'Gratuit', pub: true, limites: { clients: 20 }, avantages: ['Suivi des clients et des interventions'] },
       { id: 'premium', libelle: 'Premium', pub: false, prix: { mois: 4.99, an: 39.99 }, limites: {},
         avantages: ['Clients illimités', 'Liste des relances à faire', 'Sans publicité'] }
-    ]
+    ],
+    libellesLimites: { clients: ['client', 'clients'] }   // écran Abonnement : « 20 clients au maximum » (kit 1.7.0)
   },
 
   tables: {

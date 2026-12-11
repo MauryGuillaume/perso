@@ -1,0 +1,65 @@
+# PasAPas 1.0.0 — Le chemin guidé vers votre retour au sport
+
+App mobile (PWA) en HTML, CSS et JavaScript vanilla, sur le socle PWA de l'Atelier de Blocs (kit 2.0).
+Une personne blessée déclare **une ou plusieurs blessures** ; l'app propose **une seule séance du jour qui les combine**, puis fait progresser
+chaque blessure selon sa douleur (feu tricolore). Carnet d'accompagnement et de suivi d'exercices : pas de diagnostic, ne remplace pas un professionnel.
+
+**100 % locale** : aucun serveur, aucun compte, aucun appel réseau. Blessures, douleurs, séances et profil sont dans IndexedDB, sur le téléphone.
+`localStorage` ne garde que la durée de séance, les routines du jour et la date de la dernière sauvegarde.
+
+## Lancer en local
+
+```bash
+node outils/servir.js . 8080      # puis http://localhost:8080 (le service worker ne marche pas en file://)
+node tests/combiner.test.js       # tests de la combinaison (27 tests, dont les 3 028 paires de blessures)
+node outils/verifier-pwa.js .     # recette du socle : « Conforme »
+```
+
+## Déployer (hébergement statique, à la racine d'un domaine)
+
+Copiez le dossier tel quel (sauf `tests/`, `outils/` et `outils-dev/`, facultatifs).
+
+- **Cloudflare Pages** : nouveau projet → « Direct Upload » → glisser le dossier. Aucune commande de build.
+- **Netlify** : app.netlify.com/drop → glisser le dossier.
+- **GitHub Pages** : pousser le dossier dans un dépôt → Settings › Pages › branche `main`, dossier `/`. Préférez un domaine personnalisé
+  ou un dépôt `<compte>.github.io` : la police est chargée en `/polices/inter.woff2` (charte commune, chemin absolu) ; dans un sous-dossier,
+  l'app marche mais avec la police du système.
+
+HTTPS obligatoire (installation et service worker). La CSP est dans `index.html`.
+
+## Mettre à jour
+
+1. Modifier les fichiers. 2. Changer `VERSION` dans `sw.js` (**obligatoire**, sinon les téléphones gardent l'ancienne app) et dans `config.js`.
+3. Si un fichier est ajouté, l'ajouter à `FICHIERS` dans `sw.js` et à `index.html`. 4. `node outils/verifier-pwa.js .` puis redéployer.
+
+Base kiné modifiée (`kine-recherche/data/*.json`) : `node outils-dev/generer-bases.js <kine-recherche> .` régénère les `base-*.js`
+(jamais à la main) ; les restrictions de combinaison sont dans ce même outil, puis `node tests/combiner.test.js`.
+
+## Variables (`config.js`)
+
+| Variable | Défaut | Rôle |
+| --- | --- | --- |
+| `VERSION` | `1.0.0` | Version affichée (À propos). Changer aussi `sw.js`. |
+| `DUREES_SEANCE` | `[15, 25, 40]` | Durées proposées (minutes) |
+| `DUREE_DEFAUT` | `25` | Durée au premier lancement |
+| `SEUILS_DOULEUR` | `[2, 5]` | Feu tricolore : vert ≤ 2, orange ≤ 5, rouge au-delà |
+| `SEANCES_VERTES_PROGRESSION` | `2` | Séances vertes avant de proposer la progression |
+| `ROUGES_AVANT_QUESTIONNAIRE` | `2` | Séances rouges avant de refaire le questionnaire de sécurité |
+| `DELAI_AMELIORATION_SEMAINES` | `3` | Délai par défaut de l'alerte de non-amélioration |
+| `AGE_MINIMUM_SEUL` | `15` | En dessous : avec un adulte seulement |
+| `RAPPEL_SAUVEGARDE_JOURS` | `30` | Rappel d'export de sauvegarde |
+| `PUB_ACTIVE` | `false` | Publicité **éteinte** ; jamais dans le lecteur de séance ni sur un écran d'alerte |
+
+## Fichiers
+
+| Fichier | Rôle |
+| --- | --- |
+| `base-exercices.js`, `base-pathologies.js`, `base-drapeaux.js`, `base-tests.js`, `base-programmes.js`, `base-sources.js` | Base kiné en lecture seule, générée depuis les JSON |
+| `base-combinaison.js` | Champs ajoutés pour combiner (sollicite, impact, appui_mains, préhension, côté, durée, fréquence ; restrictions et fréquence par phase). Tableau de relecture : `CADRAGE.md` |
+| `combiner.js` | Séance du jour combinée (fonction pure, testée) |
+| `progression.js` | Feu tricolore, progression / régression, fin de phase, non-amélioration |
+| `pap-donnees.js` | IndexedDB, sauvegarde, règles de suivi |
+| `ecran-*.js` | Un fichier par écran déclaré dans `ECRANS` |
+| `univers.css` (identité PasAPas, ambiance Sport, mode sombre auto), `charte.css` (commune, non modifiée), `style.css` | Styles, sans couleur en dur |
+
+Sauvegarde : Réglages › Exporter (`pasapas-sauvegarde-AAAA-MM-JJ.json`, contient des données de santé), Importer, Tout effacer (double confirmation).

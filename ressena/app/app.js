@@ -33,7 +33,7 @@ const REGLAGES = [
 
 module.exports = {
   nom: 'Ressena',
-  version: '1.0.0',
+  version: '1.1.0',
 
   variables: [],
 

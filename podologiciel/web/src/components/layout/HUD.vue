@@ -65,9 +65,9 @@ const uiStore = useUIStore()
   backdrop-filter: blur(12px);
   animation: slideUp 200ms ease both;
 }
-.notification--success { background: rgba(220,252,231,.95); color: #14532d; border: 1px solid #86efac; }
-.notification--error   { background: rgba(254,226,226,.95); color: #7f1d1d; border: 1px solid #fca5a5; }
-.notification--warning { background: rgba(254,243,199,.95); color: #78350f; border: 1px solid #fcd34d; }
+.notification--success { background: rgba(220,252,231,.95); color: #14532d; border: 1px solid var(--color-success-border); }
+.notification--error   { background: rgba(254,226,226,.95); color: #7f1d1d; border: 1px solid var(--color-error-border); }
+.notification--warning { background: rgba(254,243,199,.95); color: #78350f; border: 1px solid var(--color-warning-border); }
 .notification--info    { background: rgba(219,234,254,.95); color: #1e3a5f; border: 1px solid #93c5fd; }
 
 .notif-icon { display: flex; align-items: center; flex-shrink: 0; }

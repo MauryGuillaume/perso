@@ -3,14 +3,15 @@
    L'Atelier gère l'app par son API d'administration, sans connexion à la base :
    le serveur local garde l'adresse et la clé ADMIN_API_KEY de chaque app
    (~/.atelier-blocs/gestion-apps.json) et relaie les appels (/api/gestion/…).
-   Sous-onglets : Connexion, État, Données (tableur), Comptes, Journal, RGPD,
-   Sauvegarde et réglages.
+   Sous-onglets : Connexion, État, Données (tableur), Comptes, Offre et prix
+   (prix, périodes et essai des abonnements, appliqués à chaud : kit 1.7+),
+   Journal, RGPD, Sauvegarde et réglages.
    ========================================================================== */
 (function () {
   const U = AB.u, esc = U.esc;
   const G = AB.gestion = {};
   const ONGLETS = [['connexion', 'Connexion', 'mdi-key-chain-variant'], ['etat', 'État', 'mdi-heart-pulse'], ['donnees', 'Données', 'mdi-table-edit'],
-    ['comptes', 'Comptes', 'mdi-account-multiple-outline'], ['journal', 'Journal', 'mdi-history'], ['rgpd', 'RGPD', 'mdi-shield-account-outline'],
+    ['comptes', 'Comptes', 'mdi-account-multiple-outline'], ['offre', 'Offre et prix', 'mdi-tag-text-outline'], ['journal', 'Journal', 'mdi-history'], ['rgpd', 'RGPD', 'mdi-shield-account-outline'],
     ['sauvegarde', 'Sauvegarde et réglages', 'mdi-content-save-cog-outline']];
   const memoire = {};   // sous-onglet et table choisis, par app
 
@@ -121,7 +122,7 @@
         <div id="gsCorps"></div></div>`;
       racine.querySelectorAll('[data-gs]').forEach(b => b.onclick = () => { m.onglet = b.dataset.gs; dessiner(); });
       const corps = racine.querySelector('#gsCorps');
-      const vues = { connexion, etat, donnees, comptes, journal, rgpd, sauvegarde };
+      const vues = { connexion, etat, donnees, comptes, offre, journal, rgpd, sauvegarde };
       Promise.resolve(vues[m.onglet](corps)).catch(e => { corps.innerHTML = `<div class="bar crit"><span class="mdi mdi-alert-circle-outline"></span><div>${esc(e.message)}</div></div>`; });
     }
 
@@ -368,7 +369,7 @@
       const NOMS_ACTIONS = { connexion: 'Connexion', connexion_refusee: 'Connexion refusée', installation: 'Installation', admin_defaut_cree: 'Compte admin par défaut créé', mdp_change: 'Mot de passe changé',
         mdp_reinitialise: 'Mot de passe provisoire', compte_cree: 'Compte créé', compte_modifie: 'Compte modifié', compte_supprime: 'Compte supprimé', donnees_ajoutees: 'Ligne ajoutée',
         donnees_modifiees: 'Ligne modifiée', donnees_supprimees: 'Ligne supprimée', donnees_exportees: 'Export CSV', rgpd_export: 'RGPD : export', rgpd_suppression: 'RGPD : suppression',
-        sauvegarde: 'Sauvegarde', reglages_modifies: 'Réglages modifiés', inscription: 'Inscription', installation_refusee: 'Installation refusée' };
+        sauvegarde: 'Sauvegarde', reglages_modifies: 'Réglages modifiés', inscription: 'Inscription', installation_refusee: 'Installation refusée', offre_modifiee: 'Prix de l’offre modifiés' };
       async function charger() {
         corps.innerHTML = '<span class="mdi mdi-loading mdi-spin"></span>';
         const p = new URLSearchParams({ page: f.page, par: 50 });
@@ -388,6 +389,135 @@
         corps.querySelector('#gsJSuiv').onclick = () => { f.page++; charger(); };
       }
       await charger();
+    }
+
+    /* ----- Offre et prix : prix, périodes et jours d'essai de chaque palier payant, appliqués à chaud (kit 1.7+) ----- */
+    async function offre(corps) {
+      corps.innerHTML = '<span class="mdi mdi-loading mdi-spin"></span>';
+      let o;
+      try { o = await api.get('offre'); }
+      catch (e) {
+        if (!/Adresse inconnue|Erreur 404/i.test(e.message)) throw e;
+        corps.innerHTML = `<div class="bar warn"><span class="mdi mdi-update"></span><div>Cette app est sur une version du kit « App complète » antérieure à 1.7.0 : ses prix sont écrits dans <span class="mono">app/app.js → offre</span>.
+          Pour les changer d’ici, demande à Claude de passer l’app au kit 1.7.0 (KIT.md § 19 : recopier noyau/, public/noyau.js et la migration 0005), puis redéploie-la une fois.</div></div>`;
+        return;
+      }
+      const P = o.periodes, ordre = P.map(x => x.id);
+      const MOIS = { semaine: 12 / 52, mois: 1, trimestre: 3, semestre: 6, an: 12 };
+      const SUFFIXE = { semaine: 'hebdo', mois: 'mensuel', trimestre: 'trimestriel', semestre: 'semestriel', an: 'annuel' };
+      const euros = n => Number(n).toLocaleString('fr-FR', { style: 'currency', currency: 'EUR' });
+      const payants = o.enVigueur.slice(1);
+      const brouillon = {};
+      payants.forEach(p => { brouillon[p.id] = { prix: Object.assign({}, p.prix), essaiJours: p.essaiJours || 0 }; });
+      const codeDe = id => o.code.find(x => x.id === id) || {};
+      const lireNombre = v => { const n = Number(String(v).replace(/\s|€/g, '').replace(',', '.')); return String(v).trim() === '' ? null : n; };
+      const egal = (a, b) => JSON.stringify(ordre.filter(k => a[k]).map(k => [k, a[k]])) === JSON.stringify(ordre.filter(k => b[k]).map(k => [k, b[k]]));
+      let journalOffre = [];
+      try { journalOffre = (await api.get('journal?action=offre_modifiee&par=5')).lignes || []; } catch (e) { /* journal facultatif ici */ }
+
+      const resumePrix = prix => ordre.filter(k => prix && prix[k]).map(k => `${euros(prix[k])} / ${P.find(x => x.id === k).unite}`).join(' · ') || '—';
+      function dessinerOffre() {
+        corps.innerHTML = `<div class="stack">
+          ${!payants.length ? '<div class="bar info"><span class="mdi mdi-information-outline"></span><div>Cette app est entièrement gratuite : aucun palier payant dans <span class="mono">app/app.js → offre</span>.</div></div>' : ''}
+          ${o.modifie ? '<div class="bar info"><span class="mdi mdi-tag-arrow-right-outline"></span><div>L’app applique en ce moment des <b>prix changés depuis l’Atelier</b> (ils remplacent ceux écrits dans le code).</div></div>' : ''}
+          <div class="grid grid-2">${payants.map(p => {
+            const b = brouillon[p.id], c = codeDe(p.id);
+            return `<div class="panel"><div class="panel-head"><span class="panel-label"><span class="mdi mdi-crown-outline"></span>${esc(p.libelle)}</span>
+                <span class="spacer"></span>${p.modifie ? '<span class="chip chip-warning">Modifié dans l’Atelier</span>' : '<span class="chip">Prix du code</span>'}</div>
+              <div class="panel-body stack">
+                <div class="small muted">Coche les périodes proposées et saisis leur prix TTC. Dans le code : ${esc(resumePrix(c.prix))}${c.essaiJours ? `, ${c.essaiJours} jours d’essai` : ''}.</div>
+                <div class="table-wrap"><table class="tv-table"><thead><tr><th>Période</th><th>Prix TTC (€)</th><th>Soit par mois</th></tr></thead><tbody>
+                ${P.map(x => { const v = b.prix[x.id]; const actif = v != null;
+                  return `<tr><td><label class="row" style="gap:6px"><input type="checkbox" data-of-coche="${esc(p.id)}" data-per="${x.id}" ${actif ? 'checked' : ''}>${esc(x.libelle)}</label></td>
+                    <td><input class="tv-input" inputmode="decimal" style="max-width:120px" data-of-prix="${esc(p.id)}" data-per="${x.id}" value="${actif ? esc(String(v).replace('.', ',')) : ''}" ${actif ? '' : 'disabled'} placeholder="—"></td>
+                    <td class="small muted" data-of-mois="${esc(p.id)}_${x.id}">${actif && v > 0 ? esc(euros(v / MOIS[x.id])) : ''}</td></tr>`; }).join('')}
+                </tbody></table></div>
+                <div class="input-group"><label class="input-label">Jours d’essai gratuit (0 = aucun, 90 au plus)</label>
+                  <input class="tv-input" inputmode="numeric" style="max-width:120px" data-of-essai="${esc(p.id)}" value="${esc(b.essaiJours)}"></div>
+              </div></div>`;
+          }).join('')}</div>
+          ${payants.length ? `<div class="row"><button class="btn btn-primary" id="gsOfOk"><span class="mdi mdi-cloud-upload-outline"></span>Appliquer dans l’app</button>
+            ${o.modifie ? '<button class="btn btn-outline" id="gsOfCode"><span class="mdi mdi-restore"></span>Revenir aux prix du code</button>' : ''}<span id="gsOfRes" class="small"></span></div>` : ''}
+          <div class="grid grid-2">
+            <div class="panel"><div class="panel-head"><span class="panel-label"><span class="mdi mdi-lightning-bolt-outline"></span>Ce qui change tout de suite</span></div>
+              <div class="panel-body small stack">
+                <p style="margin:0">L’écran <b>Abonnement</b> de l’app affiche les nouveaux prix et périodes (dans les 15 secondes), sans redéployer.</p>
+                <p style="margin:0"><b>Paiement par carte (Stripe)</b> : les nouveaux abonnés paient le nouveau prix ; l’app le crée chez Stripe à chaque achat, rien à faire dans Stripe.
+                  Les abonnés déjà en cours gardent leur prix (à changer un par un dans Stripe si tu le veux).${o.stripePrixFixes.length ? ` <span class="muted">Les prix fixés dans STRIPE_PRIX (${esc(o.stripePrixFixes.join(', '))}) ne servent plus pour un palier modifié ici.</span>` : ''}</p>
+                <p style="margin:0">Le code de l’app (<span class="mono">app/app.js</span>) garde ses prix : « Revenir aux prix du code » les remet. Pense à y reporter les nouveaux prix à la prochaine version.</p></div></div>
+            <div class="panel"><div class="panel-head"><span class="panel-label"><span class="mdi mdi-cellphone-cog"></span>À faire aussi dans les stores (app mobile)</span></div>
+              <div class="panel-body small stack">
+                <p style="margin:0">Sur iPhone et Android, le prix payé est celui des stores : l’app l’affiche tel quel. Règle les mêmes prix et périodes dans <b>App Store Connect</b> (Abonnements) et la <b>Play Console</b> (Monétisation › Abonnements), puis, dans <b>RevenueCat</b>, range chaque produit dans l’offering du palier avec le bon paquet.</p>
+                ${payants.length ? `<div class="table-wrap"><table class="tv-table"><thead><tr><th>Abonnement</th><th>Produit (Google · Apple)</th><th>Paquet RevenueCat</th></tr></thead><tbody>
+                  ${payants.flatMap(p => ordre.filter(k => brouillon[p.id].prix[k] != null).map(k => `<tr><td>${esc(p.libelle)} ${esc(SUFFIXE[k])}<div class="muted">${brouillon[p.id].prix[k] > 0 ? esc(euros(brouillon[p.id].prix[k])) : ''}</div></td>
+                    <td class="mono">${esc(p.id)}_${SUFFIXE[k]}<br>…${esc('.' + p.id + '.' + SUFFIXE[k])}</td><td class="mono">${esc((P.find(x => x.id === k) || {}).revenuecat || '')}</td></tr>`)).join('')}</tbody></table></div>` : ''}
+                <p style="margin:0" class="muted">Une période retirée ici reste en vente dans les stores tant que tu ne la retires pas de l’offering RevenueCat.</p></div></div></div>
+          ${journalOffre.length ? `<div class="panel"><div class="panel-head"><span class="panel-label"><span class="mdi mdi-history"></span>Derniers changements de prix</span></div><div class="panel-body flush"><div class="table-wrap"><table class="tv-table"><tbody>
+            ${journalOffre.map(l => `<tr><td class="small" style="white-space:nowrap">${esc(U.fmtDate(l.cree_le))}</td><td class="small">${esc(l.acteur === 'atelier' ? 'Atelier (toi)' : l.acteur)}</td>
+              <td class="small">${((l.detail && l.detail.apres) || []).map(x => `<b>${esc(x.palier)}</b> ${esc(resumePrix(x.prix))}${x.essaiJours ? `, essai ${esc(x.essaiJours)} j` : ''}`).join(' ; ')}</td></tr>`).join('')}</tbody></table></div></div></div>` : ''}
+        </div>`;
+        const $$ = s => corps.querySelectorAll(s);
+        $$('[data-of-coche]').forEach(cb => cb.onchange = () => {
+          const id = cb.dataset.ofCoche, k = cb.dataset.per;
+          if (cb.checked) { brouillon[id].prix[k] = brouillon[id].prix[k] != null ? brouillon[id].prix[k] : (codeDe(id).prix || {})[k] || ''; }
+          else delete brouillon[id].prix[k];
+          dessinerOffre();
+          if (cb.checked) { const c = corps.querySelector(`[data-of-prix="${id}"][data-per="${k}"]`); if (c) c.focus(); }
+        });
+        $$('[data-of-prix]').forEach(el => el.oninput = () => {
+          const id = el.dataset.ofPrix, k = el.dataset.per, n = lireNombre(el.value);
+          brouillon[id].prix[k] = n == null || isNaN(n) ? el.value : n;
+          const m = corps.querySelector(`[data-of-mois="${id}_${k}"]`);
+          if (m) m.textContent = n > 0 ? euros(n / MOIS[k]) : '';
+        });
+        $$('[data-of-essai]').forEach(el => el.oninput = () => { brouillon[el.dataset.ofEssai].essaiJours = el.value; });
+        const ok = corps.querySelector('#gsOfOk');
+        if (ok) ok.onclick = async () => {
+          const envoi = {}, fautes = [];
+          for (const p of payants) {
+            const b = brouillon[p.id], prix = {};
+            for (const k of ordre) if (b.prix[k] != null) {
+              const n = typeof b.prix[k] === 'number' ? b.prix[k] : lireNombre(b.prix[k]);
+              if (n == null || isNaN(n) || n < 0.5 || n > 10000) fautes.push(`${p.libelle} ${SUFFIXE[k]} : prix entre 0,50 et 10 000 €`); else prix[k] = Math.round(n * 100) / 100;
+            }
+            if (!Object.keys(prix).length) fautes.push(`${p.libelle} : coche au moins une période`);
+            const j = Number(b.essaiJours || 0);
+            if (!Number.isInteger(j) || j < 0 || j > 90) fautes.push(`${p.libelle} : jours d’essai entre 0 et 90`);
+            envoi[p.id] = { prix, essaiJours: j };
+          }
+          if (fautes.length) return U.toast('error', 'À corriger', fautes.join(' ; '), 8000);
+          const changes = payants.filter(p => !egal(envoi[p.id].prix, p.prix) || envoi[p.id].essaiJours !== (p.essaiJours || 0));
+          if (!changes.length) return U.toast('success', 'Rien à changer', 'Les prix saisis sont déjà ceux de l’app.');
+          const texte = changes.map(p => `${p.libelle} : ${resumePrix(p.prix)} → ${resumePrix(envoi[p.id].prix)}${envoi[p.id].essaiJours ? `, ${envoi[p.id].essaiJours} jours d’essai` : ''}`).join(' ; ');
+          if (!(await U.confirm('Appliquer les nouveaux prix', `${texte}. L’app en ligne les affiche et les facture tout de suite aux nouveaux abonnés (paiement par carte). Pense aux stores pour l’app mobile.`, { okLabel: 'Appliquer' }))) return;
+          try {
+            o = await api.put('offre', { paliers: envoi });
+            payants.splice(0, payants.length, ...o.enVigueur.slice(1));
+            payants.forEach(p => { brouillon[p.id] = { prix: Object.assign({}, p.prix), essaiJours: p.essaiJours || 0 }; });
+            journalOffre = (await api.get('journal?action=offre_modifiee&par=5').catch(() => ({ lignes: journalOffre }))).lignes || journalOffre;
+            enregistrerDansFiche();
+            U.toast('success', 'Prix appliqués', 'L’app en ligne utilise les nouveaux prix.');
+            dessinerOffre();
+          } catch (e) { U.toast('error', 'Refusé par l’app', e.message, 8000); }
+        };
+        const code = corps.querySelector('#gsOfCode');
+        if (code) code.onclick = async () => {
+          if (!(await U.confirm('Revenir aux prix du code', 'L’app reprend les prix, périodes et jours d’essai écrits dans app/app.js.', { okLabel: 'Revenir' }))) return;
+          try {
+            o = await api.put('offre', { paliers: null });
+            payants.splice(0, payants.length, ...o.enVigueur.slice(1));
+            payants.forEach(p => { brouillon[p.id] = { prix: Object.assign({}, p.prix), essaiJours: p.essaiJours || 0 }; });
+            enregistrerDansFiche();
+            U.toast('success', 'Prix du code rétablis'); dessinerOffre();
+          } catch (e) { U.toast('error', 'Refusé par l’app', e.message, 8000); }
+        };
+      }
+      /** Garde dans la fiche de l'app (Atelier) l'offre en vigueur : la Veille des revenus et les prochains prompts la connaissent. */
+      function enregistrerDansFiche() {
+        app.offreEnVigueur = { le: new Date().toISOString(), modifie: !!o.modifie, paliers: o.enVigueur.map(p => ({ id: p.id, libelle: p.libelle, prix: p.prix, essaiJours: p.essaiJours })) };
+        try { AB.apps.enregistrer(app); } catch (e) { /* facultatif */ }
+      }
+      dessinerOffre();
     }
 
     /* ----- RGPD ----- */

@@ -1,0 +1,23 @@
+{
+  "name": "Soleilis",
+  "short_name": "Soleilis",
+  "description": "Heures, lunes : tout au même endroit.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EFF9F9",
+  "theme_color": "#2F7A78",
+  "categories": ["weather", "photo", "travel"],
+  "icons": [
+    { "src": "icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icone-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Boussole", "url": "./#/boussole", "icons": [{ "src": "icone-192.png", "sizes": "192x192" }] },
+    { "name": "Calendrier", "url": "./#/calendrier", "icons": [{ "src": "icone-192.png", "sizes": "192x192" }] }
+  ]
+}

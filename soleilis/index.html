@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; font-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
+  <title>Soleilis</title>
+  <meta name="description" content="Heures, lunes : tout au même endroit. Lever et coucher du soleil, heure dorée et heure bleue, boussole du soleil et de la lune, phases et calendrier du mois.">
+  <meta name="theme-color" content="#2F7A78">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Soleilis">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icone.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icone-180.png">
+  <link rel="preload" href="/polices/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="univers.css">
+  <link rel="stylesheet" href="charte.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="barre"><span class="barre-logo"><img src="icone.svg" alt=""></span><span class="barre-titre" id="titre">Soleilis</span></header>
+  <main id="vue" class="vue" tabindex="-1"></main>
+  <nav class="onglets" id="onglets" aria-label="Navigation principale"></nav>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><p class="vide">Soleilis a besoin de JavaScript.</p></noscript>
+  <script src="lib/suncalc.js"></script>
+  <script src="soleilis-calculs.js"></script>
+  <script src="soleilis-donnees.js"></script>
+  <script src="rappels.js"></script>
+  <script src="ecran-commun.js"></script>
+  <script src="ecran-aujourdhui.js"></script>
+  <script src="ecran-boussole.js"></script>
+  <script src="ecran-calendrier.js"></script>
+  <script src="ecran-lieux.js"></script>
+  <script src="ecran-reglages.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

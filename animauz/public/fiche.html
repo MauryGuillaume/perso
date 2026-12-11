@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Fiche partagée · Animauz</title>
+  <meta name="theme-color" content="#1E3A8A">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="/icone.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/univers.css">
+  <link rel="stylesheet" href="/charte.css">
+  <link rel="stylesheet" href="/socle.css">
+  <link rel="stylesheet" href="/app.css">
+  <!-- Page publique d'Animauz, sans compte : fiche d'un animal partagée au gardien (lien /fiche.html#<jeton>, temporaire)
+       et désinscription des e-mails de rappel (/fiche.html#arret=<jeton>). Le jeton reste après # : il n'est jamais
+       envoyé au serveur dans l'adresse ni dans les journaux. Aucun style ni script en ligne (CSP stricte). -->
+  <script src="/affichage.js" defer></script>
+  <script src="/fiche.js" defer></script>
+</head>
+<body>
+  <header class="barre"><span class="barre-titre">Animauz</span></header>
+  <main id="vue" class="vue sans-onglets" tabindex="-1"><p class="vide">Chargement…</p></main>
+  <noscript><p class="vide">Cette page a besoin de JavaScript.</p></noscript>
+</body>
+</html>

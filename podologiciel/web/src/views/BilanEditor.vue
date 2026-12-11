@@ -637,7 +637,7 @@ const formatDate = (d) => d ? new Date(d).toLocaleDateString('fr-FR', { day: '2-
   transition: all var(--transition-base);
 }
 .autosave-bar.saving { color: var(--color-primary); border-color: var(--color-primary); }
-.autosave-bar.saved  { color: var(--color-success); border-color: var(--color-success); background: #f0fdf4; }
+.autosave-bar.saved  { color: var(--color-success); border-color: var(--color-success); background: var(--color-success-light); }
 .spinner-mini {
   display: inline-block; width: 10px; height: 10px;
   border: 1.5px solid var(--color-primary); border-top-color: transparent;
@@ -667,7 +667,7 @@ const formatDate = (d) => d ? new Date(d).toLocaleDateString('fr-FR', { day: '2-
 }
 .tab-action-btn { display: flex; align-items: center; gap: 5px; font-size: var(--text-xs); color: var(--color-text-muted); }
 .tab-action-btn:hover    { color: var(--color-primary); }
-.tab-action-delete:hover { color: #dc2626 !important; }
+.tab-action-delete:hover { color: var(--color-error) !important; }
 .tab-actions-free { color: var(--color-text-muted); font-size: var(--text-xs); }
 .upgrade-link { color: var(--color-primary); font-weight: 700; }
 .upgrade-link:hover { text-decoration: underline; }
@@ -677,8 +677,8 @@ const formatDate = (d) => d ? new Date(d).toLocaleDateString('fr-FR', { day: '2-
 /* Bandeau admin sur onglet masqué */
 .admin-hidden-notice {
   display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
-  background: #fef9c3; border: 1px solid #fde047; border-radius: var(--radius-lg);
-  padding: 12px 16px; font-size: var(--text-sm); color: #713f12;
+  background: var(--color-warning-light); border: 1px solid var(--color-warning-border); border-radius: var(--radius-lg);
+  padding: 12px 16px; font-size: var(--text-sm); color: var(--color-warning);
   margin-bottom: var(--space-lg);
 }
 
@@ -732,7 +732,7 @@ const formatDate = (d) => d ? new Date(d).toLocaleDateString('fr-FR', { day: '2-
   border: 1px solid var(--color-border); background: var(--color-surface);
   font-size: var(--text-sm); cursor: pointer; transition: all var(--transition-fast);
 }
-.restore-tab-btn:hover { border-color: var(--color-accent); background: #f0fdf4; }
+.restore-tab-btn:hover { border-color: var(--color-accent); background: var(--color-success-light); }
 .restore-tag { font-size: 10px; color: var(--color-accent); font-weight: 700; border: 1px solid var(--color-accent); padding: 1px 6px; border-radius: var(--radius-full); }
 
 .new-tab-section { display: flex; flex-direction: column; gap: 14px; }
@@ -771,18 +771,18 @@ const formatDate = (d) => d ? new Date(d).toLocaleDateString('fr-FR', { day: '2-
 }
 .email-mode-badge svg { flex-shrink: 0; }
 .email-mode-badge--direct {
-  background: #f0fdf4; border: 1px solid #86efac; color: #166534;
+  background: var(--color-success-light); border: 1px solid var(--color-success-border); color: #166534;
 }
 .email-mode-badge--fallback {
-  background: #fffbeb; border: 1px solid #f59e0b; color: #92400e;
+  background: var(--color-warning-light); border: 1px solid #f59e0b; color: var(--color-warning);
 }
 .email-setup-link { color: var(--color-primary); font-weight: 600; text-decoration: underline; white-space: nowrap; }
 
 .email-config-warn {
   display: flex; align-items: center; gap: 8px;
   padding: 10px 14px; border-radius: var(--radius-md);
-  background: #fffbeb; border: 1px solid #f59e0b;
-  color: #92400e; font-size: var(--text-sm);
+  background: var(--color-warning-light); border: 1px solid #f59e0b;
+  color: var(--color-warning); font-size: var(--text-sm);
   margin-bottom: var(--space-md);
 }
 .email-config-warn svg { flex-shrink: 0; color: #f59e0b; }

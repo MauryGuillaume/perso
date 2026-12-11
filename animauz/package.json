@@ -1,0 +1,22 @@
+{
+  "name": "animauz",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Animauz — carnet de santé des animaux : soins avec rappels, courbe de poids, documents, fiche à partager au gardien (kit « App complète »)",
+  "kitAppComplete": "1.6.0",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node serveur.js",
+    "db:migrer": "node noyau/base.js",
+    "env:exemple": "node noyau/env.js --exemple > .env.example",
+    "env:verifier": "node noyau/env.js --verifier",
+    "verifier": "node outils/verifier-app.js",
+    "recette": "node outils/recette-app.js",
+    "vapid": "node app/app.js --vapid"
+  },
+  "dependencies": {
+    "pg": "8.13.1"
+  }
+}

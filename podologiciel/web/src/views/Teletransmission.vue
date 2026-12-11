@@ -126,7 +126,7 @@ function onError() {
   position: relative;
   border-radius: var(--radius-xl);
   overflow: hidden;
-  border: 1px solid var(--color-border);
+  border: none; box-shadow: var(--shadow-sm);
   box-shadow: var(--shadow-md);
   background: var(--color-surface);
 }

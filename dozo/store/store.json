@@ -1,0 +1,197 @@
+{
+  "$kit": "Fiche des stores de l'app (KIT.md § 18). Claude la remplit avec l'app ; tu la relis. « node outils/store-app.js » génère tout le reste du dossier store/ et les pages publiques, « node outils/store-visuels.js postgres://…/postgres » les visuels.",
+  "langue": "fr-FR",
+  "identifiant": "fr.techview.dozo",
+  "nom": "Dozo",
+  "sousTitre": "Une dose de mieux par jour",
+  "descriptionCourte": "Chaque jour, une gélule, un mini-défi de 2 minutes. Seul ou entre amis.",
+  "description": "Dozo : une dose de mieux par jour.\n\nChaque matin, une gélule t’attend. Tu la touches, elle s’ouvre, et elle te donne un seul petit défi faisable dans la journée : envoyer un message à quelqu’un que tu n’as pas vu depuis longtemps, boire un verre d’eau au réveil, ranger un tiroir, apprendre un mot dans une autre langue, marcher 5 minutes sans téléphone. Le soir, tu dis si c’est fait. Rien à configurer, rien à planifier : Dozo choisit pour toi.\n\nPOURQUOI ÇA MARCHE\n• Une seule chose par jour, et toute petite : 2 minutes suffisent\n• La surprise donne envie d’ouvrir la gélule\n• Une série qui pardonne : une pause par semaine ne la casse pas\n• Pas de liste de tâches, pas de culpabilité\n\nCE QUE TU TROUVES DANS DOZO\n• Plus de 220 défis rédigés à la main dans 8 univers : Lien, Calme, Corps, Curiosité, Chez moi, Planète, Audace, Gratitude\n• Je le fais, une autre (joker) ou pas aujourd’hui : c’est toi qui décides\n• Ton pilulier de la semaine et du mois, ta série, tes souvenirs (une note, une photo)\n• Une collection de gélules : une par univers, des dorées pour chaque semaine complète, des rares pour un mois entier\n• La boîte du mois : ton bilan à partager\n• Les tribus : un duo, une famille, des collègues qui reçoivent la même dose le même jour, avec un fil du jour et des réactions\n• Une notification le matin quand ta dose est prête, un rappel doux le soir\n\nGRATUIT OU PREMIUM\nL’offre Gratuite donne une dose légère par jour dans 5 univers, un joker par jour, une gélule de secours par mois et un duo. Premium ouvre les 8 univers, le choix du niveau (légère, normale, forte), les cures de 7 et 21 jours (anti-écrans, gratitude, maison zen, à deux, confiance), 3 jokers, des tribus jusqu’à 10 personnes, l’historique complet et les photos souvenirs illimitées.\n\nDOUX AVEC TOI\nDozo propose des micro-actions du quotidien, sans effort intense ni privation. Ce n’est pas une app médicale. Tu peux toujours passer une dose.\n\nTES DONNÉES\nTes données restent les tiennes : elles ne sont jamais revendues, et tu peux supprimer ton compte et toutes tes données depuis l’app, à tout moment.",
+  "motsCles": [
+    "habitude",
+    "defi",
+    "routine",
+    "bien-etre",
+    "motivation",
+    "quotidien",
+    "gratitude",
+    "micro-habitude",
+    "serie",
+    "bonheur"
+  ],
+  "textePromo": "Chaque jour, une gélule à ouvrir et un mini-défi de 2 minutes. Seul ou en tribu, une dose de mieux, sans pression.",
+  "nouveautes": "Première version de Dozo.",
+  "categorie": "style-de-vie",
+  "categorie2": "sante-forme",
+  "appareils": "iphone-ipad",
+  "prix": "gratuit",
+  "editeur": {
+    "nom": "⟦Ton nom ou ta société⟧",
+    "email": "⟦contact@ton-domaine.fr⟧",
+    "site": "",
+    "telephone": "",
+    "adresse": "⟦Adresse postale (obligatoire pour un compte organisation et pour vendre dans l'UE)⟧",
+    "pays": "France"
+  },
+  "copyright": "2026 ⟦Ton nom ou ta société⟧",
+  "urls": {
+    "app": "⟦https://dozo.ton-domaine.fr⟧",
+    "marketing": ""
+  },
+  "soustraitants": [
+    {
+      "nom": "⟦Hébergeur (Scalingo, Render…)⟧",
+      "role": "hébergement de l'app, de sa base de données et des photos souvenirs",
+      "pays": "⟦France (Union européenne)⟧"
+    }
+  ],
+  "public": {
+    "age": "13+",
+    "enfants": false
+  },
+  "contenu": {
+    "violence": false,
+    "peur": false,
+    "sexe": false,
+    "langage": false,
+    "drogues": false,
+    "jeuxArgent": false,
+    "medical": false,
+    "contenusPartages": true,
+    "messagerie": false,
+    "positionPartagee": false,
+    "navigateurWeb": false
+  },
+  "donnees": [
+    {
+      "type": "contenu",
+      "pourquoi": "tes doses du jour (défi, fait ou non, ressenti, difficulté, note souvenir), tes cures et tes réactions dans ta tribu",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": false,
+      "conservation": "tant que le compte existe ; supprimées avec le compte"
+    },
+    {
+      "type": "photos",
+      "pourquoi": "les photos souvenirs que tu ajoutes à une dose (visibles par ta tribu si tu le choisis)",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": true,
+      "conservation": "tant que le compte existe ; supprimées avec le compte"
+    },
+    {
+      "type": "nom",
+      "pourquoi": "le prénom ou surnom que tu affiches dans une tribu",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": true,
+      "conservation": "tant que tu es dans la tribu"
+    },
+    {
+      "type": "infosPerso",
+      "pourquoi": "tes réglages : heures des notifications, niveau des doses, univers évités",
+      "finalites": [
+        "fonctionnement",
+        "personnalisation"
+      ],
+      "facultatif": false,
+      "conservation": "tant que le compte existe"
+    },
+    {
+      "type": "idAppareil",
+      "pourquoi": "l'adresse de notification de ton appareil, si tu actives les notifications",
+      "finalites": [
+        "fonctionnement",
+        "communications"
+      ],
+      "facultatif": true,
+      "conservation": "tant que les notifications sont activées sur l’appareil"
+    }
+  ],
+  "pub": {
+    "admob": false,
+    "personnalisee": false
+  },
+  "revue": {
+    "compteDemo": "demo@dozo.fr",
+    "notes": "Dozo propose chaque jour un mini-défi de bien-être (une « dose ») : l'utilisateur touche une gélule pour la découvrir, puis indique s'il l'a faite. Ce n'est pas une app médicale : les défis sont des micro-actions du quotidien (écrire à un proche, boire un verre d'eau, ranger un tiroir). Toute l'app demande un compte : utilisez le compte de démonstration ci-dessus, qui a déjà cinq semaines d'historique. Écrans : Aujourd'hui (la gélule du jour), Pilulier (calendrier, collection, boîte du mois), Tribu (groupe privé par code d'invitation : la même dose pour tous, notes et photos visibles seulement par les membres), Réglages. Les tribus sont des groupes privés sur invitation, sans messagerie ni contenu public.",
+    "contact": {
+      "prenom": "⟦Prénom⟧",
+      "nom": "⟦Nom⟧",
+      "telephone": "⟦+33 6 00 00 00 00⟧",
+      "email": "⟦contact@ton-domaine.fr⟧"
+    }
+  },
+  "captures": {
+    "$doc": "Compte de démo à l'offre la plus haute (offre), données créées par l'API comme dans l'app ({{garder.chemin}} reprend une réponse, {{jour-3}} une date) ; un écran avec \"compte\": \"gratuit\" est pris avec un compte vide à l'offre gratuite.",
+    "offre": "premium",
+    "donnees": [
+      {
+        "methode": "PUT",
+        "chemin": "/api/preferences",
+        "corps": {
+          "bienvenue_vue": true,
+          "heure_matin": 8,
+          "heure_soir": 20
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/demo/historique",
+        "corps": {}
+      },
+      {
+        "garder": "t1",
+        "methode": "POST",
+        "chemin": "/api/tribus",
+        "corps": {
+          "nom": "Les Martin",
+          "pseudo": "Camille"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/aujourdhui/ouvrir",
+        "corps": {}
+      }
+    ],
+    "ecrans": [
+      {
+        "route": "#/aujourdhui",
+        "legende": "Chaque jour, une gélule, un mini-défi"
+      },
+      {
+        "route": "#/pilulier",
+        "legende": "Ton pilulier se remplit jour après jour"
+      },
+      {
+        "route": "#/collection",
+        "legende": "Collectionne les gélules"
+      },
+      {
+        "route": "#/bilan",
+        "legende": "Ta boîte du mois, à partager"
+      },
+      {
+        "route": "#/cures",
+        "legende": "Des cures de 7 et 21 jours"
+      },
+      {
+        "route": "#/tribus/{{t1.tribu.id}}",
+        "legende": "La même dose, en tribu"
+      },
+      {
+        "route": "#/bienvenue",
+        "legende": "Trois questions et c’est parti",
+        "compte": "gratuit"
+      },
+      {
+        "route": "#/abonnement",
+        "legende": "Gratuit ou Premium",
+        "compte": "gratuit"
+      }
+    ]
+  }
+}

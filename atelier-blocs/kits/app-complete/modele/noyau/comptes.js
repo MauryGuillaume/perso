@@ -15,7 +15,11 @@
      avec le mot de passe « adminadmin », à changer obligatoirement à la première connexion (alerte dans l'Atelier tant
      qu'il ne l'est pas).
    - Première installation (ADMIN_DEFAUT=0) : tant qu'aucun admin n'existe, POST /api/installation crée le premier compte admin avec le
-     code INSTALL_CODE (ou le code affiché dans les journaux du serveur au démarrage). L'Atelier peut aussi le créer. */
+     code INSTALL_CODE (ou le code affiché dans les journaux du serveur au démarrage). L'Atelier peut aussi le créer.
+   - Question secrète (QUESTION_SECRETE=1, défaut, kit 1.6.1) : chaque compte choisit une question et sa réponse (empreinte scrypt
+     de la réponse normalisée) ; « Mot de passe oublié ? » : POST /api/mdp-oublie/question (email → question, une question
+     leurre si le compte n'existe pas) puis POST /api/mdp-oublie (email, réponse, nouveau) ; 5 erreurs = 15 minutes d'attente,
+     sessions et jetons fermés, journalisé. */
 'use strict';
 const crypto = require('crypto');
 const base = require('./base');
@@ -209,12 +213,22 @@ async function verifierConnexion(ctx, emailBrut, mdp) {
   return u;
 }
 
+/* ---------- Question secrète (kit 1.6.1) : mot de passe oublié sans email ---------- */
+/** Réponse comparée sans majuscules, accents, espaces ni ponctuation : « Médor » = « medor ». */
+const normaliserReponse = v => String(v || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '');
+const QUESTIONS_LEURRES = ['Quel était le nom de ton premier animal ?', 'Dans quelle ville est né ton père ?', 'Quel était ton plat préféré enfant ?',
+  'Quel est le prénom de ton meilleur ami d’enfance ?', 'Quel était le nom de ta première école ?'];
+/** Email inconnu ou sans question : une question plausible et toujours la même (on ne révèle pas quels comptes existent). */
+const questionLeurre = email => QUESTIONS_LEURRES[crypto.createHash('sha256').update('q:' + email).digest()[0] % QUESTIONS_LEURRES.length];
+async function aQuestion(id) { const r = id && await base.une('select question_rappel is not null and reponse_hash is not null as q from utilisateurs where id = $1', [id]); return !!(r && r.q); }
+
 /* ---------- Routes ---------- */
 function routes(r, app) {
   r.get('/api/session', { role: 'public' }, async (req, ctx) => ({
     utilisateur: ctx.utilisateur, installation: await installationAFaire(), inscription: env.get('INSCRIPTION_OUVERTE'),
     app: { nom: await nomApp(app), version: app.version || '1.0.0' }, mdpMin: env.get('MDP_MIN'),
-    roles: rolesDe(app), offre: await offre.etat(ctx.utilisateur)
+    roles: rolesDe(app), offre: await offre.etat(ctx.utilisateur),
+    questionSecrete: env.get('QUESTION_SECRETE'), question: await aQuestion(ctx.utilisateur && ctx.utilisateur.id)
   }));
 
   r.post('/api/installation', { role: 'public' }, async (req, ctx) => {
@@ -271,7 +285,63 @@ function routes(r, app) {
     return { ok: true };
   });
 
-  r.get('/api/moi', async (req, ctx) => ({ utilisateur: ctx.utilisateur, offre: await offre.etat(ctx.utilisateur) }));
+  r.get('/api/moi', async (req, ctx) => ({ utilisateur: ctx.utilisateur, offre: await offre.etat(ctx.utilisateur), question: await aQuestion(ctx.utilisateur.id) }));
+
+  // Question secrète : la lire (sans la réponse), la choisir ou la changer (mot de passe exigé pour la changer)
+  r.get('/api/moi/question', async (req, ctx) => {
+    const u = await base.une('select question_rappel from utilisateurs where id = $1', [ctx.utilisateur.id]);
+    return { question: u.question_rappel || null, active: env.get('QUESTION_SECRETE') };
+  });
+  r.put('/api/moi/question', async (req, ctx) => {
+    if (!env.get('QUESTION_SECRETE')) throw erreur(403, 'La question secrète n’est pas utilisée dans cette app.');
+    const question = String(ctx.corps.question || '').trim().replace(/\s+/g, ' ');
+    if (question.length < 5 || question.length > 120) throw erreur(400, 'La question doit faire entre 5 et 120 caractères.');
+    const reponse = normaliserReponse(ctx.corps.reponse);
+    if (reponse.length < 3) throw erreur(400, 'La réponse doit faire au moins 3 lettres ou chiffres.');
+    if (reponse.length > 100) throw erreur(400, 'Réponse trop longue.');
+    const u = await base.une('select mdp_hash, reponse_hash from utilisateurs where id = $1', [ctx.utilisateur.id]);
+    if (u.reponse_hash) {
+      const cles = ['question:' + ctx.utilisateur.id];
+      if (bloque(cles)) throw erreur(429, 'Trop d’essais, réessaie dans 15 minutes.');
+      if (!(await verifier(String(ctx.corps.mdp || ''), u.mdp_hash))) { noterEchec(cles); throw erreur(400, 'Mot de passe actuel incorrect.'); }
+    }
+    await base.requete('update utilisateurs set question_rappel = $2, reponse_hash = $3 where id = $1', [ctx.utilisateur.id, question, await hacher(reponse)]);
+    await journal(ctx, u.reponse_hash ? 'question_rappel_changee' : 'question_rappel_choisie', ctx.utilisateur.email);
+    return { ok: true };
+  });
+
+  // Mot de passe oublié : 1) l'email donne la question ; 2) la bonne réponse permet de choisir un nouveau mot de passe
+  r.post('/api/mdp-oublie/question', { role: 'public' }, async (req, ctx) => {
+    if (!env.get('QUESTION_SECRETE')) throw erreur(403, 'Mot de passe oublié : demande à l’administrateur de le réinitialiser.');
+    const email = String(ctx.corps.email || '').trim().toLowerCase();
+    if (!email) throw erreur(400, 'Saisis ton email ou identifiant.');
+    if (bloque(['oubli:' + email, 'ip:' + ctx.ip])) throw erreur(429, 'Trop d’essais, réessaie dans 15 minutes.');
+    const u = await base.une('select question_rappel, reponse_hash from utilisateurs where email = $1 and actif', [email]);
+    return { question: u && u.question_rappel && u.reponse_hash ? u.question_rappel : questionLeurre(email) };
+  });
+  r.post('/api/mdp-oublie', { role: 'public' }, async (req, ctx) => {
+    if (!env.get('QUESTION_SECRETE')) throw erreur(403, 'Mot de passe oublié : demande à l’administrateur de le réinitialiser.');
+    const email = String(ctx.corps.email || '').trim().toLowerCase();
+    const cles = ['oubli:' + email, 'ip:' + ctx.ip];
+    if (bloque(cles)) throw erreur(429, 'Trop d’essais, réessaie dans 15 minutes.');
+    const u = await base.une(`select ${PUBLIC_UTILISATEUR}, reponse_hash from utilisateurs where email = $1 and actif`, [email]);
+    const ok = await verifier(normaliserReponse(ctx.corps.reponse), u && u.reponse_hash);   // même durée si le compte n'existe pas
+    if (!u || !ok) {
+      noterEchec(cles);
+      await journal(ctx, 'mdp_oublie_refuse', email);
+      throw erreur(400, 'Réponse incorrecte.');
+    }
+    controlerMdp(ctx.corps.nouveau);
+    if (ctx.corps.confirmation !== undefined && ctx.corps.confirmation !== ctx.corps.nouveau) throw erreur(400, 'Les deux nouveaux mots de passe ne correspondent pas.');
+    delete u.reponse_hash;
+    await base.requete('update utilisateurs set mdp_hash = $2, mdp_a_changer = false where id = $1', [u.id, await hacher(ctx.corps.nouveau)]);
+    await base.requete('delete from sessions where utilisateur_id = $1', [u.id]);
+    await fermerJetons(u.id);
+    u.mdp_a_changer = false;
+    await ouvrirSession(ctx, u);
+    await journal(Object.assign({}, ctx, { utilisateur: u }), 'mdp_reinitialise_par_question', u.email);
+    return { utilisateur: u };
+  });
 
   r.post('/api/moi/mdp', async (req, ctx) => {
     const u = await base.une('select mdp_hash from utilisateurs where id = $1', [ctx.utilisateur.id]);
@@ -315,4 +385,4 @@ async function nomApp(app) {
 
 module.exports = { auth, routes, hacher, verifier, controlerMdp, controlerEmail, mdpProvisoire, annoncerInstallation, installationAFaire,
   enregistrerReglage, nomApp, adminDefautActif, rolesDe, PUBLIC_UTILISATEUR, egal,
-  signerJeton, lireJeton, ouvrirJetons, renouvelerJetons, fermerJetons, verifierConnexion, bloque, noterEchec, ADMIN_DEFAUT };
+  signerJeton, lireJeton, ouvrirJetons, renouvelerJetons, fermerJetons, verifierConnexion, bloque, noterEchec, cookieSession, ADMIN_DEFAUT, normaliserReponse };

@@ -1,0 +1,81 @@
+/* app.css — mise en page des écrans d'Albumeo (galerie, envoi, QR, diaporama, carte à imprimer).
+   Uniquement les jetons d'univers.css : aucune couleur, police ni ombre écrite en dur (règle 24). */
+
+/* Grille de photos */
+.galerie { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: var(--e2); margin: var(--e3) 0; }
+.galerie .vignette { position: relative; display: block; aspect-ratio: 1; overflow: hidden; border-radius: calc(var(--rayon) * 0.6);
+  background: var(--couleur-2); border: 0; padding: 0; cursor: pointer; transition: transform var(--duree) var(--courbe); }
+.galerie .vignette:active { transform: scale(0.97); }
+.galerie .vignette img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.galerie .vignette .marque { position: absolute; left: var(--e1); bottom: var(--e1); }
+.galerie .vignette.masquee img { opacity: 0.35; }
+.vignette-video { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; color: var(--accent); font-weight: 700; }
+
+/* Envoi */
+.zone-envoi { display: flex; flex-direction: column; align-items: center; gap: var(--e3); text-align: center; padding: var(--e5) var(--e4);
+  border: 2px dashed var(--accent); border-radius: var(--rayon); background: var(--teinte); }
+.zone-envoi input[type="file"] { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.envois { list-style: none; margin: var(--e3) 0 0; padding: 0; display: grid; gap: var(--e2); }
+.envois li { display: grid; grid-template-columns: 48px 1fr; gap: var(--e3); align-items: center; }
+.envois img, .envois .apercu-vide { width: 48px; height: 48px; object-fit: cover; border-radius: calc(var(--rayon) * 0.4); background: var(--couleur-2); }
+.envois progress { width: 100%; height: 8px; accent-color: var(--accent); }
+.envois .etat { font-size: var(--t-petit); color: var(--doux); }
+.envois .etat.ok { color: var(--succes); }
+.envois .etat.ko { color: var(--danger); }
+
+/* Visionneuse */
+.visionneuse { display: flex; flex-direction: column; gap: var(--e3); max-height: 92vh; }
+.visionneuse img, .visionneuse video { width: 100%; max-height: 70vh; object-fit: contain; border-radius: calc(var(--rayon) * 0.6); background: var(--primaire); }
+
+/* QR et carte de table */
+.qr { display: block; width: 100%; max-width: 260px; height: auto; margin: 0 auto; }
+.qr .qr-fond { fill: var(--carte); }
+.qr .qr-modules { fill: var(--texte); }
+.code-invite { font-size: var(--t-grand-titre); font-weight: 800; letter-spacing: 0.18em; text-align: center; color: var(--texte); }
+.carte-table { text-align: center; }
+.carte-table .accroche { color: var(--doux); }
+.lien-invite { word-break: break-all; }
+
+/* Chiffres */
+.chiffres { display: grid; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: var(--e2); }
+.chiffres div { background: var(--teinte); border-radius: calc(var(--rayon) * 0.6); padding: var(--e3); text-align: center; }
+.chiffres strong { display: block; font-size: var(--t-titre); color: var(--texte); }
+.chiffres span { font-size: var(--t-petit); color: var(--doux); }
+
+/* Onglets internes (page invité, modération) */
+.segments { display: flex; gap: var(--e1); flex-wrap: wrap; margin: var(--e3) 0; }
+.segments button, .segments a { min-height: 44px; padding: 0 var(--e4); border-radius: 999px; border: var(--trait) solid var(--bordure);
+  background: var(--carte); color: var(--texte); font: inherit; cursor: pointer; display: inline-flex; align-items: center; text-decoration: none; }
+.segments [aria-pressed="true"], .segments [aria-current="page"] { background: var(--accent); color: var(--sur-accent); border-color: var(--accent); font-weight: 600; }
+
+/* Livre d'or */
+.livre { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--e3); }
+.livre li { white-space: pre-wrap; }
+
+/* Diaporama plein écran */
+.diaporama { position: fixed; inset: 0; z-index: 60; background: var(--primaire); color: var(--sur-primaire); display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.diaporama .diapo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; transition: opacity 400ms var(--courbe); }
+.diaporama .diapo.visible { opacity: 1; }
+.diaporama .coin { position: absolute; right: var(--e4); bottom: var(--e4); background: var(--carte); color: var(--texte); border-radius: var(--rayon);
+  padding: var(--e3); width: 168px; text-align: center; box-shadow:var(--ombre-forte); font-size: var(--t-petit); }
+.diaporama .coin .qr { max-width: 140px; }
+.diaporama .coin strong { display: block; letter-spacing: 0.14em; font-size: var(--t-normal); }
+.diaporama .titre-diapo { position: absolute; left: var(--e4); top: var(--e4); font: var(--graisse-titres) var(--t-titre)/1.2 var(--police-titres); }
+.diaporama .auteur { position: absolute; left: var(--e4); bottom: var(--e4); font-size: var(--t-normal); }
+.diaporama .commandes { position: absolute; right: var(--e4); top: var(--e4); display: flex; gap: var(--e2); }
+.diaporama .vide-diapo { text-align: center; max-width: 520px; padding: var(--e5); }
+
+/* Impression de la carte de table (A6) */
+@media print {
+  body * { visibility: hidden; }
+  .a-imprimer, .a-imprimer * { visibility: visible; }
+  .a-imprimer { position: absolute; left: 0; top: 0; width: 100%; box-shadow:none; border: 0; }
+  .a-imprimer .qr { max-width: 70mm; }
+  .pas-imprimer { display: none; }
+}
+
+/* Cases à cocher avec leur libellé sur la même ligne */
+.case { display: flex; align-items: center; gap: var(--e3); min-height: 44px; margin: var(--e2) 0; }
+.case input { width: 22px; height: 22px; accent-color: var(--accent); flex: none; }
+/* Boutons du diaporama sur fond sombre */
+.diaporama .commandes .btn-secondaire { color: var(--sur-primaire); border-color: currentColor; background: transparent; }

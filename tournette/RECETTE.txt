@@ -1,0 +1,21 @@
+Tournette 1.0.0 : recette du 08/12/2026
+
+1. Outil du kit (node outils/verifier-pwa.js .)
+   21 contrôles sur 21 : « Conforme ».
+
+2. Tests à la main (KIT.md § 7.2), faits dans Chrome (Playwright) à 390 × 844, écran tactile simulé
+   - Parcours de bout en bout : créer une liste depuis un modèle, créer une liste en collant 10 noms, ajouter un nom,
+     activer les niveaux et les régler ; roue en saisie rapide (le secteur sous la flèche = le résultat annoncé) ;
+     roue sur une liste avec « retirer le gagnant » ; pile ou face ; 3 dés D20 et total ; 3 noms tirés sans remise,
+     état gardé après rechargement (8 restants sur 11) ; équipes par niveau (3 équipes, écart 1 étoile) ; réglages.  OK
+   - Échappement : un élément « <b>Tom</b> » s'affiche en texte, jamais en HTML.  OK
+   - Hors ligne après une première visite : rechargement en mode avion, l'accueil s'affiche.  OK
+   - Pas de défilement horizontal à 390 px sur tous les écrans ; console sans erreur ni avertissement.  OK
+   - Pub : éteinte par défaut ; allumée (config.js), un bandeau en bas de l'Accueil, aucun sur la Roue.  OK
+   - Hasard : 300 000 tirages entier(3) → 100 297 / 99 668 / 100 035 ; 100 000 pièces → 49 842 / 50 158 ;
+     D20 sur 200 000 lancers → chaque face entre 9 889 et 10 105.  OK
+
+3. Reste à faire sur de vrais téléphones (non faisable ici)
+   - iPhone (Safari) et Android (Chrome) : installation sur l'écran d'accueil, sons, vibration (Android),
+     secousse (accord à donner sur iPhone), ouverture hors ligne.
+   - Nouvelle livraison : la nouvelle version s'affiche après réouverture (VERSION de sw.js changée).

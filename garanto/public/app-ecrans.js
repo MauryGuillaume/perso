@@ -54,7 +54,7 @@
     const c = document.createElement('canvas');
     c.width = Math.round(img.width * echelle); c.height = Math.round(img.height * echelle);
     const g = c.getContext('2d');
-    g.fillStyle = '#ffffff'; g.fillRect(0, 0, c.width, c.height);   // fond blanc pour les PNG transparents
+    g.fillStyle = 'white'; g.fillRect(0, 0, c.width, c.height);   // fond blanc pour les PNG transparents
     g.drawImage(img, 0, 0, c.width, c.height);
     const blob = await new Promise(ok => c.toBlob(ok, 'image/jpeg', 0.8));
     if (!blob) throw new Error('Image illisible : ' + f.name);

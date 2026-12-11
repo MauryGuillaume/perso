@@ -1,0 +1,461 @@
+{
+  "version": "1.0.0",
+  "date": "2026-12-11",
+  "langue": "fr",
+  "avertissement": "Contenu informatif, ne remplace pas un avis médical ou kinésithérapique. Voir 01-securite.md.",
+  "drapeaux_rouges": [
+    {
+      "id": "rf-queue-cheval",
+      "nom": "Syndrome de la queue de cheval",
+      "signes": [
+        "Difficulté à uriner ou rétention, fuites urinaires ou fécales nouvelles",
+        "Engourdissement de la zone génitale, de l'anus ou de l'intérieur des cuisses (zone de la selle)",
+        "Sciatique des deux côtés",
+        "Troubles sexuels nouveaux"
+      ],
+      "niveau_urgence": "urgences",
+      "conduite_a_tenir": "Urgence chirurgicale : aller aux urgences immédiatement. Ne pas faire d'exercice.",
+      "zones": [
+        "rachis-lombaire"
+      ]
+    },
+    {
+      "id": "rf-deficit-neuro-progressif",
+      "nom": "Déficit neurologique qui s'aggrave",
+      "signes": [
+        "Faiblesse qui progresse (pied qui tombe, main qui lâche)",
+        "Engourdissement qui s'étend",
+        "Douleur de sciatique hyperalgique résistante aux antalgiques"
+      ],
+      "niveau_urgence": "medecin-rapide",
+      "conduite_a_tenir": "Consulter un médecin sous 24 h ; urgences si la faiblesse est importante ou brutale.",
+      "zones": [
+        "rachis-lombaire",
+        "rachis-cervical"
+      ]
+    },
+    {
+      "id": "rf-cancer",
+      "nom": "Suspicion de cause tumorale",
+      "signes": [
+        "Antécédent de cancer",
+        "Perte de poids inexpliquée",
+        "Douleur constante, non soulagée par le repos, qui réveille la nuit",
+        "Âge de début supérieur à 50 ans"
+      ],
+      "niveau_urgence": "medecin-rapide",
+      "conduite_a_tenir": "Consulter un médecin rapidement avant toute rééducation.",
+      "zones": [
+        "general"
+      ]
+    },
+    {
+      "id": "rf-infection-fievre",
+      "nom": "Suspicion d'infection (spondylodiscite, abcès)",
+      "signes": [
+        "Fièvre ou frissons avec douleur du dos ou du cou",
+        "Immunodépression, drogue intraveineuse, infection récente, chirurgie récente"
+      ],
+      "niveau_urgence": "urgences",
+      "conduite_a_tenir": "Consultation médicale en urgence.",
+      "zones": [
+        "rachis-lombaire",
+        "rachis-cervical"
+      ]
+    },
+    {
+      "id": "rf-traumatisme-fracture",
+      "nom": "Suspicion de fracture",
+      "signes": [
+        "Traumatisme violent (chute de hauteur, accident)",
+        "Chute même banale chez une personne âgée ou ostéoporotique",
+        "Impossible de faire 4 pas juste après le traumatisme et aux urgences (règles d'Ottawa)",
+        "Douleur à la pression d'un os précis",
+        "Déformation"
+      ],
+      "niveau_urgence": "urgences",
+      "conduite_a_tenir": "Radiographie : consulter aux urgences ou chez le médecin le jour même.",
+      "zones": [
+        "general"
+      ]
+    },
+    {
+      "id": "rf-douleur-nocturne-non-mecanique",
+      "nom": "Douleur non mécanique",
+      "signes": [
+        "Douleur présente au repos et la nuit, qui ne varie pas avec les positions"
+      ],
+      "niveau_urgence": "medecin",
+      "conduite_a_tenir": "Avis médical avant de commencer un programme.",
+      "zones": [
+        "general"
+      ]
+    },
+    {
+      "id": "rf-perte-poids",
+      "nom": "Altération de l'état général",
+      "signes": [
+        "Perte de poids inexpliquée",
+        "Fatigue importante",
+        "Sueurs nocturnes"
+      ],
+      "niveau_urgence": "medecin-rapide",
+      "conduite_a_tenir": "Avis médical rapide.",
+      "zones": [
+        "general"
+      ]
+    },
+    {
+      "id": "rf-rhumatisme-inflammatoire",
+      "nom": "Rhumatisme inflammatoire (spondyloarthrite, polyarthrite)",
+      "signes": [
+        "Raideur matinale de plus de 30 à 60 minutes",
+        "Douleur nocturne de la deuxième moitié de nuit, améliorée par le mouvement",
+        "Début avant 45 ans",
+        "Douleur des fesses en bascule",
+        "Plusieurs articulations gonflées",
+        "Psoriasis, maladie inflammatoire de l'intestin, uvéite"
+      ],
+      "niveau_urgence": "medecin",
+      "conduite_a_tenir": "Avis médical (rhumatologue) : traitement spécifique ; l'exercice reste utile ensuite.",
+      "zones": [
+        "rachis-lombaire",
+        "general"
+      ]
+    },
+    {
+      "id": "rf-anevrisme-aorte",
+      "nom": "Anévrisme de l'aorte abdominale",
+      "signes": [
+        "Douleur lombaire ou abdominale brutale et intense chez un homme de plus de 60 ans, fumeur",
+        "Masse battante dans le ventre",
+        "Malaise"
+      ],
+      "niveau_urgence": "urgence-15",
+      "conduite_a_tenir": "Appeler le 15 (ou 112).",
+      "zones": [
+        "rachis-lombaire"
+      ]
+    },
+    {
+      "id": "rf-osteoporose-fracture",
+      "nom": "Tassement vertébral ostéoporotique",
+      "signes": [
+        "Douleur dorsale ou lombaire brutale après un effort minime chez une personne âgée",
+        "Corticoïdes au long cours",
+        "Perte de taille"
+      ],
+      "niveau_urgence": "medecin-rapide",
+      "conduite_a_tenir": "Avis médical et imagerie. Éviter les flexions du tronc.",
+      "zones": [
+        "rachis-lombaire",
+        "rachis-thoracique"
+      ]
+    },
+    {
+      "id": "rf-myelopathie-cervicale",
+      "nom": "Compression de la moelle cervicale (myélopathie)",
+      "signes": [
+        "Maladresse des deux mains (boutons, écriture)",
+        "Troubles de la marche, jambes raides ou instables",
+        "Décharge électrique dans le dos en penchant la tête en avant (signe de Lhermitte)",
+        "Troubles urinaires"
+      ],
+      "niveau_urgence": "medecin-rapide",
+      "conduite_a_tenir": "Consulter rapidement (neurologue ou neurochirurgien). Pas de manipulation.",
+      "zones": [
+        "rachis-cervical"
+      ]
+    },
+    {
+      "id": "rf-arteres-cervicales",
+      "nom": "Atteinte des artères du cou (dissection) ou AVC",
+      "signes": [
+        "Vertiges, vision double, difficulté à parler ou à avaler, chute brutale, engourdissement du visage, mouvements oculaires anormaux, nausées",
+        "Mal de tête ou de nuque brutal et inhabituel, surtout après un traumatisme ou une manipulation"
+      ],
+      "niveau_urgence": "urgence-15",
+      "conduite_a_tenir": "Appeler le 15 immédiatement. Ne pas faire d'exercices du cou.",
+      "zones": [
+        "rachis-cervical"
+      ]
+    },
+    {
+      "id": "rf-traumatisme-cervical",
+      "nom": "Traumatisme du cou (accident, chute)",
+      "signes": [
+        "Accident à haute vitesse, chute de plus d'un mètre",
+        "Plus de 65 ans",
+        "Fourmillements des membres",
+        "Impossible de tourner la tête de 45° de chaque côté"
+      ],
+      "niveau_urgence": "urgences",
+      "conduite_a_tenir": "Radiographie ou scanner selon les règles canadiennes : urgences.",
+      "zones": [
+        "rachis-cervical"
+      ]
+    },
+    {
+      "id": "rf-thoracique-cardiaque",
+      "nom": "Douleur d'origine cardiaque ou pulmonaire",
+      "signes": [
+        "Douleur de poitrine, de bras gauche, de mâchoire ou d'épaule gauche à l'effort",
+        "Essoufflement inhabituel",
+        "Sueurs, malaise",
+        "Douleur d'épaule non modifiée par les mouvements de l'épaule"
+      ],
+      "niveau_urgence": "urgence-15",
+      "conduite_a_tenir": "Appeler le 15.",
+      "zones": [
+        "epaule",
+        "rachis-thoracique",
+        "rachis-cervical"
+      ]
+    },
+    {
+      "id": "rf-phlebite",
+      "nom": "Phlébite (thrombose veineuse profonde)",
+      "signes": [
+        "Mollet gonflé, chaud, rouge ou douloureux, d'un seul côté",
+        "Après chirurgie, plâtre, immobilisation, long voyage, grossesse, contraception hormonale"
+      ],
+      "niveau_urgence": "medecin-rapide",
+      "conduite_a_tenir": "Consulter le jour même. Ne pas masser. Urgence si essoufflement (embolie).",
+      "zones": [
+        "mollet",
+        "general"
+      ]
+    },
+    {
+      "id": "rf-embolie",
+      "nom": "Embolie pulmonaire",
+      "signes": [
+        "Essoufflement brutal",
+        "Douleur de poitrine en respirant",
+        "Crachats de sang",
+        "Malaise"
+      ],
+      "niveau_urgence": "urgence-15",
+      "conduite_a_tenir": "Appeler le 15.",
+      "zones": [
+        "general"
+      ]
+    },
+    {
+      "id": "rf-syndrome-loges",
+      "nom": "Syndrome des loges",
+      "signes": [
+        "Douleur très intense de la jambe ou de l'avant-bras après traumatisme ou plâtre, disproportionnée",
+        "Douleur à l'étirement passif des orteils ou doigts",
+        "Jambe tendue et dure, fourmillements"
+      ],
+      "niveau_urgence": "urgences",
+      "conduite_a_tenir": "Urgences immédiatement (forme aiguë). Forme d'effort chronique : avis médical.",
+      "zones": [
+        "jambe",
+        "general"
+      ]
+    },
+    {
+      "id": "rf-rupture-tendon",
+      "nom": "Rupture de tendon",
+      "signes": [
+        "Claquement avec impression de coup de pied dans le mollet (Achille)",
+        "Impossible de monter sur la pointe du pied",
+        "Perte brutale de force (biceps, coiffe après chute)",
+        "Creux palpable dans le tendon"
+      ],
+      "niveau_urgence": "medecin-rapide",
+      "conduite_a_tenir": "Consulter sous 24 à 48 h : traitement (orthèse ou chirurgie) à débuter vite.",
+      "zones": [
+        "general"
+      ]
+    },
+    {
+      "id": "rf-arthrite-septique",
+      "nom": "Arthrite septique (articulation infectée)",
+      "signes": [
+        "Articulation rouge, chaude, gonflée et très douloureuse",
+        "Fièvre",
+        "Impossible de bouger l'articulation"
+      ],
+      "niveau_urgence": "urgences",
+      "conduite_a_tenir": "Urgences : infection à traiter en urgence.",
+      "zones": [
+        "general"
+      ]
+    },
+    {
+      "id": "rf-articulation-chaude",
+      "nom": "Articulation inflammatoire (goutte, rhumatisme)",
+      "signes": [
+        "Gonflement chaud sans traumatisme",
+        "Crise nocturne (gros orteil, genou)"
+      ],
+      "niveau_urgence": "medecin-rapide",
+      "conduite_a_tenir": "Avis médical rapide.",
+      "zones": [
+        "general"
+      ]
+    },
+    {
+      "id": "rf-luxation-deformation",
+      "nom": "Luxation",
+      "signes": [
+        "Déformation visible de l'articulation",
+        "Impossible de bouger",
+        "Après prothèse de hanche : jambe raccourcie et tournée"
+      ],
+      "niveau_urgence": "urgences",
+      "conduite_a_tenir": "Urgences. Ne pas tenter de remettre l'articulation.",
+      "zones": [
+        "epaule",
+        "hanche",
+        "general"
+      ]
+    },
+    {
+      "id": "rf-genou-bloque",
+      "nom": "Genou bloqué",
+      "signes": [
+        "Impossible de tendre complètement le genou après un traumatisme (anse de seau méniscale)",
+        "Gonflement rapide dans les heures après un pivot"
+      ],
+      "niveau_urgence": "medecin-rapide",
+      "conduite_a_tenir": "Avis médical rapide (orthopédiste).",
+      "zones": [
+        "genou"
+      ]
+    },
+    {
+      "id": "rf-enfant-boiterie",
+      "nom": "Douleur ou boiterie chez l'enfant et l'adolescent",
+      "signes": [
+        "Boiterie avec fièvre",
+        "Adolescent en surpoids avec douleur de genou ou de hanche (épiphysiolyse fémorale)",
+        "Douleur nocturne osseuse",
+        "Douleur après traumatisme sur un cartilage de croissance"
+      ],
+      "niveau_urgence": "medecin-rapide",
+      "conduite_a_tenir": "Consulter un médecin. L'app ne doit pas proposer d'auto-traitement chez l'enfant sans diagnostic.",
+      "zones": [
+        "general"
+      ]
+    },
+    {
+      "id": "rf-post-op-infection",
+      "nom": "Complication post-opératoire",
+      "signes": [
+        "Cicatrice rouge, chaude, qui coule",
+        "Fièvre",
+        "Douleur qui augmente au lieu de diminuer"
+      ],
+      "niveau_urgence": "medecin-rapide",
+      "conduite_a_tenir": "Contacter le chirurgien le jour même.",
+      "zones": [
+        "general"
+      ]
+    },
+    {
+      "id": "rf-osteonecrose",
+      "nom": "Ostéonécrose de hanche",
+      "signes": [
+        "Douleur de hanche intense chez un jeune adulte sous corticoïdes, alcool, drépanocytose"
+      ],
+      "niveau_urgence": "medecin",
+      "conduite_a_tenir": "Avis médical et imagerie.",
+      "zones": [
+        "hanche"
+      ]
+    },
+    {
+      "id": "rf-hernie-inguinale",
+      "nom": "Hernie inguinale",
+      "signes": [
+        "Grosseur à l'aine qui augmente à la toux",
+        "Hernie douloureuse qui ne rentre plus, vomissements (étranglement)"
+      ],
+      "niveau_urgence": "medecin",
+      "conduite_a_tenir": "Avis médical ; urgences si hernie douloureuse irréductible.",
+      "zones": [
+        "aine"
+      ]
+    },
+    {
+      "id": "rf-fracture-fatigue",
+      "nom": "Fracture de fatigue",
+      "signes": [
+        "Douleur osseuse localisée qui augmente avec l'impact",
+        "Augmentation récente de la charge d'entraînement",
+        "Règles absentes, alimentation insuffisante (déficit énergétique relatif, RED-S)"
+      ],
+      "niveau_urgence": "medecin",
+      "conduite_a_tenir": "Avis médical et imagerie, arrêt des impacts.",
+      "zones": [
+        "jambe",
+        "pied",
+        "hanche"
+      ]
+    },
+    {
+      "id": "rf-cephalee-alarme",
+      "nom": "Mal de tête d'alarme",
+      "signes": [
+        "Mal de tête brutal (en coup de tonnerre)",
+        "Nouveau après 50 ans",
+        "Avec fièvre et raideur de nuque",
+        "Avec troubles neurologiques",
+        "Qui s'aggrave de jour en jour"
+      ],
+      "niveau_urgence": "urgence-15",
+      "conduite_a_tenir": "Appeler le 15 si brutal ou avec signes neurologiques ; sinon avis médical rapide.",
+      "zones": [
+        "rachis-cervical"
+      ]
+    },
+    {
+      "id": "rf-rhabdomyolyse",
+      "nom": "Rhabdomyolyse (destruction musculaire)",
+      "signes": [
+        "Douleurs musculaires extrêmes après un effort intense",
+        "Urines foncées (couleur coca)",
+        "Faiblesse importante"
+      ],
+      "niveau_urgence": "urgences",
+      "conduite_a_tenir": "Urgences (risque pour les reins). Boire.",
+      "zones": [
+        "general"
+      ]
+    },
+    {
+      "id": "rf-chute-malaise",
+      "nom": "Chute avec malaise",
+      "signes": [
+        "Chute avec perte de connaissance",
+        "Vertiges au lever",
+        "Palpitations"
+      ],
+      "niveau_urgence": "medecin-rapide",
+      "conduite_a_tenir": "Avis médical.",
+      "zones": [
+        "general"
+      ]
+    },
+    {
+      "id": "rf-grossesse",
+      "nom": "Signes d'alerte pendant la grossesse",
+      "signes": [
+        "Saignements",
+        "Perte de liquide",
+        "Contractions régulières",
+        "Douleur de poitrine, essoufflement avant l'effort",
+        "Mal de tête, vertiges, mollet gonflé"
+      ],
+      "niveau_urgence": "urgences",
+      "conduite_a_tenir": "Arrêter l'exercice et contacter la maternité.",
+      "zones": [
+        "general"
+      ]
+    }
+  ]
+}

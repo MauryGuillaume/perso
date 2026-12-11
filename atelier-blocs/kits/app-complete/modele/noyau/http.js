@@ -21,6 +21,20 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; ch
   '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.ico': 'image/x-icon', '.woff2': 'font/woff2', '.txt': 'text/plain; charset=utf-8' };
 const CSP = "default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; " +
   "frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'";
+/** CSP_MEDIAS (kit 1.5) : origines https du stockage de fichiers ajoutées à connect-src, img-src et media-src ; rien d'autre ne s'ouvre. */
+function cspAvec(medias) {
+  const o = [...new Set((medias || []).map(m => { try { const u = new URL(m); return u.protocol === 'https:' ? u.origin : null; } catch (e) { return null; } }).filter(Boolean))];
+  if (!o.length) return CSP;
+  const l = ' ' + o.join(' ');
+  return CSP.replace("img-src 'self' data: blob:", "img-src 'self' data: blob:" + l).replace("connect-src 'self'", "connect-src 'self'" + l + "; media-src 'self' blob:" + l);
+}
+
+/** APPAREIL_PERMIS (kit 1.6.1) : capteurs que l'app peut demander (geolocation, camera, microphone) ; tout le reste reste fermé. */
+const PERMIS = ['camera', 'microphone', 'geolocation', 'payment'];
+function permissionsAvec(permis) {
+  const ok = new Set((permis || []).map(p => String(p).trim().toLowerCase()).filter(p => ['camera', 'microphone', 'geolocation'].includes(p)));
+  return PERMIS.map(p => `${p}=${ok.has(p) ? '(self)' : '()'}`).join(', ');
+}
 
 class ErreurHttp extends Error { constructor(statut, message) { super(message); this.statut = statut; } }
 const erreur = (statut, message) => new ErreurHttp(statut, message);
@@ -51,13 +65,13 @@ function lireCorps(req, max = 1e6) {
 
 const cookies = req => Object.fromEntries(String(req.headers.cookie || '').split(';').map(c => c.trim().split('=')).filter(c => c[0]).map(([k, ...v]) => [k, decodeURIComponent(v.join('='))]));
 
-function entetes(res, enProd) {
+function entetes(res, enProd, csp, permissions) {
   if (enProd) res.setHeader('Strict-Transport-Security', 'max-age=31536000; includeSubDomains');
-  res.setHeader('Content-Security-Policy', CSP);
+  res.setHeader('Content-Security-Policy', csp || CSP);
   res.setHeader('X-Content-Type-Options', 'nosniff');
   res.setHeader('X-Frame-Options', 'DENY');
   res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
-  res.setHeader('Permissions-Policy', 'camera=(), microphone=(), geolocation=(), payment=()');
+  res.setHeader('Permissions-Policy', permissions || permissionsAvec([]));
   res.setHeader('Cross-Origin-Opener-Policy', 'same-origin');
 }
 
@@ -83,6 +97,8 @@ function fichier(res, racinePublic, chemin) {
 /** Crée le serveur. auth(req, route) → { utilisateur, parCle } ou lève 401/403. */
 function creerServeur({ routeur: r, auth, contexte, racinePublic }) {
   const enProd = env.get('APP_ENV') === 'production';
+  const csp = cspAvec(env.get('CSP_MEDIAS'));
+  const permissions = permissionsAvec(env.get('APPAREIL_PERMIS'));
   // ORIGINES : adresses https://…, « null » (page sans adresse : aperçu de l'Atelier, fichier ouvert) ou « * » (toutes, hors production)
   const listees = [env.get('APP_URL'), ...env.get('ORIGINES')].filter(Boolean);
   const toutes = listees.includes('*') && !enProd;
@@ -94,7 +110,7 @@ function creerServeur({ routeur: r, auth, contexte, racinePublic }) {
 
   return http.createServer(async (req, res) => {
     const debut = Date.now();
-    entetes(res, enProd);
+    entetes(res, enProd, csp, permissions);
     const ip = String(req.headers['x-forwarded-for'] || req.socket.remoteAddress || '?').split(',')[0].trim();
     const url = new URL(req.url, 'http://x');
     try {
@@ -150,4 +166,4 @@ function creerServeur({ routeur: r, auth, contexte, racinePublic }) {
   });
 }
 
-module.exports = { routeur, creerServeur, erreur, ErreurHttp, json, cookies, CSP };
+module.exports = { routeur, creerServeur, erreur, ErreurHttp, json, cookies, CSP, cspAvec, permissionsAvec };
