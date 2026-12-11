@@ -23,6 +23,12 @@
     terminee: { texte: 'Terminée', classe: '' }
   };
   ui.FEUX = { vert: 'Zone verte', orange: 'Zone orange', rouge: 'Zone rouge' };
+  /** Matériel déclaré, en texte court : « élastique, vélo d’appartement », « sans matériel », « tout (non précisé) ». */
+  ui.materielTexte = function () {
+    const p = window.pap.profil() || {}, M = window.pap.C.MATERIEL;
+    if (!Array.isArray(p.materiel)) return 'tout (non précisé)';
+    return p.materiel.length ? p.materiel.filter(k => M[k]).map(k => M[k].nom.split(' (')[0]).join(', ') : 'sans matériel';
+  };
   ui.PROFIL = {
     osteoporose: 'Ostéoporose', grossesse: 'Grossesse ou post-partum récent', 'prothese-hanche': 'Prothèse de hanche (voie postérieure ou récente)',
     'prothese-genou': 'Prothèse de genou récente', hypertension: 'Hypertension non contrôlée', 'troubles-equilibre': 'Troubles de l’équilibre connus',

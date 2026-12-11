@@ -252,5 +252,27 @@ test('Cumul : sur toutes les paires de blessures, jamais deux cardios ni deux bl
   console.log(`      (${n} combinaisons vérifiées)`);
 });
 
+/* ---------- 1.4 : matériel disponible ---------- */
+const { manqueMateriel } = r('combiner.js');
+const EXB = id => base.exercices.find(e => e.id === id);
+test('Matériel : « A ou B » et « (option) » ne bloquent pas ; bouteille ou haltère léger se remplacent à la maison', () => {
+  assert.deepStrictEqual(manqueMateriel(EXB('flexion-coude-elastique'), ['halteres']), []);
+  assert.deepStrictEqual(manqueMateriel(EXB('extension-poignet-excentrique'), []), []);
+  assert.deepStrictEqual(manqueMateriel(EXB('rouleau-mollet'), []), ['rouleau de massage']);
+  assert.deepStrictEqual(manqueMateriel(EXB('velo-leger'), undefined), [], 'matériel non précisé : tout est permis');
+});
+test('Matériel : avec seulement un élastique, pas de vélo ni d’haltères dans la séance (remplacés)', () => {
+  const s = combiner({ base, blessures: [{ id: 'g', pathologie: 'entorse-genou-lli', cote: 'droit', phase: 0 }, { id: 'c', pathologie: 'entorse-cheville', cote: 'gauche', phase: 1 }], profil: { conditions: [], materiel: ['elastique'] }, duree: 40, date: LUNDI });
+  assert(!ids(s).includes('velo-leger'));
+  assert(s.remplaces.some(x => x.de === 'velo-leger' && /pas de vélo/.test(x.texte)));
+  assert(ids(s).includes('eversion-elastique'), 'l’élastique est utilisé');
+});
+test('Matériel : sur toutes les blessures, sans aucun matériel, aucun exercice ne demande de matériel', () => {
+  base.pathologies.forEach(p => p.phases.forEach((ph, i) => {
+    const s = combiner({ base, blessures: [{ id: 'x', pathologie: p.id, cote: 'droit', phase: i }], profil: { conditions: [], materiel: [] }, duree: 40, date: LUNDI });
+    s.blocs.forEach(b => assert.deepStrictEqual(manqueMateriel(EXB(b.id), []), [], `${p.id} phase ${i} : ${b.id}`));
+  }));
+});
+
 console.log(`\n${ok} test(s) réussi(s), ${ko} en échec.`);
 process.exitCode = ko ? 1 : 0;

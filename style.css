@@ -55,7 +55,10 @@ label.btn:focus-within { outline: 3px solid var(--accent); outline-offset: 2px; 
 .entete-liste h2 { margin: 0; }
 .case { display: flex; align-items: center; gap: var(--e3); min-height: 44px; cursor: pointer; margin-bottom: var(--e1); }
 .case input { width: 22px; height: 22px; flex: none; accent-color: var(--accent); }
-fieldset.champ, fieldset.question { border: 0; min-width: 0; }
+fieldset.champ, fieldset.question, fieldset.materiel { border: 0; min-width: 0; }
+fieldset.materiel { padding: 0; margin: var(--e3) 0 0; }
+.puces-choix { display: flex; flex-wrap: wrap; column-gap: var(--e4); }
+.puces-choix .case { margin-bottom: 0; }
 fieldset.champ { padding: 0; margin: 0 0 var(--e3); }
 fieldset legend { font-weight: 650; padding: 0; margin-bottom: var(--e2); }
 .deux { display: grid; grid-template-columns: 1fr 1fr; gap: var(--e3); align-items: end; }

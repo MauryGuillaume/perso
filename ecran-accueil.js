@@ -45,6 +45,7 @@
           <p class="doux legende-semaine"><i class="point" aria-hidden="true"></i> jours de renforcement (jamais deux jours de suite pour un tendon) ; les autres jours, mobilité et exercices doux.</p>` : ''}
         ${actives.length || routines.length ? `
           <div class="segments" role="group" aria-label="Durée de la séance">${pap.CONF.DUREES_SEANCE.map(d => `<button type="button" data-duree="${d}" aria-pressed="${d === prefs.duree}">${d} min</button>`).join('')}</div>
+          <p class="doux materiel-ligne">Matériel : ${esc(ui.materielTexte())} · <a href="#/profil">modifier</a></p>
           <section class="carte carte-relief seance-jour">
             <div class="entete-liste"><h2>Séance du jour</h2><span class="pastille">${seance.duree_estimee} min</span></div>
             ${faites.length ? `<p class="succes">${A.icone('coche')} Séance faite aujourd’hui. Bravo ! Vous pouvez la refaire si votre kiné le conseille, sinon place à la récupération.</p>` : ''}

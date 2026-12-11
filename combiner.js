@@ -46,6 +46,34 @@
     'troubles-equilibre': { nom: 'vos troubles de l’équilibre', jetons: [] },
     'diabete-pied': { nom: 'votre diabète (sensibilité des pieds)', jetons: [] }
   };
+  /* Matériel : familles que l'on peut avoir ou non. Tout le reste (tapis, chaise, mur, serviette, bouteille, balle…) se trouve à la maison.
+     Un article « A ou B » est disponible si l'une des deux l'est ; un article « (option) » n'est jamais exigé. */
+  const MATERIEL = {
+    elastique: { nom: 'élastique', re: /lastique|bracelet/i },
+    halteres: { nom: 'haltères ou kettlebell', re: /halt[eè]re|kettlebell|\blest|charge/i },
+    velo: { nom: 'vélo d’appartement', re: /vélo/i },
+    rouleau: { nom: 'rouleau de massage', re: /rouleau/i },
+    salle: { nom: 'appareil de salle (presse, machine, barre flexible, planche inclinée)', re: /presse|machine|flexbar|barre flexible|planche inclin/i }
+  };
+  // Haltère léger (une bouteille d'eau suffit), sac à dos lesté, lest : se remplacent à la maison
+  const famille = art => (/léger|sac à dos|^lest$/i.test(art) ? null : Object.keys(MATERIEL).find(k => MATERIEL[k].re.test(art)) || null);
+  /** Besoins en matériel d'un exercice : liste d'alternatives, ex. [['salle', 'elastique']] ; vide = faisable à la maison. */
+  function besoinsMateriel(e) {
+    const b = [];
+    (e.materiel || []).forEach(art => {
+      if (/\(option\)/i.test(art)) return;
+      const alts = art.split(/\s+ou\s+/i).map(famille);
+      if (alts.some(x => x === null)) return;
+      b.push([...new Set(alts)]);
+    });
+    return b;
+  }
+  /** Matériel qui manque (noms), ou [] ; dispo non défini = tout le matériel. */
+  function manqueMateriel(e, dispo) {
+    if (!Array.isArray(dispo)) return [];
+    const m = besoinsMateriel(e).find(alts => !alts.some(k => dispo.includes(k)));
+    return m ? m.map(k => MATERIEL[k].nom) : [];
+  }
   // Priorité pour remplir la durée : renforcement de la phase, puis mobilité, puis étirements
   const PRIORITE = { renforcement: 1, 'controle-moteur': 1, proprioception: 1, pliometrie: 1, reathletisation: 1, mobilite: 2, neurodynamique: 2, respiration: 2.5, cardio: 2.5, etirement: 3, 'auto-massage': 3 };
   // Ordre dans la partie principale
@@ -108,6 +136,7 @@
     const adapt = Object.assign({ masques: [], dosages: {}, consignes: {} }, entree.adaptations || {});
     const masques = new Set(adapt.masques || []);
     const conditions = ((entree.profil && entree.profil.conditions) || []).filter(k => PROFIL[k]);
+    const materiel = entree.profil && Array.isArray(entree.profil.materiel) ? entree.profil.materiel : null; // null = tout le matériel
     const actives = (entree.blessures || []).filter(b => (b.statut || 'active') === 'active' && PA[b.pathologie] && PA[b.pathologie].phases[b.phase || 0]);
     const nomB = {}, phaseB = {}, combB = {};
     actives.forEach(b => {
@@ -137,6 +166,8 @@
         combB[b.id].restrictions.forEach(t => { if (M.viole(id, t)) v.push({ jeton: t, blessure: b.id }); });
       });
       const x = M.c(id) || { ci_profil: [] };
+      const manque = manqueMateriel(EX[id], materiel);
+      if (manque.length) v.push({ jeton: 'materiel', manque });
       conditions.forEach(k => {
         if (x.ci_profil.includes(k)) v.push({ jeton: 'ci', profil: k });
         PROFIL[k].jetons.forEach(t => { if (M.viole(id, t)) v.push({ jeton: t, profil: k }); });
@@ -145,6 +176,7 @@
     }
     function raison(v) {
       const t = v.jeton.split(':')[0];
+      if (v.jeton === 'materiel') return `pas ${v.manque.map(n => (/^[aeéèiouyh]/i.test(n) ? 'd’' : 'de ') + n).join(' ni ')} chez vous`;
       if (v.profil) return v.jeton === 'ci' ? `déconseillé avec ${PROFIL[v.profil].nom}` : `${RESTRICTIONS[t]} avec ${PROFIL[v.profil].nom}`;
       return `${RESTRICTIONS[t] || 'déconseillé'} pour ${possessif(nomB[v.blessure])}`;
     }
@@ -164,10 +196,10 @@
         .sort((a, b) => b.score - a.score);
       if (cands.length) return { id: cands[0].x.id, comment: 'équivalent' };
       // c) course, sauts, réathlétisation interdits par une blessure plus fragile : repos actif (cardio doux sans impact)
-      if (['reathletisation', 'pliometrie'].includes(e.categorie)) {
+      if (['reathletisation', 'pliometrie', 'cardio'].includes(e.categorie)) {
         // de préférence le cardio déjà prévu (il servira pour les deux blessures)
         const doux = REPOS_ACTIF.filter(x => items.has(x)).concat(REPOS_ACTIF).find(x => compatible(x, exclus));
-        if (doux) return { id: doux, comment: 'repos actif' };
+        if (doux && doux !== id) return { id: doux, comment: e.categorie === 'cardio' ? 'équivalent' : 'repos actif' };
       }
       return null;
     }
@@ -332,7 +364,7 @@
     });
   }
 
-  const PAP = { combiner, semaine, zoneBlessure, jourSemaine, ZONES, ZONES_ORDRE, LATERALES, CATEGORIES, RESTRICTIONS, PROFIL, JOURS };
+  const PAP = { MATERIEL, besoinsMateriel, manqueMateriel, combiner, semaine, zoneBlessure, jourSemaine, ZONES, ZONES_ORDRE, LATERALES, CATEGORIES, RESTRICTIONS, PROFIL, JOURS };
   if (typeof module !== 'undefined' && module.exports) module.exports = PAP;
   else racine.PAP_COMBINER = PAP;
 })(typeof self !== 'undefined' ? self : this);

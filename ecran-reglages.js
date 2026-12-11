@@ -10,7 +10,7 @@
       const nbAdapt = ad.masques.length + Object.keys(ad.dosages).length + Object.keys(ad.consignes).length;
       const derniere = localStorage.getItem('pasapas-derniere-sauvegarde');
       racine.innerHTML = `<h1>Réglages</h1>
-        <a class="carte carte-cliquable" href="#/profil"><h2>Mon profil</h2><p class="doux">${(p.conditions || []).length ? esc(p.conditions.map(c => ui.PROFIL[c]).join(', ')) : 'Aucune condition particulière déclarée'}</p></a>
+        <a class="carte carte-cliquable" href="#/profil"><h2>Mon profil</h2><p class="doux">${(p.conditions || []).length ? esc(p.conditions.map(c => ui.PROFIL[c]).join(', ')) : 'Aucune condition particulière déclarée'}<br>Matériel : ${esc(ui.materielTexte())}</p></a>
         <section class="carte"><h2>Durée de séance par défaut</h2>
           <div class="segments">${pap.CONF.DUREES_SEANCE.map(d => `<button type="button" data-duree="${d}" aria-pressed="${d === prefs.duree}">${d} min</button>`).join('')}</div></section>
         <section class="carte"><h2>Avec mon kiné</h2>
