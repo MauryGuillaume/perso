@@ -10,8 +10,8 @@
     const pap = window.pap, dr = pap.drapeauxPour(pathoId);
     conteneur.innerHTML = `<form id="fq" novalidate>
       <p>${esc(intro || 'Avant tout exercice, vérifions qu’aucun signe ne demande un avis médical. Répondez honnêtement : en cas de doute, répondez « oui ».')}</p>
-      ${dr.map((d, i) => `<fieldset class="carte question"><legend>Avez-vous en ce moment ${d.signes.length > 1 ? 'l’un de ces signes' : 'ce signe'} ?</legend>
-        <ul class="puces">${d.signes.map(s => `<li>${esc(s)}</li>`).join('')}</ul>
+      ${dr.map((d, i) => `<fieldset class="carte question"><legend>${esc(d.question)}</legend>
+        ${d.signes.length ? `<ul class="puces">${d.signes.map(s => `<li>${esc(s)}</li>`).join('')}</ul>` : ''}
         <div class="segments" role="radiogroup" aria-label="Réponse ${i + 1}">
           <label class="segment"><input type="radio" name="q${i}" value="oui"><span>Oui</span></label>
           <label class="segment"><input type="radio" name="q${i}" value="non"><span>Non</span></label></div></fieldset>`).join('')}

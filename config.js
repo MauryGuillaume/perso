@@ -1,6 +1,6 @@
 /* config.js — PasAPas : réglages de déploiement (aucun secret : tout est public). Voir le tableau des variables du README. */
 self.PAP_CONFIG = Object.freeze({
-  VERSION: '1.2.0',
+  VERSION: '1.3.0',
   NOM: 'PasAPas',
   ACCROCHE: 'Le chemin guidé vers votre retour au sport',
   /* Séance du jour */

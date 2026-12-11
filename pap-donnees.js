@@ -112,11 +112,132 @@
     const mes = regionsDe(zone);
     return zones.some(z => regionsDe(z).some(r => mes.includes(r)));
   }
+  /* ---------- Questions de sécurité adaptées à chaque blessure (1.3) ----------
+     Les signes d'alerte de la base sont reformulés pour la zone et le type de blessure, regroupés, et limités à 4 questions :
+     on ne demande pas une fracture pour un tennis elbow, ni le mollet pour un coude. */
+  const PARTIE = { epaule: 'l’épaule', bras: 'le bras', coude: 'le coude', poignet: 'le poignet', main: 'la main', hanche: 'la hanche', aine: 'l’aine',
+    cuisse: 'la cuisse', 'ischio-jambiers': 'l’arrière de la cuisse', genou: 'le genou', jambe: 'la jambe', mollet: 'le mollet', cheville: 'la cheville',
+    pied: 'le pied', 'rachis-lombaire': 'le bas du dos', 'rachis-cervical': 'le cou', 'rachis-thoracique': 'le haut du dos', general: 'la zone douloureuse' };
+  const SUP = ['epaule', 'bras', 'coude', 'poignet', 'main'], INF = ['hanche', 'aine', 'cuisse', 'ischio-jambiers', 'genou', 'jambe', 'mollet', 'cheville', 'pied'];
+  const ARTICULATIONS = ['epaule', 'coude', 'poignet', 'main', 'hanche', 'genou', 'cheville', 'pied'];
+  // Blessure survenue d'un coup (chute, choc, faux mouvement) : on vérifie fracture, rupture, loges
+  const TRAUMA = /^(entorse|luxation|contusion|instabilite|rupture-lca|lesion-meniscale)/; // chute, choc, torsion d'une articulation
+  const APRES = /^(fracture-(poignet|cheville|clavicule)|post-op|prothese|rupture-achille)/; // déjà diagnostiquée, opérée ou plâtrée
+  const TENDON_FRAGILE = ['tendinopathie-achille', 'tendinopathie-rotulienne', 'tendinopathie-quadricipitale', 'tendinopathie-coiffe', 'rupture-coiffe-degenerative'];
+  const GENERAUX = ['rf-infection-fievre', 'rf-cancer', 'rf-perte-poids', 'rf-douleur-nocturne-non-mecanique', 'rf-anevrisme-aorte'];
+  const PRIORITE = ['rf-commotion-alarme', 'rf-queue-cheval', 'rf-arteres-cervicales', 'rf-thoracique-cardiaque', 'rf-myelopathie-cervicale', 'rf-traumatisme-cervical',
+    'rf-syndrome-loges', 'rf-traumatisme-fracture', 'rf-fracture-scaphoide', 'rf-luxation-deformation', 'rf-rupture-tendon', 'rf-doigt-tendon', 'rf-phlebite',
+    'rf-post-op-infection', 'rf-algodystrophie', 'rf-deficit-neuro-progressif', 'rf-arthrite-septique', 'rf-genou-bloque', 'rf-enfant-boiterie', 'rf-generaux'];
+  const deP = part => part.replace(/^le /, 'du ').replace(/^la /, 'de la ').replace(/^l’/, 'de l’');
+  function adapter(id, p) {
+    const z = p.zone, part = PARTIE[z] || 'la zone douloureuse', sup = SUP.includes(z), inf = INF.includes(z);
+    const trauma = TRAUMA.test(p.id), apres = APRES.test(p.id), choc = /^contusion/.test(p.id), muscle = /^lesion-(mollet|ischio|triceps|biceps|adducteurs|quadriceps)/.test(p.id);
+    const q = (question, signes) => ({ question, signes });
+    switch (id) {
+      case 'rf-traumatisme-fracture':
+        if (!trauma || z === 'general') return null;
+        if (inf) return q('Si la douleur a commencé après une chute, un choc ou une torsion : avez-vous l’un de ces signes ?', ['Impossible de faire 4 pas en vous appuyant sur cette jambe', 'Douleur vive quand vous appuyez sur un point précis de l’os', 'Déformation visible']);
+        if (sup) return q('Si la douleur a commencé après une chute, un choc ou une torsion : avez-vous l’un de ces signes ?', [`Impossible de vous servir ${deP(part)}`, 'Douleur vive quand vous appuyez sur un point précis de l’os', 'Déformation visible']);
+        return q('Votre douleur a-t-elle commencé après l’un de ces événements ?', ['Choc violent : chute de hauteur, accident de la route', 'Chute, même légère, si vous avez plus de 65 ans ou de l’ostéoporose']);
+      case 'rf-osteoporose-fracture':
+        return q('Votre douleur a-t-elle commencé brutalement après un petit effort ?', ['Vous avez plus de 65 ans, de l’ostéoporose ou prenez de la cortisone depuis longtemps']);
+      case 'rf-syndrome-loges':
+        if (['periostite-tibiale', 'syndrome-loges-chronique'].includes(p.id))
+          return Object.assign(q('Pendant la course, avez-vous l’un de ces signes ?', ['Jambe très dure, fourmillements ou pied qui « tombe » pendant l’effort', 'Douleur qui ne disparaît pas après quelques minutes d’arrêt']), { niveau_urgence: 'medecin' });
+        if (!(apres || choc) || z === 'general') return null;
+        if (['jambe', 'mollet', 'cheville', 'pied', 'genou'].includes(z)) return q('Avez-vous l’un de ces signes dans la jambe ?', ['Douleur très forte, bien plus que ce que la blessure laisse attendre', 'Douleur forte quand on tire doucement sur les orteils', 'Jambe dure et tendue, fourmillements du pied']);
+        if (['cuisse', 'ischio-jambiers', 'hanche', 'aine'].includes(z)) return q('Avez-vous l’un de ces signes dans la cuisse ?', ['Douleur très forte, bien plus que ce que le choc laisse attendre', 'Cuisse très dure et tendue', 'Fourmillements ou engourdissement de la jambe']);
+        if (sup) return q('Avez-vous l’un de ces signes dans l’avant-bras ou la main ?', ['Douleur très forte, bien plus que ce que la blessure laisse attendre', 'Douleur forte quand on tend doucement vos doigts', 'Avant-bras dur et tendu, fourmillements des doigts']);
+        return null;
+      case 'rf-phlebite':
+        if (!(inf || z === 'general' || apres)) return null;
+        if (sup) return null;
+        return q('Avez-vous l’un de ces signes au mollet ?', ['Mollet gonflé, chaud ou rouge, d’un seul côté', 'Douleur du mollet sans coup ni effort, qui augmente en marchant']);
+      case 'rf-rupture-tendon':
+        if (!muscle && !TENDON_FRAGILE.includes(p.id) && p.id !== 'rupture-achille' && p.id !== 'instabilite-epaule') return null;
+        if (['mollet', 'cheville', 'jambe'].includes(z)) return q(p.id === 'rupture-achille' ? 'Avez-vous ressenti de nouveau un claquement ?' : 'Avez-vous l’un de ces signes ?', ['Claquement à l’arrière de la cheville, comme un coup de pied reçu', 'Impossible de monter sur la pointe de ce pied']);
+        if (z === 'bras' || z === 'coude') return q('Avez-vous l’un de ces signes ?', ['Claquement pendant l’effort, puis perte brutale de force du coude', 'Une « boule » ou un creux visible dans le bras']);
+        if (z === 'epaule') return q('Avez-vous l’un de ces signes ?', ['Impossible de lever le bras depuis une chute ou un faux mouvement', 'Une « boule » qui est apparue devant le bras']);
+        if (['genou', 'cuisse'].includes(z)) return q('Avez-vous l’un de ces signes ?', ['Impossible de tendre le genou ou de lever la jambe tendue', 'Creux visible au-dessus ou au-dessous de la rotule']);
+        if (z === 'ischio-jambiers') return q('Avez-vous l’un de ces signes ?', ['Claquement juste sous la fesse avec un gros bleu qui descend', 'Impossible de marcher normalement']);
+        if (z === 'aine') return q('Avez-vous l’un de ces signes ?', ['Gros bleu à l’intérieur de la cuisse', 'Perte nette de force pour serrer les jambes']);
+        return null;
+      case 'rf-arthrite-septique':
+        if (!ARTICULATIONS.includes(z) || trauma || apres) return null;
+        return q('Avez-vous ce signe, sans avoir reçu de coup ?', [`Rougeur, chaleur et gros gonflement ${deP(part)}, avec de la fièvre`]);
+      case 'rf-articulation-chaude':
+        return null; // regroupé avec la question précédente
+      case 'rf-luxation-deformation':
+        if (!apres) return null; // après un choc : déjà dans la question sur la fracture
+        return q('Avez-vous l’un de ces signes ?', [`Déformation visible ${deP(part)}`, `Impossible de bouger ${part}`].concat(p.id === 'prothese-hanche' ? ['Jambe brusquement raccourcie et tournée'] : []));
+      case 'rf-deficit-neuro-progressif':
+        if (z === 'rachis-lombaire' || inf) return q('Avez-vous l’un de ces signes, qui s’aggrave ?', ['Jambe ou pied de plus en plus faible (pied qui accroche, qui tombe)', 'Engourdissement qui s’étend']);
+        if (z === 'rachis-cervical' || sup) return q('Avez-vous l’un de ces signes, qui s’aggrave ?', ['Bras ou main de plus en plus faible (vous lâchez les objets)', 'Engourdissement qui s’étend ou devient permanent']);
+        return q('Avez-vous l’un de ces signes, qui s’aggrave ?', ['Faiblesse d’un bras ou d’une jambe', 'Engourdissement qui s’étend']);
+      case 'rf-genou-bloque':
+        return q('Votre genou est-il bloqué ?', ['Impossible de le tendre complètement depuis un faux mouvement', 'Gonflement apparu dans les heures après une torsion']);
+      case 'rf-post-op-infection':
+        if (!apres) return null;
+        return q(/^fracture/.test(p.id) ? 'Si vous avez été opéré : avez-vous l’un de ces signes ?' : 'Avez-vous l’un de ces signes ?', ['Cicatrice rouge, chaude ou qui coule', 'Fièvre', 'Douleur qui augmente au lieu de diminuer']);
+      case 'rf-algodystrophie':
+        if (!apres) return null;
+        return q('Avez-vous l’un de ces signes ?', [`Douleur qui augmente au lieu de diminuer`, `${['cheville', 'pied', 'jambe'].includes(z) ? 'Pied gonflé, très chaud ou froid' : 'Main gonflée, très chaude ou froide'}, rouge ou violacée`, 'Raideur qui s’installe malgré les exercices']);
+      case 'rf-fracture-scaphoide':
+        if (!trauma) return null;
+        return q('Après une chute sur la main, avez-vous ce signe ?', ['Douleur à la base du pouce, dans le creux du poignet']);
+      case 'rf-enfant-boiterie':
+        return q('S’il s’agit d’un enfant ou d’un adolescent : a-t-il l’un de ces signes ?', ['Boiterie avec de la fièvre', 'Douleur qui le réveille la nuit']);
+      case 'rf-fracture-fatigue':
+        return q('Avez-vous l’un de ces signes ?', ['Douleur sur un point précis de l’os, qui augmente à chaque impact', 'Douleur même en marchant']);
+      case 'rf-myosite-ossifiante':
+        if (!choc) return null;
+        return q('Avez-vous ce signe ?', [`Bosse dure qui persiste dans ${part} 2 à 3 semaines après le choc`]);
+      case 'rf-rhumatisme-inflammatoire':
+        return q('Avez-vous l’un de ces signes ?', ['Raideur le matin pendant plus de 30 minutes', 'Douleur qui réveille en fin de nuit et s’améliore en bougeant', z === 'rachis-lombaire' ? 'Douleur des fesses qui passe d’un côté à l’autre' : 'Plusieurs articulations ou les deux côtés douloureux']);
+      case 'rf-traumatisme-cervical':
+        if (!['entorse-cervicale', 'commotion-cerebrale'].includes(p.id)) return null;
+        return q('Le choc a-t-il touché le cou ?', ['Douleur du cou depuis le choc, ou fourmillements dans les bras ou les jambes', 'Impossible de tourner la tête à droite et à gauche']);
+      case 'rf-cephalee-alarme':
+        if (p.id === 'commotion-cerebrale') return null; // déjà couvert par les signes de gravité du choc à la tête
+        return q('Avez-vous l’un de ces maux de tête ?', ['Mal de tête brutal, le plus violent de votre vie', 'Mal de tête avec fièvre et nuque raide', 'Mal de tête qui s’aggrave de jour en jour']);
+      case 'rf-thoracique-cardiaque':
+        return q('Votre douleur pourrait-elle venir du cœur ?', ['Douleur de poitrine, du bras gauche ou de la mâchoire pendant l’effort', 'Essoufflement inhabituel, sueurs, malaise', z === 'epaule' ? 'Douleur d’épaule qui ne change pas quand vous bougez le bras' : 'Douleur qui ne change pas avec les mouvements']);
+      case 'rf-queue-cheval':
+        return q('Avez-vous l’un de ces signes ?', ['Difficulté nouvelle à uriner, ou fuites d’urine ou de selles', 'Engourdissement entre les cuisses ou autour de l’anus', 'Sciatique dans les deux jambes']);
+      case 'rf-commotion-alarme':
+        return q('Depuis le choc, avez-vous l’un de ces signes ?', ['Mal de tête qui augmente, vomissements répétés', 'Somnolence, confusion, convulsions ou perte de connaissance', 'Faiblesse ou fourmillements d’un bras ou d’une jambe, vision double']);
+      case 'rf-arteres-cervicales':
+        return q('Avez-vous l’un de ces signes ?', ['Vertiges, vision double, difficulté à parler ou à avaler', 'Mal de tête ou de nuque brutal et inhabituel', 'Engourdissement du visage']);
+      case 'rf-myelopathie-cervicale':
+        return q('Avez-vous l’un de ces signes ?', ['Maladresse des deux mains (boutons, écriture)', 'Marche instable, jambes raides', 'Décharge électrique dans le dos en penchant la tête en avant']);
+      default: return {};
+    }
+  }
   function drapeauxPour(pathoId) {
     const p = PA[pathoId];
     const ids = new Set(p.drapeaux_rouges || []);
     if (p.zone !== 'general') B.drapeaux.forEach(d => { if (d.zones.includes(p.zone)) ids.add(d.id); });
-    return [...ids].map(id => DR[id]).filter(d => d && drapeauConcerne(d, p.zone)).sort((a, b) => URGENCE[a.niveau_urgence] - URGENCE[b.niveau_urgence]);
+    const brut = [...ids].map(id => DR[id]).filter(d => d && drapeauConcerne(d, p.zone));
+    const liste = [];
+    const generaux = brut.filter(d => GENERAUX.includes(d.id));
+    brut.filter(d => !GENERAUX.includes(d.id)).forEach(d => {
+      const a = adapter(d.id, p);
+      if (a === null) return;
+      const signes = (a.signes || d.signes).slice(0, 3);
+      liste.push(Object.assign({}, d, { question: a.question || (signes.length > 1 ? 'Avez-vous en ce moment l’un de ces signes ?' : 'Avez-vous en ce moment ce signe ?'), signes }, a.niveau_urgence ? { niveau_urgence: a.niveau_urgence } : {}));
+    });
+    if (generaux.length) {
+      // Signes généraux regroupés en une question ; le plus urgent décide de la conduite à tenir
+      const d = generaux.slice().sort((a, b) => URGENCE[a.niveau_urgence] - URGENCE[b.niveau_urgence])[0];
+      const s = [];
+      if (generaux.some(x => x.id === 'rf-infection-fievre')) s.push('Fièvre ou frissons');
+      if (generaux.some(x => ['rf-cancer', 'rf-perte-poids'].includes(x.id))) s.push('Perte de poids inexpliquée, ou un cancer dans vos antécédents');
+      if (generaux.some(x => ['rf-cancer', 'rf-douleur-nocturne-non-mecanique'].includes(x.id))) s.push('Douleur qui ne se calme ni au repos ni la nuit, quelle que soit la position');
+      if (generaux.some(x => x.id === 'rf-anevrisme-aorte')) s.push('Après 60 ans : douleur brutale du ventre et du dos');
+      liste.push(Object.assign({}, d, { question: 'En plus de la douleur, avez-vous l’un de ces signes ?', signes: s, regroupe: generaux.map(x => x.id), _cle: 'rf-generaux' }));
+    }
+    const rang = d => { const i = PRIORITE.indexOf(d._cle || d.id); return i < 0 ? 50 + URGENCE[d.niveau_urgence] : i; };
+    return liste.sort((a, b) => rang(a) - rang(b)).slice(0, 4);
   }
   /** Phase proposée d'après le temps écoulé depuis le début (pathologies « oui » et « après avis » ; jamais pour « non »). */
   function phaseProposee(pathoId, debut) {
