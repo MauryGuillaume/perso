@@ -54,10 +54,10 @@ test('Ordre : échauffement → principal → retour au calme', () => {
 });
 const s1r = combiner({ base, blessures: [tibia, coude], routines: ['routine-echauffement-dynamique', 'prevention-membres-inferieurs'], duree: 40, date: LUNDI });
 console.log('  … avec échauffement dynamique et prévention :\n' + resume(s1r));
-test('Routines ajoutées : leurs sauts sont retirés', () => {
+test('Routines ajoutées : leurs sauts sont retirés (repos actif à la place)', () => {
   ['sauts-pogo', 'sauts-progressifs'].forEach(id => {
     assert(!tousIds(s1r).includes(id), id + ' présent');
-    assert(s1r.retires.some(x => x.id === id && /sauts et course déconseillés pour votre tibia/.test(x.texte)), id + ' : raison absente');
+    assert(s1r.retires.concat(s1r.remplaces.map(x => Object.assign({ id: x.de }, x))).some(x => x.id === id && /sauts et course déconseillés pour votre tibia/.test(x.texte)), id + ' : raison absente');
   });
 });
 test('Routines ajoutées : gainage et pompe au mur remplacés par une version sans appui sur les mains', () => {
@@ -215,6 +215,42 @@ function viole(id, t) {
   return k === 'impact' ? x.impact : k === 'appui_mains' ? x.appui_mains : k === 'prehension_forte' ? x.prehension === 'forte' : k === 'prehension' ? x.prehension !== 'aucune'
     : k === 'zone' ? x.sollicite.includes(v) : k === 'etirement' ? e.categorie === 'etirement' && e.zones.includes(v) : k === 'exo' ? id === v : x.traits.includes(k);
 }
+
+/* ---------- 1.2 : cumul (un muscle et le cardio une seule fois, le plus fragile d'abord) ---------- */
+const MU = id => base.combinaison.exercices[id].muscle;
+const ischioAigu = { id: 'i', pathologie: 'lesion-ischio-jambiers', cote: 'droit', phase: 0 };
+const chevilleReathle = { id: 'c2', pathologie: 'entorse-cheville', cote: 'gauche', phase: 2 };
+test('Cumul : une blessure en protection impose le repos actif à celle en réathlétisation (pas de course ni de sauts)', () => {
+  const s = combiner({ base, blessures: [ischioAigu, chevilleReathle], duree: 40, date: LUNDI });
+  ['course-reprise', 'sauts-pogo', 'sauts-progressifs', 'changements-direction'].forEach(id => assert(!ids(s).includes(id), id));
+  assert(s.remplaces.some(x => x.de === 'course-reprise' && /repos actif/.test(x.texte)), 'repos actif annoncé');
+  assert(s.blocs.some(b => b.categorie === 'cardio' && b.pour.includes('c2')), 'le cardio sert aussi la cheville');
+});
+test('Cumul : le même muscle n’est travaillé qu’une fois, avec les exercices de la blessure la plus fragile', () => {
+  const s = combiner({ base, blessures: [{ id: 'm', pathologie: 'lesion-mollet', cote: 'droit', phase: 1 }, { id: 'a', pathologie: 'tendinopathie-achille', cote: 'gauche', phase: 1 }], duree: 40, date: LUNDI });
+  assert(!ids(s).includes('excentrique-achille-marche'), 'l’excentrique (plus dur) ne s’ajoute pas au mollet fraîchement blessé');
+  assert(s.fusions.some(x => x.de === 'excentrique-achille-marche' && /même muscle \(mollet\)/.test(x.texte)), 'fusion expliquée');
+  s.blocs.filter(b => MU(b.id) === 'mollet').forEach(b => assert(b.pour.includes('m') && b.pour.includes('a'), b.id + ' compte pour les deux'));
+});
+test('Cumul : un seul cardio, même quand deux blessures en prescrivent', () => {
+  const s = combiner({ base, blessures: [{ id: 'k', pathologie: 'commotion-cerebrale', phase: 1 }, { id: 'g', pathologie: 'gonarthrose', cote: 'droit', phase: 0 }], duree: 40, date: LUNDI });
+  assert.strictEqual(s.blocs.filter(b => b.categorie === 'cardio').length, 1);
+});
+test('Cumul : sur toutes les paires de blessures, jamais deux cardios ni deux blessures qui chargent le même muscle séparément', () => {
+  let n = 0;
+  base.pathologies.forEach(p1 => base.pathologies.forEach(p2 => {
+    if (p1.id >= p2.id) return;
+    [0, p1.phases.length - 1].forEach(i => [0, p2.phases.length - 1].forEach(j => {
+      const s = combiner({ base, blessures: [{ id: 'x', pathologie: p1.id, cote: 'droit', phase: i }, { id: 'y', pathologie: p2.id, cote: 'gauche', phase: j }], duree: 40, date: LUNDI });
+      n++;
+      assert(s.blocs.filter(b => b.categorie === 'cardio').length <= 1, `${p1.id}+${p2.id} : 2 cardios`);
+      const parM = {};
+      s.blocs.filter(b => b.categorie === 'renforcement' && MU(b.id) && b.pour.length).forEach(b => { (parM[MU(b.id)] = parM[MU(b.id)] || []).push(b); });
+      Object.entries(parM).forEach(([m, l]) => { const seuls = new Set(l.filter(b => b.pour.length === 1).map(b => b.pour[0])); assert(seuls.size <= 1, `${p1.id}+${p2.id} : ${m} travaillé séparément`); });
+    }));
+  }));
+  console.log(`      (${n} combinaisons vérifiées)`);
+});
 
 console.log(`\n${ok} test(s) réussi(s), ${ko} en échec.`);
 process.exitCode = ko ? 1 : 0;

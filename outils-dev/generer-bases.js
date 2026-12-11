@@ -58,6 +58,27 @@ const FLEXION_GENOU_PROFONDE = L('squat fente-bulgare posture-enfant etirement-q
 const ADDUCTION_HANCHE = L('etirement-piriforme rouleau-bandelette');
 const VENTRE = L('extension-allonge-ventre ytw-ventre rouleau-quadriceps');
 // Contre-indications du profil, relevées dans le champ contre_indications de la base
+// Groupe musculaire principal des exercices de renforcement : deux blessures qui travaillent le même muscle ne le font qu'une fois.
+const MUSCLES = {
+  'avant-cuisse': 'contraction-quadriceps elevation-jambe-tendue extension-genou-assis extension-terminale-elastique mini-squat squat chaise-murale leg-extension-isometrie squat-espagnol squat-decline descente-marche presse-heavy-slow assis-debout montee-marche fente-avant fente-bulgare',
+  'arriere-cuisse': 'isometrie-ischio pont-ischio-talon glissement-ischio extender-askling nordic-ischio souleve-de-terre-roumain',
+  fessiers: 'pont-fessier pont-fessier-unipodal coquillage isometrie-abduction-hanche abduction-hanche-allonge marche-laterale-elastique',
+  adducteurs: 'isometrie-adducteurs-ballon adducteurs-copenhague',
+  mollet: 'montee-pointes-bipodal montee-pointes-unipodal montee-pointes-genou-flechi excentrique-achille-marche flexion-plantaire-elastique montee-pointes-serviette montee-pointes-balle',
+  'cheville-laterale': 'eversion-elastique inversion-elastique',
+  'pied': 'short-foot serviette-orteils',
+  tronc: 'dead-bug mcgill-curl-up gainage-ventral gainage-lateral-genoux gainage-lateral bird-dog',
+  coiffe: 'isometrie-rotation-externe rotation-externe-elastique rotation-externe-allonge-cote rotation-externe-90-abduction rotation-interne-elastique elevation-plan-scapula developpe-epaules',
+  omoplate: 'rowing-elastique face-pull ytw-ventre pompe-mur-plus',
+  cou: 'flexion-cranio-cervicale isometrie-cervicale',
+  'avant-bras-extenseurs': 'isometrie-extenseurs-poignet extension-poignet-excentrique torsion-barre-flexible',
+  'avant-bras-flechisseurs': 'flexion-poignet-excentrique',
+  main: 'serrage-balle deviation-ulnaire-pouce extension-doigts-elastique pince-pouce',
+  triceps: 'isometrie-triceps extension-triceps-elastique extension-triceps-haltere pompe-inclinee',
+  biceps: 'isometrie-biceps flexion-coude-elastique curl-excentrique'
+};
+const MUSCLE = {};
+Object.entries(MUSCLES).forEach(([g, l]) => L(l).forEach(id => { if (MUSCLE[id]) throw new Error('Muscle en double : ' + id); MUSCLE[id] = g; }));
 const CI_PROFIL = {
   'genoux-poitrine': ['osteoporose'], 'extension-thoracique-chaise': ['osteoporose'], 'rouleau-thoracique': ['osteoporose'],
   'posture-enfant': ['prothese-genou'], 'etirement-quadriceps': ['prothese-genou'], 'etirement-piriforme': ['prothese-hanche'],
@@ -111,7 +132,7 @@ for (const e of ex.exercices) {
     ['adduction_hanche', ADDUCTION_HANCHE], ['ventre', VENTRE]].forEach(([t, s]) => { if (s.has(id)) traits.push(t); });
   exComb[id] = {
     sollicite: [...sol], impact: IMPACT.has(id), appui_mains: APPUI_MAINS.has(id), prehension, cote: uni ? 'unilateral' : 'bilateral',
-    duree_min: dureeMin(e, false), frequence: frequenceSemaine(e.dosage.frequence), traits, ci_profil: CI_PROFIL[id] || []
+    duree_min: dureeMin(e, false), frequence: frequenceSemaine(e.dosage.frequence), traits, ci_profil: CI_PROFIL[id] || [], muscle: MUSCLE[id] || null
   };
 }
 
@@ -203,6 +224,7 @@ const R = {
 // sinon sa propre fréquence (dosage de la base). Tendon lourd et renforcement : 3 fois/semaine, jamais 2 jours de suite.
 const FREQ_DEFAUT = { mobilite: 7, respiration: 7, etirement: 7, neurodynamique: 7, 'controle-moteur': 7, proprioception: 5, cardio: 5, renforcement: 3, pliometrie: 2, reathletisation: 3, 'auto-massage': 3 };
 const ISOMETRIE = /^Calmer$|Isométrie|Protection|Repos relatif|Phase aiguë|Phase douloureuse|Pauses actives|Précoce|Phase 1/;
+const AIGUE = /^Calmer$|Isométrie|Protection|Repos relatif|Phase aiguë|Phase douloureuse|Précoce|Phase 1|Décharge|Après la botte|Immobilisation|Réduire la charge/;
 const paComb = {};
 for (const p of pa.pathologies) {
   if (!R[p.id]) throw new Error('Restrictions manquantes : ' + p.id);
@@ -214,25 +236,30 @@ for (const p of pa.pathologies) {
       cats.forEach(c => { frequence[c] = FREQ_DEFAUT[c] || 3; });
       // Phase de calme (isométrie, protection) : le renforcement léger se fait tous les jours (isométrie antalgique 1 à 2 fois/jour).
       if (ISOMETRIE.test(ph.nom) && frequence.renforcement) frequence.renforcement = 7;
-      return { nom: ph.nom, restrictions: R[p.id][i], frequence };
+      // Gravité (pour « le plus fragile d'abord ») : phase aiguë, restrictions imposées, début du parcours
+      const n = p.phases.length;
+      const gravite = (AIGUE.test(ph.nom) ? 10 : 0) + R[p.id][i].length + (n > 1 ? Math.round((1 - i / (n - 1)) * 3) : 0);
+      return { nom: ph.nom, restrictions: R[p.id][i], frequence, gravite };
     })
   };
 }
 const toutesRestrictions = new Set(Object.values(R).flat(2));
 const ids = new Set(ex.exercices.map(e => e.id));
+for (const id of Object.keys(MUSCLE)) if (!ids.has(id)) throw new Error('Exercice inconnu (muscles) : ' + id);
 for (const t of toutesRestrictions) if (t.startsWith('exo:') && !ids.has(t.slice(4))) throw new Error('Exercice inconnu : ' + t);
 
-const comb = { version: '1.1.0', exercices: exComb, pathologies: paComb };
+const comb = { version: '1.2.0', exercices: exComb, pathologies: paComb };
 fs.writeFileSync(path.join(app, 'base-combinaison.js'), `/* base-combinaison.js — champs ajoutés à la base kiné pour combiner plusieurs blessures (PasAPas 1.0).
    Fichier séparé : les JSON d'origine ne sont pas modifiés. GÉNÉRÉ par dev/generer-bases.js (relecture : CADRAGE.md, tableau de combinaison).
    exercice → sollicite (zones réellement chargées), impact, appui_mains (mains ou avant-bras), prehension (aucune / legere / forte),
               cote (unilateral / bilateral), duree_min estimée (un côté), frequence (séances/semaine selon le dosage), traits (pour les restrictions),
-              ci_profil (contre-indications du profil relevées dans la base).
-   pathologie → phases[] : restrictions (jetons appliqués aux exercices des autres blessures et des routines), frequence des blocs par catégorie. */
+              ci_profil (contre-indications du profil relevées dans la base), muscle (groupe travaillé, pour ne le travailler qu'une fois).
+   pathologie → phases[] : restrictions (jetons appliqués aux exercices des autres blessures et des routines), frequence des blocs par catégorie,
+              gravite (plus elle est haute, plus la blessure est fragile : elle décide quand deux blessures travaillent le même muscle). */
 (function (r) {
   'use strict';
   const d = {
-  version: '1.1.0',
+  version: '1.2.0',
   exercices: {
 ${Object.entries(exComb).map(([k, v]) => `    ${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n')}
   },
