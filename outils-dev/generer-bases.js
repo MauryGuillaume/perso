@@ -34,9 +34,9 @@ const L = s => new Set(s.split(/\s+/).filter(Boolean));
 // Revu exercice par exercice à partir de la position de départ et des étapes de la base.
 const IMPACT = L('sauts-pogo sauts-progressifs course-reprise changements-direction');
 // Appui du poids du corps sur les mains ou les avant-bras
-const APPUI_MAINS = L('chat-vache bird-dog gainage-ventral gainage-lateral-genoux gainage-lateral pompe-mur-plus extension-allonge-ventre adducteurs-copenhague nordic-ischio rouleau-quadriceps rouleau-mollet rouleau-ischio rouleau-fessier rouleau-bandelette glissement-mur');
+const APPUI_MAINS = L('chat-vache bird-dog gainage-ventral gainage-lateral-genoux gainage-lateral pompe-mur-plus extension-allonge-ventre adducteurs-copenhague nordic-ischio rouleau-quadriceps rouleau-mollet rouleau-ischio rouleau-fessier rouleau-bandelette glissement-mur pompe-inclinee appui-progressif-mains');
 const PREHENSION_FORTE = L('souleve-de-terre-roumain serrage-balle torsion-barre-flexible fente-bulgare');
-const PREHENSION_LEGERE = L('rowing-elastique face-pull rotation-externe-elastique rotation-externe-allonge-cote rotation-externe-90-abduction rotation-interne-elastique flexion-baton-allonge rotation-externe-baton elevation-plan-scapula developpe-epaules extension-poignet-excentrique flexion-poignet-excentrique prono-supination deviation-ulnaire-pouce etirement-ischio-allonge flexion-plantaire-elastique glissement-talon squat genoux-poitrine extender-askling');
+const PREHENSION_LEGERE = L('rowing-elastique face-pull rotation-externe-elastique rotation-externe-allonge-cote rotation-externe-90-abduction rotation-interne-elastique flexion-baton-allonge rotation-externe-baton elevation-plan-scapula developpe-epaules extension-poignet-excentrique flexion-poignet-excentrique prono-supination deviation-ulnaire-pouce etirement-ischio-allonge flexion-plantaire-elastique glissement-talon squat genoux-poitrine extender-askling extension-triceps-elastique extension-triceps-haltere flexion-coude-elastique curl-excentrique pince-pouce');
 const UNILATERAL = L(`pont-fessier-unipodal rotation-lombaire-allonge glissement-nerf-sciatique etirement-piriforme etirement-flechisseurs-hanche etirement-ischio-allonge ouverture-livre
   etirement-trapeze-superieur etirement-elevateur-scapula pendule-codman rotation-externe-baton glissement-mur isometrie-rotation-externe rotation-externe-elastique rotation-externe-allonge-cote
   rotation-externe-90-abduction rotation-interne-elastique elevation-plan-scapula etirement-transversal-epaule isometrie-extenseurs-poignet extension-poignet-excentrique torsion-barre-flexible
@@ -44,10 +44,12 @@ const UNILATERAL = L(`pont-fessier-unipodal rotation-lombaire-allonge glissement
   marche-laterale-elastique adducteurs-copenhague montee-marche fente-avant fente-bulgare contraction-quadriceps elevation-jambe-tendue glissement-talon extension-genou-passive extension-genou-assis
   extension-terminale-elastique descente-marche etirement-quadriceps alphabet-cheville flexion-dorsale-genou-mur eversion-elastique inversion-elastique flexion-plantaire-elastique
   montee-pointes-unipodal excentrique-achille-marche equilibre-unipodal equilibre-yeux-fermes equilibre-surface-instable star-excursion short-foot etirement-fascia-plantaire montee-pointes-serviette
-  roulement-balle-plante etirement-mollet-gastrocnemien etirement-soleaire extender-askling gainage-lateral-genoux gainage-lateral rouleau-mollet rouleau-quadriceps rouleau-ischio rouleau-fessier rouleau-bandelette`);
+  roulement-balle-plante etirement-mollet-gastrocnemien etirement-soleaire extender-askling gainage-lateral-genoux gainage-lateral rouleau-mollet rouleau-quadriceps rouleau-ischio rouleau-fessier rouleau-bandelette
+  mobilite-coude-active isometrie-triceps extension-triceps-elastique isometrie-biceps flexion-coude-elastique curl-excentrique etirement-biceps etirement-triceps
+  mobilite-poignet-active extension-doigts-elastique opposition-pouce pince-pouce mobilite-gros-orteil`);
 const APPUI_UNIPODAL = L('equilibre-unipodal equilibre-yeux-fermes equilibre-surface-instable star-excursion montee-pointes-unipodal excentrique-achille-marche montee-marche descente-marche fente-bulgare sauts-pogo sauts-progressifs course-reprise changements-direction montee-pointes-serviette');
 const PIVOT = L('changements-direction sauts-progressifs');
-const BRAS_HAUT = L('flexion-baton-allonge glissement-mur developpe-epaules ytw-ventre rotation-externe-90-abduction posture-enfant');
+const BRAS_HAUT = L('flexion-baton-allonge glissement-mur developpe-epaules ytw-ventre rotation-externe-90-abduction posture-enfant extension-triceps-haltere etirement-triceps');
 const CHARGE_LOURDE = L('souleve-de-terre-roumain presse-heavy-slow fente-bulgare squat nordic-ischio');
 const FLEXION_RACHIS = L('genoux-poitrine posture-enfant chat-vache rotation-lombaire-allonge');
 const EXTENSION_RACHIS = L('extension-allonge-ventre');
@@ -92,7 +94,7 @@ function frequenceSemaine(f) {
   if (/Après l'effort/.test(f)) return 3;
   return 3;
 }
-const ZONES_SOLLICITE = { appui: ['poignet', 'coude', 'epaule'], forte: ['main', 'poignet', 'coude'], legere: ['main', 'poignet'], impact: ['pied', 'cheville', 'jambe', 'genou', 'hanche'], unipodal: ['pied', 'cheville', 'jambe'] };
+const ZONES_SOLLICITE = { appui: ['poignet', 'coude', 'epaule', 'bras'], forte: ['main', 'poignet', 'coude', 'bras'], legere: ['main', 'poignet'], impact: ['pied', 'cheville', 'jambe', 'genou', 'hanche'], unipodal: ['pied', 'cheville', 'jambe'] };
 const exComb = {};
 for (const e of ex.exercices) {
   const id = e.id, uni = UNILATERAL.has(id) || /par côté|chaque côté/.test(String(e.dosage.repetitions || ''));
@@ -159,7 +161,43 @@ const R = {
   'courbatures': [[]],
   'prevention-chutes-senior': [['impact']],
   'osteoporose': [['flexion_rachis']],
-  'grossesse-post-partum': [['impact', 'ventre', 'charge_lourde'], ['impact', 'charge_lourde']]
+  'grossesse-post-partum': [['impact', 'ventre', 'charge_lourde'], ['impact', 'charge_lourde']],
+  // 1.1 : 36 blessures ajoutées
+  'lesion-triceps': [['appui_mains', 'charge_lourde', 'bras_haut', 'etirement:bras'], ['charge_lourde'], []],
+  'lesion-biceps': [['prehension_forte', 'charge_lourde', 'etirement:bras'], ['charge_lourde'], []],
+  'tendinopathie-biceps': [['bras_haut', 'charge_lourde', 'appui_mains'], ['charge_lourde']],
+  'entorse-acromio-claviculaire': [['appui_mains', 'bras_haut', 'charge_lourde', 'prehension_forte'], ['appui_mains', 'charge_lourde'], []],
+  'fracture-clavicule': [['zone:epaule', 'appui_mains', 'prehension_forte', 'charge_lourde', 'bras_haut', 'impact'], ['appui_mains', 'charge_lourde', 'impact'], ['charge_lourde']],
+  'entorse-poignet': [['appui_mains', 'prehension_forte'], ['appui_mains'], []],
+  'fracture-poignet': [['appui_mains', 'prehension', 'charge_lourde'], ['appui_mains', 'prehension_forte'], []],
+  'entorse-doigt': [['prehension', 'appui_mains'], ['prehension_forte']],
+  'entorse-pouce': [['prehension', 'appui_mains'], ['prehension_forte', 'appui_mains']],
+  'entorse-cervicale': [['impact', 'charge_lourde'], []],
+  'torticolis': [['impact', 'charge_lourde'], []],
+  'spondylolyse': [['extension_rachis', 'impact', 'charge_lourde'], ['extension_rachis', 'impact'], []],
+  'syndrome-piriforme': [['adduction_hanche']],
+  'lesion-adducteurs': [['impact', 'pivot', 'etirement:aine', 'exo:adducteurs-copenhague'], ['impact', 'pivot', 'exo:adducteurs-copenhague'], []],
+  'lesion-quadriceps': [['impact', 'flexion_genou_profonde', 'exo:etirement-quadriceps', 'exo:rouleau-quadriceps'], ['impact'], []],
+  'contusion-cuisse': [['impact', 'exo:rouleau-quadriceps', 'exo:etirement-quadriceps'], ['impact', 'exo:rouleau-quadriceps'], []],
+  'tendinopathie-ischio-proximale': [['flexion_hanche_profonde', 'etirement:ischio-jambiers', 'impact'], ['flexion_hanche_profonde', 'etirement:ischio-jambiers'], ['etirement:ischio-jambiers']],
+  'entorse-genou-lli': [['impact', 'pivot', 'flexion_genou_profonde', 'appui_unipodal'], ['impact', 'pivot'], []],
+  'luxation-rotule': [['impact', 'pivot', 'flexion_genou_profonde', 'charge_lourde'], ['impact', 'pivot', 'flexion_genou_profonde'], []],
+  'tendinopathie-quadricipitale': [['impact', 'flexion_genou_profonde'], ['impact'], []],
+  'bursite-patte-oie': [[]],
+  'post-op-menisque': [['impact', 'pivot', 'flexion_genou_profonde', 'charge_lourde'], ['impact', 'pivot'], []],
+  'syndrome-loges-chronique': [['impact'], []],
+  'fracture-fatigue-reprise': [['impact', 'appui_unipodal'], []],
+  'entorse-cheville-haute': [['impact', 'pivot', 'appui_unipodal'], ['impact', 'pivot'], []],
+  'fracture-cheville': [['impact', 'pivot', 'appui_unipodal'], ['impact', 'pivot'], []],
+  'rupture-achille': [['impact', 'appui_unipodal', 'etirement:mollet', 'etirement:cheville', 'exo:excentrique-achille-marche'], ['impact', 'etirement:mollet', 'exo:excentrique-achille-marche'], []],
+  'tendinopathie-tibial-posterieur': [['impact'], ['impact']],
+  'tendinopathie-fibulaires': [['impact'], []],
+  'tendinopathie-achille-insertion': [['impact', 'etirement:mollet', 'exo:excentrique-achille-marche'], ['etirement:mollet', 'exo:excentrique-achille-marche'], ['exo:excentrique-achille-marche']],
+  'maladie-sever': [['impact']],
+  'nevrome-morton': [['impact']],
+  'hallux-rigidus': [['impact']],
+  'metatarsalgie': [['impact']],
+  'commotion-cerebrale': [['impact', 'charge_lourde', 'pivot'], ['impact', 'charge_lourde', 'pivot'], ['pivot'], []]
 };
 // Fréquence des blocs par catégorie (séances par semaine) ; un exercice prend la valeur de sa catégorie dans la phase,
 // sinon sa propre fréquence (dosage de la base). Tendon lourd et renforcement : 3 fois/semaine, jamais 2 jours de suite.
@@ -184,7 +222,7 @@ const toutesRestrictions = new Set(Object.values(R).flat(2));
 const ids = new Set(ex.exercices.map(e => e.id));
 for (const t of toutesRestrictions) if (t.startsWith('exo:') && !ids.has(t.slice(4))) throw new Error('Exercice inconnu : ' + t);
 
-const comb = { version: '1.0.0', exercices: exComb, pathologies: paComb };
+const comb = { version: '1.1.0', exercices: exComb, pathologies: paComb };
 fs.writeFileSync(path.join(app, 'base-combinaison.js'), `/* base-combinaison.js — champs ajoutés à la base kiné pour combiner plusieurs blessures (PasAPas 1.0).
    Fichier séparé : les JSON d'origine ne sont pas modifiés. GÉNÉRÉ par dev/generer-bases.js (relecture : CADRAGE.md, tableau de combinaison).
    exercice → sollicite (zones réellement chargées), impact, appui_mains (mains ou avant-bras), prehension (aucune / legere / forte),
@@ -194,7 +232,7 @@ fs.writeFileSync(path.join(app, 'base-combinaison.js'), `/* base-combinaison.js 
 (function (r) {
   'use strict';
   const d = {
-  version: '1.0.0',
+  version: '1.1.0',
   exercices: {
 ${Object.entries(exComb).map(([k, v]) => `    ${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n')}
   },

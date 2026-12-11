@@ -19,13 +19,26 @@
           <p class="etape doux">Étape ${n} sur 6</p><h1>${esc(titre)}</h1>`;
       }
 
+      const sansAccent = t => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
       function dessiner() {
         switch (e.etape) {
           case 'zone':
             racine.innerHTML = `${entete('Où avez-vous mal ?', null, 1)}
               <p class="sous-titre">Vous pourrez ajouter d’autres blessures ensuite : la séance du jour les combinera.</p>
+              <label class="champ"><span>Rechercher une blessure</span><input type="search" id="rech-patho" placeholder="triceps, entorse, tendinite…" autocomplete="off"></label>
+              <div id="res-patho"></div>
               <div class="grille-zones">${zones.map(z => `<button type="button" class="carte carte-cliquable zone" data-zone="${esc(z)}"><b>${esc(ui.ZONES[z].replace(/^./, c => c.toUpperCase()))}</b><span class="doux">${pap.B.pathologies.filter(p => p.zone === z).length} possibilité${pap.B.pathologies.filter(p => p.zone === z).length > 1 ? 's' : ''}</span></button>`).join('')}</div>`;
             racine.querySelectorAll('[data-zone]').forEach(b => { b.onclick = () => { e.zone = b.dataset.zone; aller('patho'); }; });
+            // Recherche par nom (ex. « triceps », « élongation ») : nom et autres noms, sans tenir compte des accents
+            racine.querySelector('#rech-patho').oninput = ev => {
+              const q = sansAccent(ev.target.value.trim());
+              const zr = racine.querySelector('#res-patho');
+              if (q.length < 2) { zr.innerHTML = ''; return; }
+              const l = pap.B.pathologies.filter(p => sansAccent([p.nom].concat(p.alias || []).join(' ')).includes(q)).slice(0, 12);
+              zr.innerHTML = l.length ? l.map(p => `<button type="button" class="carte carte-cliquable patho" data-trouve="${esc(p.id)}"><b>${esc(p.nom)}</b><span class="doux">${esc(ui.ZONES[p.zone].replace(/^./, c => c.toUpperCase()))}</span></button>`).join('')
+                : '<p class="doux">Aucune blessure trouvée : choisissez la zone ci-dessous.</p>';
+              zr.querySelectorAll('[data-trouve]').forEach(b => { b.onclick = () => { e.patho = b.dataset.trouve; e.zone = pap.PA[e.patho].zone; aller(lateral() ? 'cote' : 'date'); }; });
+            };
             break;
           case 'patho': {
             const l = pap.B.pathologies.filter(p => p.zone === e.zone);

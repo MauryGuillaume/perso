@@ -97,12 +97,12 @@
   const URGENCE = { 'urgence-15': 0, urgences: 1, 'medecin-rapide': 2, medecin: 3 };
   // Régions du corps : un signal propre à une région (ex. phlébite du mollet) n'est demandé que pour une blessure de cette région.
   const REGIONS = {
-    'membre-sup': ['epaule', 'coude', 'poignet', 'main', 'rachis-cervical'],
-    'membre-inf': ['hanche', 'aine', 'genou', 'jambe', 'mollet', 'cheville', 'pied', 'ischio-jambiers', 'rachis-lombaire'],
+    'membre-sup': ['epaule', 'bras', 'coude', 'poignet', 'main', 'rachis-cervical'],
+    'membre-inf': ['hanche', 'aine', 'cuisse', 'genou', 'jambe', 'mollet', 'cheville', 'pied', 'ischio-jambiers', 'rachis-lombaire'],
     tronc: ['rachis-lombaire', 'rachis-thoracique', 'rachis-cervical', 'epaule']
   };
   // Signes qui touchent aussi d'autres régions que celles notées dans la base (le syndrome des loges vaut pour la jambe ET l'avant-bras)
-  const ZONES_EN_PLUS = { 'rf-syndrome-loges': ['coude', 'poignet'] };
+  const ZONES_EN_PLUS = { 'rf-syndrome-loges': ['coude', 'poignet', 'bras', 'cuisse'] };
   const regionsDe = z => Object.keys(REGIONS).filter(r => REGIONS[r].includes(z));
   /** Le signal concerne-t-il cette zone ? Oui s'il est général (aucune zone précise), ou si une de ses zones est dans la même région. */
   function drapeauConcerne(d, zone) {

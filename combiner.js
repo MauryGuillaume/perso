@@ -14,13 +14,13 @@
   'use strict';
 
   const ZONES = {
-    'rachis-lombaire': 'bas du dos', 'rachis-thoracique': 'haut du dos', 'rachis-cervical': 'cou', epaule: 'épaule', coude: 'coude', poignet: 'poignet',
+    'rachis-lombaire': 'bas du dos', 'rachis-thoracique': 'haut du dos', 'rachis-cervical': 'cou', epaule: 'épaule', bras: 'bras', coude: 'coude', poignet: 'poignet',
     main: 'main', hanche: 'hanche', aine: 'aine', genou: 'genou', jambe: 'tibia', mollet: 'mollet', cheville: 'cheville', pied: 'pied',
-    'ischio-jambiers': 'arrière de cuisse', general: 'corps entier'
+    cuisse: 'avant de cuisse', 'ischio-jambiers': 'arrière de cuisse', general: 'corps entier'
   };
-  const ZONES_ORDRE = ['rachis-cervical', 'epaule', 'coude', 'poignet', 'main', 'rachis-thoracique', 'rachis-lombaire', 'hanche', 'aine', 'ischio-jambiers', 'genou', 'jambe', 'mollet', 'cheville', 'pied', 'general'];
-  const HAUT = new Set(['epaule', 'coude', 'poignet', 'main', 'rachis-cervical']);
-  const LATERALES = new Set(['epaule', 'coude', 'poignet', 'main', 'hanche', 'aine', 'genou', 'jambe', 'mollet', 'cheville', 'pied', 'ischio-jambiers']);
+  const ZONES_ORDRE = ['rachis-cervical', 'epaule', 'bras', 'coude', 'poignet', 'main', 'rachis-thoracique', 'rachis-lombaire', 'hanche', 'aine', 'cuisse', 'ischio-jambiers', 'genou', 'jambe', 'mollet', 'cheville', 'pied', 'general'];
+  const HAUT = new Set(['epaule', 'bras', 'coude', 'poignet', 'main', 'rachis-cervical']);
+  const LATERALES = new Set(['epaule', 'bras', 'coude', 'poignet', 'main', 'hanche', 'aine', 'cuisse', 'genou', 'jambe', 'mollet', 'cheville', 'pied', 'ischio-jambiers']);
   const FEMININ = new Set(['epaule', 'main', 'hanche', 'aine', 'cheville']);
   const CATEGORIES = {
     renforcement: 'Renforcement', mobilite: 'Mobilité', etirement: 'Étirement', 'auto-massage': 'Auto-massage', proprioception: 'Équilibre',
@@ -229,12 +229,12 @@
     let total = 0;
     const prendre = b => { choisis.push(b); total += b.duree_min; };
     // Le cardio doux prescrit pour une blessure (vélo, marche) sert d'échauffement, raccourci si la séance est courte
+    // (un 2e cardio prescrit, ex. marche pour une autre blessure, est raccourci de la même façon pour tenir dans la séance)
+    const maxCardio = Math.max(5, Math.round(duree * 0.35));
+    const raccourcir = b => { if (b.categorie === 'cardio' && b.duree_min > maxCardio) { b.dosage = Object.assign({}, b.dosage, { duree_s: maxCardio * 60 }); b.raccourci = `${maxCardio} min au lieu de ${b.duree_min} : séance de ${duree} min`; b.duree_min = maxCardio; } };
+    duJour.forEach(raccourcir);
     const cardio = duJour.find(b => b.categorie === 'cardio' && b.pour.length);
-    if (cardio) {
-      const max = Math.max(5, Math.round(duree * 0.35));
-      if (cardio.duree_min > max) { cardio.dosage = Object.assign({}, cardio.dosage, { duree_s: max * 60 }); cardio.raccourci = `${max} min au lieu de ${cardio.duree_min} : séance de ${duree} min`; cardio.duree_min = max; }
-      prendre(cardio);
-    }
+    if (cardio) prendre(cardio);
     const budget = duree - calmeMin - (cardio ? 0 : echauffementMin);
     // Au moins un bloc par blessure (le plus prioritaire du jour, sinon un bloc quotidien léger)
     const repos = [];

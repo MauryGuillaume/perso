@@ -66,6 +66,7 @@ Sauvegarde : Réglages › Exporter (`pasapas-sauvegarde-AAAA-MM-JJ.json`, conti
 
 ## Historique
 
+- **1.1.0** (11/12/2026) : 36 blessures ajoutées (76 au total) : élongations du triceps, du biceps, du quadriceps et des adducteurs, contusion de cuisse, entorses (genou LLI, poignet, doigt, pouce, acromio-claviculaire, cervicale, haute de cheville), suites de fractures (poignet, cheville, clavicule, fatigue), luxation de rotule, rupture d’Achille, tendinopathies (long biceps, ischio-jambiers, quadricipitale, tibial postérieur, fibulaires, Achille d’insertion), patte d’oie, ménisque opéré, torticolis, spondylolyse, piriforme, loges d’effort, Sever, Morton, hallux rigidus, métatarsalgie, commotion. 17 exercices, 5 signes d’alerte et 21 sources en plus. Nouvelles zones « bras » et « avant de cuisse » ; recherche d’une blessure par son nom à l’ajout.
 - **1.0.2** (11/12/2026) : police chargée correctement sous le sous-chemin /perso/ de GitHub Pages ; nouvelle version du cache pour forcer la mise à jour.
 - **1.0.1** (11/12/2026) : le questionnaire de sécurité ne pose plus que les signes d'alerte de la région de la blessure (plus de « mollet gonflé » pour un coude) et les signes généraux ; test `tests/drapeaux.test.js`.
 - **1.0.0** (11/12/2026) : première version.

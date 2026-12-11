@@ -191,7 +191,7 @@ test('Critères de passage transformés en questions oui/non', () => {
   assert.deepStrictEqual(P.questionsPassage('Douleur en baisse et activités quotidiennes possibles'), ['Votre douleur est-elle en baisse ?', 'Les activités quotidiennes sont-elles possibles ?']);
   assert(P.questionsPassage(null).length >= 2);
 });
-test('Toutes les combinaisons de 2 blessures (41 × 41, toutes phases) : rien de contre-indiqué', () => {
+test('Toutes les combinaisons de 2 blessures (toutes les blessures deux à deux, toutes phases) : rien de contre-indiqué', () => {
   let n = 0;
   const pas = base.pathologies;
   for (const a of pas) for (const b of pas) {

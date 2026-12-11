@@ -1,4 +1,4 @@
-/* base-tests.js — 13 tests d'évaluation (base kiné v1.0.0 du 2026-12-11).
+/* base-tests.js — 13 tests d'évaluation (base kiné v1.1.0 du 2026-12-11).
    GÉNÉRÉ par dev/generer-bases.js depuis kine-recherche/data : ne pas modifier à la main (lecture seule). */
 (function (r) {
   'use strict';
