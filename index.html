@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; font-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
+  <title>PasAPas</title>
+  <meta name="description" content="Le chemin guidé vers votre retour au sport. Carnet d’accompagnement de vos exercices après une blessure : une seule séance du jour pour toutes vos blessures, guidée par votre douleur. Hors ligne, sans compte.">
+  <meta name="theme-color" content="#111C29">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="PasAPas">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icone.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icone-180.png">
+  <link rel="preload" href="polices/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="univers.css">
+  <link rel="stylesheet" href="charte.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="barre"><span class="barre-logo"><img src="icone-180.png" alt=""></span><span class="barre-titre">PasAPas</span></header>
+  <main id="vue" class="vue" tabindex="-1"></main>
+  <nav class="onglets" id="onglets" aria-label="Navigation principale"></nav>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><p class="vide">PasAPas a besoin de JavaScript.</p></noscript>
+  <script src="config.js"></script>
+  <script src="base-exercices.js"></script>
+  <script src="base-pathologies.js"></script>
+  <script src="base-drapeaux.js"></script>
+  <script src="base-tests.js"></script>
+  <script src="base-programmes.js"></script>
+  <script src="base-sources.js"></script>
+  <script src="base-combinaison.js"></script>
+  <script src="combiner.js"></script>
+  <script src="progression.js"></script>
+  <script src="pap-donnees.js"></script>
+  <script src="ecran-commun.js"></script>
+  <script src="ecran-accueil.js"></script>
+  <script src="ecran-blessures.js"></script>
+  <script src="ecran-exercices.js"></script>
+  <script src="ecran-suivi.js"></script>
+  <script src="ecran-reglages.js"></script>
+  <script src="ecran-bienvenue.js"></script>
+  <script src="ecran-ajout.js"></script>
+  <script src="ecran-securite.js"></script>
+  <script src="ecran-blessure.js"></script>
+  <script src="ecran-exercice.js"></script>
+  <script src="ecran-seance.js"></script>
+  <script src="ecran-tests.js"></script>
+  <script src="ecran-routines.js"></script>
+  <script src="ecran-kine.js"></script>
+  <script src="ecran-profil.js"></script>
+  <script src="ecran-adapter.js"></script>
+  <script src="ecran-apropos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
