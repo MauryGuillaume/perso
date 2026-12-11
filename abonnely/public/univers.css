@@ -1,0 +1,98 @@
+/* univers.css — couleurs et ambiance de Abonnely : ambiance « Gestion », couleurs #0F766E et #94600A.
+   Généré par l'Atelier de Blocs (charte commune v2). PROPRE À L'APP : les valeurs se changent, les noms restent (verifier-app.js, règle 24).
+   Pour changer les couleurs : Atelier › l'app › Nom, logo et charte (2 couleurs), tout le reste est recalculé. Voir UNIVERS.md. */
+:root {
+  --univers: gestion;
+  /* Couleurs, calculées depuis les 2 couleurs de l’app (contraste 4,5:1 contrôlé, règle 24) */
+  --primaire: #0F766E;
+  --sur-primaire: #FFFFFF;
+  --accent: #915D03;
+  --sur-accent: #FFFFFF;
+  --fond: #EFF9F8;
+  --carte: #FBFEFE;
+  --texte: #0F1E1C;
+  --doux: #5A6E6B;
+  --bordure: #D2E2E0;
+  --teinte: #FFEBD4;
+  --couleur-2: #CFF0EB;
+  --couleur-3: #ECEFCD;
+  --danger: #BD3933;
+  --succes: #187A3B;
+  --alerte: #985B0C;
+  --champ-fond: #E7F3F1;
+  /* Dégradés et fonds */
+  --degrade-primaire: linear-gradient(135deg, #0F766E 0%, #107385 100%);
+  --degrade-accent: linear-gradient(135deg, #915D03 0%, #796A0C 100%);
+  --degrade-teinte: linear-gradient(160deg, #FFEBD4 0%, #FBFEFE 85%);
+  --degrade-fond: radial-gradient(120% 60% at 100% 0%, #FFEBD4 0%, transparent 60%), radial-gradient(90% 50% at 0% 100%, #CFF0EB 0%, transparent 65%), #EFF9F8;
+  --barre-fond: linear-gradient(135deg, #0F766E 0%, #107385 100%);
+  --btn-fond: #915D03;
+  --fond-page: #EFF9F8;
+  /* Relief (ombres diffuses communes) et illustration des écrans vides */
+  --ombre: 0 6px 20px -6px rgba(15, 30, 28, 0.12);
+  --ombre-forte: 0 14px 30px -8px rgba(15, 30, 28, 0.18);
+  --btn-ombre: 0 6px 14px -6px rgba(145, 93, 3, 0.9);
+  --motif: none;
+  --motif-taille: 32px;
+  --fond-motif: none;
+  --illustration: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20240%20180%27%3E%3Crect%20x%3D%2762%27%20y%3D%2730%27%20width%3D%27100%27%20height%3D%27128%27%20rx%3D%2710%27%20fill%3D%27%23CFF0EB%27%2F%3E%3Crect%20x%3D%2772%27%20y%3D%2730%27%20width%3D%2790%27%20height%3D%27128%27%20rx%3D%2710%27%20fill%3D%27%23FBFEFE%27%20stroke%3D%27%230F766E%27%20stroke-width%3D%273%27%2F%3E%3Cpath%20d%3D%27M88%2064%20H146%20M88%2084%20H146%20M88%20104%20H126%27%20stroke%3D%27%23ECEFCD%27%20stroke-width%3D%276%27%20stroke-linecap%3D%27round%27%2F%3E%3Cpath%20d%3D%27M150%20128%20L186%2092%20L196%20102%20L160%20138%20L146%20142%20Z%27%20fill%3D%27%23915D03%27%2F%3E%3C%2Fsvg%3E");
+  /* Typographie (Inter, fichier public/polices/inter.woff2 ; jamais de CDN : la CSP les bloque) */
+  --police: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --police-titres: var(--police);
+  --graisse-titres: 700;
+  --casse-titres: none;
+  --lettrage-titres: -0.02em;
+  --style-titres: normal;
+  --t-petit: 14px;
+  --t-normal: 16px;
+  --t-titre: 18px;
+  --t-grand-titre: 26px;
+  --t-chiffre: 26px;
+  /* Formes, mouvement et rythme (base commune, réglée par l’ambiance) */
+  --rayon: 12px;
+  --rayon-btn: 10px;
+  --rayon-champ: 10px;
+  --rayon-pastille: 6px;
+  --trait: 1px;
+  --duree: 180ms;
+  --courbe: cubic-bezier(.2, .7, .2, 1);
+  --e1: 4px;
+  --e2: 8px;
+  --e3: 12px;
+  --e4: 16px;
+  --e5: 24px;
+  --e6: 32px;
+}
+/* Mode sombre : suit le réglage de l'appareil */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primaire: #003632;
+    --sur-primaire: #FFFFFF;
+    --accent: #D09850;
+    --sur-accent: #081210;
+    --fond: #081210;
+    --carte: #111C1B;
+    --texte: #E9F0EF;
+    --doux: #9BA8A6;
+    --bordure: #243432;
+    --teinte: #3B270C;
+    --couleur-2: #0F3531;
+    --couleur-3: #2F300B;
+    --danger: #F47C70;
+    --succes: #6CC581;
+    --alerte: #EEB154;
+    --champ-fond: #182523;
+    --degrade-primaire: linear-gradient(135deg, #003632 0%, #0B3C46 100%);
+    --degrade-accent: linear-gradient(135deg, #D09850 0%, #C2B259 100%);
+    --degrade-teinte: linear-gradient(160deg, #3B270C 0%, #111C1B 85%);
+    --degrade-fond: radial-gradient(120% 60% at 100% 0%, #3B270C 0%, transparent 60%), radial-gradient(90% 50% at 0% 100%, #0F3531 0%, transparent 65%), #081210;
+    --barre-fond: linear-gradient(135deg, #003632 0%, #0B3C46 100%);
+    --btn-fond: #D09850;
+    --fond-page: #081210;
+    --ombre: 0 6px 20px -6px rgba(0, 0, 0, 0.36);
+    --ombre-forte: 0 14px 30px -8px rgba(0, 0, 0, 0.54);
+    --btn-ombre: 0 6px 14px -6px rgba(208, 152, 80, 0.6);
+    --illustration: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20240%20180%27%3E%3Crect%20x%3D%2762%27%20y%3D%2730%27%20width%3D%27100%27%20height%3D%27128%27%20rx%3D%2710%27%20fill%3D%27%230F3531%27%2F%3E%3Crect%20x%3D%2772%27%20y%3D%2730%27%20width%3D%2790%27%20height%3D%27128%27%20rx%3D%2710%27%20fill%3D%27%23111C1B%27%20stroke%3D%27%23003632%27%20stroke-width%3D%273%27%2F%3E%3Cpath%20d%3D%27M88%2064%20H146%20M88%2084%20H146%20M88%20104%20H126%27%20stroke%3D%27%232F300B%27%20stroke-width%3D%276%27%20stroke-linecap%3D%27round%27%2F%3E%3Cpath%20d%3D%27M150%20128%20L186%2092%20L196%20102%20L160%20138%20L146%20142%20Z%27%20fill%3D%27%23D09850%27%2F%3E%3C%2Fsvg%3E");
+    color-scheme: dark;
+  }
+}

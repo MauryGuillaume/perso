@@ -1,0 +1,3632 @@
+{
+ "code": "series",
+ "titre": "Séries TV",
+ "theme": "Séries",
+ "icone": "serie",
+ "ordre": 4,
+ "description": "Des sitcoms aux séries cultes des plateformes.",
+ "questions": [
+  {
+   "cle": "series-0001",
+   "texte": "Dans quelle série des amis se retrouvent-ils au café Central Perk ?",
+   "choix": [
+    "How I Met Your Mother",
+    "Seinfeld",
+    "The Big Bang Theory",
+    "Friends"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0002",
+   "texte": "Comment s'appelle le personnage joué par Jennifer Aniston dans « Friends » ?",
+   "choix": [
+    "Monica",
+    "Phoebe",
+    "Rachel",
+    "Joey"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0003",
+   "texte": "Dans « Friends », quel est le métier de Ross ?",
+   "choix": [
+    "Chef cuisinier",
+    "Paléontologue",
+    "Acteur",
+    "Masseur"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0004",
+   "texte": "Quelle série met en scène la famille Simpson ?",
+   "choix": [
+    "Les Griffin",
+    "American Dad",
+    "Les Simpson",
+    "Bob's Burgers"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0005",
+   "texte": "Comment s'appelle le père de la famille Simpson ?",
+   "choix": [
+    "Bart",
+    "Homer",
+    "Ned",
+    "Abraham"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0006",
+   "texte": "Dans quelle ville vivent les Simpson ?",
+   "choix": [
+    "Springfield",
+    "Shelbyville",
+    "Quahog",
+    "South Park"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0007",
+   "texte": "Quelle série suit un professeur de chimie devenu fabricant de drogue ?",
+   "choix": [
+    "Narcos",
+    "Ozark",
+    "Breaking Bad",
+    "Weeds"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0008",
+   "texte": "Quel est le nom du professeur de chimie de « Breaking Bad » ?",
+   "choix": [
+    "Jesse Pinkman",
+    "Saul Goodman",
+    "Walter White",
+    "Hank Schrader"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0009",
+   "texte": "Dans quelle série les familles Stark et Lannister s'affrontent-elles ?",
+   "choix": [
+    "Vikings",
+    "The Witcher",
+    "Game of Thrones",
+    "Les Tudors"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0010",
+   "texte": "Comment s'appelle le trône convoité dans « Game of Thrones » ?",
+   "choix": [
+    "Le Trône d'or",
+    "Le Trône de fer",
+    "Le Trône de glace",
+    "Le Trône de sang"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0011",
+   "texte": "Quelle série sud-coréenne de Netflix met en scène des jeux d'enfants mortels ?",
+   "choix": [
+    "Alice in Borderland",
+    "Squid Game",
+    "Kingdom",
+    "Sweet Home"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0012",
+   "texte": "Quelle série espagnole suit des braqueurs masqués avec des masques de Dalí ?",
+   "choix": [
+    "La casa de papel",
+    "Élite",
+    "Vis a vis",
+    "Money Heist Korea"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0013",
+   "texte": "Comment s'appelle le cerveau des braqueurs dans « La casa de papel » ?",
+   "choix": [
+    "Berlin",
+    "Tokyo",
+    "Le Professeur",
+    "Rio"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0014",
+   "texte": "Quelle série Netflix se déroule à Hawkins dans les années 1980 ?",
+   "choix": [
+    "Stranger Things",
+    "Dark",
+    "The OA",
+    "Locke & Key"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0015",
+   "texte": "Comment s'appelle la jeune fille aux pouvoirs dans « Stranger Things » ?",
+   "choix": [
+    "Max",
+    "Nancy",
+    "Robin",
+    "Onze"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0016",
+   "texte": "Quelle série française de Netflix met en scène un gentleman cambrioleur joué par Omar Sy ?",
+   "choix": [
+    "Lupin",
+    "Marseille",
+    "Plan cœur",
+    "Mortel"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0017",
+   "texte": "Quelle série raconte la vie de la reine Élisabeth II ?",
+   "choix": [
+    "The Crown",
+    "Victoria",
+    "Les Tudors",
+    "Downton Abbey"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0018",
+   "texte": "Quelle série médicale se déroule au Seattle Grace Hospital ?",
+   "choix": [
+    "Urgences",
+    "Dr House",
+    "Grey's Anatomy",
+    "Scrubs"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0019",
+   "texte": "Quel médecin boiteux et misanthrope résout des cas médicaux difficiles ?",
+   "choix": [
+    "Dr Ross",
+    "Dr Shepherd",
+    "Dr House",
+    "Dr Kildare"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0020",
+   "texte": "Quelle série suit des scientifiques géniaux dont Sheldon Cooper ?",
+   "choix": [
+    "Silicon Valley",
+    "Young Sheldon",
+    "The Big Bang Theory",
+    "The IT Crowd"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0021",
+   "texte": "Quelle série suit les aventures de Ted Mosby qui raconte à ses enfants comment il a rencontré leur mère ?",
+   "choix": [
+    "Friends",
+    "New Girl",
+    "How I Met Your Mother",
+    "Scrubs"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0022",
+   "texte": "Quelle série suit les survivants d'un monde envahi par les zombies avec Rick Grimes ?",
+   "choix": [
+    "The Walking Dead",
+    "Z Nation",
+    "Fear the Walking Dead",
+    "The Last of Us"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0023",
+   "texte": "Quelle série met en scène un détective qui habite au 221B Baker Street ?",
+   "choix": [
+    "Elementary",
+    "Luther",
+    "Broadchurch",
+    "Sherlock"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0024",
+   "texte": "Quel acteur joue Sherlock Holmes dans la série « Sherlock » de la BBC ?",
+   "choix": [
+    "Martin Freeman",
+    "Tom Hiddleston",
+    "Matt Smith",
+    "Benedict Cumberbatch"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0025",
+   "texte": "Quelle série met en scène un voyageur du temps dans une cabine téléphonique bleue ?",
+   "choix": [
+    "Torchwood",
+    "Sliders",
+    "Doctor Who",
+    "Outlander"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0026",
+   "texte": "Comment s'appelle la cabine bleue de « Doctor Who » ?",
+   "choix": [
+    "Le DeLorean",
+    "Le Portail",
+    "Le TARDIS",
+    "Le Vortex"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0027",
+   "texte": "Quelle série comique française raconte la légende du roi Arthur ?",
+   "choix": [
+    "Merlin",
+    "Camelot",
+    "Kaamelott",
+    "Les Chevaliers"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0028",
+   "texte": "Qui a créé et joue le roi Arthur dans « Kaamelott » ?",
+   "choix": [
+    "Franck Pitiot",
+    "Jean-Christophe Hembert",
+    "Lionnel Astier",
+    "Alexandre Astier"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0029",
+   "texte": "Quelle série courte met en scène un couple joué par Jean Dujardin et Alexandra Lamy ?",
+   "choix": [
+    "Scènes de ménages",
+    "Caméra Café",
+    "Bref",
+    "Un gars, une fille"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0030",
+   "texte": "Quelle série courte de M6 montre des couples dans leur quotidien ?",
+   "choix": [
+    "Caméra Café",
+    "Vestiaires",
+    "Bref",
+    "Scènes de ménages"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0031",
+   "texte": "Quel feuilleton quotidien de France 2 se déroule à Montpellier ?",
+   "choix": [
+    "Demain nous appartient",
+    "Un si grand soleil",
+    "Plus belle la vie",
+    "Ici tout commence"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0032",
+   "texte": "Quel feuilleton de France 3 se déroulait dans le quartier du Mistral à Marseille ?",
+   "choix": [
+    "Sous le soleil",
+    "Plus belle la vie",
+    "Un si grand soleil",
+    "Marseille"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0033",
+   "texte": "Quel feuilleton se déroule à Sète sur TF1 ?",
+   "choix": [
+    "Ici tout commence",
+    "Plus belle la vie",
+    "Demain nous appartient",
+    "Les Mystères de l'amour"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0034",
+   "texte": "Quelle série animée suit une éponge qui vit sous la mer, à Bikini Bottom ?",
+   "choix": [
+    "Oggy et les Cafards",
+    "Zig et Sharko",
+    "Le Monde incroyable de Gumball",
+    "Bob l'éponge"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0035",
+   "texte": "Comment s'appelle l'étoile de mer meilleure amie de Bob l'éponge ?",
+   "choix": [
+    "Carlo",
+    "Sandy",
+    "Plankton",
+    "Patrick"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0036",
+   "texte": "Quelle série animée suit Rick et son petit-fils Morty ?",
+   "choix": [
+    "Futurama",
+    "Gravity Falls",
+    "Final Space",
+    "Rick et Morty"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0037",
+   "texte": "Quelle série suit un roi viking légendaire, Ragnar Lothbrok ?",
+   "choix": [
+    "The Last Kingdom",
+    "Valhalla",
+    "Vikings",
+    "Barbarians"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0038",
+   "texte": "Quelle série met en scène les employés de l'agence Dunder Mifflin ?",
+   "choix": [
+    "Parks and Recreation",
+    "Brooklyn Nine-Nine",
+    "Veep",
+    "The Office"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0039",
+   "texte": "Quelle série met en scène les policiers du 99e district de Brooklyn ?",
+   "choix": [
+    "NYPD Blue",
+    "Brooklyn Nine-Nine",
+    "Blue Bloods",
+    "New York Unité spéciale"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0040",
+   "texte": "Quelle série suit Carrie Bradshaw et ses amies à New York ?",
+   "choix": [
+    "Gossip Girl",
+    "Sex and the City",
+    "Girls",
+    "Desperate Housewives"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0041",
+   "texte": "Quelle série met en scène les habitantes de Wisteria Lane ?",
+   "choix": [
+    "Gossip Girl",
+    "Big Little Lies",
+    "Pretty Little Liars",
+    "Desperate Housewives"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0042",
+   "texte": "Quelle série met en scène les jeunes de l'Upper East Side et une blogueuse anonyme ?",
+   "choix": [
+    "One Tree Hill",
+    "The O.C.",
+    "Gossip Girl",
+    "90210"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0043",
+   "texte": "Quelle série Netflix suit Mercredi Addams à l'académie Nevermore ?",
+   "choix": [
+    "Sabrina",
+    "Riverdale",
+    "Locke & Key",
+    "Mercredi"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0044",
+   "texte": "Quelle actrice joue Mercredi Addams dans la série Netflix ?",
+   "choix": [
+    "Jenna Ortega",
+    "Millie Bobby Brown",
+    "Emma Myers",
+    "Sadie Sink"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0045",
+   "texte": "Quelle série suit la famille Shelby à Birmingham après la Première Guerre mondiale ?",
+   "choix": [
+    "Peaky Blinders",
+    "Boardwalk Empire",
+    "Taboo",
+    "Ripper Street"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0046",
+   "texte": "Quel acteur joue Thomas Shelby dans « Peaky Blinders » ?",
+   "choix": [
+    "Tom Hardy",
+    "Cillian Murphy",
+    "Paul Anderson",
+    "Joe Cole"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0047",
+   "texte": "Quelle série suit les détenues d'une prison pour femmes avec Piper Chapman ?",
+   "choix": [
+    "Prison Break",
+    "Orange Is the New Black",
+    "Vis a vis",
+    "Wentworth"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0048",
+   "texte": "Dans quelle série Michael Scofield se fait-il tatouer le plan d'une prison ?",
+   "choix": [
+    "Prison Break",
+    "Oz",
+    "Orange Is the New Black",
+    "Alcatraz"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0049",
+   "texte": "Quelle série suit Jack Bauer pendant 24 heures en temps réel ?",
+   "choix": [
+    "Homeland",
+    "24 heures chrono",
+    "Le Bureau des légendes",
+    "Jack Ryan"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0050",
+   "texte": "Quelle série suit les naufragés du vol Oceanic 815 ?",
+   "choix": [
+    "Manifest",
+    "Lost",
+    "Yellowjackets",
+    "Survivors"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0051",
+   "texte": "Quelle série française de Canal+ suit des agents de la DGSE ?",
+   "choix": [
+    "Engrenages",
+    "Baron noir",
+    "Braquo",
+    "Le Bureau des légendes"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0052",
+   "texte": "Quel personnage de dessin animé dit « D'oh ! » ?",
+   "choix": [
+    "Peter Griffin",
+    "Fred Pierrafeu",
+    "Stan Smith",
+    "Homer Simpson"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0053",
+   "texte": "Quelle série de Disney+ suit un chasseur de primes mandalorien et un bébé vert ?",
+   "choix": [
+    "Andor",
+    "The Mandalorian",
+    "Obi-Wan Kenobi",
+    "Ahsoka"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0054",
+   "texte": "Comment les fans surnomment-ils Grogu dans « The Mandalorian » ?",
+   "choix": [
+    "Petit Jedi",
+    "Mini Vador",
+    "Bébé Yoda",
+    "Baby Ewok"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0055",
+   "texte": "Quelle série Marvel de Disney+ met en scène le dieu de la malice ?",
+   "choix": [
+    "WandaVision",
+    "Loki",
+    "Hawkeye",
+    "Moon Knight"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0056",
+   "texte": "Quelle série suit un sorceleur aux cheveux blancs nommé Geralt ?",
+   "choix": [
+    "Shadow and Bone",
+    "La Roue du temps",
+    "Merlin",
+    "The Witcher"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0057",
+   "texte": "Quel acteur a joué Geralt de Riv dans les trois premières saisons de « The Witcher » ?",
+   "choix": [
+    "Liam Hemsworth",
+    "Henry Cavill",
+    "Jason Momoa",
+    "Chris Hemsworth"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0058",
+   "texte": "Quelle série d'HBO adapte un jeu vidéo avec Joel et Ellie ?",
+   "choix": [
+    "Arcane",
+    "The Last of Us",
+    "Fallout",
+    "Halo"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0059",
+   "texte": "Quelle série animée de Netflix adapte l'univers de « League of Legends » ?",
+   "choix": [
+    "Castlevania",
+    "Arcane",
+    "Cyberpunk : Edgerunners",
+    "Dota : Dragon's Blood"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0060",
+   "texte": "Quelle série suit Sabrina, une adolescente sorcière, avec un chat qui parle ?",
+   "choix": [
+    "Charmed",
+    "Sabrina, l'apprentie sorcière",
+    "Ma sorcière bien-aimée",
+    "Buffy"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0061",
+   "texte": "Comment s'appelle le chat de Sabrina ?",
+   "choix": [
+    "Garfield",
+    "Salem",
+    "Felix",
+    "Tom"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0062",
+   "texte": "Quelle série met en scène trois sœurs sorcières à San Francisco ?",
+   "choix": [
+    "Charmed",
+    "Les Sorcières d'Eastwick",
+    "Sabrina",
+    "Witches of East End"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0063",
+   "texte": "Quelle série suit une tueuse de vampires lycéenne ?",
+   "choix": [
+    "Buffy contre les vampires",
+    "Vampire Diaries",
+    "True Blood",
+    "Angel"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0064",
+   "texte": "Quelle série suit les frères Salvatore à Mystic Falls ?",
+   "choix": [
+    "True Blood",
+    "The Originals",
+    "Twilight",
+    "Vampire Diaries"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0065",
+   "texte": "Quelle série suit deux agents du FBI, Mulder et Scully, enquêtant sur le paranormal ?",
+   "choix": [
+    "Fringe",
+    "X-Files",
+    "Supernatural",
+    "Millennium"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0066",
+   "texte": "Quelle série suit les frères Winchester qui chassent les démons ?",
+   "choix": [
+    "Grimm",
+    "Constantine",
+    "Supernatural",
+    "Lucifer"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0067",
+   "texte": "Quelle série met en scène le diable qui ouvre une boîte de nuit à Los Angeles ?",
+   "choix": [
+    "Good Omens",
+    "Lucifer",
+    "Preacher",
+    "Supernatural"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0068",
+   "texte": "Quelle série suit la famille royale de Westeros des Targaryen, avant « Game of Thrones » ?",
+   "choix": [
+    "House of the Dragon",
+    "Les Anneaux de pouvoir",
+    "The Witcher",
+    "Vikings"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0069",
+   "texte": "Quelle série d'Amazon se déroule en Terre du Milieu ?",
+   "choix": [
+    "House of the Dragon",
+    "La Roue du temps",
+    "The Wheel",
+    "Les Anneaux de pouvoir"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0070",
+   "texte": "Quelle série met en scène le policier Navarro ?",
+   "choix": [
+    "Navarro",
+    "Julie Lescaut",
+    "Commissaire Moulin",
+    "Le Commissaire Maigret"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0071",
+   "texte": "Quelle série de TF1 met en scène un instituteur joué par Gérard Klein ?",
+   "choix": [
+    "L'Instit",
+    "Joséphine, ange gardien",
+    "Le Village français",
+    "Louis la Brocante"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0072",
+   "texte": "Qui joue Joséphine, l'ange gardien ?",
+   "choix": [
+    "Muriel Robin",
+    "Mimie Mathy",
+    "Line Renaud",
+    "Valérie Lemercier"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0073",
+   "texte": "Quelle série de TF1 suit une femme de ménage surdouée qui aide la police de Lille ?",
+   "choix": [
+    "Candice Renoir",
+    "Astrid et Raphaëlle",
+    "Capitaine Marleau",
+    "HPI"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0074",
+   "texte": "Quelle actrice joue Morgane Alvaro dans « HPI » ?",
+   "choix": [
+    "Audrey Fleurot",
+    "Julie de Bona",
+    "Corinne Masiero",
+    "Cécile Bois"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0075",
+   "texte": "Quelle actrice joue la capitaine Marleau ?",
+   "choix": [
+    "Josiane Balasko",
+    "Corinne Masiero",
+    "Mimie Mathy",
+    "Anne Marivin"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0076",
+   "texte": "Quel est l'accessoire emblématique de la capitaine Marleau ?",
+   "choix": [
+    "Un béret",
+    "Une chapka",
+    "Un chapeau de cowboy",
+    "Une casquette"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0077",
+   "texte": "Quel commissaire à la pipe, créé par Simenon, a été joué à la télévision par Jean Richard puis Bruno Cremer ?",
+   "choix": [
+    "Columbo",
+    "Navarro",
+    "Maigret",
+    "Moulin"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0078",
+   "texte": "Quel inspecteur en imperméable dit souvent « Juste une dernière chose » ?",
+   "choix": [
+    "Derrick",
+    "Kojak",
+    "Columbo",
+    "Maigret"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0079",
+   "texte": "Quel inspecteur allemand était célèbre sur la télévision française des années 1980 ?",
+   "choix": [
+    "Le Renard",
+    "Tatort",
+    "Schimanski",
+    "Derrick"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0080",
+   "texte": "Quelle série d'animation japonaise suit Sacha et Pikachu ?",
+   "choix": [
+    "Digimon",
+    "Yu-Gi-Oh!",
+    "Pokémon",
+    "Beyblade"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0081",
+   "texte": "Quelle série suit des sauveteurs en maillot rouge sur les plages de Californie ?",
+   "choix": [
+    "Sous le soleil",
+    "Alerte à Malibu",
+    "Baywatch Nights",
+    "Les Feux de l'amour"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0082",
+   "texte": "Quel acteur est la vedette d'« Alerte à Malibu » ?",
+   "choix": [
+    "Pamela Anderson",
+    "Jason Momoa",
+    "David Charvet",
+    "David Hasselhoff"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0083",
+   "texte": "Quelle série suit Michael Knight et sa voiture qui parle, KITT ?",
+   "choix": [
+    "Supercopter",
+    "L'Agence tous risques",
+    "MacGyver",
+    "K 2000"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0084",
+   "texte": "Quel héros bricoleur se sort de tout avec un couteau suisse ?",
+   "choix": [
+    "Magnum",
+    "MacGyver",
+    "Rick Hunter",
+    "Starsky"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0085",
+   "texte": "Dans « Game of Thrones », à quel personnage Ygritte répète-t-elle « Tu ne sais rien » ?",
+   "choix": [
+    "Robb Stark",
+    "Jon Snow",
+    "Samwell Tarly",
+    "Bran Stark"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0086",
+   "texte": "Quelle série suit les élèves d'une école de danse new-yorkaise avec « Fame » ?",
+   "choix": [
+    "Glee",
+    "Step Up",
+    "Flashdance",
+    "Fame"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0087",
+   "texte": "Quelle série suit la chorale d'un lycée de l'Ohio ?",
+   "choix": [
+    "Fame",
+    "High School Musical",
+    "Smash",
+    "Glee"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0088",
+   "texte": "Quelle série suit Hannah Montana, une ado star de la pop en secret ?",
+   "choix": [
+    "iCarly",
+    "Victorious",
+    "Hannah Montana",
+    "Les Sorciers de Waverly Place"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0089",
+   "texte": "Quelle actrice joue Hannah Montana ?",
+   "choix": [
+    "Miley Cyrus",
+    "Selena Gomez",
+    "Demi Lovato",
+    "Ariana Grande"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0090",
+   "texte": "Quelle série suit les aventures de Zack et Cody dans un hôtel ?",
+   "choix": [
+    "Drake et Josh",
+    "La Vie de palace de Zack et Cody",
+    "Ned ou l'Étude de survie",
+    "Phil du futur"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0091",
+   "texte": "Quelle série Netflix suit Bridgerton et la haute société londonienne ?",
+   "choix": [
+    "La Chronique des Bridgerton",
+    "Downton Abbey",
+    "The Crown",
+    "Outlander"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0092",
+   "texte": "Quelle série met en scène une Américaine qui travaille à Paris pour une agence de marketing ?",
+   "choix": [
+    "Emily in Paris",
+    "Lupin",
+    "Call My Agent!",
+    "Paris Police 1900"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0093",
+   "texte": "Quelle série française suit des agents de stars à Paris ?",
+   "choix": [
+    "Emily in Paris",
+    "Dix pour cent",
+    "Mortel",
+    "En thérapie"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0094",
+   "texte": "Quelle série Netflix suit des élèves d'un lycée espagnol huppé ?",
+   "choix": [
+    "Élite",
+    "La casa de papel",
+    "Merlí",
+    "Les Demoiselles du téléphone"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0095",
+   "texte": "Quelle série d'animation française suit une héroïne masquée parisienne et Chat Noir ?",
+   "choix": [
+    "Totally Spies",
+    "Miraculous",
+    "Code Lyoko",
+    "Wakfu"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0096",
+   "texte": "Quelle série animée française suit trois espionnes adolescentes à Beverly Hills ?",
+   "choix": [
+    "Les Supers Nanas",
+    "Kim Possible",
+    "Totally Spies",
+    "W.I.T.C.H."
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0097",
+   "texte": "Quelle série d'animation française suit des enfants qui combattent dans un monde virtuel ?",
+   "choix": [
+    "Wakfu",
+    "Miraculous",
+    "Oggy et les Cafards",
+    "Code Lyoko"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0098",
+   "texte": "Quelle série d'animation sans dialogue suit un chat bleu et trois cafards ?",
+   "choix": [
+    "Tom et Jerry",
+    "Oggy et les Cafards",
+    "Zig et Sharko",
+    "Grizzy et les Lemmings"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0099",
+   "texte": "Quelle série Netflix suit Mike, Dustin et Lucas, qui ont terminé leur histoire en 2025 ?",
+   "choix": [
+    "Dark",
+    "Stranger Things",
+    "The Umbrella Academy",
+    "Outer Banks"
+   ],
+   "bonne": 1,
+   "difficulte": "facile",
+   "annee": 2025
+  },
+  {
+   "cle": "series-0100",
+   "texte": "Quelle série d'animation suit la famille Griffin à Quahog ?",
+   "choix": [
+    "Les Simpson",
+    "Les Griffin",
+    "American Dad",
+    "South Park"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "series-0101",
+   "texte": "Combien de saisons compte « Friends » ?",
+   "choix": [
+    "Huit",
+    "Neuf",
+    "Douze",
+    "Dix"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0102",
+   "texte": "Comment s'appelle le singe de Ross dans « Friends » ?",
+   "choix": [
+    "Marcel",
+    "Bubbles",
+    "Chico",
+    "George"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0103",
+   "texte": "Quelle chanson chante Phoebe à propos d'un chat dans « Friends » ?",
+   "choix": [
+    "Fuzzy Cat",
+    "Ugly Cat",
+    "Lazy Cat",
+    "Smelly Cat"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0104",
+   "texte": "Dans « Friends », quelle réplique Joey utilise-t-il pour séduire ?",
+   "choix": [
+    "Hey there!",
+    "How you doin'?",
+    "What's up?",
+    "Hello beautiful"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0105",
+   "texte": "Dans quelle ville se déroule « Breaking Bad » ?",
+   "choix": [
+    "Phoenix",
+    "El Paso",
+    "Las Vegas",
+    "Albuquerque"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0106",
+   "texte": "Quel est le pseudonyme de Walter White dans le milieu de la drogue ?",
+   "choix": [
+    "Gus",
+    "Heisenberg",
+    "Le Chimiste",
+    "Blue Sky"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0107",
+   "texte": "Quelle série dérivée de « Breaking Bad » suit l'avocat Jimmy McGill ?",
+   "choix": [
+    "Better Call Saul",
+    "El Camino",
+    "Ozark",
+    "Suits"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0108",
+   "texte": "Combien de saisons compte « Game of Thrones » ?",
+   "choix": [
+    "Sept",
+    "Huit",
+    "Six",
+    "Dix"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0109",
+   "texte": "Qui a écrit les romans dont est tirée « Game of Thrones » ?",
+   "choix": [
+    "J. R. R. Tolkien",
+    "George R. R. Martin",
+    "Robert Jordan",
+    "Patrick Rothfuss"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0110",
+   "texte": "Comment s'appelle la devise des Stark ?",
+   "choix": [
+    "Le feu et le sang",
+    "L'hiver vient",
+    "Nous ne semons pas",
+    "Un Lannister paie toujours ses dettes"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0111",
+   "texte": "Quelle est la devise de la maison Targaryen ?",
+   "choix": [
+    "L'hiver vient",
+    "Le feu et le sang",
+    "Entendez-moi rugir",
+    "Inflexible, insoumis, invaincu"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0112",
+   "texte": "Quel acteur joue Tyrion Lannister ?",
+   "choix": [
+    "Nikolaj Coster-Waldau",
+    "Charles Dance",
+    "Peter Dinklage",
+    "Kit Harington"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0113",
+   "texte": "Combien de dragons possède Daenerys ?",
+   "choix": [
+    "Deux",
+    "Quatre",
+    "Trois",
+    "Cinq"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0114",
+   "texte": "Comment s'appelle le plus grand dragon de Daenerys ?",
+   "choix": [
+    "Rhaegal",
+    "Viserion",
+    "Drogon",
+    "Balerion"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0115",
+   "texte": "Quel épisode de « Game of Thrones » est connu pour un massacre lors d'un mariage ?",
+   "choix": [
+    "La Bataille des bâtards",
+    "Hardhome",
+    "Les Cloches",
+    "Les Pluies de Castamere"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0116",
+   "texte": "Dans « Squid Game », quel jeu ouvre la compétition ?",
+   "choix": [
+    "Le tir à la corde",
+    "Les billes",
+    "1, 2, 3, soleil",
+    "Le pont de verre"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0117",
+   "texte": "Quel est le numéro du joueur Seong Gi-hun dans « Squid Game » ?",
+   "choix": [
+    "001",
+    "218",
+    "067",
+    "456"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0118",
+   "texte": "En quelle année est sortie la saison 3, dernière saison de « Squid Game » ?",
+   "choix": [
+    "2025",
+    "2024",
+    "2023",
+    "2026"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "series-0119",
+   "texte": "Dans « La casa de papel », quelle chanson italienne est l'hymne des braqueurs ?",
+   "choix": [
+    "Volare",
+    "Il cielo in una stanza",
+    "Bella ciao",
+    "Azzurro"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0120",
+   "texte": "Dans « La casa de papel », quelle institution est braquée dans la première partie ?",
+   "choix": [
+    "La Banque d'Espagne",
+    "Le Prado",
+    "La Fabrique nationale de la monnaie et du timbre",
+    "La Bourse de Madrid"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0121",
+   "texte": "Quels noms de code portent les braqueurs de « La casa de papel » ?",
+   "choix": [
+    "Des noms de couleurs",
+    "Des noms de villes",
+    "Des noms d'animaux",
+    "Des noms de planètes"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0122",
+   "texte": "Dans « Stranger Things », comment s'appelle le monde parallèle ?",
+   "choix": [
+    "L'Autre Côté",
+    "La Dimension X",
+    "Le Monde à l'envers",
+    "Le Néant"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0123",
+   "texte": "Quel jeu de rôle jouent les garçons de « Stranger Things » ?",
+   "choix": [
+    "Warhammer",
+    "L'Appel de Cthulhu",
+    "Pathfinder",
+    "Donjons et Dragons"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0124",
+   "texte": "Comment s'appelle le monstre principal de la saison 4 de « Stranger Things » ?",
+   "choix": [
+    "Le Démogorgon",
+    "Vecna",
+    "Le Flagelleur mental",
+    "Le Démochien"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0125",
+   "texte": "Quelle chanson de Kate Bush est revenue en tête des charts grâce à « Stranger Things » en 2022 ?",
+   "choix": [
+    "Wuthering Heights",
+    "Babooshka",
+    "This Woman's Work",
+    "Running Up That Hill"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2022
+  },
+  {
+   "cle": "series-0126",
+   "texte": "Quel acteur joue Lupin dans la série Netflix « Lupin » ?",
+   "choix": [
+    "Vincent Cassel",
+    "Jean Dujardin",
+    "Omar Sy",
+    "Tahar Rahim"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0127",
+   "texte": "Quel est le nom du personnage joué par Omar Sy dans « Lupin » ?",
+   "choix": [
+    "Arsène Lupin",
+    "Assane Diop",
+    "Benjamin Ferel",
+    "Hubert Pellegrini"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0128",
+   "texte": "Quelle actrice a joué la reine Élisabeth II dans les deux premières saisons de « The Crown » ?",
+   "choix": [
+    "Olivia Colman",
+    "Claire Foy",
+    "Imelda Staunton",
+    "Helena Bonham Carter"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0129",
+   "texte": "Dans « Grey's Anatomy », quel surnom porte Derek Shepherd ?",
+   "choix": [
+    "McSteamy",
+    "McDreamy",
+    "McHottie",
+    "McCharming"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0130",
+   "texte": "Quelle est la série médicale américaine en prime time la plus longue de l'histoire ?",
+   "choix": [
+    "Grey's Anatomy",
+    "Urgences",
+    "Chicago Med",
+    "Dr House"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0131",
+   "texte": "Quel acteur britannique joue le Dr Gregory House ?",
+   "choix": [
+    "Hugh Grant",
+    "Hugh Laurie",
+    "Rowan Atkinson",
+    "Stephen Fry"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0132",
+   "texte": "Quelle réplique revient souvent chez House : « Tout le monde… » ?",
+   "choix": [
+    "ment",
+    "souffre",
+    "meurt",
+    "a peur"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0133",
+   "texte": "Dans « The Big Bang Theory », quel est le jeu préféré de Sheldon dérivé de pierre-feuille-ciseaux ?",
+   "choix": [
+    "Pierre-feuille-ciseaux-Batman",
+    "Pierre-papier-dragon",
+    "Pierre-feuille-ciseaux-lézard-Spock",
+    "Bazinga"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0134",
+   "texte": "Quelle est l'expression fétiche de Sheldon Cooper ?",
+   "choix": [
+    "Cowabunga",
+    "Eurêka",
+    "Shazam",
+    "Bazinga"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0135",
+   "texte": "Quelle série dérivée raconte l'enfance de Sheldon Cooper ?",
+   "choix": [
+    "Georgie et Mandy",
+    "Young Sheldon",
+    "Little Sheldon",
+    "Sheldon Junior"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0136",
+   "texte": "Dans « How I Met Your Mother », quelle est la réplique fétiche de Barney ?",
+   "choix": [
+    "Bazinga",
+    "How you doin'?",
+    "D'oh!",
+    "Legen… wait for it… dary"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0137",
+   "texte": "Dans « How I Met Your Mother », quel objet jaune est lié à la mère ?",
+   "choix": [
+    "Un ciré",
+    "Un taxi",
+    "Un ballon",
+    "Un parapluie"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0138",
+   "texte": "Dans « The Office » américaine, quel acteur joue Michael Scott ?",
+   "choix": [
+    "Ricky Gervais",
+    "John Krasinski",
+    "Steve Carell",
+    "Rainn Wilson"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0139",
+   "texte": "Quel humoriste britannique a créé la version originale de « The Office » ?",
+   "choix": [
+    "Sacha Baron Cohen",
+    "Rowan Atkinson",
+    "Ricky Gervais",
+    "Simon Pegg"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0140",
+   "texte": "Dans « The Walking Dead », comment appelle-t-on les zombies ?",
+   "choix": [
+    "Les infectés",
+    "Les morts-vivants",
+    "Les rôdeurs",
+    "Les errants"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0141",
+   "texte": "Dans « The Walking Dead », quel méchant manie une batte nommée Lucille ?",
+   "choix": [
+    "Le Gouverneur",
+    "Alpha",
+    "Negan",
+    "Shane"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0142",
+   "texte": "Dans « Peaky Blinders », que cachent les membres du gang dans leur casquette ?",
+   "choix": [
+    "Des billets",
+    "Des lames de rasoir",
+    "Des cartes",
+    "Des balles"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0143",
+   "texte": "Dans quelle ville se déroule « Peaky Blinders » ?",
+   "choix": [
+    "Londres",
+    "Manchester",
+    "Birmingham",
+    "Liverpool"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0144",
+   "texte": "Dans « Prison Break », comment s'appelle le frère de Michael Scofield ?",
+   "choix": [
+    "T-Bag",
+    "Fernando Sucre",
+    "John Abruzzi",
+    "Lincoln Burrows"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0145",
+   "texte": "Quelle série de David Lynch commence par la découverte du corps de Laura Palmer ?",
+   "choix": [
+    "True Detective",
+    "The Killing",
+    "Broadchurch",
+    "Twin Peaks"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0146",
+   "texte": "Quelle série d'HBO suit le mafieux Tony Soprano chez son psychiatre ?",
+   "choix": [
+    "Les Soprano",
+    "Boardwalk Empire",
+    "Gomorra",
+    "Sur écoute"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0147",
+   "texte": "Quelle série d'HBO se déroule à Baltimore et décortique le trafic de drogue ?",
+   "choix": [
+    "Treme",
+    "Oz",
+    "Sur écoute (The Wire)",
+    "The Deuce"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0148",
+   "texte": "Quelle série suit des publicitaires new-yorkais des années 1960 avec Don Draper ?",
+   "choix": [
+    "Mad Men",
+    "Suits",
+    "Billions",
+    "The Americans"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0149",
+   "texte": "Quelle série d'avocats a révélé Meghan Markle ?",
+   "choix": [
+    "Suits",
+    "Ally McBeal",
+    "The Good Wife",
+    "How to Get Away with Murder"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0150",
+   "texte": "Quelle série d'HBO suit la famille Roy à la tête d'un empire médiatique ?",
+   "choix": [
+    "Succession",
+    "Billions",
+    "Dallas",
+    "Empire"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0151",
+   "texte": "Quelle série d'HBO se déroule dans un hôtel de luxe à Hawaï, puis en Sicile, puis en Thaïlande ?",
+   "choix": [
+    "The Resort",
+    "Hotel Portofino",
+    "Nine Perfect Strangers",
+    "The White Lotus"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0152",
+   "texte": "Quelle série d'Apple TV+ suit un entraîneur de football américain parti entraîner une équipe de football anglaise ?",
+   "choix": [
+    "Ted Lasso",
+    "Shrinking",
+    "The Morning Show",
+    "Severance"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0153",
+   "texte": "Quelle série d'Apple TV+ suit des employés dont la mémoire est séparée entre travail et vie privée ?",
+   "choix": [
+    "Silo",
+    "Foundation",
+    "Severance",
+    "Black Mirror"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0154",
+   "texte": "Quelle série d'anthologie britannique explore les dérives des technologies ?",
+   "choix": [
+    "The Twilight Zone",
+    "Love, Death & Robots",
+    "Black Mirror",
+    "Electric Dreams"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0155",
+   "texte": "Quelle série a remporté l'Emmy de la meilleure série dramatique en 2025 ?",
+   "choix": [
+    "Severance",
+    "The White Lotus",
+    "The Pitt",
+    "Andor"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "series-0156",
+   "texte": "Quelle série a remporté l'Emmy de la meilleure comédie en 2025 ?",
+   "choix": [
+    "Hacks",
+    "The Studio",
+    "The Bear",
+    "Only Murders in the Building"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "series-0157",
+   "texte": "Quelle série de FX suit un jeune chef qui reprend le restaurant familial à Chicago ?",
+   "choix": [
+    "The Bear",
+    "Kitchen Confidential",
+    "Boiling Point",
+    "Chef's Table"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0158",
+   "texte": "Quelle série de FX en japonais a remporté un record de 18 Emmy Awards en 2024 ?",
+   "choix": [
+    "Tokyo Vice",
+    "Giri/Haji",
+    "Shōgun",
+    "Pachinko"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "series-0159",
+   "texte": "Quelle série de Netflix de 2025 suit l'enquête autour d'un garçon de 13 ans accusé de meurtre ?",
+   "choix": [
+    "Baby Reindeer",
+    "Adolescence",
+    "Toxic Town",
+    "Missing You"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "series-0160",
+   "texte": "Quelle particularité de tournage caractérise chaque épisode d'« Adolescence » ?",
+   "choix": [
+    "Un tournage en noir et blanc",
+    "Une caméra à l'épaule en vue subjective",
+    "Un seul plan-séquence",
+    "Un tournage en temps réel sur une journée"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "series-0161",
+   "texte": "Quelle série britannique suit Mr. Bean ?",
+   "choix": [
+    "Mr. Bean",
+    "Blackadder",
+    "Fawlty Towers",
+    "Only Fools and Horses"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0162",
+   "texte": "Quel acteur joue Mr. Bean ?",
+   "choix": [
+    "Hugh Laurie",
+    "Rowan Atkinson",
+    "John Cleese",
+    "Ben Miller"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0163",
+   "texte": "Quelle série française de France 2 suit une policière autiste ?",
+   "choix": [
+    "HPI",
+    "Candice Renoir",
+    "Astrid et Raphaëlle",
+    "Balthazar"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0164",
+   "texte": "Quelle série de TF1 suit un médecin légiste séducteur ?",
+   "choix": [
+    "Section de recherches",
+    "Profilage",
+    "Balthazar",
+    "Alice Nevers"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0165",
+   "texte": "Quelle série de M6 suit des employés autour d'une machine à café ?",
+   "choix": [
+    "Kaamelott",
+    "Caméra Café",
+    "Scènes de ménages",
+    "Vestiaires"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0166",
+   "texte": "Quel humoriste joue Jean-Claude Convenant dans « Caméra Café » ?",
+   "choix": [
+    "Bruno Solo",
+    "Alexandre Astier",
+    "Yvan Le Bolloc'h",
+    "Thierry Lhermitte"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0167",
+   "texte": "Quel film « Kaamelott » est sorti au cinéma en 2021 ?",
+   "choix": [
+    "Kaamelott : Premier Volet",
+    "Kaamelott : Le Retour d'Arthur",
+    "Kaamelott : Le Graal",
+    "Kaamelott : Livre VII"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2021
+  },
+  {
+   "cle": "series-0168",
+   "texte": "Dans « Kaamelott », quelle phrase de Perceval est devenue culte ?",
+   "choix": [
+    "Mais vous êtes pas mort ?",
+    "Le gras, c'est la vie",
+    "C'est pas faux",
+    "J'ai glissé chef"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0169",
+   "texte": "Dans « Kaamelott », quel chevalier est accompagné de Karadoc ?",
+   "choix": [
+    "Lancelot",
+    "Perceval",
+    "Gauvain",
+    "Bohort"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0170",
+   "texte": "Quelle série française de Canal+ suit un homme politique de gauche joué par Kad Merad ?",
+   "choix": [
+    "Marseille",
+    "Les Hommes de l'ombre",
+    "Baron noir",
+    "Le Bureau des légendes"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0171",
+   "texte": "Quelle série de Netflix française suit un psychanalyste après les attentats du 13 novembre ?",
+   "choix": [
+    "En thérapie",
+    "Dix pour cent",
+    "Les Revenants",
+    "Paris Police 1900"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0172",
+   "texte": "Sur quelle chaîne a été diffusée initialement « En thérapie » ?",
+   "choix": [
+    "Canal+",
+    "France 2",
+    "TF1",
+    "Arte"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0173",
+   "texte": "Quelle série française de Canal+ suit des morts qui reviennent dans un village de montagne ?",
+   "choix": [
+    "Zone blanche",
+    "Panthers",
+    "Le Chalet",
+    "Les Revenants"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0174",
+   "texte": "Quelle série de France 3 se déroulait dans le Marseille du « Mistral » de 2004 à 2022 ?",
+   "choix": [
+    "Sous le soleil",
+    "Plus belle la vie",
+    "Marseille",
+    "Le Miroir de l'eau"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0175",
+   "texte": "Sur quelle chaîne « Plus belle la vie » est-elle revenue en 2024 ?",
+   "choix": [
+    "TF1",
+    "M6",
+    "France 2",
+    "W9"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "series-0176",
+   "texte": "Quelle série de 1983 suit l'Agence tous risques composée de quatre anciens soldats ?",
+   "choix": [
+    "Supercopter",
+    "Tonnerre mécanique",
+    "Riptide",
+    "L'Agence tous risques"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0177",
+   "texte": "Quel est le surnom du personnage joué par Mr. T dans « L'Agence tous risques » ?",
+   "choix": [
+    "Barracuda",
+    "Futé",
+    "Looping",
+    "Hannibal"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0178",
+   "texte": "Dans « X-Files », quelle phrase est affichée dans le bureau de Mulder ?",
+   "choix": [
+    "The truth is out there",
+    "Trust no one",
+    "We are not alone",
+    "I want to believe"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0179",
+   "texte": "Quelle série de Netflix est un spin-off de « La Famille Addams » réalisé en partie par Tim Burton ?",
+   "choix": [
+    "Mercredi",
+    "Sabrina",
+    "Locke & Key",
+    "Riverdale"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0180",
+   "texte": "Quel est le nom du créateur de « Squid Game » ?",
+   "choix": [
+    "Bong Joon-ho",
+    "Hwang Dong-hyuk",
+    "Park Chan-wook",
+    "Yeon Sang-ho"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0181",
+   "texte": "Quelle série d'animation de Netflix adapte le jeu vidéo « Cyberpunk 2077 » ?",
+   "choix": [
+    "Cyberpunk : Edgerunners",
+    "Arcane",
+    "Castlevania",
+    "Blue Eye Samurai"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0182",
+   "texte": "Quelle série d'Amazon adapte un jeu vidéo post-apocalyptique avec des abris souterrains ?",
+   "choix": [
+    "The Last of Us",
+    "Twisted Metal",
+    "Fallout",
+    "Halo"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "series-0183",
+   "texte": "Quelle série d'Amazon met en scène des super-héros corrompus, dont Le Protecteur ?",
+   "choix": [
+    "Invincible",
+    "Gen V",
+    "Watchmen",
+    "The Boys"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0184",
+   "texte": "Quel personnage de Marvel est au centre de la série « WandaVision » ?",
+   "choix": [
+    "Natasha Romanoff",
+    "Carol Danvers",
+    "Jessica Jones",
+    "Wanda Maximoff"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0185",
+   "texte": "Quelle série suit Andor, rebelle avant « Rogue One », terminée en 2025 ?",
+   "choix": [
+    "The Acolyte",
+    "Ahsoka",
+    "The Book of Boba Fett",
+    "Andor"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "series-0186",
+   "texte": "Combien de saisons compte « Les Simpson » en 2025 ?",
+   "choix": [
+    "Plus de 35",
+    "Environ 20",
+    "Environ 25",
+    "Moins de 15"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "series-0187",
+   "texte": "Quel est le nom du barman de la taverne de Moe dans « Les Simpson » ?",
+   "choix": [
+    "Barney Gumble",
+    "Carl Carlson",
+    "Lenny Leonard",
+    "Moe Szyslak"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0188",
+   "texte": "Quel est le nom du propriétaire de la centrale nucléaire de Springfield ?",
+   "choix": [
+    "Smithers",
+    "Krusty",
+    "Flanders",
+    "Monsieur Burns"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0189",
+   "texte": "Comment s'appelle la petite dernière de la famille Simpson ?",
+   "choix": [
+    "Maggie",
+    "Lisa",
+    "Marge",
+    "Patty"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0190",
+   "texte": "Quelle série d'animation pour adultes se déroule dans une petite ville du Colorado ?",
+   "choix": [
+    "South Park",
+    "King of the Hill",
+    "Family Guy",
+    "Bob's Burgers"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0191",
+   "texte": "Dans « South Park », quel personnage meurt dans presque chaque épisode des premières saisons ?",
+   "choix": [
+    "Cartman",
+    "Kenny",
+    "Kyle",
+    "Stan"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0192",
+   "texte": "Quelle série d'animation se déroule en l'an 3000 avec Fry et Bender ?",
+   "choix": [
+    "Rick et Morty",
+    "Les Jetson",
+    "Futurama",
+    "Final Space"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0193",
+   "texte": "Quel est le nom du robot alcoolique de « Futurama » ?",
+   "choix": [
+    "Bender",
+    "Marvin",
+    "Robby",
+    "Calculon"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0194",
+   "texte": "Quelle série de Netflix suit l'histoire de Pablo Escobar ?",
+   "choix": [
+    "El Chapo",
+    "Queen of the South",
+    "Narcos",
+    "Sicario"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0195",
+   "texte": "Quelle série met en scène une famille contrainte de blanchir l'argent d'un cartel dans les monts Ozark ?",
+   "choix": [
+    "Breaking Bad",
+    "Bloodline",
+    "Yellowstone",
+    "Ozark"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0196",
+   "texte": "Quelle série suit la famille Dutton, propriétaire d'un ranch dans le Montana ?",
+   "choix": [
+    "Longmire",
+    "Justified",
+    "Yellowstone",
+    "Heartland"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0197",
+   "texte": "Quel acteur joue John Dutton dans « Yellowstone » ?",
+   "choix": [
+    "Harrison Ford",
+    "Kevin Costner",
+    "Jeff Bridges",
+    "Tom Selleck"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0198",
+   "texte": "Quelle série suit une famille anglaise et ses domestiques au début du XXe siècle ?",
+   "choix": [
+    "The Crown",
+    "Bridgerton",
+    "Downton Abbey",
+    "Belgravia"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0199",
+   "texte": "Quelle série suit une infirmière de 1945 transportée dans l'Écosse du XVIIIe siècle ?",
+   "choix": [
+    "Poldark",
+    "Outlander",
+    "The Last Kingdom",
+    "Highlander"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0200",
+   "texte": "Quelle série de Netflix suit Joe Goldberg, un libraire obsessionnel ?",
+   "choix": [
+    "Dexter",
+    "Mindhunter",
+    "You",
+    "Hannibal"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "series-0201",
+   "texte": "Quelle série française de 1963 suit un chevalier rebelle pendant la guerre de Cent Ans ?",
+   "choix": [
+    "Thierry la Fronde",
+    "Ivanhoé",
+    "Le Chevalier de Maison-Rouge",
+    "Les Chevaliers du ciel"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0202",
+   "texte": "Quel feuilleton français de 1965 se déroule au musée du Louvre ?",
+   "choix": [
+    "Belphégor ou le Fantôme du Louvre",
+    "Les Compagnons de Jéhu",
+    "Vidocq",
+    "Rocambole"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0203",
+   "texte": "Quelle actrice jouait Belphégor en 1965 ?",
+   "choix": [
+    "Juliette Gréco",
+    "Jeanne Moreau",
+    "Simone Signoret",
+    "Brigitte Bardot"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0204",
+   "texte": "Quelle série américaine des années 1960 suit Napoléon Solo et Illya Kouriakine ?",
+   "choix": [
+    "Mission impossible",
+    "Chapeau melon et bottes de cuir",
+    "Des agents très spéciaux",
+    "Les Mystères de l'Ouest"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0205",
+   "texte": "Quels sont les deux agents de « Chapeau melon et bottes de cuir » les plus célèbres ?",
+   "choix": [
+    "James West et Artemus Gordon",
+    "Napoléon Solo et Illya Kouriakine",
+    "John Steed et Emma Peel",
+    "Starsky et Hutch"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0206",
+   "texte": "Quelle série britannique de 1967 suit le Numéro 6, prisonnier d'un mystérieux village ?",
+   "choix": [
+    "Destination danger",
+    "Le Prisonnier",
+    "Le Saint",
+    "Amicalement vôtre"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0207",
+   "texte": "Quel est le nom du village dans « Le Prisonnier » ?",
+   "choix": [
+    "Portmeirion",
+    "Le Hameau",
+    "Le Village",
+    "La Colonie"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0208",
+   "texte": "Quels acteurs forment le duo d'« Amicalement vôtre » ?",
+   "choix": [
+    "Roger Moore et Tony Curtis",
+    "Roger Moore et Patrick Macnee",
+    "Sean Connery et Tony Curtis",
+    "Michael Caine et Robert Vaughn"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0209",
+   "texte": "Quel acteur a incarné le lieutenant Columbo ?",
+   "choix": [
+    "Telly Savalas",
+    "Raymond Burr",
+    "Peter Falk",
+    "William Conrad"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0210",
+   "texte": "Quel inspecteur au crâne rasé suce une sucette ?",
+   "choix": [
+    "Columbo",
+    "Kojak",
+    "Cannon",
+    "Mannix"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0211",
+   "texte": "Quel acteur a joué Magnum, le détective à Hawaï ?",
+   "choix": [
+    "Burt Reynolds",
+    "Don Johnson",
+    "Lee Majors",
+    "Tom Selleck"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0212",
+   "texte": "Quelle série des années 1980 suit deux policiers de Miami en costumes pastel ?",
+   "choix": [
+    "Starsky et Hutch",
+    "Hooker",
+    "Rick Hunter",
+    "Deux flics à Miami"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0213",
+   "texte": "Quelle série des années 1960 suit l'équipage du vaisseau USS Enterprise ?",
+   "choix": [
+    "Cosmos 1999",
+    "Battlestar Galactica",
+    "Perdus dans l'espace",
+    "Star Trek"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0214",
+   "texte": "Quel est le personnage vulcain de « Star Trek » ?",
+   "choix": [
+    "Spock",
+    "Kirk",
+    "Sulu",
+    "Uhura"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0215",
+   "texte": "Quelle série suit la famille Ewing au Texas, avec le machiavélique J.R. ?",
+   "choix": [
+    "Dallas",
+    "Dynastie",
+    "Côte Ouest",
+    "Falcon Crest"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0216",
+   "texte": "Quelle question a tenu le public en haleine en 1980 dans « Dallas » ?",
+   "choix": [
+    "Qui a tiré sur J.R. ?",
+    "Qui a tué Bobby ?",
+    "Qui est le père de John Ross ?",
+    "Où est passée Sue Ellen ?"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0217",
+   "texte": "Quel est le feuilleton américain diffusé le plus longtemps aux États-Unis ?",
+   "choix": [
+    "Les Feux de l'amour",
+    "Haine et Passion (Guiding Light)",
+    "Amour, Gloire et Beauté",
+    "Santa Barbara"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0218",
+   "texte": "Quel feuilleton américain se déroule dans la ville fictive de Genoa City ?",
+   "choix": [
+    "Amour, Gloire et Beauté",
+    "Santa Barbara",
+    "Les Feux de l'amour",
+    "Des jours et des vies"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0219",
+   "texte": "Quelle série met en scène l'entreprise de mode Forrester Creations ?",
+   "choix": [
+    "Les Feux de l'amour",
+    "Dynastie",
+    "Ugly Betty",
+    "Amour, Gloire et Beauté"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0220",
+   "texte": "Quelle série de 1999 sur une famille mafieuse est souvent citée comme le début de l'âge d'or des séries ?",
+   "choix": [
+    "Les Soprano",
+    "Sur écoute",
+    "Oz",
+    "Six Feet Under"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0221",
+   "texte": "Quelle série d'HBO suit une famille de croque-morts à Los Angeles ?",
+   "choix": [
+    "The Leftovers",
+    "Big Love",
+    "Carnivàle",
+    "Six Feet Under"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0222",
+   "texte": "Quelle série d'HBO montre le monde après la disparition soudaine de 2 % de la population ?",
+   "choix": [
+    "Lost",
+    "Manifest",
+    "The Leftovers",
+    "The 4400"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0223",
+   "texte": "Quels nombres maudits reviennent dans « Lost » ?",
+   "choix": [
+    "3, 7, 11, 19, 27, 44",
+    "1, 2, 3, 5, 8, 13",
+    "7, 14, 21, 28, 35, 42",
+    "4, 8, 15, 16, 23, 42"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0224",
+   "texte": "Comment s'appelle l'organisation scientifique présente sur l'île de « Lost » ?",
+   "choix": [
+    "Umbrella",
+    "Massive Dynamic",
+    "Monarch",
+    "Le projet Dharma"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0225",
+   "texte": "Quel est le nom de la ville fictive de « Twin Peaks » ?",
+   "choix": [
+    "Twin Peaks, dans l'Oregon",
+    "Twin Peaks, dans le Montana",
+    "Twin Peaks, dans l'État de Washington",
+    "Twin Peaks, en Alaska"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0226",
+   "texte": "Quel agent du FBI enquête sur la mort de Laura Palmer dans « Twin Peaks » ?",
+   "choix": [
+    "Fox Mulder",
+    "Will Graham",
+    "Dale Cooper",
+    "Clarice Starling"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0227",
+   "texte": "Quelle boisson l'agent Cooper adore-t-il dans « Twin Peaks » ?",
+   "choix": [
+    "Le thé vert",
+    "Le whisky",
+    "Le lait",
+    "Le café noir"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0228",
+   "texte": "Dans « Breaking Bad », quelle est la couleur de la méthamphétamine de Walter White ?",
+   "choix": [
+    "Blanche",
+    "Bleue",
+    "Rose",
+    "Verte"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0229",
+   "texte": "Dans « Breaking Bad », quelle chaîne de restauration rapide dirige Gus Fring ?",
+   "choix": [
+    "Los Pollos Hermanos",
+    "Taco Loco",
+    "El Pollo Diablo",
+    "Burrito Bros"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0230",
+   "texte": "Quel est le nom du créateur de « Breaking Bad » ?",
+   "choix": [
+    "David Chase",
+    "Matthew Weiner",
+    "Vince Gilligan",
+    "Vince Vaughn"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0231",
+   "texte": "Quel est le titre de l'épisode final de « Breaking Bad » ?",
+   "choix": [
+    "Ozymandias",
+    "Granite State",
+    "Felina",
+    "Say My Name"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0232",
+   "texte": "Dans « Game of Thrones », comment s'appelle l'épée de Jon Snow ?",
+   "choix": [
+    "Glace",
+    "Aiguille",
+    "Longclaw de Valyrie",
+    "Grand-Griffe"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0233",
+   "texte": "Dans « Game of Thrones », comment s'appelle l'épée d'Arya ?",
+   "choix": [
+    "Aiguille",
+    "Glace",
+    "Fidèle Serment",
+    "Veuve-de-son-Loup"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0234",
+   "texte": "Dans « Game of Thrones », quel personnage répète « Hodor » ?",
+   "choix": [
+    "Grand Jon",
+    "Hodor",
+    "Gendry",
+    "Podrick"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0235",
+   "texte": "Que signifie réellement « Hodor » dans « Game of Thrones » ?",
+   "choix": [
+    "Hold on",
+    "Hold the door",
+    "Hodor est son vrai nom",
+    "Hold the horse"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0236",
+   "texte": "Dans « Game of Thrones », quel personnage prononce « Valar Morghulis » en premier face à Arya ?",
+   "choix": [
+    "Syrio Forel",
+    "Le Limier",
+    "Melisandre",
+    "Jaqen H'ghar"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0237",
+   "texte": "Que signifie « Valar Morghulis » ?",
+   "choix": [
+    "Tous les hommes doivent mourir",
+    "Tous les hommes doivent servir",
+    "L'hiver vient",
+    "Le feu et le sang"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0238",
+   "texte": "Dans quel pays a été tournée une grande partie des scènes de Winterfell de « Game of Thrones » ?",
+   "choix": [
+    "L'Écosse",
+    "L'Islande",
+    "L'Irlande du Nord",
+    "La Croatie"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0239",
+   "texte": "Quelle ville a servi de décor à Port-Réal dans « Game of Thrones » ?",
+   "choix": [
+    "Séville",
+    "Malte",
+    "Dubrovnik",
+    "Split"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0240",
+   "texte": "Quel acteur joue Daemon Targaryen dans « House of the Dragon » ?",
+   "choix": [
+    "Paddy Considine",
+    "Matt Smith",
+    "Rhys Ifans",
+    "Ewan Mitchell"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0241",
+   "texte": "Quelle série de 2008 de la BBC suit un jeune Merlin à Camelot ?",
+   "choix": [
+    "Kaamelott",
+    "The Mists of Avalon",
+    "Merlin",
+    "Camelot"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0242",
+   "texte": "Quel acteur a incarné le onzième Docteur dans « Doctor Who » ?",
+   "choix": [
+    "David Tennant",
+    "Peter Capaldi",
+    "Christopher Eccleston",
+    "Matt Smith"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0243",
+   "texte": "Quel acteur a incarné le quinzième Docteur dans « Doctor Who », de 2023 à 2025 ?",
+   "choix": [
+    "David Tennant",
+    "Peter Capaldi",
+    "Matt Smith",
+    "Ncuti Gatwa"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "series-0244",
+   "texte": "Quelle est la première femme à incarner le Docteur dans « Doctor Who » ?",
+   "choix": [
+    "Jodie Whittaker",
+    "Michelle Gomez",
+    "Karen Gillan",
+    "Jenna Coleman"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0245",
+   "texte": "Quelle chaîne a produit « Black Mirror » avant Netflix ?",
+   "choix": [
+    "BBC One",
+    "Channel 4",
+    "ITV",
+    "Sky One"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0246",
+   "texte": "Quel épisode interactif de « Black Mirror » permettait au spectateur de faire des choix ?",
+   "choix": [
+    "Bandersnatch",
+    "San Junipero",
+    "USS Callister",
+    "Nosedive"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0247",
+   "texte": "Quel est le nom de la série de Phoebe Waller-Bridge qui brise le quatrième mur ?",
+   "choix": [
+    "Killing Eve",
+    "Fleabag",
+    "Crashing",
+    "Chewing Gum"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0248",
+   "texte": "Quelle série met en scène une tueuse nommée Villanelle ?",
+   "choix": [
+    "Killing Eve",
+    "Fleabag",
+    "Hanna",
+    "Luther"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0249",
+   "texte": "Quel acteur joue le détective John Luther ?",
+   "choix": [
+    "Idris Elba",
+    "David Tennant",
+    "Paddy Considine",
+    "Jason Statham"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0250",
+   "texte": "Dans « Sherlock », comment s'appelle l'ennemi juré de Holmes ?",
+   "choix": [
+    "Moriarty",
+    "Mycroft",
+    "Magnussen",
+    "Irene Adler"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0251",
+   "texte": "Quelle série danoise a lancé la vague des séries policières nordiques ?",
+   "choix": [
+    "Bron",
+    "Borgen",
+    "The Killing (Forbrydelsen)",
+    "Wallander"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0252",
+   "texte": "Quelle série dano-suédoise commence par un corps trouvé sur le pont de l'Øresund ?",
+   "choix": [
+    "The Killing",
+    "Real Humans",
+    "Trapped",
+    "Bron (The Bridge)"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0253",
+   "texte": "Quelle série danoise suit une Première ministre ?",
+   "choix": [
+    "Borgen",
+    "The Killing",
+    "Rita",
+    "Bron"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0254",
+   "texte": "Quelle série allemande de Netflix se déroule à Winden avec des voyages dans le temps ?",
+   "choix": [
+    "Babylon Berlin",
+    "Dark",
+    "Deutschland 83",
+    "How to Sell Drugs Online (Fast)"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0255",
+   "texte": "Tous les combien d'années les voyages dans le temps de « Dark » ont-ils lieu ?",
+   "choix": [
+    "25 ans",
+    "42 ans",
+    "33 ans",
+    "50 ans"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0256",
+   "texte": "Quelle série israélienne a inspiré « Homeland » ?",
+   "choix": [
+    "Fauda",
+    "Hatufim (Prisonniers de guerre)",
+    "Shtisel",
+    "Tehran"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0257",
+   "texte": "Quelle série israélienne suit une unité infiltrée en Cisjordanie ?",
+   "choix": [
+    "Hatufim",
+    "Tehran",
+    "Fauda",
+    "Shtisel"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0258",
+   "texte": "Quelle série française de 2005 suit l'enquête de la police judiciaire parisienne, avec Laure Berthaud ?",
+   "choix": [
+    "Braquo",
+    "Les Bleus",
+    "Engrenages",
+    "PJ"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0259",
+   "texte": "Quel réalisateur a créé « Le Bureau des légendes » ?",
+   "choix": [
+    "Olivier Marchal",
+    "Éric Rochant",
+    "Fred Cavayé",
+    "Cédric Klapisch"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0260",
+   "texte": "Quel est le nom de code de Mathieu Kassovitz dans « Le Bureau des légendes » ?",
+   "choix": [
+    "Phénomène",
+    "Mille Sabords",
+    "Cyclone",
+    "Malotru"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0261",
+   "texte": "Quelle a été la première série française produite par Netflix ?",
+   "choix": [
+    "Lupin",
+    "Marseille",
+    "Dix pour cent",
+    "Osmosis"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0262",
+   "texte": "Quel duo a créé « En thérapie » ?",
+   "choix": [
+    "Alain Chabat et Dominique Farrugia",
+    "Les frères Bogdanoff",
+    "Éric Toledano et Olivier Nakache",
+    "Kervern et Delépine"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0263",
+   "texte": "Quel feuilleton de TF1, sorti en 2021, se déroule dans une école de cuisine ?",
+   "choix": [
+    "Demain nous appartient",
+    "Un si grand soleil",
+    "Plus belle la vie",
+    "Ici tout commence"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2021
+  },
+  {
+   "cle": "series-0264",
+   "texte": "Dans quelle ville se déroule « Ici tout commence » ?",
+   "choix": [
+    "Calvières (Camargue)",
+    "Sète",
+    "Montpellier",
+    "Nîmes"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2021
+  },
+  {
+   "cle": "series-0265",
+   "texte": "Quelle chaîne américaine a diffusé « Friends » ?",
+   "choix": [
+    "CBS",
+    "NBC",
+    "ABC",
+    "FOX"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0266",
+   "texte": "Combien d'épisodes compte « Friends » ?",
+   "choix": [
+    "200",
+    "250",
+    "236",
+    "180"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0267",
+   "texte": "En quelle année a été diffusé le dernier épisode de « Friends » ?",
+   "choix": [
+    "2002",
+    "2004",
+    "2006",
+    "2001"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0268",
+   "texte": "Combien d'épisodes compte « Game of Thrones » ?",
+   "choix": [
+    "80",
+    "65",
+    "73",
+    "90"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0269",
+   "texte": "Quelle série détient le record d'Emmy Awards pour une série dramatique, avec 59 statuettes ?",
+   "choix": [
+    "Game of Thrones",
+    "À la Maison-Blanche",
+    "Breaking Bad",
+    "Mad Men"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0270",
+   "texte": "Quelle série d'Aaron Sorkin suit le cabinet d'un président américain fictif ?",
+   "choix": [
+    "À la Maison-Blanche",
+    "House of Cards",
+    "Veep",
+    "Scandal"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0271",
+   "texte": "Quel acteur joue Frank Underwood dans « House of Cards » ?",
+   "choix": [
+    "Kevin Costner",
+    "Michael Douglas",
+    "Kevin Spacey",
+    "Bryan Cranston"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0272",
+   "texte": "Quelle série britannique a inspiré « House of Cards » ?",
+   "choix": [
+    "Yes Minister",
+    "The Thick of It",
+    "House of Cards de la BBC (1990)",
+    "Borgen"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0273",
+   "texte": "Quelle série politique avec Kevin Spacey a lancé les grandes productions originales de Netflix en 2013 ?",
+   "choix": [
+    "Orange Is the New Black",
+    "Narcos",
+    "Stranger Things",
+    "House of Cards"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0274",
+   "texte": "Quelle série a remporté cinq années de suite l'Emmy de la meilleure comédie, de 2010 à 2014 ?",
+   "choix": [
+    "Modern Family",
+    "The Big Bang Theory",
+    "30 Rock",
+    "Veep"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0275",
+   "texte": "Comment s'appelle la famille de « Modern Family » ?",
+   "choix": [
+    "Les Pritchett-Dunphy",
+    "Les Bluth",
+    "Les Bundy",
+    "Les Conner"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0276",
+   "texte": "Quelle série suit la famille Bluth après l'arrestation du père ?",
+   "choix": [
+    "Modern Family",
+    "Schitt's Creek",
+    "The Middle",
+    "Arrested Development"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0277",
+   "texte": "Quelle série canadienne a remporté toutes les grandes catégories comiques aux Emmy en 2020 ?",
+   "choix": [
+    "Kim's Convenience",
+    "Letterkenny",
+    "Schitt's Creek",
+    "Corner Gas"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile",
+   "annee": 2020
+  },
+  {
+   "cle": "series-0278",
+   "texte": "Quelle série suit la vie de quatre amis dont Jerry, Elaine, George et Kramer ?",
+   "choix": [
+    "Seinfeld",
+    "Friends",
+    "Mad About You",
+    "Frasier"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0279",
+   "texte": "Dans « Seinfeld », pourquoi la série est-elle célèbre ?",
+   "choix": [
+    "Elle n'a aucun rire enregistré",
+    "C'est « une série sur rien »",
+    "Elle est tournée en une seule prise",
+    "Elle n'a pas de générique"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0280",
+   "texte": "Comment s'appellent les deux fils de Ned Flanders dans « Les Simpson » ?",
+   "choix": [
+    "Bart et Milhouse",
+    "Ralph et Martin",
+    "Nelson et Jimbo",
+    "Rod et Todd"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0281",
+   "texte": "Quelle série britannique suit les débuts du jeune inspecteur Morse à Oxford ?",
+   "choix": [
+    "Inspecteur Barnaby",
+    "Les Enquêtes de Morse",
+    "Les Enquêtes de Murdoch",
+    "Inspecteur Lewis"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0282",
+   "texte": "Dans quel comté fictif enquête l'inspecteur Barnaby ?",
+   "choix": [
+    "Broadchurch",
+    "Kingsbridge",
+    "Midsomer",
+    "Wessex"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0283",
+   "texte": "Quelle série britannique se déroule sur l'île caribéenne fictive de Sainte-Marie ?",
+   "choix": [
+    "Shetland",
+    "Meurtres au paradis",
+    "Les Enquêtes de Murdoch",
+    "Jersey Affair"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0284",
+   "texte": "Quel acteur joue Saul Goodman dans « Breaking Bad » et « Better Call Saul » ?",
+   "choix": [
+    "Bryan Cranston",
+    "Bob Odenkirk",
+    "Aaron Paul",
+    "Giancarlo Esposito"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0285",
+   "texte": "Quel acteur joue Gus Fring dans « Breaking Bad » ?",
+   "choix": [
+    "Giancarlo Esposito",
+    "Jonathan Banks",
+    "Dean Norris",
+    "Raymond Cruz"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0286",
+   "texte": "Quel est le prénom de la femme de Walter White dans « Breaking Bad » ?",
+   "choix": [
+    "Marie",
+    "Jane",
+    "Skyler",
+    "Lydia"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0287",
+   "texte": "Quelle série de David Simon se déroule à La Nouvelle-Orléans après l'ouragan Katrina ?",
+   "choix": [
+    "The Wire",
+    "The Deuce",
+    "Generation Kill",
+    "Treme"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0288",
+   "texte": "Quelle série suit un médecin légiste de Miami qui est aussi tueur en série ?",
+   "choix": [
+    "Hannibal",
+    "Dexter",
+    "Mindhunter",
+    "Bones"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0289",
+   "texte": "Quelle série de David Fincher suit les débuts du profilage criminel au FBI ?",
+   "choix": [
+    "Criminal Minds",
+    "True Detective",
+    "Zodiac",
+    "Mindhunter"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0290",
+   "texte": "Quels acteurs forment le duo de la première saison de « True Detective » ?",
+   "choix": [
+    "Colin Farrell et Vince Vaughn",
+    "Mahershala Ali et Stephen Dorff",
+    "Jodie Foster et Kali Reis",
+    "Matthew McConaughey et Woody Harrelson"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0291",
+   "texte": "Dans quel État américain se déroule la première saison de « True Detective » ?",
+   "choix": [
+    "Le Texas",
+    "Le Mississippi",
+    "L'Arkansas",
+    "La Louisiane"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0292",
+   "texte": "Quelle série de 2019 d'HBO retrace la catastrophe nucléaire de 1986 ?",
+   "choix": [
+    "Chernobyl",
+    "The Pacific",
+    "Band of Brothers",
+    "Years and Years"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0293",
+   "texte": "Quelle mini-série de 2001 suit la Easy Company pendant la Seconde Guerre mondiale ?",
+   "choix": [
+    "The Pacific",
+    "Masters of the Air",
+    "Generation Kill",
+    "Frères d'armes"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0294",
+   "texte": "Quelle série de Netflix de 2020 a fait exploser les ventes de jeux d'échecs ?",
+   "choix": [
+    "The Crown",
+    "Ozark",
+    "Le Jeu de la dame",
+    "Dark"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile",
+   "annee": 2020
+  },
+  {
+   "cle": "series-0295",
+   "texte": "Quelle actrice joue Beth Harmon dans « Le Jeu de la dame » ?",
+   "choix": [
+    "Florence Pugh",
+    "Anya Taylor-Joy",
+    "Thomasin McKenzie",
+    "Sadie Sink"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2020
+  },
+  {
+   "cle": "series-0296",
+   "texte": "Quelle série de Netflix de 2023 adapte le manga « One Piece » en prises de vues réelles ?",
+   "choix": [
+    "One Piece",
+    "Cowboy Bebop",
+    "Alice in Borderland",
+    "Yu Yu Hakusho"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2023
+  },
+  {
+   "cle": "series-0297",
+   "texte": "Quelle série britannique de 2024 sur Netflix, inspirée d'une histoire vraie, suit un humoriste harcelé ?",
+   "choix": [
+    "Adolescence",
+    "Baby Reindeer",
+    "Fool Me Once",
+    "Eric"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2024
+  },
+  {
+   "cle": "series-0298",
+   "texte": "Quel acteur joue Carmy Berzatto dans « The Bear » ?",
+   "choix": [
+    "Ebon Moss-Bachrach",
+    "Oliver Platt",
+    "Matty Matheson",
+    "Jeremy Allen White"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "series-0299",
+   "texte": "Quelle série d'HBO de 2025 a vu Pedro Pascal reprendre son rôle pour une saison 2 ?",
+   "choix": [
+    "The Last of Us",
+    "The Mandalorian",
+    "Narcos",
+    "Fantastic Four"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "series-0300",
+   "texte": "Quel acteur a joué le premier Docteur dans « Doctor Who » en 1963 ?",
+   "choix": [
+    "William Hartnell",
+    "Patrick Troughton",
+    "Tom Baker",
+    "Jon Pertwee"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  }
+ ]
+}

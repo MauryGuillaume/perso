@@ -1,0 +1,100 @@
+M|En quelle année le manga « One Piece » a-t-il commencé ?|1997|1994|2000|2003
+M|Comment s'appelle le trésor légendaire de « One Piece » ?|Le One Piece|Le Grand Line|Le Rio Ponéglyphe|Le trésor de Roger
+M|Quel pirate a lancé la grande ère de la piraterie dans « One Piece » ?|Gol D. Roger|Barbe Blanche|Shanks|Barbe Noire
+M|Qui a donné son chapeau de paille à Luffy ?|Shanks|Gol D. Roger|Garp|Ace
+M|Quel est le lien entre Luffy et Ace ?|Ils sont frères adoptifs|Ils sont cousins|Ace est son père|Ils sont rivaux
+M|Quel personnage de « One Piece » est la navigatrice de l'équipage ?|Nami|Robin|Vivi|Hancock
+M|Quel personnage de « One Piece » peut faire pousser des bras sur n'importe quelle surface ?|Nico Robin|Nami|Boa Hancock|Perona
+M|Quel squelette musicien rejoint l'équipage de Luffy ?|Brook|Franky|Jinbe|Laboon
+M|Comment s'appelle la mer la plus dangereuse de « One Piece » ?|Grand Line|East Blue|Red Line|Calm Belt
+M|Quel est le nom du village natal de Naruto ?|Konoha|Suna|Kiri|Kumo
+M|Comment s'appelle l'organisation de ninjas criminels aux manteaux à nuages rouges ?|L'Akatsuki|L'Anbu|La Racine|Les Sept Épéistes
+M|Quel est le frère aîné de Sasuke ?|Itachi|Obito|Madara|Shisui
+M|Quel est le nom du fils de Naruto dans « Boruto » ?|Boruto|Himawari|Kawaki|Mitsuki
+M|Quel pouvoir oculaire possède le clan Uchiwa ?|Le Sharingan|Le Byakugan|Le Rinnegan|Le Tenseigan
+M|Quel est le nom de la technique de clonage favorite de Naruto ?|Le multiclonage|Le Rasengan|Le Chidori|L'Amaterasu
+M|Quelle technique Naruto a-t-il apprise de Jiraiya ?|Le Rasengan|Le Chidori|Le Kamui|Le Susanoo
+M|Quel méchant de « Dragon Ball Z » se transforme en absorbant des androïdes ?|Cell|Freezer|Boo|Broly
+M|Comment s'appelle la technique la plus célèbre de Goku ?|Le Kamehameha|Le Final Flash|Le Makankosappo|Le Kienzan
+M|Comment s'appelle la fusion de Goku et Vegeta avec les boucles d'oreilles Potara ?|Vegetto|Gogeta|Gotenks|Kefla
+M|Quelle fusion naît de la danse de Goten et Trunks ?|Gotenks|Vegetto|Gogeta|Gohanks
+M|Quel est le nom de la mère de Gohan ?|Chichi|Bulma|Videl|Lunch
+M|Quelle entreprise dirige la famille de Bulma ?|Capsule Corporation|Red Ribbon|Kame House|Saiyan Corp
+M|Quel mangaka de « Dragon Ball » est décédé en 2024 ?|Akira Toriyama|Eiichirō Oda|Masashi Kishimoto|Takeshi Obata||2024
+M|Quel animé « Dragon Ball » est sorti en 2024 pour les 40 ans de la saga ?|Dragon Ball Daima|Dragon Ball Super Hero|Dragon Ball Heroes|Dragon Ball Kai||2024
+M|Combien de types existait-il dans la première génération de Pokémon ?|15|18|12|17
+M|Combien de Pokémon comptait la première génération ?|151|150|100|251
+M|Quel Pokémon est le numéro 1 du Pokédex national ?|Bulbizarre|Pikachu|Mew|Arceus
+M|Quel Pokémon légendaire est un clone créé à partir de Mew ?|Mewtwo|Mew|Arceus|Deoxys
+M|En quelle année Sacha est-il devenu champion du monde Pokémon dans l'animé ?|2022|2019|2016|2024||2022
+M|Comment s'appellent les nouveaux héros de l'animé Pokémon après Sacha ?|Liko et Roy|Max et Flora|Pierre et Ondine|Serena et Lem||2023
+M|Quel est le nom du Pokémon que Sacha a eu en premier ?|Pikachu|Salamèche|Carapuce|Roucool
+M|Quel est le nom du mur qui protège l'humanité en premier dans « L'Attaque des Titans » ?|Maria|Rose|Sina|Paradis
+M|Quel titan Eren peut-il devenir au début de l'histoire ?|Le Titan Assaillant|Le Titan Colossal|Le Titan Cuirassé|Le Titan Bestial
+M|Qui est le capitaine considéré comme le soldat le plus fort de l'humanité ?|Livaï|Erwin|Hansi|Mikasa
+M|Quel équipement permet aux soldats de « L'Attaque des Titans » de voler ?|L'équipement tridimensionnel|Le jetpack|Les ailes de liberté|Le grappin simple
+M|Quel est le symbole du Bataillon d'exploration ?|Les ailes de la liberté|La rose|La licorne|Le lion
+M|Quel mangaka a créé « L'Attaque des Titans » ?|Hajime Isayama|Tite Kubo|Yoshihiro Togashi|Kentarō Miura
+M|Quel film de « Demon Slayer » est devenu en 2020 le plus gros succès du cinéma japonais ?|Le Train de l'infini|La Forteresse infinie|Le Village des forgerons|Le Quartier des plaisirs||2020
+M|Quel film « Demon Slayer » sorti en 2025 a battu des records mondiaux pour un animé ?|La Forteresse infinie|Le Train de l'infini|Le Village des forgerons|Hashira Training||2025
+M|Comment s'appellent les plus puissants pourfendeurs de démons ?|Les Piliers|Les Lunes|Les Généraux|Les Sabres
+M|Comment s'appelle le premier démon, ennemi principal de « Demon Slayer » ?|Muzan Kibutsuji|Akaza|Doma|Kokushibo
+M|Quel souffle utilise principalement Tanjiro ?|Le souffle de l'eau|Le souffle du tonnerre|Le souffle de la flamme|Le souffle de la bête
+M|Quel personnage de « Demon Slayer » porte une tête de sanglier ?|Inosuke|Zenitsu|Genya|Murata
+M|Comment s'appelle le détective génial qui traque Kira dans « Death Note » ?|L|Near|Mello|Matsuda
+M|Combien de secondes après l'écriture d'un nom dans le Death Note survient la crise cardiaque, par défaut ?|40 secondes|10 secondes|60 secondes|6 minutes
+M|Quel animé de Satoshi Kon met en scène une chanteuse pop devenue actrice harcelée ?|Perfect Blue|Paprika|Millennium Actress|Tokyo Godfathers
+M|Quel film d'animation de 1988 se déroule dans un Néo-Tokyo post-apocalyptique ?|Akira|Ghost in the Shell|Patlabor|Metropolis
+M|Quel est le nom du héros motard d'« Akira » ?|Kaneda|Tetsuo|Kei|Kaori
+M|Quel film d'animation de 1995 suit la major Motoko Kusanagi ?|Ghost in the Shell|Akira|Appleseed|Psycho-Pass
+M|Quel réalisateur a signé « Your Name » et « Suzume » ?|Makoto Shinkai|Mamoru Hosoda|Hayao Miyazaki|Naoko Yamada
+M|Quel réalisateur a signé « Les Enfants loups, Ame et Yuki » et « Belle » ?|Mamoru Hosoda|Makoto Shinkai|Satoshi Kon|Hideaki Anno
+M|Quel film de Miyazaki a remporté l'Oscar du meilleur film d'animation en 2024 ?|Le Garçon et le Héron|Le vent se lève|Ponyo|Le Château ambulant||2024
+M|Quel est le titre français du film « Hauru no ugoku shiro » de Miyazaki ?|Le Château ambulant|Le Château dans le ciel|Le Château de Cagliostro|Le Château des secrets
+M|Quel personnage est un démon du feu dans « Le Château ambulant » ?|Calcifer|Hauru|Navet|Markl
+M|Quel film de Ghibli met en scène la forêt, le dieu-cerf et une jeune fille élevée par des loups ?|Princesse Mononoké|Nausicaä|Le Voyage de Chihiro|Pompoko
+M|Quel film de Ghibli d'Isao Takahata suit deux orphelins pendant la guerre ?|Le Tombeau des lucioles|Souvenirs goutte à goutte|Le Conte de la princesse Kaguya|Pompoko
+M|Quel personnage sans visage suit Chihiro dans les bains ?|Le Sans-Visage|Kamaji|Yubaba|Bô
+M|Quelle est la profession de Kiki dans « Kiki la petite sorcière » ?|Livreuse|Boulangère|Couturière|Fleuriste
+M|Quel mangaka a créé « Hunter × Hunter » et « Yu Yu Hakusho » ?|Yoshihiro Togashi|Eiichirō Oda|Hiro Mashima|Akira Toriyama
+M|Quel est le nom du meilleur ami de Gon dans « Hunter × Hunter » ?|Killua|Kurapika|Leorio|Hisoka
+M|Quelle famille d'assassins est celle de Killua ?|Les Zoldyck|Les Uchiwa|Les Elric|Les Ackerman
+M|Quel est le nom du capitaine de la 1re division du Gotei 13 dans « Bleach » ?|Yamamoto|Byakuya|Kenpachi|Aizen
+M|Quel est le nom du sabre d'Ichigo Kurosaki ?|Zangetsu|Senbonzakura|Hyorinmaru|Ryujin Jakka
+M|Quel est le nom de l'académie de « My Hero Academia » ?|U.A.|Shiketsu|Ketsubutsu|Hosu
+M|Quel est l'Alter transmis à Izuku Midoriya ?|One For All|All For One|Explosion|Demi-froid demi-chaud
+M|Quel est l'Alter de Katsuki Bakugo ?|Explosion|Feu|Glace|Durcissement
+M|Quel est l'Alter du Héros n° 1 au début de « My Hero Academia » ?|One For All|All For One|Explosion|Hellflame
+M|Quel est le nom de l'auteur de « Jujutsu Kaisen » ?|Gege Akutami|Tatsuki Fujimoto|Koyoharu Gotōge|Yūki Tabata
+M|Quelle autrice a créé « Demon Slayer » ?|Koyoharu Gotōge|Rumiko Takahashi|Naoko Takeuchi|Hiromu Arakawa
+M|Quelle autrice a créé « Fullmetal Alchemist » ?|Hiromu Arakawa|Rumiko Takahashi|CLAMP|Naoko Takeuchi
+M|Quelle autrice a créé « Sailor Moon » ?|Naoko Takeuchi|Rumiko Takahashi|Ai Yazawa|Hiromu Arakawa
+M|Quelle autrice a créé « Ranma ½ » et « Inuyasha » ?|Rumiko Takahashi|Naoko Takeuchi|CLAMP|Ai Yazawa
+M|Quel principe d'alchimie gouverne « Fullmetal Alchemist » ?|L'échange équivalent|La conservation de l'âme|La transmutation libre|La pierre de vie
+M|Quel est le surnom de Roy Mustang dans « Fullmetal Alchemist » ?|L'Alchimiste de flamme|L'Alchimiste d'acier|L'Alchimiste écarlate|L'Alchimiste de cristal
+M|Quel est le prénom de Sailor Moon dans la version française d'origine ?|Bunny|Usagi|Luna|Rei
+M|Quel animé de Netflix adapte « Sakamoto Days », un tueur à gages retraité devenu épicier ?|Sakamoto Days|Spy × Family|Buddy Daddies|Mission: Yozakura Family||2025
+M|Quel animé de 2024 suit Sung Jin-woo, un chasseur de rang E qui devient le plus fort ?|Solo Leveling|Kaiju n° 8|Wind Breaker|Dandadan||2024
+M|Quel animé de 2024 suit Momo et Okarun, entre fantômes et extraterrestres ?|Dandadan|Chainsaw Man|Mob Psycho 100|Kaiju n° 8||2024
+M|Quel animé suit Kafka Hibino, qui se transforme en monstre géant ?|Kaiju n° 8|Solo Leveling|Ultraman|Godzilla Singular Point||2024
+M|Quel animé de 2023 suit les jumeaux réincarnés d'une idole de la J-pop ?|Oshi no Ko|Bocchi the Rock!|Love Live!|Idolish7||2023
+M|Quel est le titre de la chanson d'ouverture d'« Oshi no Ko » qui a cartonné en 2023 ?|Idol|Gurenge|Kick Back|Unravel||2023
+M|Quel groupe a interprété « Idol », générique d'« Oshi no Ko » ?|YOASOBI|LiSA|Kenshi Yonezu|Ado||2023
+M|Quelle chanteuse a interprété « Gurenge », générique de « Demon Slayer » ?|LiSA|Aimer|Ado|Eve
+M|Quel chanteur a interprété « Kick Back », générique de « Chainsaw Man » ?|Kenshi Yonezu|Eve|King Gnu|Radwimps
+M|Quel groupe a composé la musique de « Your Name » ?|Radwimps|One Ok Rock|Bump of Chicken|King Gnu
+M|Quel compositeur signe la plupart des musiques de Miyazaki ?|Joe Hisaishi|Ryūichi Sakamoto|Yoko Kanno|Hiroyuki Sawano
+M|Quelle compositrice a signé la musique de « Cowboy Bebop » ?|Yoko Kanno|Yuki Kajiura|Joe Hisaishi|Kow Otani
+M|Quel animé suit Lelouch, un prince déchu qui obtient le pouvoir du Geass ?|Code Geass|Death Note|Gundam Wing|Aldnoah.Zero
+M|Quel animé suit un groupe de voyageurs dans le temps grâce à un micro-ondes ?|Steins;Gate|Erased|Re:Zero|Tokyo Revengers
+M|Quel animé suit Takemichi, qui remonte le temps pour sauver son ex-petite amie d'un gang ?|Tokyo Revengers|Erased|Steins;Gate|Re:Zero
+M|Quel animé suit Kaneki, qui devient à moitié goule ?|Tokyo Ghoul|Parasyte|Devilman Crybaby|Hellsing
+M|Quel animé suit Asta, un garçon sans magie dans un monde de mages ?|Black Clover|Fairy Tail|Mashle|Magi
+M|Quelle guilde rejoint Lucy dans « Fairy Tail » ?|Fairy Tail|Sabertooth|Lamia Scale|Blue Pegasus
+M|Quel animé suit Mash, un garçon sans magie qui règle tout par la force ?|Mashle|Black Clover|One Punch Man|Mob Psycho 100
+M|Quel est le nom du festival français consacré à la culture japonaise, organisé près de Paris chaque été ?|Japan Expo|Paris Manga|Anime Paris|Comic Con Paris
+M|Quel est le pays où l'on vend le plus de mangas après le Japon ?|La France|Les États-Unis|L'Italie|La Corée du Sud
+M|Quelle chaîne française diffusait le « Club Dorothée » et de nombreux animés ?|TF1|Antenne 2|La Cinq|M6
+M|Quel animé suit un groupe de lycéennes formant un groupe de rock, avec une guitariste très timide ?|Bocchi the Rock!|K-On!|Oshi no Ko|Nana||2022
+M|Quel est le surnom de Monkey D. Luffy ?|Chapeau de paille|Poing ardent|Le Roux|Œil de faucon
+M|Quel crapaud géant Jiraiya et Naruto invoquent-ils ?|Gamabunta|Katsuyu|Manda|Pakkun

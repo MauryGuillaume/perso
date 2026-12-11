@@ -1,0 +1,100 @@
+M|En quelle année la France a-t-elle remporté sa première Coupe du monde de football ?|1998|1984|2000|2006
+M|Qui a marqué deux buts de la tête en finale de la Coupe du monde 1998 ?|Zinédine Zidane|Emmanuel Petit|Thierry Henry|Lilian Thuram
+M|Quel était le score de la finale France-Brésil en 1998 ?|3-0|2-0|1-0|4-1
+M|Qui était le sélectionneur de l'équipe de France championne du monde en 2018 ?|Didier Deschamps|Laurent Blanc|Raymond Domenech|Aimé Jacquet||2018
+M|Quel joueur français a reçu un carton rouge pour un coup de tête en finale de la Coupe du monde 2006 ?|Zinédine Zidane|Thierry Henry|Patrick Vieira|Franck Ribéry
+M|Quel pays a remporté l'Euro 2024 ?|L'Espagne|L'Angleterre|La France|L'Italie||2024
+M|Quel pays a accueilli l'Euro 2024 ?|L'Allemagne|L'Angleterre|L'Italie|L'Espagne||2024
+M|Quels pays ont accueilli la Coupe du monde de football 2026 ?|États-Unis, Canada et Mexique|États-Unis seulement|Brésil et Argentine|Maroc, Espagne et Portugal||2026
+M|Quels pays accueilleront la Coupe du monde de football 2030 ?|Maroc, Espagne et Portugal (avec trois matchs en Amérique du Sud)|Arabie saoudite|Australie et Nouvelle-Zélande|Royaume-Uni et Irlande||2030
+M|Combien d'équipes ont participé à la Coupe du monde de football 2026 ?|48|32|40|64||2026
+M|Quel joueur a remporté le plus de Ballons d'or ?|Lionel Messi|Cristiano Ronaldo|Michel Platini|Johan Cruyff
+M|Combien de Ballons d'or Lionel Messi a-t-il remportés ?|Huit|Cinq|Sept|Six
+M|Quel joueur français a remporté trois Ballons d'or d'affilée dans les années 1980 ?|Michel Platini|Jean-Pierre Papin|Raymond Kopa|Zinédine Zidane
+M|Quel joueur français a remporté le Ballon d'or en 2022 ?|Karim Benzema|Kylian Mbappé|N'Golo Kanté|Antoine Griezmann||2022
+M|Dans quel club joue Kylian Mbappé depuis 2024 ?|Le Real Madrid|Le PSG|Le FC Barcelone|Liverpool||2024
+M|Quel club a remporté sept titres de champion de France consécutifs, de 2002 à 2008 ?|L'Olympique lyonnais|Le PSG|L'AS Saint-Étienne|Les Girondins de Bordeaux
+M|Quel club de football est surnommé « les Verts » ?|L'AS Saint-Étienne|Le FC Nantes|Le RC Lens|Le Red Star
+M|Quel club de football est surnommé « les Sang et Or » ?|Le RC Lens|Le Stade Rennais|Le FC Metz|Le Stade brestois
+M|Quel club de football est surnommé « les Canaris » ?|Le FC Nantes|Le FC Sochaux|Le Stade Rennais|Le Havre AC
+M|Dans quelle ville joue le club des Girondins ?|Bordeaux|Toulouse|Nantes|Montpellier
+M|Quel est le nom du stade du FC Barcelone ?|Le Camp Nou|Santiago-Bernabéu|Le Wanda Metropolitano|La Rosaleda
+M|Quel est le nom du stade du Real Madrid ?|Santiago-Bernabéu|Le Camp Nou|San Siro|Mestalla
+M|Dans quel stade joue Manchester United ?|Old Trafford|Anfield|Stamford Bridge|Etihad Stadium
+M|Comment appelle-t-on le derby entre le Real Madrid et le FC Barcelone ?|El Clásico|Le Derbi madrileño|Le Superclásico|Le Derby della Madonnina
+M|Comment appelle-t-on le match entre l'OM et le PSG ?|Le Classique|Le Derby de France|Le Choc des titans|El Clásico français
+M|Quel club a remporté la Ligue des champions 2024 ?|Le Real Madrid|Le Borussia Dortmund|Manchester City|Le Bayern Munich||2024
+M|Quel joueur norvégien est réputé pour ses records de buts en Premier League avec Manchester City ?|Erling Haaland|Martin Ødegaard|Alexander Sørloth|Ole Gunnar Solskjær
+M|Combien de titres du Grand Chelem Novak Djokovic comptait-il à la fin de 2025 ?|24|22|20|26||2025
+M|Combien de titres du Grand Chelem Roger Federer a-t-il remportés ?|20|18|22|24
+M|Quel joueur espagnol a remporté Wimbledon en 2023 et 2024 ?|Carlos Alcaraz|Rafael Nadal|Pablo Carreño Busta|Alejandro Davidovich Fokina||2024
+M|Quel joueur italien a été n° 1 mondial du tennis et a remporté Wimbledon en 2025 ?|Jannik Sinner|Lorenzo Musetti|Matteo Berrettini|Fabio Fognini||2025
+M|Quel joueur a remporté Roland-Garros en 2025 au terme d'une finale de plus de cinq heures ?|Carlos Alcaraz|Jannik Sinner|Novak Djokovic|Alexander Zverev||2025
+M|Quelle joueuse polonaise a remporté quatre fois Roland-Garros ?|Iga Świątek|Agnieszka Radwańska|Magda Linette|Aryna Sabalenka||2024
+M|Quel est le dernier Français à avoir remporté Roland-Garros en simple messieurs ?|Yannick Noah|Henri Leconte|Guy Forget|Jo-Wilfried Tsonga
+M|En quelle année Yannick Noah a-t-il remporté Roland-Garros ?|1983|1988|1979|1991
+M|Quelle joueuse française a remporté Wimbledon en 2013 ?|Marion Bartoli|Amélie Mauresmo|Mary Pierce|Caroline Garcia||2013
+M|Quelle compétition oppose les équipes nationales masculines de tennis ?|La Coupe Davis|La Fed Cup|La Laver Cup|La Hopman Cup
+M|Combien de Tours de France ont remporté Jacques Anquetil, Eddy Merckx, Bernard Hinault et Miguel Indurain ?|Cinq chacun|Quatre chacun|Six chacun|Sept chacun
+M|Quel est le dernier Français vainqueur du Tour de France ?|Bernard Hinault (1985)|Laurent Fignon (1984)|Richard Virenque (1997)|Thibaut Pinot (2019)
+M|Quel coureur slovène a remporté le Tour de France 2024 et 2025 ?|Tadej Pogačar|Primož Roglič|Matej Mohorič|Jan Tratnik||2025
+M|Quel coureur danois a remporté le Tour de France 2022 et 2023 ?|Jonas Vingegaard|Mads Pedersen|Jakob Fuglsang|Kasper Asgreen||2023
+M|Quel col mythique du Tour de France compte 21 virages ?|L'Alpe d'Huez|Le Tourmalet|Le mont Ventoux|Le Galibier
+M|Quel sommet est surnommé le « Géant de Provence » ?|Le mont Ventoux|Le mont Aigoual|La Sainte-Victoire|Le Tourmalet
+M|Quelle course cycliste est surnommée « l'Enfer du Nord » ?|Paris-Roubaix|Liège-Bastogne-Liège|Le Tour des Flandres|Milan-San Remo
+M|Quel grand tour cycliste a pour maillot de leader le maillot rose ?|Le Tour d'Italie|La Vuelta|Le Tour de France|Le Tour de Suisse
+M|En quelle année a eu lieu le premier Tour de France ?|1903|1896|1910|1920
+M|Où ont eu lieu les premiers Jeux olympiques modernes en 1896 ?|Athènes|Paris|Londres|Olympie
+M|Qui a rénové les Jeux olympiques modernes ?|Pierre de Coubertin|Jules Rimet|Henri Desgrange|Juan Antonio Samaranch
+M|Combien de fois Paris a-t-elle accueilli les Jeux olympiques d'été ?|Trois|Deux|Quatre|Une||2024
+M|Quel était le nom de la mascotte des JO de Paris 2024 ?|Les Phryges|Les Mariannes|Les Coqs|Les Bonnets||2024
+M|Où a été allumée la vasque olympique de Paris 2024 ?|Au jardin des Tuileries|Sur la tour Eiffel|Au Stade de France|Sur l'Arc de triomphe||2024
+M|Qui a allumé la vasque olympique de Paris 2024 ?|Marie-José Pérec et Teddy Riner|Zinédine Zidane et Tony Parker|Amélie Mauresmo et Thierry Henry|Laure Manaudou et Kylian Mbappé||2024
+M|Quel rang la France a-t-elle obtenu au tableau des médailles des JO de Paris 2024 ?|5e|3e|8e|2e||2024
+M|Combien de médailles d'or Teddy Riner a-t-il gagnées aux Jeux olympiques (individuel et équipe) ?|Cinq|Trois|Quatre|Six||2024
+M|Quelle athlète française a été double championne olympique en 1996 sur 200 et 400 m ?|Marie-José Pérec|Christine Arron|Muriel Hurtis|Eunice Barber
+M|Quelle nageuse française a été championne olympique du 400 m nage libre en 2004 ?|Laure Manaudou|Camille Muffat|Charlotte Bonnet|Coralie Balmy
+M|Quel est le surnom de l'équipe de France de handball masculine ?|Les Experts|Les Barjots|Les Costauds|Les Bronzés
+M|Quel est le surnom de l'équipe de France masculine de handball au début des années 1990 ?|Les Barjots|Les Experts|Les Bronzés|Les Costauds
+M|Quel gardien français est considéré comme l'un des meilleurs de l'histoire du handball ?|Thierry Omeyer|Vincent Gérard|Daniel Narcisse|Nikola Karabatic
+M|Quel handballeur français a été élu meilleur joueur du monde trois fois ?|Nikola Karabatic|Daniel Narcisse|Jérôme Fernandez|Luc Abalo
+M|Quel trophée Victor Wembanyama a-t-il remporté en NBA en 2024 ?|Rookie de l'année|MVP de la saison|Meilleur sixième homme|Joueur ayant le plus progressé||2024
+M|Avec quelle équipe Tony Parker a-t-il gagné quatre titres NBA ?|Les San Antonio Spurs|Les Dallas Mavericks|Les Houston Rockets|Les Miami Heat
+M|Quel est le surnom de Victor Wembanyama ?|Wemby|Vic|Le Géant|Big V
+M|Combien mesure environ Victor Wembanyama ?|2,24 m|2,05 m|2,10 m|2,35 m
+M|Quel club a remporté le plus de titres NBA ?|Les Boston Celtics|Les Los Angeles Lakers|Les Chicago Bulls|Les Golden State Warriors||2024
+M|Quel basketteur est réputé pour ses tirs à trois points avec les Golden State Warriors ?|Stephen Curry|Klay Thompson|Draymond Green|Kevin Durant
+M|Combien de titres de champion de France compte le Stade toulousain en rugby ?|Plus de 20|Environ 10|Environ 15|Moins de 10||2025
+M|Quel club a remporté le Top 14 en 2025 ?|Le Stade toulousain|L'Union Bordeaux-Bègles|Le Stade rochelais|Toulon||2025
+M|Quel club a remporté la Coupe des champions de rugby en 2025 ?|L'Union Bordeaux-Bègles|Le Stade toulousain|Le Leinster|Northampton||2025
+M|Quel pays a remporté le Tournoi des Six Nations 2025 ?|La France|L'Irlande|L'Angleterre|L'Écosse||2025
+M|Combien de fois l'Afrique du Sud a-t-elle remporté la Coupe du monde de rugby ?|Quatre|Trois|Deux|Cinq||2023
+M|Quel trophée récompense le vainqueur de la Coupe du monde de rugby ?|La coupe Webb-Ellis|La coupe Stanley|La coupe Calcutta|La coupe Davis
+M|Combien de points vaut une transformation au rugby ?|2|3|1|5
+M|Combien de points vaut un drop au rugby ?|3|2|5|1
+M|Quel est le surnom de l'équipe de Nouvelle-Zélande de rugby ?|Les All Blacks|Les Wallabies|Les Pumas|Les Springboks
+M|Quel est le surnom de l'équipe d'Afrique du Sud de rugby ?|Les Springboks|Les Wallabies|Les Pumas|Les Brave Blossoms
+M|Quel est le surnom de l'équipe d'Argentine de rugby ?|Los Pumas|Los Jaguares|Los Leones|Los Cóndores
+M|Combien de trous compte un parcours de golf standard ?|18|9|12|21
+M|Quel golfeur américain a remporté 15 tournois du Grand Chelem ?|Tiger Woods|Jack Nicklaus|Phil Mickelson|Arnold Palmer
+M|Quel tournoi de golf est célèbre pour sa veste verte ?|Le Masters d'Augusta|L'US Open|L'Open britannique|Le PGA Championship
+M|Quelle compétition masculine de golf oppose l'Europe aux États-Unis tous les deux ans ?|La Ryder Cup|La Presidents Cup|La Coupe Davis|La Laver Cup
+M|Quel boxeur américain disait « Vole comme le papillon, pique comme l'abeille » ?|Mohamed Ali|Mike Tyson|Joe Frazier|George Foreman
+M|Quel combat de 1974 opposa Mohamed Ali à George Foreman à Kinshasa ?|The Rumble in the Jungle|The Thrilla in Manila|The Fight of the Century|The Battle of Zaire
+M|Quel combattant français surnommé « Bon Gamin » a été champion intérimaire des poids lourds de l'UFC ?|Ciryl Gane|Benoît Saint-Denis|Cédric Doumbé|Taylor Lapilus
+M|Combien de rounds dure au maximum un combat de championnat du monde de boxe professionnelle ?|12|10|15|8
+M|Quelle station française a accueilli les Jeux olympiques d'hiver de 1992 ?|Albertville|Grenoble|Chamonix|Courchevel
+M|Quelle ville a accueilli les premiers Jeux olympiques d'hiver en 1924 ?|Chamonix|Saint-Moritz|Oslo|Lake Placid
+M|Quel skieur français a remporté trois médailles d'or aux JO de Grenoble en 1968 ?|Jean-Claude Killy|Guy Périllat|Luc Alphand|Jean-Baptiste Grange
+M|Quel pays domine historiquement le ski de fond et le biathlon aux JO d'hiver ?|La Norvège|La Suède|La Finlande|La Russie
+M|Quel pilote français a remporté quatre titres de champion du monde de F1 ?|Alain Prost|Jean Alesi|René Arnoux|Didier Pironi
+M|Quel pilote brésilien a remporté trois titres en F1 et est mort à Imola en 1994 ?|Ayrton Senna|Nelson Piquet|Emerson Fittipaldi|Rubens Barrichello
+M|Quel pilote français court chez Alpine en 2025 ?|Pierre Gasly|Esteban Ocon|Isack Hadjar|Romain Grosjean||2025
+M|Quel rallye mythique se déroule chaque janvier dans les Alpes-Maritimes et à Monaco ?|Le Rallye Monte-Carlo|Le Tour de Corse|Le Rallye d'Alsace|Le Rallye du Var
+M|Quel pilote français a remporté neuf titres de champion du monde des rallyes ?|Sébastien Loeb|Sébastien Ogier|Didier Auriol|Stéphane Peterhansel
+M|Quel pilote français a remporté le Dakar 14 fois, à moto et en auto ?|Stéphane Peterhansel|Cyril Despres|Hubert Auriol|Sébastien Loeb
+M|Quel navigateur a remporté le Vendée Globe 2024-2025 ?|Charlie Dalin|Yoann Richomme|Thomas Ruyant|Jérémie Beyou||2025
+M|Quel athlète norvégien détient le record du monde du 400 m haies ?|Karsten Warholm|Jakob Ingebrigtsen|Sondre Guttormsen|Filip Ingebrigtsen
+M|Quelle distance sépare la ligne de lancer franc du panier au basket (environ) ?|4,6 m|3 m|6,75 m|5,8 m
+M|Quel pays a remporté le plus de médailles d'or aux JO de Paris 2024 ?|Les États-Unis (à égalité avec la Chine)|La Chine seule|La France|Le Japon||2024
+M|Quel pays a remporté la Coupe d'Afrique des nations 2024, disputée début 2024 en Côte d'Ivoire ?|La Côte d'Ivoire|Le Nigeria|Le Sénégal|Le Maroc||2024

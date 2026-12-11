@@ -1,0 +1,3649 @@
+{
+ "code": "jeux-video",
+ "titre": "Jeux vidéo",
+ "theme": "Jeux vidéo",
+ "icone": "manette",
+ "ordre": 8,
+ "description": "Consoles, héros, licences cultes et histoire du jeu vidéo.",
+ "questions": [
+  {
+   "cle": "jeux-video-0001",
+   "texte": "Quel plombier moustachu est la mascotte de Nintendo ?",
+   "choix": [
+    "Luigi",
+    "Wario",
+    "Mario",
+    "Toad"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0002",
+   "texte": "Comment s'appelle le frère de Mario ?",
+   "choix": [
+    "Wario",
+    "Yoshi",
+    "Toad",
+    "Luigi"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0003",
+   "texte": "Quelle princesse Mario doit-il souvent sauver ?",
+   "choix": [
+    "Zelda",
+    "Daisy",
+    "Peach",
+    "Rosalina"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0004",
+   "texte": "Comment s'appelle le grand méchant tortue de « Super Mario » ?",
+   "choix": [
+    "Ganon",
+    "Bowser",
+    "Wario",
+    "Donkey Kong"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0005",
+   "texte": "Quel dinosaure vert accompagne Mario ?",
+   "choix": [
+    "Rex",
+    "Birdo",
+    "Dino",
+    "Yoshi"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0006",
+   "texte": "Quel champignon fait grandir Mario ?",
+   "choix": [
+    "La Fleur de feu",
+    "L'Étoile",
+    "Le Super Champignon",
+    "Le Champignon 1-Up"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0007",
+   "texte": "Quel héros de Nintendo porte une tunique verte et une épée ?",
+   "choix": [
+    "Zelda",
+    "Ganondorf",
+    "Link",
+    "Pit"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0008",
+   "texte": "Dans quelle série de jeux évolue Link ?",
+   "choix": [
+    "The Legend of Zelda",
+    "Final Fantasy",
+    "Dragon Quest",
+    "Kingdom Hearts"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0009",
+   "texte": "Quel hérisson bleu est la mascotte de Sega ?",
+   "choix": [
+    "Tails",
+    "Knuckles",
+    "Shadow",
+    "Sonic"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0010",
+   "texte": "Comment s'appelle le renard à deux queues ami de Sonic ?",
+   "choix": [
+    "Tails",
+    "Knuckles",
+    "Amy",
+    "Silver"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0011",
+   "texte": "Quel jeu de construction en blocs est le plus vendu de l'histoire ?",
+   "choix": [
+    "Roblox",
+    "Minecraft",
+    "Terraria",
+    "Lego Worlds"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0012",
+   "texte": "Dans « Minecraft », quel monstre vert explose quand il s'approche ?",
+   "choix": [
+    "Le Zombie",
+    "L'Enderman",
+    "Le Creeper",
+    "Le Squelette"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0013",
+   "texte": "Quel jeu de bataille royale met en scène un bus volant et des constructions ?",
+   "choix": [
+    "Fortnite",
+    "PUBG",
+    "Apex Legends",
+    "Call of Duty : Warzone"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0014",
+   "texte": "Quel jeu de Nintendo permet de capturer des créatures dans des Poké Balls ?",
+   "choix": [
+    "Digimon",
+    "Yo-kai Watch",
+    "Monster Hunter",
+    "Pokémon"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0015",
+   "texte": "Quel jeu de tétriminos venu d'URSS consiste à compléter des lignes ?",
+   "choix": [
+    "Puyo Puyo",
+    "Columns",
+    "Tetris",
+    "Dr. Mario"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0016",
+   "texte": "Quel personnage jaune et rond mange des pac-gommes dans un labyrinthe ?",
+   "choix": [
+    "Kirby",
+    "Q*bert",
+    "Pac-Man",
+    "Dig Dug"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0017",
+   "texte": "Quels fantômes poursuivent Pac-Man ?",
+   "choix": [
+    "Boo, Bob, Bill et Ben",
+    "Sam, Tom, Jim et Joe",
+    "Blinky, Pinky, Inky et Clyde",
+    "Red, Blue, Green et Yellow"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0018",
+   "texte": "Quel personnage rose de Nintendo peut aspirer ses ennemis ?",
+   "choix": [
+    "Jigglypuff",
+    "Kirby",
+    "Yoshi",
+    "Peach"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0019",
+   "texte": "Quel gorille de Nintendo lance des tonneaux ?",
+   "choix": [
+    "Diddy Kong",
+    "King K. Rool",
+    "Donkey Kong",
+    "Funky Kong"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0020",
+   "texte": "Quelle console de Nintendo est sortie en 2017 et peut être portable ou de salon ?",
+   "choix": [
+    "La Wii U",
+    "La Nintendo Switch",
+    "La Nintendo 3DS",
+    "La Wii"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0021",
+   "texte": "Quelle console Nintendo est sortie en juin 2025 ?",
+   "choix": [
+    "La Nintendo Switch 2",
+    "La Switch Pro",
+    "La Wii 2",
+    "La Nintendo NX"
+   ],
+   "bonne": 0,
+   "difficulte": "facile",
+   "annee": 2025
+  },
+  {
+   "cle": "jeux-video-0022",
+   "texte": "Quelle entreprise fabrique la PlayStation ?",
+   "choix": [
+    "Microsoft",
+    "Nintendo",
+    "Sony",
+    "Sega"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0023",
+   "texte": "Quelle entreprise fabrique la Xbox ?",
+   "choix": [
+    "Microsoft",
+    "Sony",
+    "Nintendo",
+    "Apple"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0024",
+   "texte": "Quelle console a été lancée par Sony en 2020 ?",
+   "choix": [
+    "La PlayStation 5",
+    "La PlayStation 4",
+    "La PS Vita",
+    "La PlayStation 3"
+   ],
+   "bonne": 0,
+   "difficulte": "facile",
+   "annee": 2020
+  },
+  {
+   "cle": "jeux-video-0025",
+   "texte": "Quel jeu de course de Nintendo met en scène Mario en kart ?",
+   "choix": [
+    "Mario Kart",
+    "Super Mario Run",
+    "Crash Team Racing",
+    "Sonic Racing"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0026",
+   "texte": "Dans « Mario Kart », quelle carapace vise le joueur en tête ?",
+   "choix": [
+    "La carapace verte",
+    "La carapace rouge",
+    "La carapace bleue",
+    "La carapace dorée"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0027",
+   "texte": "Quel jeu de football est publié chaque année par EA Sports, sous le nom « EA Sports FC » ?",
+   "choix": [
+    "PES",
+    "eFootball",
+    "EA Sports FC",
+    "Football Manager"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0028",
+   "texte": "Quel était l'ancien nom de la série « EA Sports FC » ?",
+   "choix": [
+    "PES",
+    "FIFA",
+    "Winning Eleven",
+    "Goal!"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0029",
+   "texte": "Quel jeu de simulation de vie permet de créer des personnages et de gérer leur maison ?",
+   "choix": [
+    "SimCity",
+    "Animal Crossing",
+    "Les Sims",
+    "Stardew Valley"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0030",
+   "texte": "Quel jeu de Nintendo se déroule sur une île peuplée d'animaux, avec Tom Nook ?",
+   "choix": [
+    "Animal Crossing",
+    "Stardew Valley",
+    "Harvest Moon",
+    "Les Sims"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0031",
+   "texte": "Quel jeu de tir multijoueur oppose les « Innocents » et un « Imposteur » dans un vaisseau ?",
+   "choix": [
+    "Among Us",
+    "Fall Guys",
+    "Phasmophobia",
+    "Lethal Company"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0032",
+   "texte": "Quel jeu de 2020 met en scène des personnages en forme de haricot dans des courses d'obstacles ?",
+   "choix": [
+    "Among Us",
+    "Gang Beasts",
+    "Stumble Guys",
+    "Fall Guys"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0033",
+   "texte": "Quel jeu de Rockstar se déroule à Los Santos ?",
+   "choix": [
+    "Red Dead Redemption 2",
+    "Max Payne 3",
+    "GTA V",
+    "Bully"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0034",
+   "texte": "Que signifie « GTA » ?",
+   "choix": [
+    "Great Turbo Action",
+    "Gangster Town Assault",
+    "Grand Theft Auto",
+    "Grand Tour of America"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0035",
+   "texte": "Quel jeu de Rockstar se déroule dans l'État fictif de Leonida, inspiré de la Floride ?",
+   "choix": [
+    "Red Dead Redemption 3",
+    "Bully 2",
+    "Max Payne 4",
+    "GTA VI"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0036",
+   "texte": "Quel jeu de western de Rockstar suit Arthur Morgan ?",
+   "choix": [
+    "GTA V",
+    "Red Dead Redemption 2",
+    "Call of Juarez",
+    "Desperados"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0037",
+   "texte": "Quel personnage de jeu vidéo est une archéologue aventurière ?",
+   "choix": [
+    "Samus Aran",
+    "Jill Valentine",
+    "Lara Croft",
+    "Aloy"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0038",
+   "texte": "Quelle chasseuse de primes en armure est l'héroïne de « Metroid » ?",
+   "choix": [
+    "Lara Croft",
+    "Bayonetta",
+    "Samus Aran",
+    "Chun-Li"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0039",
+   "texte": "Quel jeu de combat oppose Ryu, Ken et Chun-Li ?",
+   "choix": [
+    "Tekken",
+    "Mortal Kombat",
+    "Street Fighter",
+    "King of Fighters"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0040",
+   "texte": "Quel jeu de combat de Nintendo réunit Mario, Link, Pikachu et bien d'autres ?",
+   "choix": [
+    "Mario Party",
+    "Super Smash Bros.",
+    "Nintendo Land",
+    "Brawlhalla"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0041",
+   "texte": "Quel jeu de société numérique de Nintendo se joue avec des mini-jeux sur un plateau ?",
+   "choix": [
+    "Mario Kart",
+    "Wii Sports",
+    "Mario Tennis",
+    "Mario Party"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0042",
+   "texte": "Quel jeu de la Wii faisait jouer au bowling et au tennis avec une manette à détection de mouvement ?",
+   "choix": [
+    "Wii Sports",
+    "Wii Fit",
+    "Wii Party",
+    "Just Dance"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0043",
+   "texte": "Quel jeu de danse d'Ubisoft fait reproduire des chorégraphies ?",
+   "choix": [
+    "Dance Dance Revolution",
+    "SingStar",
+    "Just Dance",
+    "Guitar Hero"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0044",
+   "texte": "Quel éditeur français a créé « Assassin's Creed » et « Rayman » ?",
+   "choix": [
+    "Gameloft",
+    "Quantic Dream",
+    "Focus Entertainment",
+    "Ubisoft"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0045",
+   "texte": "Quel personnage sans bras ni jambes est la mascotte d'Ubisoft ?",
+   "choix": [
+    "Rayman",
+    "Globox",
+    "Barbara",
+    "Murfy"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0046",
+   "texte": "Quels lapins fous apparaissent dans « Rayman » puis dans leur propre série ?",
+   "choix": [
+    "Les Lapins Bourrins",
+    "Les Lapins crétins",
+    "Les Raving Bunnies",
+    "Les Lapins fous"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0047",
+   "texte": "Quelle série de jeux d'Ubisoft fait voyager des assassins à travers l'histoire ?",
+   "choix": [
+    "Prince of Persia",
+    "Far Cry",
+    "Watch Dogs",
+    "Assassin's Creed"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0048",
+   "texte": "Quel jeu de Valve oppose terroristes et antiterroristes ?",
+   "choix": [
+    "Half-Life",
+    "Counter-Strike",
+    "Team Fortress",
+    "Left 4 Dead"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0049",
+   "texte": "Quel jeu de Riot Games oppose deux équipes de cinq champions sur une carte ?",
+   "choix": [
+    "League of Legends",
+    "Dota 2",
+    "Valorant",
+    "Overwatch"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0050",
+   "texte": "Quel jeu de tir de Riot Games mêle tir tactique et pouvoirs d'agents ?",
+   "choix": [
+    "Overwatch",
+    "Valorant",
+    "Apex Legends",
+    "Rainbow Six Siege"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0051",
+   "texte": "Quel jeu d'Epic Games a été lancé en 2017 avec un mode « Battle Royale » gratuit ?",
+   "choix": [
+    "Unreal Tournament",
+    "Paragon",
+    "Fortnite",
+    "Gears of War"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0052",
+   "texte": "Quel jeu de Blizzard se déroule dans l'univers d'Azeroth en ligne ?",
+   "choix": [
+    "Diablo",
+    "StarCraft",
+    "Overwatch",
+    "World of Warcraft"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0053",
+   "texte": "Quel jeu mobile fait aligner des bonbons ?",
+   "choix": [
+    "Candy Crush Saga",
+    "Bejeweled",
+    "Angry Birds",
+    "Cut the Rope"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0054",
+   "texte": "Quel jeu mobile fait lancer des oiseaux sur des cochons ?",
+   "choix": [
+    "Flappy Bird",
+    "Cut the Rope",
+    "Fruit Ninja",
+    "Angry Birds"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0055",
+   "texte": "Quel jeu mobile de 2016 fait chasser des Pokémon dans la vraie vie ?",
+   "choix": [
+    "Pokémon Sleep",
+    "Pokémon GO",
+    "Pokémon Unite",
+    "Pokémon Café"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0056",
+   "texte": "Quel jeu fait courir un personnage sur des rails de métro en fuyant un inspecteur ?",
+   "choix": [
+    "Temple Run",
+    "Jetpack Joyride",
+    "Crossy Road",
+    "Subway Surfers"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0057",
+   "texte": "Quel jeu fait trancher des fruits avec le doigt ?",
+   "choix": [
+    "Cut the Rope",
+    "Fruit Ninja",
+    "Candy Crush",
+    "Bejeweled"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0058",
+   "texte": "Quelle plateforme de jeux permet aux joueurs de créer leurs propres jeux, avec des « Robux » ?",
+   "choix": [
+    "Minecraft",
+    "Roblox",
+    "Steam",
+    "Dreams"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0059",
+   "texte": "Quelle est la plateforme de jeux PC de Valve ?",
+   "choix": [
+    "Origin",
+    "Uplay",
+    "GOG",
+    "Steam"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0060",
+   "texte": "Quelle plateforme de streaming de jeux appartient à Amazon ?",
+   "choix": [
+    "YouTube Gaming",
+    "Kick",
+    "Twitch",
+    "Discord"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0061",
+   "texte": "Quel streamer français a organisé le ZEvent pour des associations ?",
+   "choix": [
+    "ZeratoR",
+    "Squeezie",
+    "Gotaga",
+    "Michou"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0062",
+   "texte": "Quel youtubeur français organise le GP Explorer, une course de F4 entre influenceurs ?",
+   "choix": [
+    "Squeezie",
+    "ZeratoR",
+    "Inoxtag",
+    "Amixem"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0063",
+   "texte": "Quel youtubeur français a gravi l'Everest et en a tiré le film « Kaizen » ?",
+   "choix": [
+    "Inoxtag",
+    "Squeezie",
+    "Michou",
+    "Joyca"
+   ],
+   "bonne": 0,
+   "difficulte": "facile",
+   "annee": 2024
+  },
+  {
+   "cle": "jeux-video-0064",
+   "texte": "Dans quel jeu de Mojang peut-on se rendre dans le Nether ?",
+   "choix": [
+    "Terraria",
+    "Roblox",
+    "Minecraft",
+    "Valheim"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0065",
+   "texte": "Quel genre de jeu est « Tetris » ?",
+   "choix": [
+    "Un jeu de combat",
+    "Un jeu de course",
+    "Un jeu de réflexion",
+    "Un jeu de tir"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0066",
+   "texte": "Que signifie l'expression « Game Over » ?",
+   "choix": [
+    "Niveau suivant",
+    "Pause",
+    "La partie est terminée",
+    "Victoire"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0067",
+   "texte": "Comment appelle-t-on un personnage non joueur ?",
+   "choix": [
+    "Un PJ",
+    "Un boss",
+    "Un avatar",
+    "Un PNJ"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0068",
+   "texte": "Comment appelle-t-on l'ennemi puissant à la fin d'un niveau ?",
+   "choix": [
+    "Le boss",
+    "Le noob",
+    "Le PNJ",
+    "Le spawn"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0069",
+   "texte": "Comment appelle-t-on un joueur débutant dans le jargon ?",
+   "choix": [
+    "Un pro",
+    "Un noob",
+    "Un tryhard",
+    "Un boss"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0070",
+   "texte": "Que gagne-t-on souvent en ramassant un champignon vert dans « Super Mario » ?",
+   "choix": [
+    "De l'invincibilité",
+    "Un tir de feu",
+    "Une vie supplémentaire",
+    "Une étoile"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0071",
+   "texte": "Quel jeu de Nintendo de 1985 a popularisé Mario dans des niveaux à défilement horizontal ?",
+   "choix": [
+    "Donkey Kong",
+    "Mario Bros.",
+    "Super Mario Bros.",
+    "Super Mario World"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0072",
+   "texte": "Quelle console de Nintendo de 1989 était portable avec un écran vert ?",
+   "choix": [
+    "La Game Boy",
+    "La Game Gear",
+    "La Lynx",
+    "La DS"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0073",
+   "texte": "Quel jeu était fourni avec la Game Boy en Occident ?",
+   "choix": [
+    "Super Mario Land",
+    "Pokémon Rouge",
+    "Tetris",
+    "Kirby"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0074",
+   "texte": "Quelle console portable de Nintendo avait deux écrans dont un tactile ?",
+   "choix": [
+    "La Nintendo DS",
+    "La Game Boy Advance",
+    "La PSP",
+    "La Switch Lite"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0075",
+   "texte": "Quel jeu de Nintendo fait travailler son cerveau avec le Dr Kawashima ?",
+   "choix": [
+    "Programme d'entraînement cérébral",
+    "Big Brain Academy",
+    "Professeur Layton",
+    "WarioWare"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0076",
+   "texte": "Quel professeur résout des énigmes avec son apprenti Luke ?",
+   "choix": [
+    "Le professeur Layton",
+    "Le professeur Chen",
+    "Le docteur Eggman",
+    "Le professeur Kawashima"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0077",
+   "texte": "Quel docteur moustachu est l'ennemi de Sonic ?",
+   "choix": [
+    "Le Dr Wily",
+    "Le Dr Neo Cortex",
+    "Le Dr Light",
+    "Le Dr Eggman (Robotnik)"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0078",
+   "texte": "Quel marsupial orange est le héros d'une série de plates-formes de Naughty Dog ?",
+   "choix": [
+    "Spyro",
+    "Crash Bandicoot",
+    "Ratchet",
+    "Jak"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0079",
+   "texte": "Quel petit dragon violet est le héros d'une série de jeux PlayStation ?",
+   "choix": [
+    "Charizard",
+    "Spyro",
+    "Puff",
+    "Drago"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0080",
+   "texte": "Quel robot bleu de Capcom combat le Dr Wily ?",
+   "choix": [
+    "Astro Boy",
+    "Mega Man",
+    "Bomberman",
+    "Zero"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0081",
+   "texte": "Quel personnage pose des bombes dans des labyrinthes ?",
+   "choix": [
+    "Mega Man",
+    "Dig Dug",
+    "Bomberman",
+    "Lode Runner"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0082",
+   "texte": "Quel est le nom de la princesse de la série « The Legend of Zelda » ?",
+   "choix": [
+    "Peach",
+    "Daisy",
+    "Zelda",
+    "Rosalina"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0083",
+   "texte": "Quel méchant affronte Link dans la plupart des « Zelda » ?",
+   "choix": [
+    "Bowser",
+    "Ridley",
+    "Dark Link",
+    "Ganon (Ganondorf)"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0084",
+   "texte": "Quel jeu de Nintendo est sorti en 2023 et fait suite à « Breath of the Wild » ?",
+   "choix": [
+    "Skyward Sword",
+    "Echoes of Wisdom",
+    "Majora's Mask",
+    "Tears of the Kingdom"
+   ],
+   "bonne": 3,
+   "difficulte": "facile",
+   "annee": 2023
+  },
+  {
+   "cle": "jeux-video-0085",
+   "texte": "Quelle héroïne joue-t-on pour la première fois dans « Zelda : Echoes of Wisdom » (2024) ?",
+   "choix": [
+    "Impa",
+    "Midna",
+    "Tetra",
+    "Zelda"
+   ],
+   "bonne": 3,
+   "difficulte": "facile",
+   "annee": 2024
+  },
+  {
+   "cle": "jeux-video-0086",
+   "texte": "Quel jeu de 2017 suit Mario accompagné d'une casquette vivante nommée Cappy ?",
+   "choix": [
+    "Super Mario Galaxy",
+    "Super Mario Sunshine",
+    "Super Mario Odyssey",
+    "Super Mario 3D World"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0087",
+   "texte": "Quel jeu de Nintendo met en scène des encres colorées et des calmars ?",
+   "choix": [
+    "Inkopolis",
+    "Squid Wars",
+    "Splatoon",
+    "Paint Party"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0088",
+   "texte": "Quel film de 2023 adapte Mario au cinéma ?",
+   "choix": [
+    "Mario Odyssey",
+    "Le Monde de Mario",
+    "Mario Kart le film",
+    "Super Mario Bros. le film"
+   ],
+   "bonne": 3,
+   "difficulte": "facile",
+   "annee": 2023
+  },
+  {
+   "cle": "jeux-video-0089",
+   "texte": "Quel film de 2025 adapte le jeu « Minecraft » au cinéma, avec Jack Black ?",
+   "choix": [
+    "Minecraft : l'Aventure",
+    "Le Monde de Minecraft",
+    "Creeper",
+    "Minecraft, le film"
+   ],
+   "bonne": 3,
+   "difficulte": "facile",
+   "annee": 2025
+  },
+  {
+   "cle": "jeux-video-0090",
+   "texte": "Quel acteur double Bowser en anglais dans « Super Mario Bros. le film » ?",
+   "choix": [
+    "Chris Pratt",
+    "Seth Rogen",
+    "Keegan-Michael Key",
+    "Jack Black"
+   ],
+   "bonne": 3,
+   "difficulte": "facile",
+   "annee": 2023
+  },
+  {
+   "cle": "jeux-video-0091",
+   "texte": "Quel jeu de course de voitures de Sony est sous-titré « The Real Driving Simulator » ?",
+   "choix": [
+    "Forza Motorsport",
+    "Need for Speed",
+    "Project Cars",
+    "Gran Turismo"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0092",
+   "texte": "Quel jeu de course de Microsoft se déroule en monde ouvert dans des festivals automobiles ?",
+   "choix": [
+    "Gran Turismo",
+    "Forza Horizon",
+    "The Crew",
+    "Burnout"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0093",
+   "texte": "Quelle série d'Activision se jouait avec une manette en forme de guitare, à partir de 2005 ?",
+   "choix": [
+    "SingStar",
+    "Guitar Hero",
+    "Just Dance",
+    "Buzz!"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0094",
+   "texte": "Quel jeu de karaoké de Sony se jouait avec des micros ?",
+   "choix": [
+    "Just Dance",
+    "Guitar Hero",
+    "Lips",
+    "SingStar"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0095",
+   "texte": "Quelle série de jeux de tir militaire d'Activision est l'une des plus vendues ?",
+   "choix": [
+    "Battlefield",
+    "Medal of Honor",
+    "Call of Duty",
+    "Halo"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0096",
+   "texte": "Quel soldat en armure verte, le Master Chief, est le héros de la série ?",
+   "choix": [
+    "Halo",
+    "Gears of War",
+    "Destiny",
+    "Doom"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0097",
+   "texte": "Dans quel jeu de Nintendo des petites créatures colorées, les Pikmin, aident un capitaine ?",
+   "choix": [
+    "Kirby",
+    "Yoshi's Island",
+    "Pikmin",
+    "Chibi-Robo"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0098",
+   "texte": "Quel jeu de plates-formes d'escalade met en scène une jeune femme nommée Madeline ?",
+   "choix": [
+    "Celeste",
+    "Hollow Knight",
+    "Ori",
+    "Cuphead"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0099",
+   "texte": "Quel jeu en style dessin animé des années 1930 oppose deux tasses à des boss ?",
+   "choix": [
+    "Hollow Knight",
+    "Rayman Legends",
+    "Cuphead",
+    "Enter the Gungeon"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0100",
+   "texte": "Quel jeu de ferme de 2016 permet de cultiver et de vivre à Pelican Town ?",
+   "choix": [
+    "Harvest Moon",
+    "Stardew Valley",
+    "Animal Crossing",
+    "Farming Simulator"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "jeux-video-0101",
+   "texte": "En quelle année est sortie la première console NES (Famicom) au Japon ?",
+   "choix": [
+    "1985",
+    "1983",
+    "1980",
+    "1988"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0102",
+   "texte": "Quelle entreprise japonaise fabriquait à l'origine des cartes à jouer avant les jeux vidéo ?",
+   "choix": [
+    "Sega",
+    "Nintendo",
+    "Sony",
+    "Capcom"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0103",
+   "texte": "Quel jeu de 1972 est considéré comme le premier grand succès commercial des jeux vidéo ?",
+   "choix": [
+    "Pong",
+    "Space Invaders",
+    "Pac-Man",
+    "Asteroids"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0104",
+   "texte": "Quelle entreprise a créé « Pong » ?",
+   "choix": [
+    "Nintendo",
+    "Atari",
+    "Magnavox",
+    "Sega"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0105",
+   "texte": "Quel jeu d'arcade de 1978 faisait tirer sur des envahisseurs extraterrestres ?",
+   "choix": [
+    "Space Invaders",
+    "Galaga",
+    "Asteroids",
+    "Defender"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0106",
+   "texte": "Quel était le métier de Mario dans « Donkey Kong » (1981) ?",
+   "choix": [
+    "Charpentier",
+    "Plombier",
+    "Électricien",
+    "Maçon"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0107",
+   "texte": "Sous quel nom Mario est-il apparu dans « Donkey Kong » ?",
+   "choix": [
+    "Mr. Video",
+    "Jumpman",
+    "Super Man",
+    "Ossan"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0108",
+   "texte": "Quel créateur japonais a inventé Mario et Zelda ?",
+   "choix": [
+    "Hideo Kojima",
+    "Satoru Iwata",
+    "Shigeru Miyamoto",
+    "Yuji Naka"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0109",
+   "texte": "Quel créateur japonais est à l'origine de « Metal Gear Solid » ?",
+   "choix": [
+    "Shigeru Miyamoto",
+    "Hironobu Sakaguchi",
+    "Hideo Kojima",
+    "Shinji Mikami"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0110",
+   "texte": "Quel jeu de Hideo Kojima de 2019 met en scène un livreur interprété par Norman Reedus ?",
+   "choix": [
+    "Metal Gear Solid V",
+    "Death Stranding",
+    "P.T.",
+    "Silent Hills"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0111",
+   "texte": "Quelle série japonaise de jeux de rôle a pour monstre emblématique un Gluant (Slime) ?",
+   "choix": [
+    "Final Fantasy",
+    "Pokémon",
+    "Dragon Quest",
+    "Tales of"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0112",
+   "texte": "Quel oiseau jaune sert de monture dans « Final Fantasy » ?",
+   "choix": [
+    "Le Moogle",
+    "Le Chocobo",
+    "Le Cactuar",
+    "Le Tonberry"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0113",
+   "texte": "Quel est le nom du héros de « Final Fantasy VII » ?",
+   "choix": [
+    "Squall Leonhart",
+    "Cloud Strife",
+    "Tidus",
+    "Zidane"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0114",
+   "texte": "Quel personnage de « Final Fantasy VII » meurt dans une scène célèbre ?",
+   "choix": [
+    "Tifa",
+    "Yuffie",
+    "Aerith",
+    "Barret"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0115",
+   "texte": "Quel est le méchant aux cheveux argentés de « Final Fantasy VII » ?",
+   "choix": [
+    "Kefka",
+    "Seymour",
+    "Ultimecia",
+    "Sephiroth"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0116",
+   "texte": "Quel est le nom de l'épée de Link qui repousse le mal ?",
+   "choix": [
+    "L'Épée de Kokiri",
+    "L'Épée de légende",
+    "L'Épée de Biggoron",
+    "L'Épée des Dieux"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0117",
+   "texte": "Quel est le nom du royaume de « The Legend of Zelda » ?",
+   "choix": [
+    "Termina",
+    "Hyrule",
+    "Koholint",
+    "Lorule"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0118",
+   "texte": "Quelle forme a le symbole de puissance de « Zelda » ?",
+   "choix": [
+    "Une étoile",
+    "Un cercle",
+    "Trois triangles (la Triforce)",
+    "Une épée"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0119",
+   "texte": "Quelle console de Sega est sortie en 1988 au Japon (Mega Drive) ?",
+   "choix": [
+    "La Saturn",
+    "La Dreamcast",
+    "La Master System",
+    "La Mega Drive"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0120",
+   "texte": "Quelle a été la dernière console de salon de Sega ?",
+   "choix": [
+    "La Saturn",
+    "La Mega Drive",
+    "La Game Gear",
+    "La Dreamcast"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0121",
+   "texte": "Quel jeu est le plus vendu de l'histoire ?",
+   "choix": [
+    "GTA V",
+    "Minecraft",
+    "Tetris",
+    "Wii Sports"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "jeux-video-0122",
+   "texte": "Quel jeu « Zelda » de 1998 sur Nintendo 64 est souvent cité parmi les meilleurs jeux ?",
+   "choix": [
+    "Ocarina of Time",
+    "Majora's Mask",
+    "A Link to the Past",
+    "Twilight Princess"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0123",
+   "texte": "Quel jeu « Mario » de 1996 a lancé le héros en 3D ?",
+   "choix": [
+    "Super Mario Sunshine",
+    "Super Mario 64",
+    "Super Mario Galaxy",
+    "Super Mario Odyssey"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0124",
+   "texte": "Quel jeu de 2017 a reçu le titre de jeu de l'année aux Game Awards ?",
+   "choix": [
+    "Super Mario Odyssey",
+    "Horizon Zero Dawn",
+    "The Legend of Zelda : Breath of the Wild",
+    "PlayerUnknown's Battlegrounds"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2017
+  },
+  {
+   "cle": "jeux-video-0125",
+   "texte": "Quel jeu a reçu le titre de jeu de l'année aux Game Awards 2023 ?",
+   "choix": [
+    "Tears of the Kingdom",
+    "Alan Wake 2",
+    "Baldur's Gate 3",
+    "Spider-Man 2"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2023
+  },
+  {
+   "cle": "jeux-video-0126",
+   "texte": "Quel jeu a remporté le titre de jeu de l'année aux Game Awards 2024 ?",
+   "choix": [
+    "Final Fantasy VII Rebirth",
+    "Elden Ring : Shadow of the Erdtree",
+    "Black Myth : Wukong",
+    "Astro Bot"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "jeux-video-0127",
+   "texte": "Quel jeu français a été sacré jeu de l'année aux Game Awards 2025 ?",
+   "choix": [
+    "Hades II",
+    "Hollow Knight : Silksong",
+    "Death Stranding 2",
+    "Clair Obscur : Expedition 33"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "jeux-video-0128",
+   "texte": "Quel studio montpelliérain a créé « Clair Obscur : Expedition 33 » ?",
+   "choix": [
+    "Ubisoft Montpellier",
+    "Quantic Dream",
+    "Dontnod",
+    "Sandfall Interactive"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "jeux-video-0129",
+   "texte": "Quel jeu de FromSoftware de 2022 se déroule dans l'Entre-terre ?",
+   "choix": [
+    "Dark Souls III",
+    "Elden Ring",
+    "Sekiro",
+    "Bloodborne"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2022
+  },
+  {
+   "cle": "jeux-video-0130",
+   "texte": "Quel auteur de fantasy a collaboré à l'univers d'« Elden Ring » ?",
+   "choix": [
+    "Brandon Sanderson",
+    "Neil Gaiman",
+    "George R. R. Martin",
+    "Patrick Rothfuss"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2022
+  },
+  {
+   "cle": "jeux-video-0131",
+   "texte": "Quel studio japonais a créé « Dark Souls » ?",
+   "choix": [
+    "FromSoftware",
+    "Capcom",
+    "PlatinumGames",
+    "Team Ninja"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0132",
+   "texte": "Quel jeu de 2018 suit Kratos et son fils Atreus dans la mythologie nordique ?",
+   "choix": [
+    "God of War",
+    "Hellblade",
+    "Assassin's Creed Valhalla",
+    "Ragnarok Online"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2018
+  },
+  {
+   "cle": "jeux-video-0133",
+   "texte": "Dans quelle mythologie se déroulaient les premiers « God of War » ?",
+   "choix": [
+    "Nordique",
+    "Grecque",
+    "Égyptienne",
+    "Japonaise"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0134",
+   "texte": "Quel jeu de Naughty Dog suit Joel et Ellie dans un monde post-apocalyptique ?",
+   "choix": [
+    "Uncharted",
+    "The Last of Us",
+    "Days Gone",
+    "Death Stranding"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0135",
+   "texte": "Quel champignon cause l'épidémie dans « The Last of Us » ?",
+   "choix": [
+    "L'Amanite",
+    "Le Mycélium X",
+    "Le Cordyceps",
+    "Le Penicillium"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0136",
+   "texte": "Quel aventurier est le héros de la série « Uncharted » ?",
+   "choix": [
+    "Lara Croft",
+    "Nathan Drake",
+    "Indiana Jones",
+    "Elena Fisher"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0137",
+   "texte": "Quel jeu d'horreur de Capcom a popularisé le « survival horror » en 1996 ?",
+   "choix": [
+    "Silent Hill",
+    "Alone in the Dark",
+    "Resident Evil",
+    "Dino Crisis"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0138",
+   "texte": "Quel jeu français de 1992 est considéré comme l'ancêtre du survival horror en 3D ?",
+   "choix": [
+    "Resident Evil",
+    "Alone in the Dark",
+    "Another World",
+    "Flashback"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0139",
+   "texte": "Quel jeu d'Éric Chahi (1991) est un classique du jeu vidéo français ?",
+   "choix": [
+    "Flashback",
+    "Another World",
+    "Rayman",
+    "Little Big Adventure"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0140",
+   "texte": "Quel jeu de Quantic Dream fait suivre des androïdes à Détroit ?",
+   "choix": [
+    "Heavy Rain",
+    "Beyond : Two Souls",
+    "Fahrenheit",
+    "Detroit : Become Human"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0141",
+   "texte": "Quel studio parisien a créé « Heavy Rain » et « Detroit : Become Human » ?",
+   "choix": [
+    "Dontnod",
+    "Quantic Dream",
+    "Arkane",
+    "Ubisoft Paris"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0142",
+   "texte": "Quel jeu de Dontnod suit Max, une adolescente qui peut remonter le temps ?",
+   "choix": [
+    "Remember Me",
+    "Life is Strange",
+    "Vampyr",
+    "Tell Me Why"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0143",
+   "texte": "Quelle ville sert de cadre à « Assassin's Creed Unity » ?",
+   "choix": [
+    "Londres victorienne",
+    "Venise de la Renaissance",
+    "Paris pendant la Révolution",
+    "Le Caire antique"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0144",
+   "texte": "Quel est le nom de l'assassin italien de « Assassin's Creed II » ?",
+   "choix": [
+    "Altaïr",
+    "Connor",
+    "Arno Dorian",
+    "Ezio Auditore"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0145",
+   "texte": "Quel pays sert de cadre à « Assassin's Creed Shadows » (2025) ?",
+   "choix": [
+    "La Chine impériale",
+    "La Corée",
+    "L'Inde moghole",
+    "Le Japon féodal"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "jeux-video-0146",
+   "texte": "Quel jeu de 2015 de CD Projekt suit le sorceleur Geralt ?",
+   "choix": [
+    "Dragon Age : Inquisition",
+    "Skyrim",
+    "Kingdom Come",
+    "The Witcher 3 : Wild Hunt"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0147",
+   "texte": "De quel pays vient le studio CD Projekt Red ?",
+   "choix": [
+    "L'Allemagne",
+    "La République tchèque",
+    "L'Ukraine",
+    "La Pologne"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0148",
+   "texte": "Dans quelle ville fictive se déroule « Cyberpunk 2077 » ?",
+   "choix": [
+    "Night City",
+    "Neo Tokyo",
+    "Rapture",
+    "Columbia"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0149",
+   "texte": "Quel acteur américain incarne Johnny Silverhand dans « Cyberpunk 2077 » ?",
+   "choix": [
+    "Idris Elba",
+    "Norman Reedus",
+    "Mads Mikkelsen",
+    "Keanu Reeves"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0150",
+   "texte": "Quelle ville sous-marine sert de cadre à « BioShock » ?",
+   "choix": [
+    "Rapture",
+    "Columbia",
+    "Atlantis",
+    "Aquaria"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0151",
+   "texte": "Quel jeu de Bethesda se déroule dans la province de Bordeciel ?",
+   "choix": [
+    "Oblivion",
+    "Morrowind",
+    "Fallout 4",
+    "Skyrim"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0152",
+   "texte": "Quel jeu de Bethesda de 2023 se déroule dans l'espace ?",
+   "choix": [
+    "No Man's Sky",
+    "Outer Wilds",
+    "Starfield",
+    "Elite Dangerous"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2023
+  },
+  {
+   "cle": "jeux-video-0153",
+   "texte": "Quel jeu de Valve fait tirer des portails pour résoudre des énigmes ?",
+   "choix": [
+    "Half-Life",
+    "The Talos Principle",
+    "Portal",
+    "Antichamber"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0154",
+   "texte": "Quel mensonge célèbre répète l'intelligence artificielle de « Portal » ?",
+   "choix": [
+    "Le café est gratuit",
+    "La sortie est proche",
+    "Tout va bien",
+    "Le gâteau est un mensonge"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0155",
+   "texte": "Quel est le nom du physicien muet de « Half-Life » ?",
+   "choix": [
+    "Alyx Vance",
+    "Gordon Freeman",
+    "Barney Calhoun",
+    "G-Man"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0156",
+   "texte": "Quel jeu de stratégie de Blizzard oppose Terrans, Zergs et Protoss ?",
+   "choix": [
+    "Warcraft III",
+    "Command & Conquer",
+    "StarCraft",
+    "Age of Empires"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0157",
+   "texte": "Quelle série de jeux de stratégie fait bâtir une civilisation de la préhistoire au futur ?",
+   "choix": [
+    "Age of Empires",
+    "Civilization",
+    "Total War",
+    "Anno"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0158",
+   "texte": "Quel jeu de stratégie de Microsoft fait passer les civilisations de l'âge de pierre au Moyen Âge ?",
+   "choix": [
+    "Age of Empires",
+    "Civilization",
+    "Rise of Nations",
+    "Empire Earth"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0159",
+   "texte": "Quelle série de jeux de gestion fait bâtir une ville, avec ses impôts et ses catastrophes ?",
+   "choix": [
+    "SimCity",
+    "Les Sims",
+    "Anno",
+    "Tropico"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0160",
+   "texte": "Quel jeu fait gérer un parc d'attractions avec ses montagnes russes ?",
+   "choix": [
+    "Theme Hospital",
+    "RollerCoaster Tycoon",
+    "SimCity",
+    "Zoo Tycoon"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0161",
+   "texte": "Quel jeu indépendant de 2011 est un jeu d'action-aventure en 2D avec un monde à creuser et à construire ?",
+   "choix": [
+    "Starbound",
+    "Minecraft",
+    "Terraria",
+    "Spelunky"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0162",
+   "texte": "Quel jeu de Supergiant Games (2020) se déroule dans les Enfers grecs avec Zagreus ?",
+   "choix": [
+    "Hades",
+    "Bastion",
+    "Transistor",
+    "Pyre"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2020
+  },
+  {
+   "cle": "jeux-video-0163",
+   "texte": "Quel jeu de 2017 suit un chevalier insecte dans le royaume d'Hallownest ?",
+   "choix": [
+    "Ori and the Blind Forest",
+    "Dead Cells",
+    "Hollow Knight",
+    "Blasphemous"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0164",
+   "texte": "Quelle suite très attendue de « Hollow Knight » est enfin sortie en septembre 2025 ?",
+   "choix": [
+    "Silksong",
+    "Hallownest",
+    "Bloodmoon",
+    "Hornet's Quest"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "jeux-video-0165",
+   "texte": "Quel jeu de rôle de Larian Studios (2023) adapte l'univers de « Donjons et Dragons » ?",
+   "choix": [
+    "Divinity : Original Sin 2",
+    "Neverwinter Nights",
+    "Baldur's Gate 3",
+    "Pillars of Eternity"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2023
+  },
+  {
+   "cle": "jeux-video-0166",
+   "texte": "Quel jeu de 2020 a été très populaire pendant le confinement pour créer son île ?",
+   "choix": [
+    "Stardew Valley",
+    "Animal Crossing : New Horizons",
+    "Minecraft Dungeons",
+    "Fall Guys"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2020
+  },
+  {
+   "cle": "jeux-video-0167",
+   "texte": "Quel personnage chien est l'assistante du maire dans « Animal Crossing » ?",
+   "choix": [
+    "Tom Nook",
+    "Kéké Laglisse",
+    "Marie",
+    "Thibou"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0168",
+   "texte": "Quel jeu de Sony de 2024 a pour héros un petit robot blanc et bleu ?",
+   "choix": [
+    "Ratchet et Clank",
+    "Sackboy",
+    "Knack",
+    "Astro Bot"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "jeux-video-0169",
+   "texte": "Quel est le nom de la région de départ de « Pokémon Rouge et Bleu » ?",
+   "choix": [
+    "Kanto",
+    "Johto",
+    "Hoenn",
+    "Sinnoh"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0170",
+   "texte": "Quel jeu Pokémon de 2025 se déroule à Illumis, inspirée de Paris ?",
+   "choix": [
+    "Pokémon Écarlate",
+    "Pokémon X",
+    "Pokémon Paris",
+    "Légendes Pokémon : Z-A"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "jeux-video-0171",
+   "texte": "Quelle région Pokémon est inspirée de la France ?",
+   "choix": [
+    "Galar",
+    "Paldea",
+    "Kalos",
+    "Unys"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0172",
+   "texte": "Quel est l'ennemi juré de Crash Bandicoot ?",
+   "choix": [
+    "Le Dr Neo Cortex",
+    "Le Dr Eggman",
+    "Le Dr Wily",
+    "Le Dr Light"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0173",
+   "texte": "Quel duo de Sony met en scène un Lombax et un petit robot ?",
+   "choix": [
+    "Jak et Daxter",
+    "Sly Cooper",
+    "Ratchet et Clank",
+    "Sackboy"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0174",
+   "texte": "Quel jeu de Sony met en scène Sackboy dans un monde à créer soi-même ?",
+   "choix": [
+    "Dreams",
+    "LittleBigPlanet",
+    "Astro Bot",
+    "Tearaway"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0175",
+   "texte": "Quel jeu de tir de 1993 d'id Software a popularisé le genre du FPS ?",
+   "choix": [
+    "Wolfenstein 3D",
+    "Quake",
+    "Duke Nukem 3D",
+    "Doom"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0176",
+   "texte": "Que signifie l'acronyme « FPS » pour un genre de jeu ?",
+   "choix": [
+    "Fast Play System",
+    "Free Player Simulation",
+    "First-Person Shooter",
+    "Fight Per Second"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0177",
+   "texte": "Que signifie « MMORPG » ?",
+   "choix": [
+    "Jeu de tir mobile",
+    "Jeu de rôle en ligne massivement multijoueur",
+    "Jeu de course en réseau",
+    "Jeu de gestion multijoueur"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0178",
+   "texte": "Quel est le nom de la célèbre compétition annuelle de « League of Legends » ?",
+   "choix": [
+    "Les Worlds",
+    "La Major",
+    "The International",
+    "La Coupe du monde LoL"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0179",
+   "texte": "Quel joueur coréen est considéré comme le plus grand joueur de « League of Legends » ?",
+   "choix": [
+    "Faker",
+    "Caps",
+    "Uzi",
+    "Rekkles"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0180",
+   "texte": "Quelle structure française d'e-sport a été fondée par Kameto ?",
+   "choix": [
+    "Team Vitality",
+    "Gentle Mates",
+    "Karmine Corp",
+    "Solary"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0181",
+   "texte": "Quel jeu de football a été rebaptisé « eFootball » par Konami ?",
+   "choix": [
+    "FIFA",
+    "PES (Pro Evolution Soccer)",
+    "Winning Eleven Pro",
+    "Football Manager"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0182",
+   "texte": "Quel accessoire de la Wii a été vendu avec « Wii Fit » ?",
+   "choix": [
+    "Le Wii Zapper",
+    "Le Wii Wheel",
+    "La Wii Balance Board",
+    "Le Nunchuk"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0183",
+   "texte": "Quel jeu Nintendo de 2025 accompagne le lancement de la Switch 2 avec des courses à 24 joueurs ?",
+   "choix": [
+    "Mario Kart World",
+    "Mario Kart 9",
+    "Mario Kart Live",
+    "Mario Kart 8 Deluxe"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "jeux-video-0184",
+   "texte": "Quel est le nom de la manette de la Wii ?",
+   "choix": [
+    "La Joy-Con",
+    "La DualShock",
+    "La Wiimote",
+    "Le Wii Pad"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0185",
+   "texte": "Comment s'appellent les manettes détachables de la Nintendo Switch ?",
+   "choix": [
+    "Les Wiimote",
+    "Les DualSense",
+    "Les Joy-Con",
+    "Les Nunchuk"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0186",
+   "texte": "Quel est le nom de la manette de la PlayStation 5 ?",
+   "choix": [
+    "La DualShock 4",
+    "La Sixaxis",
+    "La DualSense",
+    "La Joy-Con"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0187",
+   "texte": "Quels quatre symboles figurent sur les boutons des manettes PlayStation ?",
+   "choix": [
+    "A, B, X, Y",
+    "Triangle, rond, croix, carré",
+    "Étoile, cercle, croix, carré",
+    "Haut, bas, gauche, droite"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0188",
+   "texte": "Quel jeu culte de 1984 a été créé par le Soviétique Alexeï Pajitnov ?",
+   "choix": [
+    "Tetris",
+    "Arkanoid",
+    "Lemmings",
+    "Boulder Dash"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0189",
+   "texte": "Quel jeu de 1991 fait guider des petites créatures aux cheveux verts ?",
+   "choix": [
+    "Pikmin",
+    "Worms",
+    "Lemmings",
+    "The Humans"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0190",
+   "texte": "Quel jeu de stratégie fait s'affronter des vers de terre armés ?",
+   "choix": [
+    "Lemmings",
+    "Worms",
+    "Liero",
+    "Cannon Fodder"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0191",
+   "texte": "Quel jeu de Mojang a été racheté par Microsoft en 2014 ?",
+   "choix": [
+    "Terraria",
+    "Roblox",
+    "Scrolls",
+    "Minecraft"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2014
+  },
+  {
+   "cle": "jeux-video-0192",
+   "texte": "Quel éditeur a été racheté par Microsoft en 2023 pour près de 69 milliards de dollars ?",
+   "choix": [
+    "Activision Blizzard",
+    "Electronic Arts",
+    "Ubisoft",
+    "Take-Two"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2023
+  },
+  {
+   "cle": "jeux-video-0193",
+   "texte": "Quel salon du jeu vidéo se tient chaque année à Cologne ?",
+   "choix": [
+    "La Gamescom",
+    "L'E3",
+    "Le Tokyo Game Show",
+    "La Paris Games Week"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0194",
+   "texte": "Combien de récompenses « Clair Obscur : Expedition 33 » a-t-il remportées aux Game Awards 2025, un record ?",
+   "choix": [
+    "Cinq",
+    "Sept",
+    "Neuf",
+    "Douze"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "jeux-video-0195",
+   "texte": "Quel jeu de rôle de 2024 adapte la légende chinoise du Roi Singe ?",
+   "choix": [
+    "Wo Long",
+    "Genshin Impact",
+    "Sifu",
+    "Black Myth : Wukong"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "jeux-video-0196",
+   "texte": "Quel jeu de rôle gratuit de miHoYo se déroule dans le monde de Teyvat ?",
+   "choix": [
+    "Honkai : Star Rail",
+    "Tower of Fantasy",
+    "Wuthering Waves",
+    "Genshin Impact"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0197",
+   "texte": "Quel jeu de tir en équipe de Blizzard est sorti en 2016 avec des héros aux pouvoirs variés ?",
+   "choix": [
+    "Paladins",
+    "Team Fortress 2",
+    "Overwatch",
+    "Battleborn"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0198",
+   "texte": "Quel jeu de combat d'arts martiaux de Bandai Namco met en scène la famille Mishima ?",
+   "choix": [
+    "Soulcalibur",
+    "Dead or Alive",
+    "Tekken",
+    "Virtua Fighter"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0199",
+   "texte": "Quel jeu de combat est célèbre pour ses « Fatalities » ?",
+   "choix": [
+    "Street Fighter",
+    "Mortal Kombat",
+    "Tekken",
+    "Killer Instinct"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0200",
+   "texte": "Quel jeu mobile de Supercell fait s'affronter des cartes de troupes pour détruire des tours ?",
+   "choix": [
+    "Brawl Stars",
+    "Hay Day",
+    "Clash Royale",
+    "Boom Beach"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "jeux-video-0201",
+   "texte": "Quel est considéré comme l'un des tout premiers jeux vidéo, créé en 1958 sur un oscilloscope ?",
+   "choix": [
+    "Tennis for Two",
+    "Spacewar!",
+    "Pong",
+    "OXO"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0202",
+   "texte": "Quel jeu de 1962 créé au MIT est l'un des premiers jeux sur ordinateur ?",
+   "choix": [
+    "Tennis for Two",
+    "Adventure",
+    "Spacewar!",
+    "Colossal Cave"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0203",
+   "texte": "Quelle première console de salon commerciale a été lancée en 1972 ?",
+   "choix": [
+    "L'Atari 2600",
+    "La Magnavox Odyssey",
+    "La Coleco Telstar",
+    "La Fairchild Channel F"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0204",
+   "texte": "Quel ingénieur est surnommé « le père du jeu vidéo » pour l'Odyssey ?",
+   "choix": [
+    "Ralph Baer",
+    "Nolan Bushnell",
+    "Gunpei Yokoi",
+    "Al Alcorn"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0205",
+   "texte": "Qui a fondé Atari en 1972 ?",
+   "choix": [
+    "Steve Jobs et Steve Wozniak",
+    "Ralph Baer",
+    "Gunpei Yokoi",
+    "Nolan Bushnell et Ted Dabney"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0206",
+   "texte": "Quel jeu a été enterré en masse dans le désert du Nouveau-Mexique après le krach de 1983 ?",
+   "choix": [
+    "Pac-Man",
+    "E.T. l'extra-terrestre",
+    "Pong",
+    "Pitfall!"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0207",
+   "texte": "Quel jeu d'Atari 2600 contient l'un des premiers « easter eggs » connus ?",
+   "choix": [
+    "Pitfall!",
+    "Asteroids",
+    "Combat",
+    "Adventure"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0208",
+   "texte": "Quel ingénieur de Nintendo a créé la Game Boy ?",
+   "choix": [
+    "Shigeru Miyamoto",
+    "Gunpei Yokoi",
+    "Satoru Iwata",
+    "Masayuki Uemura"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0209",
+   "texte": "Quel président de Nintendo, décédé en 2015, disait « Dans mon esprit, je suis un joueur » ?",
+   "choix": [
+    "Hiroshi Yamauchi",
+    "Tatsumi Kimishima",
+    "Shuntaro Furukawa",
+    "Satoru Iwata"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0210",
+   "texte": "Quel était le nom de code de la Nintendo Wii ?",
+   "choix": [
+    "Dolphin",
+    "Project Reality",
+    "NX",
+    "Revolution"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0211",
+   "texte": "Quel était le nom de code de la Nintendo Switch ?",
+   "choix": [
+    "Revolution",
+    "NX",
+    "Dolphin",
+    "Project Café"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0212",
+   "texte": "Quel était le nom de code de la Nintendo 64 ?",
+   "choix": [
+    "Dolphin",
+    "Revolution",
+    "Project Reality",
+    "Ultra Famicom"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0213",
+   "texte": "Quel accessoire de la Nintendo 64 faisait vibrer la manette ?",
+   "choix": [
+    "Le Transfer Pak",
+    "L'Expansion Pak",
+    "Le Rumble Pak",
+    "Le Controller Pak"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0214",
+   "texte": "Quelle console de Nintendo de 1995 affichait des graphismes rouges en 3D et a été un échec ?",
+   "choix": [
+    "La Game Boy Color",
+    "La Nintendo 64DD",
+    "Le Pokémon Mini",
+    "Le Virtual Boy"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0215",
+   "texte": "Quel jeu Nintendo 64 de 1997 a popularisé le FPS sur console ?",
+   "choix": [
+    "Perfect Dark",
+    "GoldenEye 007",
+    "Turok",
+    "Quake 64"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0216",
+   "texte": "Quel est le nom du compositeur des musiques de « Super Mario Bros. » et « Zelda » ?",
+   "choix": [
+    "Nobuo Uematsu",
+    "Yōko Shimomura",
+    "Kōji Kondō",
+    "Koichi Sugiyama"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0217",
+   "texte": "Quel compositeur a signé la musique de la plupart des « Final Fantasy » classiques ?",
+   "choix": [
+    "Kōji Kondō",
+    "Nobuo Uematsu",
+    "Yasunori Mitsuda",
+    "Akira Yamaoka"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0218",
+   "texte": "Quel compositeur a créé la musique de « Minecraft » ?",
+   "choix": [
+    "Toby Fox",
+    "Lena Raine",
+    "Darren Korb",
+    "C418"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0219",
+   "texte": "Quel créateur a conçu presque seul le jeu « Undertale » ?",
+   "choix": [
+    "Eric Barone",
+    "Markus Persson",
+    "Jonathan Blow",
+    "Toby Fox"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0220",
+   "texte": "Quel développeur a créé seul « Stardew Valley » ?",
+   "choix": [
+    "Eric Barone (ConcernedApe)",
+    "Toby Fox",
+    "Lucas Pope",
+    "Derek Yu"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0221",
+   "texte": "Qui a créé « Minecraft » ?",
+   "choix": [
+    "Jens Bergensten",
+    "Phil Spencer",
+    "Markus « Notch » Persson",
+    "Gabe Newell"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0222",
+   "texte": "Quel est le nom de l'ancien PDG de Valve, souvent appelé Gaben ?",
+   "choix": [
+    "Gabe Newell",
+    "Mike Harrington",
+    "Doug Lombardi",
+    "Erik Johnson"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0223",
+   "texte": "Quel est le nom du célèbre bug de « Pac-Man » au niveau 256 ?",
+   "choix": [
+    "Le kill screen (écran coupé en deux)",
+    "Le Minus World",
+    "Le MissingNo",
+    "La World 9"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0224",
+   "texte": "Quel Pokémon glitch célèbre apparaît dans « Pokémon Rouge et Bleu » ?",
+   "choix": [
+    "Glitchmon",
+    "MissingNo.",
+    "Bugmon",
+    "Mew bis"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0225",
+   "texte": "Quel Pokémon était caché dans les cartouches de la première génération ?",
+   "choix": [
+    "Mewtwo",
+    "Celebi",
+    "Mew",
+    "Ditto"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0226",
+   "texte": "Quel est le numéro de Pikachu dans le Pokédex national ?",
+   "choix": [
+    "25",
+    "1",
+    "150",
+    "52"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0227",
+   "texte": "Quel était le nom original japonais de « Pokémon » ?",
+   "choix": [
+    "Capsule Monsters",
+    "Poké Monsters",
+    "Monster Ball",
+    "Pocket Monsters"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0228",
+   "texte": "Quel studio développe les jeux Pokémon principaux ?",
+   "choix": [
+    "Creatures Inc.",
+    "HAL Laboratory",
+    "Game Freak",
+    "Intelligent Systems"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0229",
+   "texte": "Quel studio de Nintendo a créé Kirby et « Super Smash Bros. » ?",
+   "choix": [
+    "Retro Studios",
+    "HAL Laboratory",
+    "Game Freak",
+    "Monolith Soft"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0230",
+   "texte": "Quel concepteur a créé Kirby et dirigé « Super Smash Bros. » ?",
+   "choix": [
+    "Shigeru Miyamoto",
+    "Eiji Aonuma",
+    "Koichi Hayashida",
+    "Masahiro Sakurai"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0231",
+   "texte": "Quel studio texan a créé « Metroid Prime » ?",
+   "choix": [
+    "Bungie",
+    "Retro Studios",
+    "Rare",
+    "Naughty Dog"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0232",
+   "texte": "Quel studio britannique a créé « GoldenEye 007 » et « Banjo-Kazooie » ?",
+   "choix": [
+    "Rocksteady",
+    "Codemasters",
+    "Rare",
+    "Psygnosis"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0233",
+   "texte": "Quel studio a créé « Halo » avant de le céder à 343 Industries ?",
+   "choix": [
+    "Rare",
+    "Bungie",
+    "Valve",
+    "Epic Games"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0234",
+   "texte": "Quel studio écossais a créé la série « GTA » ?",
+   "choix": [
+    "Rockstar Leeds",
+    "Rockstar San Diego",
+    "Rockstar North (ex-DMA Design)",
+    "Codemasters"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0235",
+   "texte": "Dans quelle ville écossaise est installé Rockstar North ?",
+   "choix": [
+    "Glasgow",
+    "Édimbourg",
+    "Dundee",
+    "Aberdeen"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0236",
+   "texte": "Dans quelle ville fictive inspirée de Miami se déroule « GTA : Vice City » ?",
+   "choix": [
+    "Liberty City",
+    "San Andreas",
+    "Vice City",
+    "Los Santos"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0237",
+   "texte": "Dans quel jeu de Rockstar le joueur incarne-t-il CJ ?",
+   "choix": [
+    "GTA IV",
+    "GTA : Vice City",
+    "GTA : San Andreas",
+    "GTA III"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0238",
+   "texte": "Quel est le nom du protagoniste de « GTA IV » ?",
+   "choix": [
+    "Niko Bellic",
+    "Tommy Vercetti",
+    "Claude",
+    "Michael De Santa"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0239",
+   "texte": "Combien de personnages jouables principaux compte « GTA V » ?",
+   "choix": [
+    "Trois",
+    "Deux",
+    "Un",
+    "Quatre"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0240",
+   "texte": "Quel jeu a été en 2013 le produit culturel le plus rapide à atteindre un milliard de dollars de ventes ?",
+   "choix": [
+    "Call of Duty : Ghosts",
+    "Minecraft",
+    "GTA V",
+    "FIFA 14"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0241",
+   "texte": "Quel studio de Montpellier a créé « Rayman » ?",
+   "choix": [
+    "Ubisoft Annecy",
+    "Ubisoft Paris",
+    "Ubisoft Montpellier",
+    "Ubisoft Bordeaux"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0242",
+   "texte": "Quel créateur français a imaginé Rayman ?",
+   "choix": [
+    "Frédérick Raynal",
+    "Éric Chahi",
+    "Michel Ancel",
+    "Paul Cuisset"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0243",
+   "texte": "Quel jeu français de 1992 de Frédérick Raynal a été cité comme pionnier de la 3D ?",
+   "choix": [
+    "Alone in the Dark",
+    "Little Big Adventure",
+    "Flashback",
+    "Another World"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0244",
+   "texte": "Quel jeu de Paul Cuisset (1992) suit Conrad B. Hart ?",
+   "choix": [
+    "Another World",
+    "Flashback",
+    "Fade to Black",
+    "Heart of Darkness"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0245",
+   "texte": "Quel studio français a créé « Dishonored » ?",
+   "choix": [
+    "Quantic Dream",
+    "Arkane Studios",
+    "Dontnod",
+    "Cyanide"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0246",
+   "texte": "Quel studio bordelais a créé « Dead Cells » ?",
+   "choix": [
+    "Motion Twin",
+    "Dontnod",
+    "Sandfall Interactive",
+    "Spiders"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0247",
+   "texte": "Quel jeu français de 2022 met en scène un chat errant dans une ville peuplée de robots ?",
+   "choix": [
+    "Little Kitty, Big City",
+    "Stray",
+    "Cat Quest",
+    "Neko Atsume"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2022
+  },
+  {
+   "cle": "jeux-video-0248",
+   "texte": "Quel studio montpelliérain a créé « Stray » ?",
+   "choix": [
+    "Sandfall Interactive",
+    "Ubisoft Montpellier",
+    "Kylotonn",
+    "BlueTwelve Studio"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2022
+  },
+  {
+   "cle": "jeux-video-0249",
+   "texte": "Quel studio suédois a créé « Mirror's Edge » et « Battlefield » ?",
+   "choix": [
+    "Avalanche Studios",
+    "DICE",
+    "Massive Entertainment",
+    "Starbreeze"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0250",
+   "texte": "Quel jeu de Michel Ancel suit la journaliste Jade ?",
+   "choix": [
+    "Rayman 2",
+    "King Kong",
+    "Beyond Good & Evil",
+    "Prince of Persia"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0251",
+   "texte": "Quel acteur danois incarne Cliff dans « Death Stranding » ?",
+   "choix": [
+    "Lars Mikkelsen",
+    "Mads Mikkelsen",
+    "Nikolaj Coster-Waldau",
+    "Ulrich Thomsen"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0252",
+   "texte": "Quel jeu de 2019 d'un studio indépendant fait revivre une boucle temporelle de 22 minutes dans un système solaire ?",
+   "choix": [
+    "Outer Wilds",
+    "The Outer Worlds",
+    "No Man's Sky",
+    "Returnal"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0253",
+   "texte": "Quel jeu de Lucas Pope fait contrôler des passeports à une frontière ?",
+   "choix": [
+    "Return of the Obra Dinn",
+    "Papers, Please",
+    "This War of Mine",
+    "Beholder"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0254",
+   "texte": "Quel jeu de Jonathan Blow joue avec le temps dans un monde de plates-formes ?",
+   "choix": [
+    "Limbo",
+    "Fez",
+    "Braid",
+    "Super Meat Boy"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0255",
+   "texte": "Quel jeu de 2010 en noir et blanc fait traverser une forêt sombre à un garçon ?",
+   "choix": [
+    "Inside",
+    "Braid",
+    "Little Nightmares",
+    "Limbo"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0256",
+   "texte": "Quel streamer espagnol organise « La Velada del Año », record d'audience sur Twitch ?",
+   "choix": [
+    "xQc",
+    "Ninja",
+    "Kai Cenat",
+    "Ibai"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "jeux-video-0257",
+   "texte": "Quel événement caritatif de streamers français a dépassé 10 millions d'euros de dons en 2022 ?",
+   "choix": [
+    "Le ZEvent",
+    "Le Speedons",
+    "Le GP Explorer",
+    "Le Popcorn"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2022
+  },
+  {
+   "cle": "jeux-video-0258",
+   "texte": "Quel est le nom du marathon caritatif de speedrun le plus célèbre ?",
+   "choix": [
+    "Games Done Quick",
+    "Speedons",
+    "ZEvent",
+    "Desert Bus"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0259",
+   "texte": "Comment appelle-t-on le fait de finir un jeu le plus vite possible ?",
+   "choix": [
+    "Le speedrun",
+    "Le grinding",
+    "Le farming",
+    "Le rush"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0260",
+   "texte": "Que désigne le « grinding » dans un jeu ?",
+   "choix": [
+    "Répéter des actions pour progresser",
+    "Finir un jeu très vite",
+    "Tricher",
+    "Jouer sans mourir"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0261",
+   "texte": "Que désigne un « roguelike » ?",
+   "choix": [
+    "Un jeu de course",
+    "Un jeu de cartes",
+    "Un jeu à mort permanente et niveaux générés aléatoirement",
+    "Un jeu de tir à la première personne"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0262",
+   "texte": "Quel jeu de 1980 a donné son nom au genre « roguelike » ?",
+   "choix": [
+    "NetHack",
+    "Rogue",
+    "Hack",
+    "Moria"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0263",
+   "texte": "Que désigne un « metroidvania » ?",
+   "choix": [
+    "Un jeu de vampires",
+    "Un jeu de tir spatial",
+    "Un jeu d'exploration en 2D aux zones débloquées par des capacités",
+    "Un jeu de rythme"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0264",
+   "texte": "Quel jeu a donné, avec « Metroid », son nom au genre metroidvania ?",
+   "choix": [
+    "Contra",
+    "Castlevania",
+    "Mega Man",
+    "Ninja Gaiden"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0265",
+   "texte": "Que signifie « NPC » en anglais ?",
+   "choix": [
+    "New Player Content",
+    "Non-Player Character",
+    "Network Play Console",
+    "Next Power Charge"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0266",
+   "texte": "Quel est le code de triche le plus célèbre de Konami ?",
+   "choix": [
+    "Haut, haut, bas, bas, gauche, droite, gauche, droite, B, A",
+    "A, B, A, B, haut, bas",
+    "Start, Select, A, B",
+    "Bas, bas, haut, haut, A, B"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0267",
+   "texte": "Quelle organisation attribue les classifications d'âge des jeux vidéo en Europe ?",
+   "choix": [
+    "ESRB",
+    "PEGI",
+    "CERO",
+    "USK"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0268",
+   "texte": "Quel âge minimum indique un logo PEGI rouge marqué 18 ?",
+   "choix": [
+    "16 ans",
+    "12 ans",
+    "18 ans",
+    "21 ans"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0269",
+   "texte": "Combien d'exemplaires de « Minecraft » ont été vendus environ ?",
+   "choix": [
+    "Environ 100 millions",
+    "Plus de 300 millions",
+    "Environ 50 millions",
+    "Plus d'un milliard"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "jeux-video-0270",
+   "texte": "Quelle est la console de salon la plus vendue de Nintendo ?",
+   "choix": [
+    "La Wii",
+    "La NES",
+    "La Super Nintendo",
+    "La Nintendo Switch"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "jeux-video-0271",
+   "texte": "Combien de Nintendo Switch 2 ont été vendues lors de ses quatre premiers jours, un record ?",
+   "choix": [
+    "Plus de 3,5 millions",
+    "Environ 1 million",
+    "Environ 500 000",
+    "Plus de 10 millions"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "jeux-video-0272",
+   "texte": "Quel est le prix de lancement de la Nintendo Switch 2 en France (sans jeu) ?",
+   "choix": [
+    "399,99 €",
+    "299,99 €",
+    "549,99 €",
+    "469,99 €"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "jeux-video-0273",
+   "texte": "Quel jeu culte de Nintendo sur Super Nintendo met en scène le jeune Ness ?",
+   "choix": [
+    "EarthBound",
+    "Mother 3",
+    "Star Fox",
+    "F-Zero"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0274",
+   "texte": "Quel jeu de la série « Mother » n'est jamais sorti officiellement hors du Japon ?",
+   "choix": [
+    "Mother 3",
+    "EarthBound",
+    "Mother 1",
+    "EarthBound Beginnings"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0275",
+   "texte": "Quel vaisseau pilote Fox McCloud ?",
+   "choix": [
+    "L'Arwing",
+    "Le Wolfen",
+    "Le Blue Falcon",
+    "Le Great Fox"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0276",
+   "texte": "Quel pilote de F-Zero conduit le Blue Falcon ?",
+   "choix": [
+    "Fox McCloud",
+    "Samurai Goroh",
+    "Captain Falcon",
+    "Pico"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0277",
+   "texte": "Quelle est la célèbre réplique d'un PNJ de « Zelda » (1986) donnant l'épée ?",
+   "choix": [
+    "« The cake is a lie »",
+    "« All your base are belong to us »",
+    "« It's dangerous to go alone! Take this. »",
+    "« Do a barrel roll! »"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0278",
+   "texte": "De quel jeu vient la phrase « All your base are belong to us » ?",
+   "choix": [
+    "Contra",
+    "R-Type",
+    "Gradius",
+    "Zero Wing"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0279",
+   "texte": "Quel personnage de « Star Fox 64 » dit « Do a barrel roll! » ?",
+   "choix": [
+    "Fox McCloud",
+    "Falco Lombardi",
+    "Peppy Hare",
+    "Slippy Toad"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0280",
+   "texte": "Quel jeu culte des années 2000 propose de tuer des ennemis avec un pistolet à gravité ?",
+   "choix": [
+    "Doom 3",
+    "Half-Life 2",
+    "Portal",
+    "BioShock"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0281",
+   "texte": "Quel jeu de 2004 de Valve a introduit la plateforme Steam comme obligatoire ?",
+   "choix": [
+    "Counter-Strike : Source",
+    "Portal",
+    "Half-Life 2",
+    "Team Fortress 2"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0282",
+   "texte": "Quelle célèbre réplique de « BioShock » sert de phrase-clé de contrôle mental ?",
+   "choix": [
+    "« War never changes »",
+    "« Would you kindly »",
+    "« The right man in the wrong place »",
+    "« Stay a while and listen »"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0283",
+   "texte": "Quelle phrase ouvre chaque jeu « Fallout » ?",
+   "choix": [
+    "« War. War never changes. »",
+    "« Would you kindly »",
+    "« Wake up, Mr. Freeman »",
+    "« Hey, you. You're finally awake. »"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0284",
+   "texte": "Quel jeu commence par « Hey, you. You're finally awake. » ?",
+   "choix": [
+    "Oblivion",
+    "Skyrim",
+    "Fallout 3",
+    "Dragon Age"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0285",
+   "texte": "Quel jeu a introduit le personnage d'Agent 47 ?",
+   "choix": [
+    "Splinter Cell",
+    "Metal Gear Solid",
+    "Max Payne",
+    "Hitman"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0286",
+   "texte": "Quel studio danois a créé « Hitman » ?",
+   "choix": [
+    "Remedy",
+    "IO Interactive",
+    "Playdead",
+    "Avalanche"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0287",
+   "texte": "Quel studio finlandais a créé « Max Payne » et « Alan Wake » ?",
+   "choix": [
+    "Housemarque",
+    "Remedy Entertainment",
+    "Rovio",
+    "Supercell"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0288",
+   "texte": "Quel studio finlandais a créé « Angry Birds » ?",
+   "choix": [
+    "Supercell",
+    "Rovio",
+    "Remedy",
+    "Housemarque"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0289",
+   "texte": "Quel jeu de 2018 de Rockstar a coûté plusieurs centaines de millions de dollars et suit la bande de Dutch ?",
+   "choix": [
+    "GTA V",
+    "Red Dead Redemption 2",
+    "L.A. Noire",
+    "Max Payne 3"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2018
+  },
+  {
+   "cle": "jeux-video-0290",
+   "texte": "Quel créateur de jeux est surnommé « PlayerUnknown » ?",
+   "choix": [
+    "Vince Zampella",
+    "Cliff Bleszinski",
+    "John Romero",
+    "Brendan Greene"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0291",
+   "texte": "Quel cofondateur d'id Software est associé à « Doom » et « Quake » ?",
+   "choix": [
+    "John Carmack",
+    "Gabe Newell",
+    "Sid Meier",
+    "Will Wright"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0292",
+   "texte": "Quel créateur a imaginé « SimCity » et « Les Sims » ?",
+   "choix": [
+    "Will Wright",
+    "Sid Meier",
+    "Peter Molyneux",
+    "Richard Garriott"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0293",
+   "texte": "Quel créateur a donné son nom à la série « Civilization » ?",
+   "choix": [
+    "Will Wright",
+    "Sid Meier",
+    "Peter Molyneux",
+    "Brian Reynolds"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0294",
+   "texte": "Quel est le nom de Ganon sous sa forme humaine dans « Zelda » ?",
+   "choix": [
+    "Vaati",
+    "Ganondorf",
+    "Zant",
+    "Demise"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0295",
+   "texte": "Quel jeu de 1993 de LucasArts envoie trois héros à travers le temps grâce à des Chron-o-Johns ?",
+   "choix": [
+    "Monkey Island 2",
+    "Sam & Max",
+    "Full Throttle",
+    "Day of the Tentacle"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0296",
+   "texte": "Quel pirate maladroit est le héros de « The Secret of Monkey Island » ?",
+   "choix": [
+    "LeChuck",
+    "Guybrush Threepwood",
+    "Elaine Marley",
+    "Stan"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0297",
+   "texte": "Quel jeu de rôle de 1997 sur PC suit la quête du Vault Dweller ?",
+   "choix": [
+    "Fallout",
+    "Diablo",
+    "Baldur's Gate",
+    "Ultima Online"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0298",
+   "texte": "Quel jeu de Blizzard de 1996 fait descendre sous la cathédrale de Tristram ?",
+   "choix": [
+    "Warcraft II",
+    "StarCraft",
+    "Diablo",
+    "Hexen"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0299",
+   "texte": "Quel jeu de rythme de Harmonix utilisait une batterie, une guitare et un micro en groupe ?",
+   "choix": [
+    "Rock Band",
+    "Guitar Hero",
+    "SingStar",
+    "Donkey Konga"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "jeux-video-0300",
+   "texte": "Quel est le nom de la ville flottante de « BioShock Infinite » ?",
+   "choix": [
+    "Rapture",
+    "Elysium",
+    "Laputa",
+    "Columbia"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  }
+ ]
+}

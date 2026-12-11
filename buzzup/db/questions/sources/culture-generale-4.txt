@@ -1,0 +1,7 @@
+F|Quel animal a le plus long cou ?|La girafe|Le chameau|L'autruche|Le lama
+F|Combien de jours compte le mois de février d'une année non bissextile ?|28|29|30|31
+M|Quel est le nom de l'institution qui rédige le dictionnaire de la langue française depuis 1635 ?|L'Académie française|La Sorbonne|Le Collège de France|L'Institut Pasteur
+M|Combien de côtés a un pentagone ?|5|6|7|8
+M|Quelle mer borde la côte de Marseille ?|La Méditerranée|La Manche|La mer du Nord|La mer Baltique
+D|Quel est le nom du mathématicien français connu pour son « dernier théorème » démontré seulement en 1994 ?|Pierre de Fermat|Blaise Pascal|Évariste Galois|Henri Poincaré
+D|Quelle est la capitale de l'Éthiopie ?|Addis-Abeba|Asmara|Nairobi|Khartoum

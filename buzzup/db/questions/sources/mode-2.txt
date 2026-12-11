@@ -1,0 +1,100 @@
+M|En quelle année Gabrielle « Coco » Chanel a-t-elle ouvert sa première boutique de chapeaux à Paris ?|1910|1925|1898|1946
+M|Dans quelle rue parisienne se trouve la maison historique de Chanel ?|La rue Cambon|La rue du Faubourg-Saint-Honoré|L'avenue Montaigne|La rue de la Paix
+M|Quel est le prénom réel de Coco Chanel ?|Gabrielle|Coralie|Colette|Charlotte
+M|Quel créateur allemand a dirigé Chanel de 1983 à 2019 ?|Karl Lagerfeld|Hedi Slimane|Tom Ford|Jil Sander||2019
+M|Quel chat célèbre appartenait à Karl Lagerfeld ?|Choupette|Minette|Coco|Kitty
+M|Quelle créatrice a dirigé Chanel après Karl Lagerfeld, de 2019 à 2024 ?|Virginie Viard|Maria Grazia Chiuri|Phoebe Philo|Clare Waight Keller||2024
+M|Quel créateur a été nommé directeur artistique de Chanel en 2024 ?|Matthieu Blazy|Hedi Slimane|Jonathan Anderson|Pierpaolo Piccioli||2025
+M|Quel créateur nord-irlandais a été nommé à la tête des collections de Dior en 2025 ?|Jonathan Anderson|Matthieu Blazy|Kim Jones|Hedi Slimane||2025
+M|Quelle créatrice italienne a été la première femme directrice artistique de Dior ?|Maria Grazia Chiuri|Miuccia Prada|Donatella Versace|Alessandra Facchinetti||2016
+M|Quel couturier a fondé sa maison en 1946 avec le soutien de Marcel Boussac ?|Christian Dior|Pierre Balmain|Jacques Fath|Hubert de Givenchy
+M|Quel jeune couturier a succédé à Christian Dior à sa mort en 1957 ?|Yves Saint Laurent|Karl Lagerfeld|Pierre Cardin|Marc Bohan
+M|Quel homme d'affaires était le compagnon et associé d'Yves Saint Laurent ?|Pierre Bergé|Bernard Arnault|François Pinault|Pierre Cardin
+M|Dans quelle ville marocaine se trouve le jardin Majorelle racheté par Yves Saint Laurent ?|Marrakech|Casablanca|Fès|Tanger
+M|Quelle robe d'Yves Saint Laurent (1965) s'inspire des tableaux d'un peintre néerlandais ?|La robe Mondrian|La robe Van Gogh|La robe Rembrandt|La robe Vermeer
+M|Quel couturier a habillé Audrey Hepburn dans « Diamants sur canapé » ?|Hubert de Givenchy|Christian Dior|Coco Chanel|Yves Saint Laurent
+M|Quel couturier espagnol a fondé sa maison à Paris en 1937 ?|Cristóbal Balenciaga|Paco Rabanne|Manolo Blahnik|Pedro Rodríguez
+M|Quel créateur géorgien a dirigé Balenciaga de 2015 à 2025 ?|Demna|Nicolas Ghesquière|Alexander Wang|Pierpaolo Piccioli||2025
+M|Quel couturier espagnol est célèbre pour ses robes en plaques de métal dans les années 1960 ?|Paco Rabanne|Cristóbal Balenciaga|Manuel Pertegaz|Adolfo Domínguez
+M|Quel couturier français est célèbre pour ses robes trapèze blanches et ses bottes plates des années 1960 ?|André Courrèges|Pierre Cardin|Paco Rabanne|Guy Laroche
+M|Quel créateur japonais a fondé une marque française au logo de tigre puis de fleur ?|Kenzo Takada|Issey Miyake|Yohji Yamamoto|Kansai Yamamoto
+M|Quel créateur japonais est célèbre pour ses plissés « Pleats Please » ?|Issey Miyake|Yohji Yamamoto|Rei Kawakubo|Junya Watanabe
+M|Quelle créatrice japonaise a fondé Comme des Garçons ?|Rei Kawakubo|Hanae Mori|Junko Shimada|Chitose Abe
+M|Quel créateur américain a été directeur artistique de Gucci puis a fondé sa marque et réalisé des films ?|Tom Ford|Marc Jacobs|Michael Kors|Alexander Wang
+M|Quel créateur américain a dirigé Louis Vuitton de 1997 à 2013 ?|Marc Jacobs|Tom Ford|Nicolas Ghesquière|Virgil Abloh
+M|Quel créateur et DJ américain a dirigé l'homme chez Louis Vuitton de 2018 à 2021 ?|Virgil Abloh|Kanye West|Pharrell Williams|Jerry Lorenzo||2021
+M|Quel chanteur dirige les collections homme de Louis Vuitton depuis 2023 ?|Pharrell Williams|Kanye West|Travis Scott|A$AP Rocky||2023
+M|Quelle marque de streetwear Virgil Abloh avait-il fondée ?|Off-White|Supreme|Palace|Fear of God
+M|Quelle marque de streetwear new-yorkaise est célèbre pour son logo rouge ?|Supreme|Off-White|Stüssy|Kith
+M|Quel créateur britannique, surnommé « l'enfant terrible », a fondé une maison en 1992 et est mort en 2010 ?|Alexander McQueen|John Galliano|Vivienne Westwood|Gareth Pugh
+M|Quelle créatrice britannique est considérée comme la mère du punk dans la mode ?|Vivienne Westwood|Mary Quant|Stella McCartney|Zandra Rhodes
+M|Quelle créatrice britannique est associée à l'invention de la minijupe dans les années 1960 ?|Mary Quant|Vivienne Westwood|Twiggy|Biba
+M|Quelle mannequin britannique des années 1960 est surnommée « la Brindille » ?|Twiggy|Jean Shrimpton|Kate Moss|Naomi Campbell
+M|Quelle créatrice britannique, fille d'un Beatles, défend une mode sans cuir ni fourrure ?|Stella McCartney|Mary McCartney|Phoebe Philo|Victoria Beckham
+M|Quels mannequins des années 1990 étaient appelés les « supermodels » ?|Naomi Campbell, Cindy Crawford, Claudia Schiffer…|Kate Moss, Twiggy, Jean Shrimpton…|Gigi Hadid, Kendall Jenner, Bella Hadid…|Laetitia Casta, Inès de La Fressange…
+M|De quel pays vient le mannequin Claudia Schiffer ?|L'Allemagne|La Suisse|L'Autriche|La Suède
+M|De quel pays vient la mannequin Gisele Bündchen ?|Le Brésil|L'Argentine|L'Allemagne|Le Portugal
+M|Quel mannequin français a été l'égérie de Chanel et le visage de Marianne en 1989 ?|Inès de La Fressange|Laetitia Casta|Estelle Lefébure|Stéphanie Seymour
+M|Quelle mannequin britannique a incarné le style « heroin chic » dans les années 1990 ?|Kate Moss|Naomi Campbell|Twiggy|Jerry Hall
+M|Quelles sœurs mannequins américaines sont d'origine palestinienne par leur père ?|Gigi et Bella Hadid|Kendall et Kylie Jenner|Mary-Kate et Ashley Olsen|Lily et Rose Depp
+M|Quelle marque de lingerie organisait un défilé avec des « Anges » ailés ?|Victoria's Secret|Etam|Calzedonia|Intimissimi
+M|Quel défilé de lingerie célèbre se déroule à Paris et est retransmis à la télévision par une marque française ?|Le Live Show d'Etam|Le défilé Chantelle|Le Show Dim|Le Lingerie Fashion Night
+M|Quelle célèbre cérémonie de mode a lieu chaque premier lundi de mai à New York ?|Le Met Gala|Les Fashion Awards|Le CFDA|Les Oscars de la mode
+M|Au profit de quel musée est organisé le Met Gala ?|Le Costume Institute du Metropolitan Museum|Le MoMA|Le Guggenheim|Le Whitney
+M|Quelle appellation est protégée en France et réservée à quelques maisons répondant à des critères stricts ?|Haute couture|Prêt-à-porter|Luxe|Couture de création
+M|Combien de fois par an ont lieu les défilés haute couture à Paris ?|Deux|Une|Quatre|Six
+M|Comment appelle-t-on les collections présentées en septembre-octobre ?|Printemps-été|Automne-hiver|Croisière|Pré-fall
+M|Comment appelle-t-on la collection intermédiaire présentée entre les saisons, souvent en voyage ?|La collection croisière (resort)|La collection capsule|La collection hiver|La haute couture
+M|Comment appelle-t-on une petite collection limitée créée souvent en collaboration ?|Une collection capsule|Une collection croisière|Une collection permanente|Une collection mère
+M|Quelle marque suédoise a lancé des collaborations avec Karl Lagerfeld (2004) puis Balmain (2015) ?|H&M|Zara|Uniqlo|Mango
+M|Quelle créatrice française a collaboré avec Uniqlo pour des collections parisiennes depuis 2014 ?|Inès de La Fressange|Agnès b.|Isabel Marant|Vanessa Bruno
+M|Quelle créatrice française est connue pour ses boots compensées « Dicker » et son style bohème ?|Isabel Marant|Vanessa Bruno|Sonia Rykiel|Agnès b.
+M|Quelle créatrice française était surnommée « la reine du tricot » ?|Sonia Rykiel|Chantal Thomass|Agnès b.|Isabel Marant
+M|Quelle créatrice française est connue pour sa lingerie et sa coupe au carré noir ?|Chantal Thomass|Sonia Rykiel|Agnès b.|Inès de La Fressange
+M|Quelle créatrice française a fondé Agnès b. ?|Agnès Troublé|Agnès Bardot|Agnès Bernard|Agnès Blanc
+M|Quelles marques françaises ont été fondées par deux sœurs, Evelyne Chétrit et Judith Milgrom ?|Sandro et Maje|The Kooples et Zadig & Voltaire|Ba&sh et Sézane|Kookaï et Naf Naf
+M|Quelle marque française est célèbre pour ses sacs pliables « Le Pliage » ?|Longchamp|Lancel|Le Tanneur|Vanessa Bruno
+M|Quelle marque française de maroquinerie a un sac culte « Premier Flirt » ?|Lancel|Longchamp|Sézane|Polène
+M|Quelle marque française en ligne, lancée par Morgane Sézalory, est devenue très populaire ?|Sézane|Rouje|Balzac Paris|Maison Kitsuné
+M|Quelle marque de sacs française au design épuré fabriqués en Espagne est devenue culte, avec le modèle « Numéro Un » ?|Polène|Sézane|Jacquemus|A.P.C.
+M|Quel créateur français originaire du Sud est connu pour ses mini-sacs « Le Chiquito » ?|Simon Porte Jacquemus|Olivier Rousteing|Alexandre Mattiussi|Julien Dossena
+M|Quel créateur français dirige Balmain depuis 2011 ?|Olivier Rousteing|Simon Porte Jacquemus|Hedi Slimane|Alexandre Vauthier||2025
+M|Quelle marque française a pour logo un cœur avec un A ?|Ami Paris|A.P.C.|Agnès b.|The Kooples
+M|Quel créateur français a dirigé Saint Laurent puis Celine ?|Hedi Slimane|Anthony Vaccarello|Stefano Pilati|Tom Ford
+M|Quel créateur belge dirige Saint Laurent depuis 2016 ?|Anthony Vaccarello|Raf Simons|Dries Van Noten|Martin Margiela||2025
+M|Quel créateur belge a créé une maison célèbre pour ses étiquettes blanches à quatre points ?|Martin Margiela|Ann Demeulemeester|Dries Van Noten|Walter Van Beirendonck
+M|Quel groupe de créateurs belges est surnommé « les Six d'Anvers » ?|Dries Van Noten, Ann Demeulemeester et d'autres|Raf Simons et ses élèves|Martin Margiela seul|Les frères Dardenne
+M|Quelle ville est le siège de LVMH ?|Paris|Milan|Londres|Genève
+M|Quelles marques réunit le sigle LVMH ?|Louis Vuitton, Moët et Hennessy|Lancel, Vuitton, Mugler et Hermès|Lacroix, Vuitton, Margiela et Hermès|Louis Vuitton, Miu Miu et Hublot
+M|Quel groupe français possède Gucci, Saint Laurent et Balenciaga ?|Kering|LVMH|Richemont|Chanel SAS
+M|Quel groupe suisse possède Cartier et Van Cleef & Arpels ?|Richemont|Swatch Group|LVMH|Kering
+M|Quelle marque de mode italienne utilise le motif « FF » ?|Fendi|Ferragamo|Furla|Fiorucci
+M|Quel créateur allemand a dirigé à la fois Chanel et Fendi ?|Karl Lagerfeld|Jil Sander|Wolfgang Joop|Philipp Plein
+M|Quelle créatrice italienne dirige Prada et Miu Miu ?|Miuccia Prada|Donatella Versace|Alberta Ferretti|Elsa Schiaparelli
+M|Qui a dirigé la maison Versace après la mort de son frère Gianni en 1997 ?|Donatella Versace|Allegra Versace|Santo Versace|Gianni Versace Jr
+M|Quelle couturière italienne des années 1930 était célèbre pour son « rose shocking » ?|Elsa Schiaparelli|Coco Chanel|Madeleine Vionnet|Jeanne Lanvin
+M|Quelle couturière française a inventé la coupe en biais dans les années 1920 ?|Madeleine Vionnet|Coco Chanel|Jeanne Lanvin|Elsa Schiaparelli
+M|Quelle est la plus ancienne maison de couture parisienne encore en activité ?|Lanvin|Chanel|Dior|Hermès
+M|Quel couturier anglais est considéré comme le fondateur de la haute couture à Paris au XIXe siècle ?|Charles Frederick Worth|Paul Poiret|Jacques Doucet|John Redfern
+M|Quel couturier a libéré les femmes du corset au début du XXe siècle ?|Paul Poiret|Charles Frederick Worth|Christian Dior|Jean Patou
+M|Quel couturier a inventé le premier maillot de bain deux pièces appelé « bikini » en 1946 ?|Louis Réard|Jacques Heim|Coco Chanel|Jean Patou
+M|D'où vient le nom « bikini » ?|D'un atoll du Pacifique|D'une plage brésilienne|D'une marque américaine|D'un mot polynésien signifiant « petit »
+M|Qui a inventé le jean au XIXe siècle avec Levi Strauss ?|Jacob Davis|Levi Davis|Jacob Wrangler|Levi Lee
+M|De quelle ville vient le nom « jean » ?|Gênes|Nîmes|Genève|Jena
+M|De quelle ville française vient le nom « denim » ?|Nîmes|Nice|Nantes|Narbonne
+M|Quel tissu à motif en zigzag doit son nom à une arête de poisson ?|Le chevron|Le pied-de-poule|Le tweed|Le tartan
+M|De quel pays vient le tissu « tweed » ?|L'Écosse|L'Irlande|Le pays de Galles|L'Angleterre
+M|Quel motif en forme de goutte d'origine perse est appelé du nom d'une ville écossaise ?|Le paisley (cachemire)|Le tartan|Le jacquard|Le liberty
+M|Quel motif de petits imprimés fleuris doit son nom à un grand magasin londonien ?|Le liberty|Le paisley|Le toile de Jouy|Le vichy
+M|Quel motif français représente des scènes champêtres monochromes sur fond clair ?|La toile de Jouy|Le liberty|Le pied-de-poule|Le damassé
+M|Quelle ville française est célèbre pour sa soie depuis la Renaissance ?|Lyon|Tours|Nîmes|Calais
+M|Quelle ville française est célèbre pour sa dentelle ?|Calais|Lyon|Roubaix|Troyes
+M|Quels ouvriers lyonnais de la soie se sont révoltés au XIXe siècle ?|Les canuts|Les tisserands|Les lainiers|Les gantiers
+M|Quelle ville française est la capitale du gant ?|Millau|Grenoble|Romans|Lyon
+M|Quelle ville de la Drôme est célèbre pour la chaussure ?|Romans-sur-Isère|Valence|Montélimar|Die
+M|Quelle ville est la capitale mondiale du parfum ?|Grasse|Paris|Cannes|Nice
+M|Quelle marque de sport française est née à Romilly-sur-Seine, avec un coq pour logo ?|Le Coq sportif|Kappa|Airness|Ellesse
+M|Quelle marque de sport italienne a pour logo deux silhouettes dos à dos ?|Kappa|Fila|Ellesse|Lotto
+M|Quelle marque de doudounes française, née en montagne près de Grenoble, est devenue un symbole de luxe ?|Moncler|Pyrenex|Rossignol|Canada Goose
+M|Quelle maison italienne de joaillerie a créé la ligne « Serpenti » ?|Bulgari|Cartier|Chopard|Pomellato
+M|Quel bottier français a inventé le talon « virgule » ?|Roger Vivier|Christian Louboutin|Manolo Blahnik|Pierre Hardy

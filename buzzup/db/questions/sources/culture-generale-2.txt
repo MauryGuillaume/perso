@@ -1,0 +1,97 @@
+M|Quel est le symbole chimique de l'or ?|Au|Or|Ag|Go
+M|Combien d'os compte le squelette d'un adulte ?|206|186|226|306
+M|Qui a peint « La Joconde » ?|Léonard de Vinci|Michel-Ange|Raphaël|Botticelli
+M|Quelle est la langue la plus parlée au monde en nombre de locuteurs natifs ?|Le mandarin|L'anglais|L'espagnol|L'hindi
+M|Quelle est la capitale du Canada ?|Ottawa|Toronto|Montréal|Vancouver
+M|Quel scientifique a formulé la théorie de la relativité ?|Albert Einstein|Isaac Newton|Niels Bohr|Max Planck
+M|Combien de cœurs a une pieuvre ?|3|1|2|4
+M|Quel est le plus petit pays du monde ?|Le Vatican|Monaco|Saint-Marin|Le Liechtenstein
+M|Quelle est la vitesse de la lumière dans le vide, environ ?|300 000 km/s|30 000 km/s|3 000 km/s|3 millions de km/s
+M|Qui a écrit « Le Petit Prince » ?|Antoine de Saint-Exupéry|Jules Verne|Albert Camus|Marcel Pagnol
+M|Quel est le plus long fleuve d'Afrique ?|Le Nil|Le Congo|Le Niger|Le Zambèze
+M|Combien de chromosomes possède une cellule humaine ordinaire ?|46|23|48|44
+M|En quelle unité mesure-t-on la puissance électrique ?|Le watt|Le volt|L'ampère|L'ohm
+M|Quel peintre s'est coupé une partie de l'oreille ?|Vincent van Gogh|Paul Gauguin|Claude Monet|Edgar Degas
+M|Quelle est la capitale de l'Australie ?|Canberra|Sydney|Melbourne|Perth
+M|Quel est l'élément chimique le plus abondant dans l'univers ?|L'hydrogène|L'hélium|L'oxygène|Le carbone
+M|Combien de touches compte un piano standard ?|88|76|92|64
+M|Qui a inventé l'imprimerie à caractères mobiles en Europe ?|Gutenberg|Léonard de Vinci|Galilée|Pascal
+M|Quel est l'arbre dont la feuille figure sur le drapeau du Canada ?|L'érable|Le chêne|Le bouleau|Le sapin
+M|Quel est le plus grand organe du corps humain ?|La peau|Le foie|Le cerveau|L'intestin
+M|Combien de pays partagent une frontière terrestre avec la France métropolitaine ?|8|6|7|9
+M|Qui a composé « Les Quatre Saisons » ?|Vivaldi|Mozart|Bach|Beethoven
+M|Quelle est la monnaie du Japon ?|Le yen|Le yuan|Le won|Le baht
+M|Quel est le nom du célèbre détective créé par Arthur Conan Doyle ?|Sherlock Holmes|Hercule Poirot|Arsène Lupin|Maigret
+M|Combien de temps la lumière du Soleil met-elle pour atteindre la Terre, environ ?|8 minutes|8 secondes|1 heure|1 jour
+M|Quel est le nom scientifique de l'être humain ?|Homo sapiens|Homo erectus|Homo habilis|Homo faber
+M|Quelle est la plus haute montagne du monde ?|L'Everest|Le K2|Le Kilimandjaro|Le Mont Blanc
+M|Quel philosophe a dit « Je pense, donc je suis » ?|Descartes|Pascal|Voltaire|Rousseau
+M|Quel est le nom du plus grand récif corallien du monde ?|La Grande Barrière de corail|Le récif de Belize|Le lagon de Nouvelle-Calédonie|La mer Rouge
+M|Combien de faces a un dodécaèdre ?|12|10|20|8
+M|Qui était le dieu des mers dans la mythologie grecque ?|Poséidon|Zeus|Hadès|Apollon
+M|Quel est le pH de l'eau pure ?|7|0|14|5
+M|De quel pays la pizza margherita est-elle originaire ?|Italie|Grèce|Espagne|États-Unis
+M|Quel est l'auteur de « Germinal » ?|Émile Zola|Victor Hugo|Honoré de Balzac|Guy de Maupassant
+M|Quelle est la capitale du Brésil ?|Brasilia|Rio de Janeiro|São Paulo|Salvador
+M|Quel est le seul mammifère capable de vraiment voler ?|La chauve-souris|L'écureuil volant|Le phalanger|Le galéopithèque
+M|Quel est le gaz principal de l'atmosphère terrestre ?|L'azote|L'oxygène|Le gaz carbonique|L'argon
+M|Combien de joueurs compte une équipe de rugby à XV sur le terrain ?|15|13|11|7
+M|Qui a peint le plafond de la chapelle Sixtine ?|Michel-Ange|Raphaël|Le Caravage|Titien
+M|Quelle est la capitale de la Suisse ?|Berne|Genève|Zurich|Lausanne
+M|Quel animal a la plus longue gestation ?|L'éléphant|La baleine bleue|La girafe|Le rhinocéros
+M|Quel est le symbole chimique du fer ?|Fe|Fr|Fi|Ir
+M|Combien de cases compte un échiquier ?|64|81|100|49
+M|Qui a écrit « Roméo et Juliette » ?|William Shakespeare|Molière|Racine|Goethe
+M|Quel est le plus grand pays du monde par la superficie ?|La Russie|Le Canada|La Chine|Les États-Unis
+M|Quelle vitamine le corps fabrique-t-il grâce au soleil ?|La vitamine D|La vitamine C|La vitamine A|La vitamine B12
+M|Dans quelle ville se trouve la statue du Christ Rédempteur ?|Rio de Janeiro|Lisbonne|Buenos Aires|Mexico
+M|Quel est le nom de la galaxie qui contient le système solaire ?|La Voie lactée|Andromède|Le Triangle|Le Grand Nuage de Magellan
+M|Qui a découvert la pénicilline ?|Alexander Fleming|Louis Pasteur|Marie Curie|Robert Koch
+M|Combien de temps dure environ une révolution de la Terre autour du Soleil ?|365 jours|24 heures|30 jours|12 ans
+M|Quel est le nom de la monnaie du Royaume-Uni ?|La livre sterling|L'euro|Le shilling|Le dollar
+M|Quel compositeur est devenu sourd à la fin de sa vie ?|Beethoven|Mozart|Chopin|Haydn
+M|Quelle est la capitale de la Turquie ?|Ankara|Istanbul|Izmir|Antalya
+M|Combien de litres de sang contient en moyenne un adulte ?|5 litres|2 litres|10 litres|8 litres
+M|Quelle langue parle-t-on officiellement au Brésil ?|Le portugais|L'espagnol|Le brésilien|L'anglais
+M|Qui a écrit « Les Fables » mettant en scène le corbeau et le renard ?|Jean de La Fontaine|Charles Perrault|Ésope|Molière
+M|Quel est le point d'ébullition de l'eau en degrés Fahrenheit ?|212 °F|100 °F|180 °F|250 °F
+M|Combien de satellites naturels possède la Terre ?|1|2|0|3
+M|Quel est l'os le plus long du corps humain ?|Le fémur|Le tibia|L'humérus|Le péroné
+M|Quel peintre est célèbre pour ses « Nymphéas » ?|Claude Monet|Auguste Renoir|Édouard Manet|Paul Cézanne
+M|Quelle est la capitale de l'Égypte ?|Le Caire|Alexandrie|Louxor|Gizeh
+M|Combien de degrés compte un angle droit ?|90|180|45|360
+M|Quelle est la plus grande île du monde ?|Le Groenland|Madagascar|Bornéo|La Nouvelle-Guinée
+M|Qui a peint « Guernica » ?|Pablo Picasso|Salvador Dalí|Joan Miró|Francisco Goya
+M|Quel est le nom du papier-monnaie des États-Unis ?|Le dollar|Le peso|L'euro|La livre
+M|Combien de planètes compte le système solaire ?|8|9|7|10
+M|Quel est l'ingrédient principal du houmous ?|Le pois chiche|La lentille|Le haricot blanc|La fève
+M|De quel instrument jouait Jimi Hendrix ?|La guitare|La batterie|Le saxophone|La basse
+M|Quel animal est le plus grand oiseau vivant ?|L'autruche|L'émeu|Le condor|L'albatros
+M|Quelle ville est surnommée « la Ville éternelle » ?|Rome|Athènes|Jérusalem|Paris
+M|Combien de secondes compte une heure ?|3 600|6 000|360|1 440
+M|Qui a écrit « Vingt mille lieues sous les mers » ?|Jules Verne|H. G. Wells|Alexandre Dumas|Victor Hugo
+M|Quel est l'organe qui filtre le sang pour produire l'urine ?|Les reins|Le foie|La rate|Le pancréas
+M|Quelle est la mer la plus salée du monde, connue pour qu'on y flotte facilement ?|La mer Morte|La mer Rouge|La mer Noire|La mer Caspienne
+M|Quel scientifique a été la première femme à recevoir un prix Nobel ?|Marie Curie|Rosalind Franklin|Ada Lovelace|Irène Joliot-Curie
+M|Quel est le nom du dieu romain de la guerre ?|Mars|Jupiter|Mercure|Neptune
+M|Combien de cordes a un violon ?|4|5|6|3
+M|Quelle est la capitale de la Grèce ?|Athènes|Thessalonique|Sparte|Corinthe
+M|Quel est le symbole chimique du sodium ?|Na|So|Sd|S
+M|Quel pays a offert la statue de la Liberté aux États-Unis ?|La France|Le Royaume-Uni|L'Espagne|Les Pays-Bas
+M|Combien de joueurs compte une équipe de volley-ball sur le terrain ?|6|5|7|8
+M|Quel est le nom de l'écriture des aveugles ?|Le braille|Le morse|Le cunéiforme|La sténographie
+M|Quelle planète est célèbre pour ses anneaux ?|Saturne|Mars|Mercure|Vénus
+M|Qui a sculpté « Le Penseur » ?|Auguste Rodin|Camille Claudel|Michel-Ange|Aristide Maillol
+M|Quel est le plus grand lac d'Afrique ?|Le lac Victoria|Le lac Tanganyika|Le lac Tchad|Le lac Malawi
+M|Combien d'années dure un mandat de président de la République française ?|5 ans|7 ans|4 ans|6 ans
+M|Quelle est la capitale de l'Argentine ?|Buenos Aires|Santiago|Montevideo|Lima
+M|Quel métal est le meilleur conducteur d'électricité ?|L'argent|Le cuivre|L'or|L'aluminium
+M|Qui a écrit « L'Étranger » ?|Albert Camus|Jean-Paul Sartre|André Gide|Marcel Proust
+M|Combien d'étoiles figurent sur le drapeau européen ?|12|15|27|10
+M|Quel animal est représenté sur le logo du WWF ?|Le panda géant|Le tigre|L'ours polaire|Le koala
+M|Quelle est la capitale de la Russie ?|Moscou|Saint-Pétersbourg|Kiev|Novossibirsk
+M|De quelle couleur est la boîte noire d'un avion ?|Orange|Noire|Rouge|Jaune
+M|Quel est le nom de la plus haute distinction honorifique française ?|La Légion d'honneur|L'ordre du Mérite|La croix de guerre|Les Palmes académiques
+M|Combien de grammes y a-t-il dans un kilogramme ?|1 000|100|10 000|10
+M|Quel est l'animal national de l'Australie le plus connu, qui porte son petit dans une poche ?|Le kangourou|Le koala|L'émeu|L'ornithorynque
+M|Qui a inventé le téléphone (brevet de 1876) ?|Alexander Graham Bell|Thomas Edison|Nikola Tesla|Guglielmo Marconi

@@ -1,0 +1,100 @@
+M|Quel est le prénom de la fille de Beyoncé et Jay-Z, née en 2012 ?|Blue Ivy|Rumi|Stormi|North
+M|Quel est le vrai prénom de Katy Perry ?|Katheryn|Kathleen|Kaitlyn|Karen
+M|Quel est le vrai nom de Bruno Mars ?|Peter Hernandez|Bruno Hernandez|Peter Mars|Bruno Martinez
+M|Quel est le vrai nom de The Weeknd ?|Abel Tesfaye|Aubrey Graham|Shawn Mendes|Austin Post
+M|Quel est le vrai nom de Post Malone ?|Austin Post|Malcolm Post|Austin Malone|Post Austin
+M|Quel est le vrai nom d'Angèle ?|Angèle Van Laeken|Angèle Lambert|Angèle Dubois|Angèle Gillet
+M|Quel est le vrai nom de Soprano ?|Saïd M'Roumbaba|Saïd Ahamada|Saïd Ben Ali|Saïd Mohamed
+M|Quel est le vrai nom de Squeezie ?|Lucas Hauchard|Lucas Hauchecorne|Lucas Squelini|Louis Hauchard
+M|Quel est le vrai nom d'Inoxtag ?|Inès Benazzouz|Anis Benazzouz|Idris Benazzouz|Ilyes Benazzouz
+M|Quel est le vrai nom de Gims ?|Gandhi Djuna|Gandhi Ndoye|Mohamed Djuna|Gandhi Mbappé
+M|Quel est le vrai nom de Vianney ?|Vianney Bureau|Vianney Lefèvre|Vianney Martin|Vianney Duval
+M|Quel est le vrai nom du chanteur Kendji Girac ?|Kendji Maillé|Kendji Gitano|Kendji Garcia|Kendji Reyes
+M|Quel est le vrai nom de Jul ?|Julien Mari|Julien Marin|Julien Martin|Jules Marie
+M|Quel est le vrai nom de Booba ?|Élie Yaffa|Élie Yaffé|Élie Bouba|Babacar Yaffa
+M|Quel est le vrai nom de Nekfeu ?|Ken Samaras|Ken Samara|Kenny Samaras|Ken Saramas
+M|Quel est le vrai nom d'Orelsan ?|Aurélien Cotentin|Aurélien Coutances|Aurélien Constant|Aurélien Cottin
+M|Quelle actrice et chanteuse a lancé la marque de maquillage « r.e.m. beauty » ?|Ariana Grande|Selena Gomez|Hailey Bieber|Kylie Jenner
+M|Quel est le vrai nom de Madonna ?|Madonna Louise Ciccone|Madonna Ciconne|Maria Ciccone|Louise Madonna
+M|Quel est le vrai nom de Cher ?|Cherilyn Sarkisian|Cheryl Sarkis|Cherie Bono|Cherilyn Bonovski
+M|Quel est le vrai nom de Rihanna ?|Robyn Rihanna Fenty|Rihanna Robyn|Robyn Fenton|Rianna Fenty
+M|Quel est le nom de la marque de soins lancée par Hailey Bieber ?|Rhode|Rare Beauty|Glossier|Summer Fridays
+M|Quel DJ écossais s'appelle de son vrai nom Adam Wiles ?|Calvin Harris|David Guetta|Avicii|Kygo
+M|Quel est le vrai nom du DJ Avicii ?|Tim Bergling|Tim Bergman|Tom Bergling|Tim Berglund
+M|Quel est le vrai nom de Vin Diesel ?|Mark Sinclair|Vincent Diesel|Mark Vincent|Mike Sinclair
+M|Quel mannequin est l'épouse de Justin Bieber ?|Hailey Bieber|Gigi Hadid|Kendall Jenner|Bella Hadid
+M|Dans quelle ville est né Kylian Mbappé ?|Paris|Bondy|Marseille|Lyon
+M|Dans quelle ville a grandi Kylian Mbappé ?|Bondy|Paris|Créteil|Saint-Denis
+M|Dans quel club Antoine Griezmann a-t-il commencé sa carrière professionnelle ?|La Real Sociedad|L'Atlético de Madrid|L'Olympique lyonnais|Mâcon
+M|Quel acteur français a épousé en 2018 la patineuse Nathalie Péchalat ?|Jean Dujardin|Gilles Lellouche|Guillaume Canet|Kad Merad||2018
+M|Quelle actrice a été l'épouse de Jean Dujardin de 2009 à 2014 ?|Alexandra Lamy|Mélanie Laurent|Marion Cotillard|Virginie Efira
+M|Quelle actrice belge a été « Nouvelle Star » présentatrice puis actrice dans « Elle » et « Benedetta » ?|Virginie Efira|Cécile de France|Émilie Dequenne|Déborah François
+M|Quelle actrice française a joué dans « Inglourious Basterds » et réalisé « Respire » ?|Mélanie Laurent|Léa Seydoux|Diane Kruger|Clémence Poésy
+M|Quelle actrice belge a reçu le César de la meilleure actrice en 2023 pour « Revoir Paris » ?|Virginie Efira|Cécile de France|Émilie Dequenne|Lubna Azabal||2023
+M|Quel acteur joue Edmond Dantès dans « Le Comte de Monte-Cristo » (2024) ?|Pierre Niney|Romain Duris|Vincent Cassel|François Civil||2024
+M|Quel acteur joue d'Artagnan dans « Les Trois Mousquetaires » (2023) ?|François Civil|Pierre Niney|Vincent Cassel|Romain Duris||2023
+M|Quelle actrice joue Milady dans « Les Trois Mousquetaires » (2023) ?|Eva Green|Léa Seydoux|Vicky Krieps|Marion Cotillard||2023
+M|Quel acteur français a été compagnon de Monica Bellucci et joue dans « La Haine » ?|Vincent Cassel|Mathieu Kassovitz|Saïd Taghmaoui|Hubert Koundé
+M|Quel acteur américain incarne Captain America ?|Chris Evans|Chris Pratt|Chris Hemsworth|Chris Pine
+M|Quel acteur incarne Star-Lord dans « Les Gardiens de la Galaxie » ?|Chris Pratt|Chris Evans|Chris Pine|Chris O'Dowd
+M|Quel acteur incarne le capitaine Kirk dans les « Star Trek » depuis 2009 ?|Chris Pine|Chris Pratt|Chris Evans|Zachary Quinto
+M|Quelle actrice joue Black Widow dans le MCU ?|Scarlett Johansson|Elizabeth Olsen|Brie Larson|Natalie Portman
+M|Quelle actrice joue la Sorcière rouge dans le MCU ?|Elizabeth Olsen|Scarlett Johansson|Zoe Saldaña|Karen Gillan
+M|De quelles jumelles célèbres Elizabeth Olsen est-elle la petite sœur ?|Mary-Kate et Ashley Olsen|Brie et Nikki Bella|Les jumelles Sprouse|Lisa et Lena
+M|Quel acteur britannique joue Loki dans le MCU ?|Tom Hiddleston|Benedict Cumberbatch|Tom Hardy|Eddie Redmayne
+M|Quel acteur britannique joue Doctor Strange ?|Benedict Cumberbatch|Tom Hiddleston|Jude Law|Paul Bettany
+M|Quel acteur britannique joue Venom et Mad Max ?|Tom Hardy|Tom Hiddleston|Charlie Hunnam|Henry Cavill
+M|Quel acteur a incarné Superman de 2013 à 2017 ?|Henry Cavill|Brandon Routh|David Corenswet|Tom Welling
+M|Quel acteur incarne Superman dans le film de James Gunn sorti en 2025 ?|David Corenswet|Henry Cavill|Nicholas Hoult|Jacob Elordi||2025
+M|Quel acteur incarne Batman dans « The Batman » (2022) ?|Robert Pattinson|Ben Affleck|Christian Bale|Michael Keaton||2022
+M|Quel acteur a incarné James Bond de 2006 à 2021 ?|Daniel Craig|Pierce Brosnan|Idris Elba|Tom Hardy||2021
+M|Quel chanteur a fait le show du Super Bowl 2026 ?|Bad Bunny|Kendrick Lamar|Taylor Swift|The Weeknd||2026
+M|De quel pays est originaire le chanteur Bad Bunny ?|Porto Rico|Le Mexique|La Colombie|L'Espagne
+M|De quel pays est originaire Shakira ?|La Colombie|Le Mexique|L'Argentine|L'Espagne
+M|De quel pays est originaire Rosalía ?|L'Espagne|Le Mexique|L'Argentine|Cuba
+M|De quel pays est originaire la chanteuse Karol G ?|La Colombie|Le Venezuela|Porto Rico|Le Chili
+M|De quelle île est originaire Rihanna ?|La Barbade|La Jamaïque|Trinité-et-Tobago|Sainte-Lucie
+M|De quel pays est originaire Céline Dion ?|Le Canada|La France|La Belgique|La Suisse
+M|De quel pays est originaire Stromae ?|La Belgique|La France|La Suisse|Le Rwanda
+M|Quelle nationalité a la chanteuse Dua Lipa, d'origine kosovare ?|Britannique|Allemande|Suédoise|Américaine
+M|Quel acteur est l'ami d'enfance de Ben Affleck, avec qui il a écrit « Will Hunting » ?|Matt Damon|Casey Affleck|Jimmy Kimmel|Chris Evans
+M|Quelle actrice américaine a lancé la marque « Goop » ?|Gwyneth Paltrow|Jessica Alba|Reese Witherspoon|Jennifer Aniston
+M|Quelle actrice a lancé la marque « The Honest Company » ?|Jessica Alba|Gwyneth Paltrow|Kristen Bell|Blake Lively
+M|Quelle chanteuse a lancé la marque de lingerie « Savage X Fenty » ?|Rihanna|Beyoncé|Kim Kardashian|Lizzo
+M|Quelle star de téléréalité a lancé la marque de gaine « Skims » ?|Kim Kardashian|Khloé Kardashian|Kylie Jenner|Paris Hilton
+M|Quelle star a été en 2019 la plus jeune milliardaire « self-made » selon Forbes, avant que le titre ne soit contesté ?|Kylie Jenner|Kim Kardashian|Taylor Swift|Selena Gomez||2019
+M|Quelle héritière d'une chaîne hôtelière est devenue célèbre dans « The Simple Life » ?|Paris Hilton|Nicole Richie|Kim Kardashian|Lindsay Lohan
+M|Quel milliardaire français est à la tête du groupe LVMH ?|Bernard Arnault|François Pinault|Xavier Niel|Vincent Bolloré
+M|Quel entrepreneur français a fondé Free ?|Xavier Niel|Patrick Drahi|Martin Bouygues|Stéphane Richard
+M|Quelle marque de luxe appartient au groupe Kering de la famille Pinault ?|Gucci|Louis Vuitton|Dior|Chanel
+M|Quelle chanteuse et actrice est la fille de Jane Birkin et du réalisateur Jacques Doillon ?|Lou Doillon|Charlotte Gainsbourg|Kate Barry|Lou de Laâge
+M|Quel est le prénom du fils de Johnny Hallyday et Sylvie Vartan ?|David|Laurent|Thomas|Marc
+M|Quelle actrice est la fille de Johnny Hallyday et Nathalie Baye ?|Laura Smet|Jade Hallyday|Joy Hallyday|Lou Doillon
+M|Quel acteur et chanteur est le fils de Michel Sardou ?|Davy Sardou|Thomas Dutronc|Arthur H|Louis Bertignac
+M|Quel chanteur est le fils de Jacques Dutronc et Françoise Hardy ?|Thomas Dutronc|Matthieu Chedid|Arthur H|Julien Doré
+M|Quelle chanteuse française, figure des années 1960, est décédée en juin 2024 ?|Françoise Hardy|Sylvie Vartan|Sheila|France Gall||2024
+M|Quel chanteur est le fils du chanteur Louis Chedid ?|-M- (Matthieu Chedid)|Thomas Dutronc|Arthur H|Benjamin Biolay
+M|Quel humoriste a écrit et joué « Les Bronzés » avec la troupe du Splendid ?|Michel Blanc|Jamel Debbouze|Dany Boon|Florence Foresti
+M|Quel acteur du Splendid est mort en octobre 2024 ?|Michel Blanc|Gérard Jugnot|Thierry Lhermitte|Christian Clavier||2024
+M|Quelle humoriste française a créé le spectacle « Épilogue » et présenté les César ?|Florence Foresti|Blanche Gardin|Élodie Poux|Muriel Robin
+M|Quel humoriste a réalisé et joué dans « Bienvenue chez les Ch'tis » ?|Dany Boon|Kad Merad|Franck Dubosc|Kev Adams
+M|Quel humoriste joue « Camping » et le personnage de Patrick Chirac ?|Franck Dubosc|Dany Boon|Michaël Youn|Gérard Lanvin
+M|Quel humoriste a créé « La Bande à Fifi » et réalisé « Babysitting » ?|Philippe Lacheau|Kev Adams|Tarek Boudali|Julien Arruti
+M|Quel humoriste anime « Les Grosses Têtes » sur RTL ?|Laurent Ruquier|Philippe Bouvard|Cyril Hanouna|Thierry Ardisson
+M|Quel animateur a présenté « Les Grosses Têtes » pendant plus de 30 ans ?|Philippe Bouvard|Laurent Ruquier|Jacques Martin|Michel Drucker
+M|Quel animateur présente « Vivement dimanche » depuis 1998 ?|Michel Drucker|Patrick Sébastien|Laurent Ruquier|Jacques Chancel
+M|Quelle animatrice a présenté le journal de TF1 le week-end pendant plus de 20 ans ?|Claire Chazal|Anne-Claire Coudray|Laurence Ferrari|Marie-Sophie Lacarrau
+M|Quel journaliste a présenté le 20 heures de TF1 de 1987 à 2008 ?|Patrick Poivre d'Arvor|Gilles Bouleau|Jean-Pierre Pernaut|David Pujadas
+M|Quel acteur américain a épousé l'actrice Rita Wilson et joue Forrest Gump ?|Tom Hanks|Tom Cruise|Kevin Costner|Bill Murray
+M|Quel acteur a été marié à Nicole Kidman de 1990 à 2001 ?|Tom Cruise|Keith Urban|Hugh Jackman|Ewan McGregor
+M|Quel chanteur country Nicole Kidman a-t-elle épousé en 2006 ?|Keith Urban|Blake Shelton|Tim McGraw|Garth Brooks||2006
+M|Quel acteur américain a fondé le festival de Sundance ?|Robert Redford|Clint Eastwood|Paul Newman|Warren Beatty
+M|Quel acteur américain, star de « Butch Cassidy et le Kid », est mort en septembre 2025 ?|Robert Redford|Paul Newman|Gene Hackman|Jack Nicholson||2025
+M|Quel acteur a reçu l'Oscar du meilleur acteur en 2024 pour « Oppenheimer » ?|Cillian Murphy|Robert Downey Jr.|Paul Giamatti|Bradley Cooper||2024
+M|Quelle actrice a reçu l'Oscar de la meilleure actrice en 2024 pour « Pauvres Créatures » ?|Emma Stone|Lily Gladstone|Sandra Hüller|Margot Robbie||2024
+M|Quel acteur de « Friends » est mort en octobre 2023 ?|Matthew Perry|Matt LeBlanc|David Schwimmer|Paul Rudd||2023
+M|Quel personnage Matthew Perry incarnait-il dans « Friends » ?|Chandler Bing|Joey Tribbiani|Ross Geller|Gunther
+M|Quelle chanteuse britannique a été mariée au réalisateur Guy Ritchie ?|Madonna|Kylie Minogue|Geri Halliwell|Lily Allen
+M|Sous quel nom Beyoncé et Jay-Z ont-ils sorti un album en duo en 2018 ?|The Carters|The Knowles|The Jays|The Throne||2018
+M|Quel ancien membre des Spice Girls a été jurée de « X Factor » au Royaume-Uni ?|Mel B|Victoria Beckham|Emma Bunton|Geri Halliwell
+M|Quelle reine du Danemark a abdiqué en janvier 2024 ?|Margrethe II|Mary|Ingrid|Alexandrine||2024

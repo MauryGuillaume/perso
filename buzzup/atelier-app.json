@@ -1,0 +1,132 @@
+{
+  "nom": "Buzzup",
+  "description": "Le quiz en direct qui réveille vos soirées : l’hôte ouvre un salon, les joueurs rejoignent avec un code à 4 chiffres, questions chronométrées, points selon la rapidité, classement animé, équipes, buzzer et partage du podium. 10 thèmes, 3 000 questions.",
+  "version": "1.1.0",
+  "kit": "app-complete",
+  "icone": "mdi-head-question",
+  "stack": "HTML, CSS, JavaScript + Node.js + PostgreSQL",
+  "web": "public",
+  "schema": [
+    "noyau/migrations",
+    "db/migrations"
+  ],
+  "admin": {
+    "api": "/api/admin",
+    "cle": "ADMIN_API_KEY"
+  },
+  "env": [
+    {
+      "cle": "DATABASE_URL",
+      "role": "Connexion à la base PostgreSQL",
+      "secret": true
+    },
+    {
+      "cle": "ADMIN_API_KEY",
+      "role": "Clé de gestion depuis l'Atelier (générée par l'Atelier)",
+      "secret": true
+    },
+    {
+      "cle": "APP_URL",
+      "role": "Adresse publique de l'app",
+      "secret": false
+    },
+    {
+      "cle": "APP_ENV",
+      "role": "production en ligne",
+      "secret": false
+    },
+    {
+      "cle": "ANTHROPIC_API_KEY",
+      "role": "Clé de l’API Claude pour les brouillons de quiz ; vide = génération IA éteinte (coût nul)",
+      "secret": true
+    },
+    {
+      "cle": "IA_MODELE",
+      "role": "Modèle Claude des brouillons de quiz (claude-haiku-5-5 ≈ 0,1 centime par quiz ; claude-opus-5-5 plus juste, ≈ 4 centimes)",
+      "secret": false
+    },
+    {
+      "cle": "IA_GENERATIONS_JOUR",
+      "role": "Brouillons IA par compte et par jour",
+      "secret": false
+    },
+    {
+      "cle": "IA_GENERATIONS_JOUR_MAX",
+      "role": "Plafond de brouillons IA par jour pour toute l’app (garde-fou du coût)",
+      "secret": false
+    },
+    {
+      "cle": "IA_DELAI_MS",
+      "role": "Attente maximale de l’IA, en millisecondes",
+      "secret": false
+    },
+    {
+      "cle": "JOUEURS_MAX",
+      "role": "Joueurs par salon, hôte compris",
+      "secret": false
+    },
+    {
+      "cle": "PARTIES_JOURS",
+      "role": "Conservation des parties terminées, en jours (puis effacées avec leurs joueurs)",
+      "secret": false
+    },
+    {
+      "cle": "FUSEAU",
+      "role": "Fuseau du changement de jour des quotas IA",
+      "secret": false
+    },
+    {
+      "cle": "PUB_ACTIVE",
+      "role": "1 : bandeau de pub pour le palier Gratuit (0 : Buzzup n’a aucune pub)",
+      "secret": false
+    },
+    {
+      "cle": "PAIEMENT_ACTIF",
+      "role": "1 : abonnement Premium achetable (0 par défaut)",
+      "secret": false
+    }
+  ],
+  "fonctionnalites": [
+    [
+      "Comptes et rôles",
+      "app-complete"
+    ],
+    [
+      "Offre Gratuit / Premium (charte commune)",
+      "app-complete"
+    ],
+    [
+      "Salon avec code à 4 chiffres, joueurs sans compte",
+      ""
+    ],
+    [
+      "Questions en direct, chrono, points selon la rapidité",
+      ""
+    ],
+    [
+      "Classement animé et podium",
+      ""
+    ],
+    [
+      "Mode équipes et format buzzer",
+      ""
+    ],
+    [
+      "Partage du podium en image",
+      ""
+    ],
+    [
+      "10 thèmes, 3 000 questions",
+      ""
+    ],
+    [
+      "Quiz à soi (Premium)",
+      ""
+    ],
+    [
+      "Brouillons de quiz par l’IA (éteints sans clé)",
+      ""
+    ]
+  ],
+  "notes": "Liste complète des variables : .env.example. Rôles du socle seuls (admin, vip, utilisateur) ; les joueurs n’ont pas de compte (jouer.html, routes /api/salons publiques justifiées dans le README). Offre : Gratuit (3 thèmes, 10 questions par partie, échantillon de 50 questions, sans pub) / Premium 4,99 €/mois ou 34,99 €/an. IA éteinte tant que ANTHROPIC_API_KEY est vide. Ancien nom : Quizio."
+}

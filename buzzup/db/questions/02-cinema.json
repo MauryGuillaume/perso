@@ -1,0 +1,3664 @@
+{
+ "code": "cinema",
+ "titre": "Cinéma",
+ "theme": "Cinéma",
+ "icone": "cinema",
+ "ordre": 2,
+ "description": "Films cultes, acteurs, réalisateurs, répliques et coulisses du cinéma.",
+ "questions": [
+  {
+   "cle": "cinema-0001",
+   "texte": "Quel est le nom du sorcier à lunettes créé par J. K. Rowling ?",
+   "choix": [
+    "Merlin",
+    "Gandalf",
+    "Dumbledore",
+    "Harry Potter"
+   ],
+   "bonne": 3,
+   "difficulte": "facile",
+   "echantillon": true
+  },
+  {
+   "cle": "cinema-0002",
+   "texte": "Dans « Le Roi Lion », comment s'appelle le jeune lion héros du film ?",
+   "choix": [
+    "Simba",
+    "Mufasa",
+    "Scar",
+    "Nala"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0003",
+   "texte": "Quel acteur incarne Jack dans « Titanic » (1997) ?",
+   "choix": [
+    "Leonardo DiCaprio",
+    "Brad Pitt",
+    "Matt Damon",
+    "Johnny Depp"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0004",
+   "texte": "Quel est le nom du cow-boy dans « Toy Story » ?",
+   "choix": [
+    "Woody",
+    "Buzz",
+    "Rex",
+    "Jessie"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0005",
+   "texte": "Dans « La Reine des neiges », comment s'appelle le bonhomme de neige ?",
+   "choix": [
+    "Sven",
+    "Olaf",
+    "Kristoff",
+    "Hans"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0006",
+   "texte": "Quel extraterrestre veut « téléphoner maison » ?",
+   "choix": [
+    "Alf",
+    "E.T.",
+    "Stitch",
+    "Yoda"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0007",
+   "texte": "Quel super-héros porte une cape et vient de la planète Krypton ?",
+   "choix": [
+    "Batman",
+    "Superman",
+    "Spider-Man",
+    "Iron Man"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0008",
+   "texte": "Dans quelle ville se déroule principalement « Ratatouille » ?",
+   "choix": [
+    "Lyon",
+    "Paris",
+    "Marseille",
+    "Rome"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0009",
+   "texte": "Quel petit poisson orange cherche son père dans un film Pixar ?",
+   "choix": [
+    "Dory",
+    "Marin",
+    "Bubulle",
+    "Nemo"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0010",
+   "texte": "Quel est le nom de l'ogre vert de DreamWorks ?",
+   "choix": [
+    "Hulk",
+    "Grinch",
+    "Fiona",
+    "Shrek"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0011",
+   "texte": "Quel personnage dit « Je suis ton père » dans « Star Wars » ?",
+   "choix": [
+    "Obi-Wan Kenobi",
+    "Yoda",
+    "Dark Vador",
+    "L'Empereur"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0012",
+   "texte": "Quel super-héros est surnommé « l'homme-araignée » ?",
+   "choix": [
+    "Spider-Man",
+    "Ant-Man",
+    "Batman",
+    "Daredevil"
+   ],
+   "bonne": 0,
+   "difficulte": "facile",
+   "echantillon": true
+  },
+  {
+   "cle": "cinema-0013",
+   "texte": "Comment s'appelle la souris la plus célèbre de Disney ?",
+   "choix": [
+    "Mickey",
+    "Minnie",
+    "Jerry",
+    "Speedy"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0014",
+   "texte": "Dans « Le Livre de la jungle », comment s'appelle le petit garçon ?",
+   "choix": [
+    "Tarzan",
+    "Bagheera",
+    "Mowgli",
+    "Baloo"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0015",
+   "texte": "Quel dinosaure est le plus célèbre de « Jurassic Park » ?",
+   "choix": [
+    "Le stégosaure",
+    "Le diplodocus",
+    "Le tyrannosaure",
+    "Le ptérodactyle"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0016",
+   "texte": "Dans « Aladdin », quel personnage sort de la lampe ?",
+   "choix": [
+    "Le génie",
+    "Jafar",
+    "Abu",
+    "Iago"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0017",
+   "texte": "Comment s'appellent les petits personnages jaunes de « Moi, moche et méchant » ?",
+   "choix": [
+    "Les Schtroumpfs",
+    "Les Oompa-Loompas",
+    "Les Minions",
+    "Les Lapins crétins"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0018",
+   "texte": "Quel est le nom du célèbre agent secret 007 ?",
+   "choix": [
+    "Jason Bourne",
+    "James Bond",
+    "Ethan Hunt",
+    "Jack Ryan"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0019",
+   "texte": "Dans quel film un requin terrorise-t-il la station balnéaire d'Amity ?",
+   "choix": [
+    "Abyss",
+    "Le Grand Bleu",
+    "Les Dents de la mer",
+    "En eaux troubles"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0020",
+   "texte": "Quelle princesse Disney perd sa pantoufle de verre ?",
+   "choix": [
+    "Blanche-Neige",
+    "Aurore",
+    "Belle",
+    "Cendrillon"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0021",
+   "texte": "Quel héros de Disney a une queue de poisson et rêve de vivre sur terre ?",
+   "choix": [
+    "Ariel",
+    "Vaiana",
+    "Raiponce",
+    "Pocahontas"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0022",
+   "texte": "Dans « Les Indestructibles », quel est le nom de famille des héros ?",
+   "choix": [
+    "Smith",
+    "Parr",
+    "Incredible",
+    "Hero"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0023",
+   "texte": "Quelle est la couleur du sabre laser de Dark Vador ?",
+   "choix": [
+    "Bleu",
+    "Rouge",
+    "Vert",
+    "Violet"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0024",
+   "texte": "Quel personnage est un archéologue aventurier au chapeau et au fouet ?",
+   "choix": [
+    "Lara Croft",
+    "Allan Quatermain",
+    "Benjamin Gates",
+    "Indiana Jones"
+   ],
+   "bonne": 3,
+   "difficulte": "facile",
+   "echantillon": true
+  },
+  {
+   "cle": "cinema-0025",
+   "texte": "Qui est le meilleur ami de Shrek, un âne bavard ?",
+   "choix": [
+    "Le Chat Potté",
+    "L'Âne",
+    "Pinocchio",
+    "Ti-Biscuit"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0026",
+   "texte": "Comment s'appelle le chien dans « La Belle et le Clochard » ?",
+   "choix": [
+    "Pongo",
+    "Rantanplan",
+    "Pluto",
+    "Clochard"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0027",
+   "texte": "Quel film d'animation raconte l'histoire d'un robot qui nettoie la Terre ?",
+   "choix": [
+    "Robots",
+    "Big Hero 6",
+    "WALL-E",
+    "Le Géant de fer"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0028",
+   "texte": "Dans « Harry Potter », quel est le nom de l'école de sorcellerie ?",
+   "choix": [
+    "Beauxbâtons",
+    "Poudlard",
+    "Durmstrang",
+    "Ilvermorny"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0029",
+   "texte": "Quelle actrice joue Hermione dans les films « Harry Potter » ?",
+   "choix": [
+    "Emma Stone",
+    "Emma Watson",
+    "Keira Knightley",
+    "Natalie Portman"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0030",
+   "texte": "Quel panda maladroit devient maître du kung-fu chez DreamWorks ?",
+   "choix": [
+    "Shifu",
+    "Tigresse",
+    "Oogway",
+    "Po"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0031",
+   "texte": "Dans quel film d'animation une jeune fille a-t-elle de très longs cheveux magiques ?",
+   "choix": [
+    "Rebelle",
+    "Encanto",
+    "Coco",
+    "Raiponce"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0032",
+   "texte": "Quel super-héros vert devient énorme quand il se met en colère ?",
+   "choix": [
+    "Shrek",
+    "Groot",
+    "Thanos",
+    "Hulk"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0033",
+   "texte": "Comment s'appelle le chat orange paresseux qui adore les lasagnes ?",
+   "choix": [
+    "Garfield",
+    "Grosminet",
+    "Tom",
+    "Félix"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0034",
+   "texte": "Quel film met en scène des jouets qui prennent vie quand les humains s'absentent ?",
+   "choix": [
+    "Small Soldiers",
+    "Les Mondes de Ralph",
+    "Toy Story",
+    "Monstres & Cie"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0035",
+   "texte": "Quel est le nom de la jeune fille qui part au Pays des merveilles ?",
+   "choix": [
+    "Wendy",
+    "Alice",
+    "Dorothy",
+    "Lucy"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0036",
+   "texte": "Dans « Peter Pan », comment s'appelle la petite fée ?",
+   "choix": [
+    "Marraine la bonne fée",
+    "Flora",
+    "Fée Clochette",
+    "Bella"
+   ],
+   "bonne": 2,
+   "difficulte": "facile",
+   "echantillon": true
+  },
+  {
+   "cle": "cinema-0037",
+   "texte": "Quel acteur joue Jack Sparrow dans « Pirates des Caraïbes » ?",
+   "choix": [
+    "Johnny Depp",
+    "Orlando Bloom",
+    "Geoffrey Rush",
+    "Hugh Jackman"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0038",
+   "texte": "Quel est le métier de Ratatouille, le rat de Pixar ?",
+   "choix": [
+    "Musicien",
+    "Cuisinier",
+    "Peintre",
+    "Détective"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0039",
+   "texte": "Dans « Monstres & Cie », comment s'appelle le grand monstre bleu à poils ?",
+   "choix": [
+    "Sulli",
+    "Bob",
+    "Randall",
+    "Bouh"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0040",
+   "texte": "Quel est le prénom de la petite fille dans « Le Voyage de Chihiro » ?",
+   "choix": [
+    "Totoro",
+    "Ponyo",
+    "Kiki",
+    "Chihiro"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0041",
+   "texte": "Quel animal est Bambi ?",
+   "choix": [
+    "Un lapin",
+    "Un écureuil",
+    "Un renard",
+    "Un faon"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0042",
+   "texte": "Dans « Les 101 Dalmatiens », comment s'appelle la méchante ?",
+   "choix": [
+    "Cruella",
+    "Ursula",
+    "Maléfique",
+    "Médusa"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0043",
+   "texte": "Quel personnage a un nez qui s'allonge quand il ment ?",
+   "choix": [
+    "Gepetto",
+    "Jiminy Cricket",
+    "Pinocchio",
+    "Peter Pan"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0044",
+   "texte": "Quel film raconte l'histoire d'un homme qui ne vit que dans une émission de télé sans le savoir ?",
+   "choix": [
+    "The Truman Show",
+    "Matrix",
+    "Inception",
+    "Big Fish"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0045",
+   "texte": "Dans quel film Tom Hanks dit-il « La vie, c'est comme une boîte de chocolats » ?",
+   "choix": [
+    "Big",
+    "Forrest Gump",
+    "Seul au monde",
+    "Philadelphia"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0046",
+   "texte": "Comment s'appelle le panda maître du kung-fu chez DreamWorks ?",
+   "choix": [
+    "Shifu",
+    "Po",
+    "Tigresse",
+    "Oogway"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0047",
+   "texte": "Quel est le nom de la petite sirène de Disney ?",
+   "choix": [
+    "Elsa",
+    "Mulan",
+    "Jasmine",
+    "Ariel"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0048",
+   "texte": "Quel film met en scène un parc d'attractions peuplé de dinosaures ?",
+   "choix": [
+    "King Kong",
+    "Le Monde perdu de Sherlock",
+    "Godzilla",
+    "Jurassic Park"
+   ],
+   "bonne": 3,
+   "difficulte": "facile",
+   "echantillon": true
+  },
+  {
+   "cle": "cinema-0049",
+   "texte": "Quel héros masqué protège Gotham City ?",
+   "choix": [
+    "Superman",
+    "Zorro",
+    "Le Frelon vert",
+    "Batman"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0050",
+   "texte": "Qui est l'ennemi juré de Harry Potter ?",
+   "choix": [
+    "Drago Malefoy",
+    "Voldemort",
+    "Rogue",
+    "Sirius Black"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0051",
+   "texte": "Comment s'appelle le dragon noir dans « Dragons » (2010) ?",
+   "choix": [
+    "Smaug",
+    "Krokmou",
+    "Mushu",
+    "Elliott"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0052",
+   "texte": "Quelle comédie française raconte le séjour d'un directeur de poste muté dans le Nord ?",
+   "choix": [
+    "Les Visiteurs",
+    "Le Dîner de cons",
+    "Bienvenue chez les Ch'tis",
+    "Intouchables"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0053",
+   "texte": "Quel acteur joue Driss dans « Intouchables » ?",
+   "choix": [
+    "Jamel Debbouze",
+    "Gad Elmaleh",
+    "Kad Merad",
+    "Omar Sy"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0054",
+   "texte": "Dans « Les Visiteurs », quel est le nom du chevalier joué par Jean Reno ?",
+   "choix": [
+    "Jacquouille la Fripouille",
+    "Godefroy de Montmirail",
+    "Lancelot",
+    "Perceval"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0055",
+   "texte": "Quel film d'animation Disney se déroule au Mexique pendant le jour des Morts ?",
+   "choix": [
+    "Encanto",
+    "Vaiana",
+    "Coco",
+    "Soul"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0056",
+   "texte": "Quel personnage de Disney est une jeune Chinoise qui se déguise en homme pour partir à la guerre ?",
+   "choix": [
+    "Pocahontas",
+    "Jasmine",
+    "Tiana",
+    "Mulan"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0057",
+   "texte": "Dans « La Belle et la Bête », comment s'appelle l'héroïne ?",
+   "choix": [
+    "Aurore",
+    "Belle",
+    "Blanche",
+    "Rose"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0058",
+   "texte": "Quel acteur incarne Iron Man dans l'univers Marvel ?",
+   "choix": [
+    "Chris Evans",
+    "Robert Downey Jr.",
+    "Chris Hemsworth",
+    "Mark Ruffalo"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0059",
+   "texte": "Quel est le nom du marteau de Thor ?",
+   "choix": [
+    "Excalibur",
+    "Mjöllnir",
+    "Stormbreaker",
+    "Gungnir"
+   ],
+   "bonne": 1,
+   "difficulte": "facile",
+   "echantillon": true
+  },
+  {
+   "cle": "cinema-0060",
+   "texte": "Quel film d'animation montre les émotions dans la tête d'une petite fille, Riley ?",
+   "choix": [
+    "Soul",
+    "Luca",
+    "En avant",
+    "Vice-versa"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0061",
+   "texte": "Quel est le nom du hobbit qui porte l'Anneau dans « Le Seigneur des anneaux » ?",
+   "choix": [
+    "Frodon",
+    "Bilbon",
+    "Sam",
+    "Pippin"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0062",
+   "texte": "Quel petit personnage vert et sage enseigne la Force dans « Star Wars » ?",
+   "choix": [
+    "Chewbacca",
+    "Yoda",
+    "R2-D2",
+    "Jabba"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0063",
+   "texte": "Quel robot doré parle plus de six millions de formes de communication dans « Star Wars » ?",
+   "choix": [
+    "R2-D2",
+    "BB-8",
+    "K-2SO",
+    "C-3PO"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0064",
+   "texte": "Quel film met en scène des enfants qui découvrent un monde magique à travers une armoire ?",
+   "choix": [
+    "Le Monde de Narnia",
+    "Le Labyrinthe de Pan",
+    "Coraline",
+    "Hook"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0065",
+   "texte": "Comment s'appelle la poupée blonde qui a eu son film en 2023 ?",
+   "choix": [
+    "Barbie",
+    "Polly Pocket",
+    "Bratz",
+    "Sindy"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0066",
+   "texte": "Quel héros dit « Vers l'infini et au-delà ! » ?",
+   "choix": [
+    "Buzz l'Éclair",
+    "Woody",
+    "Superman",
+    "Captain Marvel"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0067",
+   "texte": "Dans « Le Roi Lion », qui est le méchant oncle de Simba ?",
+   "choix": [
+    "Scar",
+    "Rafiki",
+    "Zazu",
+    "Shenzi"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0068",
+   "texte": "Quelle actrice joue Mary Poppins dans le film de 1964 ?",
+   "choix": [
+    "Julie Andrews",
+    "Audrey Hepburn",
+    "Judy Garland",
+    "Emily Blunt"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0069",
+   "texte": "Dans quel film un petit garçon oublié par sa famille défend-il sa maison contre des cambrioleurs ?",
+   "choix": [
+    "Le Grinch",
+    "Maman, j'ai raté l'avion",
+    "Beethoven",
+    "Richie Rich"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0070",
+   "texte": "Qui chante « Libérée, délivrée » dans « La Reine des neiges » (version française) ?",
+   "choix": [
+    "Elsa",
+    "Anna",
+    "Olaf",
+    "Raiponce"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0071",
+   "texte": "Quel est le nom du raton laveur dans « Les Gardiens de la Galaxie » ?",
+   "choix": [
+    "Groot",
+    "Drax",
+    "Rocket",
+    "Yondu"
+   ],
+   "bonne": 2,
+   "difficulte": "facile",
+   "echantillon": true
+  },
+  {
+   "cle": "cinema-0072",
+   "texte": "Quel personnage est un arbre qui ne dit que « Je s'appelle Groot » ?",
+   "choix": [
+    "Sylvebarbe",
+    "Treebeard",
+    "Groot",
+    "Rocket"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0073",
+   "texte": "Quel méchant de Marvel veut rassembler les Pierres d'Infinité ?",
+   "choix": [
+    "Loki",
+    "Ultron",
+    "Le Bouffon vert",
+    "Thanos"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0074",
+   "texte": "Dans quel pays se déroule l'histoire de « Vaiana » ?",
+   "choix": [
+    "À Hawaï",
+    "Au Japon",
+    "En Polynésie",
+    "En Australie"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0075",
+   "texte": "Quel acteur joue Rocky Balboa ?",
+   "choix": [
+    "Arnold Schwarzenegger",
+    "Bruce Willis",
+    "Jean-Claude Van Damme",
+    "Sylvester Stallone"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0076",
+   "texte": "Quelle phrase célèbre prononce Terminator ?",
+   "choix": [
+    "« Hasta la vista, baby »",
+    "« Yippee-ki-yay »",
+    "« I'll be back »",
+    "« May the Force be with you »"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0077",
+   "texte": "Quel film d'animation met en scène des animaux dans une ville moderne avec une lapine policière ?",
+   "choix": [
+    "Zootopie",
+    "Madagascar",
+    "Comme des bêtes",
+    "Tous en scène"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0078",
+   "texte": "Quel est le nom du clown terrifiant de « Ça » ?",
+   "choix": [
+    "Grippe-Sou",
+    "Joker",
+    "Krusty",
+    "Ronald"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0079",
+   "texte": "Comment s'appelle le vaisseau de Han Solo ?",
+   "choix": [
+    "L'Étoile de la Mort",
+    "L'Enterprise",
+    "Le Nostromo",
+    "Le Faucon Millenium"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0080",
+   "texte": "Dans « Matrix », quelle pilule Neo choisit-il ?",
+   "choix": [
+    "La bleue",
+    "La rouge",
+    "La verte",
+    "La blanche"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0081",
+   "texte": "Quel animal est Dumbo ?",
+   "choix": [
+    "Un hippopotame",
+    "Un rhinocéros",
+    "Un éléphant",
+    "Un mammouth"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0082",
+   "texte": "Dans « Cars », comment s'appelle la voiture de course rouge ?",
+   "choix": [
+    "Martin",
+    "Doc Hudson",
+    "Flash McQueen",
+    "Sally"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0083",
+   "texte": "Quel film raconte la rencontre entre un homme riche tétraplégique et son auxiliaire de vie ?",
+   "choix": [
+    "Intouchables",
+    "Le Fabuleux Destin d'Amélie Poulain",
+    "La Famille Bélier",
+    "Qu'est-ce qu'on a fait au Bon Dieu ?"
+   ],
+   "bonne": 0,
+   "difficulte": "facile",
+   "echantillon": true
+  },
+  {
+   "cle": "cinema-0084",
+   "texte": "Comment s'appelle la petite fille qui vit avec son grand-père dans les montagnes suisses ?",
+   "choix": [
+    "Annie",
+    "Heidi",
+    "Matilda",
+    "Pollyanna"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0085",
+   "texte": "Quel héros vit dans un ananas sous la mer ?",
+   "choix": [
+    "Patrick",
+    "Nemo",
+    "Sébastien",
+    "Bob l'éponge"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0086",
+   "texte": "Quel film d'horreur de 1996 met en scène un tueur au masque blanc appelé Ghostface ?",
+   "choix": [
+    "Halloween",
+    "Scream",
+    "Vendredi 13",
+    "Les Griffes de la nuit"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0087",
+   "texte": "Dans « Madagascar », quel animal est Alex ?",
+   "choix": [
+    "Un zèbre",
+    "Une girafe",
+    "Un hippopotame",
+    "Un lion"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0088",
+   "texte": "Quel film Disney raconte l'histoire d'une famille colombienne aux pouvoirs magiques ?",
+   "choix": [
+    "Coco",
+    "Vaiana",
+    "Wish",
+    "Encanto"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0089",
+   "texte": "Quel magicien est le directeur de Poudlard dans les premiers films ?",
+   "choix": [
+    "Albus Dumbledore",
+    "Severus Rogue",
+    "Gandalf",
+    "Merlin"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0090",
+   "texte": "Quel est le nom du célèbre requin de Pixar dans « Le Monde de Nemo » qui ne mange plus de poissons ?",
+   "choix": [
+    "Bruce",
+    "Jaws",
+    "Requinou",
+    "Dory"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0091",
+   "texte": "Quel personnage de Disney a un ami cricket nommé Jiminy ?",
+   "choix": [
+    "Peter Pan",
+    "Aladdin",
+    "Pinocchio",
+    "Hercule"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0092",
+   "texte": "Dans « Spider-Man », qui est la tante de Peter Parker ?",
+   "choix": [
+    "Tante May",
+    "Tante Agathe",
+    "Tante Marge",
+    "Tante Pétunia"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0093",
+   "texte": "Quel film d'animation japonais met en scène une grosse créature grise de la forêt ?",
+   "choix": [
+    "Ponyo",
+    "Mon voisin Totoro",
+    "Le Château ambulant",
+    "Princesse Mononoké"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0094",
+   "texte": "Comment s'appelle le chien de Tintin ?",
+   "choix": [
+    "Idéfix",
+    "Milou",
+    "Rantanplan",
+    "Pif"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0095",
+   "texte": "Quel est le nom du chat d'Alice au Pays des merveilles qui sourit ?",
+   "choix": [
+    "Le chat botté",
+    "Le chat Lucifer",
+    "Figaro",
+    "Le chat du Cheshire"
+   ],
+   "bonne": 3,
+   "difficulte": "facile",
+   "echantillon": true
+  },
+  {
+   "cle": "cinema-0096",
+   "texte": "Quel acteur incarne Wolverine dans « X-Men » ?",
+   "choix": [
+    "Hugh Jackman",
+    "Ryan Reynolds",
+    "Patrick Stewart",
+    "Ian McKellen"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0097",
+   "texte": "Dans quel film d'animation un poisson-clown cherche-t-il son fils ?",
+   "choix": [
+    "Le Monde de Nemo",
+    "Gang de requins",
+    "La Petite Sirène",
+    "Les Nouveaux Héros"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0098",
+   "texte": "Quel réalisateur a signé « Les Dents de la mer » et « E.T. » ?",
+   "choix": [
+    "George Lucas",
+    "James Cameron",
+    "Steven Spielberg",
+    "Ridley Scott"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0099",
+   "texte": "Quel film de 1997 raconte le naufrage d'un célèbre paquebot ?",
+   "choix": [
+    "Titanic",
+    "Poséidon",
+    "Le Grand Bleu",
+    "Waterworld"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0100",
+   "texte": "Comment s'appelle le cowboy jouet dans « Toy Story » ?",
+   "choix": [
+    "Buzz",
+    "Woody",
+    "Jessie",
+    "Zig-Zag"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "cinema-0101",
+   "texte": "Qui a réalisé « Pulp Fiction » ?",
+   "choix": [
+    "Martin Scorsese",
+    "David Fincher",
+    "Guy Ritchie",
+    "Quentin Tarantino"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0102",
+   "texte": "En quelle année est sorti le premier « Star Wars » au cinéma ?",
+   "choix": [
+    "1977",
+    "1974",
+    "1980",
+    "1983"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0103",
+   "texte": "Quel film a remporté l'Oscar du meilleur film en 2020, une première pour un film non anglophone ?",
+   "choix": [
+    "Parasite",
+    "Roma",
+    "1917",
+    "Joker"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2020
+  },
+  {
+   "cle": "cinema-0104",
+   "texte": "Quel acteur français joue dans « Intouchables » aux côtés de François Cluzet ?",
+   "choix": [
+    "Jamel Debbouze",
+    "Gad Elmaleh",
+    "Omar Sy",
+    "Dany Boon"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0105",
+   "texte": "Quel réalisateur a signé la trilogie « Le Seigneur des anneaux » ?",
+   "choix": [
+    "Guillermo del Toro",
+    "Sam Raimi",
+    "Christopher Nolan",
+    "Peter Jackson"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0106",
+   "texte": "Dans « Bienvenue chez les Ch'tis », dans quelle ville est muté Philippe ?",
+   "choix": [
+    "Lille",
+    "Dunkerque",
+    "Roubaix",
+    "Bergues"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "echantillon": true
+  },
+  {
+   "cle": "cinema-0107",
+   "texte": "Quel film de Christopher Nolan explore les rêves imbriqués ?",
+   "choix": [
+    "Interstellar",
+    "Memento",
+    "Inception",
+    "Tenet"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0108",
+   "texte": "Comment s'appelle le royaume africain fictif de « Black Panther » ?",
+   "choix": [
+    "Le Zamunda",
+    "La Genovia",
+    "Le Latvéria",
+    "Le Wakanda"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0109",
+   "texte": "Dans quelle ville se tient le plus célèbre festival de cinéma français ?",
+   "choix": [
+    "Deauville",
+    "Annecy",
+    "Cannes",
+    "Nice"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0110",
+   "texte": "Comment s'appelle la récompense suprême du Festival de Cannes ?",
+   "choix": [
+    "L'Ours d'or",
+    "Le Lion d'or",
+    "La Palme d'or",
+    "Le César d'honneur"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0111",
+   "texte": "Comment s'appellent les récompenses du cinéma français ?",
+   "choix": [
+    "Les Molière",
+    "Les César",
+    "Les Victoires",
+    "Les Lumière d'or"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0112",
+   "texte": "Quel film d'Alfred Hitchcock contient une scène culte de meurtre sous la douche ?",
+   "choix": [
+    "Psychose",
+    "Les Oiseaux",
+    "Vertigo",
+    "Fenêtre sur cour"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0113",
+   "texte": "Qui joue le rôle de Jack dans « Titanic » ?",
+   "choix": [
+    "Matt Damon",
+    "Leonardo DiCaprio",
+    "Brad Pitt",
+    "Tom Cruise"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0114",
+   "texte": "Quel film de Jean-Pierre Jeunet a pour héroïne une serveuse de Montmartre ?",
+   "choix": [
+    "Le Fabuleux Destin d'Amélie Poulain",
+    "Delicatessen",
+    "La Cité des enfants perdus",
+    "Micmacs à tire-larigot"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0115",
+   "texte": "Quel acteur incarne le Joker dans « The Dark Knight » (2008) ?",
+   "choix": [
+    "Joaquin Phoenix",
+    "Jared Leto",
+    "Heath Ledger",
+    "Jack Nicholson"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0116",
+   "texte": "Quel acteur joue le Joker dans le film « Joker » de 2019 ?",
+   "choix": [
+    "Heath Ledger",
+    "Jared Leto",
+    "Joaquin Phoenix",
+    "Joseph Gordon-Levitt"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0117",
+   "texte": "Dans « Retour vers le futur », quelle voiture sert de machine à remonter le temps ?",
+   "choix": [
+    "Une Ford Mustang",
+    "Une DeLorean",
+    "Une Chevrolet Camaro",
+    "Une Cadillac"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0118",
+   "texte": "Quelle vitesse la DeLorean doit-elle atteindre pour voyager dans le temps ?",
+   "choix": [
+    "88 miles à l'heure",
+    "100 miles à l'heure",
+    "66 miles à l'heure",
+    "121 miles à l'heure"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "echantillon": true
+  },
+  {
+   "cle": "cinema-0119",
+   "texte": "Qui a réalisé « Avatar » (2009) ?",
+   "choix": [
+    "Steven Spielberg",
+    "Ridley Scott",
+    "James Cameron",
+    "Denis Villeneuve"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0120",
+   "texte": "Quel film détient le record du plus gros succès au box-office mondial (hors inflation) ?",
+   "choix": [
+    "Avengers : Endgame",
+    "Titanic",
+    "Avatar",
+    "Star Wars : Le Réveil de la Force"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0121",
+   "texte": "Quel est le plus gros succès français au box-office en France, avec plus de 20 millions d'entrées ?",
+   "choix": [
+    "Intouchables",
+    "Bienvenue chez les Ch'tis",
+    "Les Visiteurs",
+    "Astérix et Obélix : Mission Cléopâtre"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0122",
+   "texte": "Quel acteur joue Jacquouille dans « Les Visiteurs » ?",
+   "choix": [
+    "Jean Reno",
+    "Gérard Depardieu",
+    "Thierry Lhermitte",
+    "Christian Clavier"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0123",
+   "texte": "Dans « Astérix et Obélix : Mission Cléopâtre », qui joue Numérobis ?",
+   "choix": [
+    "Jamel Debbouze",
+    "Alain Chabat",
+    "Édouard Baer",
+    "Gérard Darmon"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0124",
+   "texte": "Qui a réalisé « Astérix et Obélix : Mission Cléopâtre » ?",
+   "choix": [
+    "Claude Zidi",
+    "Laurent Tirard",
+    "Guillaume Canet",
+    "Alain Chabat"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0125",
+   "texte": "Quel acteur joue James Bond dans « Casino Royale » (2006) ?",
+   "choix": [
+    "Pierce Brosnan",
+    "Daniel Craig",
+    "Sean Connery",
+    "Roger Moore"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0126",
+   "texte": "Quel est le matricule de James Bond ?",
+   "choix": [
+    "006",
+    "009",
+    "007",
+    "001"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0127",
+   "texte": "Quelle saga met en scène la famille Toretto et des voitures rapides ?",
+   "choix": [
+    "Fast and Furious",
+    "Taxi",
+    "Need for Speed",
+    "Transporteur"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0128",
+   "texte": "Qui a réalisé la saga « Taxi » produite par Luc Besson pour le premier film ?",
+   "choix": [
+    "Gérard Pirès",
+    "Gérard Krawczyk",
+    "Luc Besson",
+    "Olivier Marchal"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0129",
+   "texte": "Quel film de Luc Besson s'inspire du plongeur en apnée Jacques Mayol ?",
+   "choix": [
+    "Le Grand Bleu",
+    "Nikita",
+    "Léon",
+    "Atlantis"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0130",
+   "texte": "Dans « Le Grand Bleu », quel mammifère marin fascine Jacques Mayol ?",
+   "choix": [
+    "La baleine",
+    "Le phoque",
+    "Le dauphin",
+    "L'orque"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "echantillon": true
+  },
+  {
+   "cle": "cinema-0131",
+   "texte": "Quel acteur joue Léon dans le film de Luc Besson ?",
+   "choix": [
+    "Jean Reno",
+    "Gary Oldman",
+    "Jean-Paul Belmondo",
+    "Vincent Cassel"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0132",
+   "texte": "Quelle actrice joue Mathilda, la jeune fille de « Léon » ?",
+   "choix": [
+    "Natalie Portman",
+    "Scarlett Johansson",
+    "Kirsten Dunst",
+    "Milla Jovovich"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0133",
+   "texte": "Quel film de Disney de 1994 est inspiré en partie d'« Hamlet » ?",
+   "choix": [
+    "Pocahontas",
+    "Aladdin",
+    "Le Roi Lion",
+    "Hercule"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0134",
+   "texte": "Quel studio a produit « Shrek » ?",
+   "choix": [
+    "Pixar",
+    "Disney",
+    "DreamWorks",
+    "Illumination"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0135",
+   "texte": "Quel studio a créé les Minions ?",
+   "choix": [
+    "Illumination",
+    "DreamWorks",
+    "Pixar",
+    "Blue Sky"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0136",
+   "texte": "Quel a été le premier long métrage entièrement en images de synthèse ?",
+   "choix": [
+    "Toy Story",
+    "Shrek",
+    "Fourmiz",
+    "1001 pattes"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0137",
+   "texte": "En quelle année est sorti « Toy Story » ?",
+   "choix": [
+    "1998",
+    "1995",
+    "1992",
+    "2001"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0138",
+   "texte": "Quel film d'animation japonais a remporté l'Oscar du meilleur film d'animation en 2003 ?",
+   "choix": [
+    "Le Voyage de Chihiro",
+    "Princesse Mononoké",
+    "Mon voisin Totoro",
+    "Le Château ambulant"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0139",
+   "texte": "Quel réalisateur a fondé le studio Ghibli avec Isao Takahata ?",
+   "choix": [
+    "Hayao Miyazaki",
+    "Mamoru Oshii",
+    "Makoto Shinkai",
+    "Satoshi Kon"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0140",
+   "texte": "Dans « Le Parrain », quel acteur joue Don Vito Corleone ?",
+   "choix": [
+    "Al Pacino",
+    "Marlon Brando",
+    "Robert De Niro",
+    "James Caan"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0141",
+   "texte": "Qui a réalisé « Le Parrain » ?",
+   "choix": [
+    "Francis Ford Coppola",
+    "Martin Scorsese",
+    "Brian De Palma",
+    "Sergio Leone"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0142",
+   "texte": "Quel film de Martin Scorsese suit le trader Jordan Belfort ?",
+   "choix": [
+    "Les Affranchis",
+    "Casino",
+    "Le Loup de Wall Street",
+    "Aviator"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "echantillon": true
+  },
+  {
+   "cle": "cinema-0143",
+   "texte": "Quel acteur a enfin reçu l'Oscar du meilleur acteur pour « The Revenant » ?",
+   "choix": [
+    "Tom Hardy",
+    "Leonardo DiCaprio",
+    "Matthew McConaughey",
+    "Eddie Redmayne"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0144",
+   "texte": "Quel film musical de 2016 réunit Ryan Gosling et Emma Stone à Los Angeles ?",
+   "choix": [
+    "La La Land",
+    "Whiplash",
+    "Moulin Rouge",
+    "Babylon"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0145",
+   "texte": "Quel acteur incarne Thor dans l'univers Marvel ?",
+   "choix": [
+    "Chris Pratt",
+    "Chris Hemsworth",
+    "Chris Evans",
+    "Tom Hiddleston"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0146",
+   "texte": "Quel est le nom du frère adoptif de Thor ?",
+   "choix": [
+    "Loki",
+    "Odin",
+    "Heimdall",
+    "Baldur"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0147",
+   "texte": "Dans « Avengers : Infinity War », combien de Pierres d'Infinité Thanos cherche-t-il ?",
+   "choix": [
+    "Six",
+    "Cinq",
+    "Sept",
+    "Quatre"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0148",
+   "texte": "Quel personnage de « Star Wars » prononce « Je suis ton père » ?",
+   "choix": [
+    "Obi-Wan Kenobi",
+    "L'Empereur",
+    "Dark Vador",
+    "Yoda"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0149",
+   "texte": "Dans quel épisode de « Star Wars » est faite la révélation « Je suis ton père » ?",
+   "choix": [
+    "L'Empire contre-attaque",
+    "Un nouvel espoir",
+    "Le Retour du Jedi",
+    "La Revanche des Sith"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0150",
+   "texte": "Quelle actrice incarne Katniss Everdeen dans « Hunger Games » ?",
+   "choix": [
+    "Shailene Woodley",
+    "Jennifer Lawrence",
+    "Kristen Stewart",
+    "Emma Watson"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0151",
+   "texte": "Quel acteur incarne Han Solo dans la trilogie originale de « Star Wars » ?",
+   "choix": [
+    "Mark Hamill",
+    "Billy Dee Williams",
+    "Harrison Ford",
+    "Alec Guinness"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0152",
+   "texte": "Dans « Harry Potter », quel sport se joue sur des balais ?",
+   "choix": [
+    "Le Bludger",
+    "Le Vif d'or",
+    "Le Quidditch",
+    "Le Patronus"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0153",
+   "texte": "Dans « Le Seigneur des anneaux », comment s'appelle la montagne où l'Anneau doit être détruit ?",
+   "choix": [
+    "Le Mont Solitaire",
+    "La Montagne du Destin",
+    "Caradhras",
+    "L'Erebor"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "echantillon": true
+  },
+  {
+   "cle": "cinema-0154",
+   "texte": "Quel acteur joue Gandalf dans « Le Seigneur des anneaux » ?",
+   "choix": [
+    "Ian McKellen",
+    "Christopher Lee",
+    "Patrick Stewart",
+    "Michael Gambon"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0155",
+   "texte": "Quel film de Ridley Scott de 2000 se déroule dans l'arène romaine ?",
+   "choix": [
+    "Troie",
+    "Gladiator",
+    "Ben-Hur",
+    "Spartacus"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0156",
+   "texte": "Quel acteur incarne Maximus dans « Gladiator » ?",
+   "choix": [
+    "Russell Crowe",
+    "Joaquin Phoenix",
+    "Gerard Butler",
+    "Mel Gibson"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0157",
+   "texte": "Quel film d'horreur de 1980 se déroule dans l'hôtel Overlook ?",
+   "choix": [
+    "Amityville",
+    "Shining",
+    "Poltergeist",
+    "L'Exorciste"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0158",
+   "texte": "Qui a réalisé « Shining » ?",
+   "choix": [
+    "John Carpenter",
+    "Wes Craven",
+    "Stanley Kubrick",
+    "Brian De Palma"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0159",
+   "texte": "De quel auteur « Shining » adapte-t-il le roman ?",
+   "choix": [
+    "Dean Koontz",
+    "H. P. Lovecraft",
+    "Clive Barker",
+    "Stephen King"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0160",
+   "texte": "Quel film d'Hitchcock montre des volatiles qui attaquent une ville ?",
+   "choix": [
+    "Psychose",
+    "Rebecca",
+    "Les Oiseaux",
+    "La Mort aux trousses"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0161",
+   "texte": "Quel acteur joue Ethan Hunt dans la saga « Mission impossible » ?",
+   "choix": [
+    "Matt Damon",
+    "Tom Cruise",
+    "Jeremy Renner",
+    "Keanu Reeves"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0162",
+   "texte": "Dans quelle ville Rocky monte-t-il les célèbres marches du musée d'art ?",
+   "choix": [
+    "Philadelphie",
+    "New York",
+    "Boston",
+    "Chicago"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0163",
+   "texte": "Quel acteur prononce « I'll be back » dans « Terminator » ?",
+   "choix": [
+    "Sylvester Stallone",
+    "Bruce Willis",
+    "Michael Biehn",
+    "Arnold Schwarzenegger"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0164",
+   "texte": "Quel acteur joue John McClane dans « Piège de cristal » ?",
+   "choix": [
+    "Mel Gibson",
+    "Bruce Willis",
+    "Kurt Russell",
+    "Harrison Ford"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0165",
+   "texte": "Dans « Le Silence des agneaux », quel est le surnom d'Hannibal Lecter ?",
+   "choix": [
+    "Le Boucher",
+    "Le Docteur Mort",
+    "Hannibal le Cannibale",
+    "L'Éventreur"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "echantillon": true
+  },
+  {
+   "cle": "cinema-0166",
+   "texte": "Quel film de 1999 révèle à la fin que le psychologue joué par Bruce Willis est mort ?",
+   "choix": [
+    "Incassable",
+    "Sixième Sens",
+    "Signes",
+    "Le Village"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0167",
+   "texte": "Quel film de 1994 réunit Tim Robbins et Morgan Freeman dans une prison ?",
+   "choix": [
+    "La Ligne verte",
+    "Alcatraz",
+    "Papillon",
+    "Les Évadés"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0168",
+   "texte": "Dans « Forrest Gump », quel sport pratique Forrest en équipe nationale avec la Chine ?",
+   "choix": [
+    "Le badminton",
+    "Le football américain",
+    "Le ping-pong",
+    "Le baseball"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0169",
+   "texte": "Quel film de 2009 de Tarantino se déroule pendant la Seconde Guerre mondiale ?",
+   "choix": [
+    "Django Unchained",
+    "Kill Bill",
+    "Boulevard de la mort",
+    "Inglourious Basterds"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0170",
+   "texte": "Quelle actrice joue Mia Wallace dans « Pulp Fiction » ?",
+   "choix": [
+    "Pam Grier",
+    "Bridget Fonda",
+    "Uma Thurman",
+    "Juliette Lewis"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0171",
+   "texte": "Quel film de 2023 de Christopher Nolan raconte la création de la bombe atomique ?",
+   "choix": [
+    "Oppenheimer",
+    "Tenet",
+    "Dunkerque",
+    "Interstellar"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2023
+  },
+  {
+   "cle": "cinema-0172",
+   "texte": "Quel film de 2023, sorti le même jour qu'« Oppenheimer », a créé le phénomène « Barbenheimer » ?",
+   "choix": [
+    "Wonka",
+    "Elemental",
+    "Asteroid City",
+    "Barbie"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2023
+  },
+  {
+   "cle": "cinema-0173",
+   "texte": "Qui a réalisé « Barbie » (2023) ?",
+   "choix": [
+    "Sofia Coppola",
+    "Greta Gerwig",
+    "Olivia Wilde",
+    "Emerald Fennell"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2023
+  },
+  {
+   "cle": "cinema-0174",
+   "texte": "Quel acteur joue Ken dans « Barbie » (2023) ?",
+   "choix": [
+    "Simu Liu",
+    "Kingsley Ben-Adir",
+    "Michael Cera",
+    "Ryan Gosling"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2023
+  },
+  {
+   "cle": "cinema-0175",
+   "texte": "Quel film de Justine Triet a reçu la Palme d'or en 2023 ?",
+   "choix": [
+    "Titane",
+    "Anatomie d'une chute",
+    "Les Misérables",
+    "Le Règne animal"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2023
+  },
+  {
+   "cle": "cinema-0176",
+   "texte": "Quel réalisateur canadien a adapté « Dune » en deux parties (2021 et 2024) ?",
+   "choix": [
+    "Xavier Dolan",
+    "Denis Villeneuve",
+    "David Cronenberg",
+    "James Cameron"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "cinema-0177",
+   "texte": "Quel acteur joue Paul Atréides dans « Dune » de Denis Villeneuve ?",
+   "choix": [
+    "Tom Holland",
+    "Timothée Chalamet",
+    "Austin Butler",
+    "Ansel Elgort"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2024,
+   "echantillon": true
+  },
+  {
+   "cle": "cinema-0178",
+   "texte": "Quel film français de 2024 adapte le roman d'Alexandre Dumas avec Pierre Niney ?",
+   "choix": [
+    "Les Trois Mousquetaires",
+    "Le Comte de Monte-Cristo",
+    "La Reine Margot",
+    "Vingt ans après"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "cinema-0179",
+   "texte": "Quel film d'animation de 2024 met en scène les émotions d'une adolescente avec une nouvelle émotion, Anxiété ?",
+   "choix": [
+    "Élémentaire",
+    "Wish",
+    "Vice-versa 2",
+    "Luca"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "cinema-0180",
+   "texte": "Quel film musical de 2024 met en scène les sorcières Elphaba et Glinda ?",
+   "choix": [
+    "Wicked",
+    "Annie",
+    "Matilda",
+    "Cats"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "cinema-0181",
+   "texte": "Quel film de Jacques Audiard a remporté le prix du jury à Cannes en 2024 ?",
+   "choix": [
+    "Emilia Pérez",
+    "Un prophète",
+    "Dheepan",
+    "De rouille et d'os"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "cinema-0182",
+   "texte": "Quel film français a été le plus grand succès en salles en France en 2024 ?",
+   "choix": [
+    "Le Comte de Monte-Cristo",
+    "Un p'tit truc en plus",
+    "L'Amour ouf",
+    "Monsieur Aznavour"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "cinema-0183",
+   "texte": "Qui a réalisé « Un p'tit truc en plus » (2024) ?",
+   "choix": [
+    "Artus",
+    "Kev Adams",
+    "Philippe Lacheau",
+    "Ahmed Sylla"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "cinema-0184",
+   "texte": "Quelle actrice française a reçu l'Oscar de la meilleure actrice pour « La Môme » ?",
+   "choix": [
+    "Juliette Binoche",
+    "Marion Cotillard",
+    "Audrey Tautou",
+    "Isabelle Huppert"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0185",
+   "texte": "Dans « La Môme », quelle chanteuse est incarnée par Marion Cotillard ?",
+   "choix": [
+    "Dalida",
+    "Édith Piaf",
+    "Barbara",
+    "Juliette Gréco"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0186",
+   "texte": "Quel film muet français a remporté l'Oscar du meilleur film en 2012 ?",
+   "choix": [
+    "Hugo Cabret",
+    "Amour",
+    "Les Intouchables",
+    "The Artist"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2012
+  },
+  {
+   "cle": "cinema-0187",
+   "texte": "Quel acteur français a reçu l'Oscar du meilleur acteur pour « The Artist » ?",
+   "choix": [
+    "Jean Dujardin",
+    "Omar Sy",
+    "Vincent Cassel",
+    "Gérard Depardieu"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2012
+  },
+  {
+   "cle": "cinema-0188",
+   "texte": "Dans « OSS 117 », quel acteur joue Hubert Bonisseur de La Bath ?",
+   "choix": [
+    "Guillaume Canet",
+    "Kad Merad",
+    "José Garcia",
+    "Jean Dujardin"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0189",
+   "texte": "Quel film de Coline Serreau raconte trois célibataires qui s'occupent d'un bébé ?",
+   "choix": [
+    "La Crise",
+    "Romuald et Juliette",
+    "Trois hommes et un couffin",
+    "Chaos"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "echantillon": true
+  },
+  {
+   "cle": "cinema-0190",
+   "texte": "Quel film de Francis Veber met en scène François Pignon invité à un dîner ?",
+   "choix": [
+    "Le Dîner de cons",
+    "L'Emmerdeur",
+    "La Chèvre",
+    "Les Compères"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0191",
+   "texte": "Quel film de 1966 de Gérard Oury réunit Bourvil et Louis de Funès ?",
+   "choix": [
+    "Le Corniaud",
+    "Les Aventures de Rabbi Jacob",
+    "La Folie des grandeurs",
+    "La Grande Vadrouille"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0192",
+   "texte": "Dans quel film Louis de Funès joue-t-il un gendarme à Saint-Tropez ?",
+   "choix": [
+    "Fantômas",
+    "Le Corniaud",
+    "Le Gendarme de Saint-Tropez",
+    "L'Aile ou la Cuisse"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0193",
+   "texte": "Quel film de Mathieu Kassovitz (1995) se déroule en banlieue en noir et blanc ?",
+   "choix": [
+    "La Haine",
+    "Les Misérables",
+    "Ma 6-T va crack-er",
+    "Divines"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0194",
+   "texte": "Quel film d'animation letton sans dialogue suit un chat qui survit à une grande inondation ?",
+   "choix": [
+    "Flow",
+    "Ernest et Célestine",
+    "Le Petit Prince",
+    "Ma vie de Courgette"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "cinema-0195",
+   "texte": "Quelle récompense le film d'animation « Flow » a-t-il remportée en 2025 ?",
+   "choix": [
+    "La Palme d'or",
+    "Le César du meilleur film",
+    "L'Ours d'or",
+    "L'Oscar du meilleur film d'animation"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "cinema-0196",
+   "texte": "Quel film de Sean Baker a remporté l'Oscar du meilleur film en 2025 ?",
+   "choix": [
+    "Anora",
+    "The Brutalist",
+    "Conclave",
+    "Emilia Pérez"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "cinema-0197",
+   "texte": "Quel film de Tim Burton suit Jack Skellington, roi d'Halloween ?",
+   "choix": [
+    "Les Noces funèbres",
+    "L'Étrange Noël de monsieur Jack",
+    "Frankenweenie",
+    "Beetlejuice"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0198",
+   "texte": "Quel film de Pixar se déroule au Mexique pendant la fête des morts ?",
+   "choix": [
+    "Encanto",
+    "Coco",
+    "Luca",
+    "Soul"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0199",
+   "texte": "Dans « Encanto », quel est le nom de la famille magique ?",
+   "choix": [
+    "Les Rivera",
+    "Les Alvarez",
+    "Les Torres",
+    "Les Madrigal"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0200",
+   "texte": "Quel est le titre du film Pixar avec un vieil homme qui s'envole avec sa maison grâce à des ballons ?",
+   "choix": [
+    "Wall-E",
+    "Là-haut",
+    "Soul",
+    "En avant"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "cinema-0201",
+   "texte": "Quel est le premier film de l'histoire projeté par les frères Lumière en 1895 ?",
+   "choix": [
+    "L'Arrivée d'un train en gare de La Ciotat",
+    "La Sortie de l'usine Lumière à Lyon",
+    "L'Arroseur arrosé",
+    "Le Repas de bébé"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0202",
+   "texte": "Quel pionnier français a réalisé « Le Voyage dans la Lune » en 1902 ?",
+   "choix": [
+    "Louis Lumière",
+    "Léon Gaumont",
+    "Charles Pathé",
+    "Georges Méliès"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0203",
+   "texte": "Quel a été le premier long métrage parlant de l'histoire, en 1927 ?",
+   "choix": [
+    "Metropolis",
+    "Les Temps modernes",
+    "Le Chanteur de jazz",
+    "Nosferatu"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0204",
+   "texte": "Quel film a remporté le tout premier Oscar du meilleur film ?",
+   "choix": [
+    "Autant en emporte le vent",
+    "Le Chanteur de jazz",
+    "Ben-Hur",
+    "Les Ailes"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0205",
+   "texte": "Quels films détiennent le record de 11 Oscars ?",
+   "choix": [
+    "Ben-Hur, Titanic et Le Retour du roi",
+    "Titanic, Avatar et Gladiator",
+    "Ben-Hur, Autant en emporte le vent et Titanic",
+    "Le Parrain, Titanic et Le Retour du roi"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0206",
+   "texte": "Quelle actrice détient le record de quatre Oscars de la meilleure actrice ?",
+   "choix": [
+    "Meryl Streep",
+    "Bette Davis",
+    "Katharine Hepburn",
+    "Ingrid Bergman"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0207",
+   "texte": "Quel réalisateur a remporté deux fois la Palme d'or, pour « Le Vent se lève » et « Moi, Daniel Blake » ?",
+   "choix": [
+    "Ken Loach",
+    "Mike Leigh",
+    "Stephen Frears",
+    "Danny Boyle"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0208",
+   "texte": "Quelle réalisatrice a été la première femme à recevoir la Palme d'or, en 1993 ?",
+   "choix": [
+    "Agnès Varda",
+    "Sofia Coppola",
+    "Kathryn Bigelow",
+    "Jane Campion"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0209",
+   "texte": "Quel film de Julia Ducournau a reçu la Palme d'or en 2021 ?",
+   "choix": [
+    "Titane",
+    "Grave",
+    "Annette",
+    "Les Olympiades"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2021
+  },
+  {
+   "cle": "cinema-0210",
+   "texte": "Quel est le prénom du personnage joué par Jean-Paul Belmondo dans « À bout de souffle » ?",
+   "choix": [
+    "Pierrot",
+    "Ferdinand",
+    "Michel",
+    "Jean"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0211",
+   "texte": "Quel mouvement cinématographique français est associé à Godard et Truffaut ?",
+   "choix": [
+    "La Nouvelle Vague",
+    "Le Réalisme poétique",
+    "Le Cinéma du look",
+    "L'Avant-garde"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0212",
+   "texte": "Quel film de François Truffaut suit l'enfance d'Antoine Doinel ?",
+   "choix": [
+    "Les Quatre Cents Coups",
+    "Jules et Jim",
+    "L'Argent de poche",
+    "La Nuit américaine"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0213",
+   "texte": "Quel film de Jean Renoir de 1937 se déroule dans un camp de prisonniers de la Grande Guerre ?",
+   "choix": [
+    "La Règle du jeu",
+    "Partie de campagne",
+    "La Grande Illusion",
+    "La Bête humaine"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0214",
+   "texte": "Quel est le nom du traîneau évoqué au début de « Citizen Kane » ?",
+   "choix": [
+    "Xanadu",
+    "Snowflake",
+    "Kane",
+    "Rosebud"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0215",
+   "texte": "Quel réalisateur japonais a signé « Les Sept Samouraïs » ?",
+   "choix": [
+    "Yasujirō Ozu",
+    "Kenji Mizoguchi",
+    "Takeshi Kitano",
+    "Akira Kurosawa"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0216",
+   "texte": "Quel western de Sergio Leone se termine par un duel à trois dans un cimetière ?",
+   "choix": [
+    "Il était une fois dans l'Ouest",
+    "Pour une poignée de dollars",
+    "Le Bon, la Brute et le Truand",
+    "Et pour quelques dollars de plus"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0217",
+   "texte": "Quel compositeur a signé la musique des westerns de Sergio Leone ?",
+   "choix": [
+    "Nino Rota",
+    "Ennio Morricone",
+    "John Williams",
+    "Maurice Jarre"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0218",
+   "texte": "Quel compositeur a écrit la musique de « Star Wars », « Jurassic Park » et « Harry Potter » ?",
+   "choix": [
+    "Hans Zimmer",
+    "John Williams",
+    "Howard Shore",
+    "James Horner"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0219",
+   "texte": "Quel compositeur a créé la musique d'« Inception » et d'« Interstellar » ?",
+   "choix": [
+    "Ludwig Göransson",
+    "Alexandre Desplat",
+    "Hans Zimmer",
+    "Danny Elfman"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0220",
+   "texte": "Quel compositeur français a reçu l'Oscar pour « The Grand Budapest Hotel » et « La Forme de l'eau » ?",
+   "choix": [
+    "Michel Legrand",
+    "Éric Serra",
+    "Gabriel Yared",
+    "Alexandre Desplat"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0221",
+   "texte": "Qui a composé la musique des « Parapluies de Cherbourg » ?",
+   "choix": [
+    "Michel Legrand",
+    "Francis Lai",
+    "Vladimir Cosma",
+    "Georges Delerue"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0222",
+   "texte": "Quel réalisateur a signé « Les Parapluies de Cherbourg » ?",
+   "choix": [
+    "Jacques Demy",
+    "Claude Lelouch",
+    "Louis Malle",
+    "Éric Rohmer"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0223",
+   "texte": "Quel film de Claude Lelouch a reçu la Palme d'or en 1966 ?",
+   "choix": [
+    "Les Uns et les Autres",
+    "Un homme et une femme",
+    "Itinéraire d'un enfant gâté",
+    "Le Voyou"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0224",
+   "texte": "Dans « 2001 : l'Odyssée de l'espace », comment s'appelle l'ordinateur de bord ?",
+   "choix": [
+    "Skynet",
+    "Mother",
+    "Joshua",
+    "HAL 9000"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0225",
+   "texte": "Quel roman de Philip K. Dick a inspiré « Blade Runner » ?",
+   "choix": [
+    "Ubik",
+    "Le Maître du Haut Château",
+    "Les androïdes rêvent-ils de moutons électriques ?",
+    "Substance Mort"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0226",
+   "texte": "Quel acteur joue Rick Deckard dans « Blade Runner » (1982) ?",
+   "choix": [
+    "Rutger Hauer",
+    "Kurt Russell",
+    "Michael Douglas",
+    "Harrison Ford"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0227",
+   "texte": "Quel est le nom du vaisseau dans « Alien » (1979) ?",
+   "choix": [
+    "Le Sulaco",
+    "L'Event Horizon",
+    "Le Nostromo",
+    "Le Prometheus"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0228",
+   "texte": "Dans « Le Parrain », quel cadeau macabre est retrouvé dans le lit du producteur Woltz ?",
+   "choix": [
+    "Une tête de chien",
+    "Un poisson mort",
+    "Une main coupée",
+    "Une tête de cheval"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0229",
+   "texte": "Dans « Pulp Fiction », que contient la mystérieuse mallette ?",
+   "choix": [
+    "On ne le sait jamais",
+    "Des diamants",
+    "De l'or",
+    "Un cœur humain"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0230",
+   "texte": "Quel est le vrai nom de « The Bride » dans « Kill Bill » ?",
+   "choix": [
+    "O-Ren Ishii",
+    "Beatrix Kiddo",
+    "Elle Driver",
+    "Vernita Green"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0231",
+   "texte": "Quel film coréen de Park Chan-wook (2003) a reçu le Grand Prix à Cannes ?",
+   "choix": [
+    "Old Boy",
+    "Mademoiselle",
+    "Sympathy for Mr. Vengeance",
+    "Joint Security Area"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0232",
+   "texte": "Quel réalisateur a remporté l'Oscar du meilleur réalisateur pour « Parasite » ?",
+   "choix": [
+    "Park Chan-wook",
+    "Kim Ki-duk",
+    "Bong Joon-ho",
+    "Lee Chang-dong"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile",
+   "annee": 2020
+  },
+  {
+   "cle": "cinema-0233",
+   "texte": "Quel réalisateur mexicain a signé « Gravity » et « Roma » ?",
+   "choix": [
+    "Alfonso Cuarón",
+    "Alejandro González Iñárritu",
+    "Guillermo del Toro",
+    "Carlos Reygadas"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0234",
+   "texte": "Quel film de Guillermo del Toro a remporté l'Oscar du meilleur film en 2018 ?",
+   "choix": [
+    "Le Labyrinthe de Pan",
+    "La Forme de l'eau",
+    "Nightmare Alley",
+    "Pinocchio"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2018
+  },
+  {
+   "cle": "cinema-0235",
+   "texte": "Quel film a remporté l'Oscar du meilleur film en 2024 ?",
+   "choix": [
+    "Pauvres Créatures",
+    "Oppenheimer",
+    "Killers of the Flower Moon",
+    "Anatomie d'une chute"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2024
+  },
+  {
+   "cle": "cinema-0236",
+   "texte": "Quel film a remporté l'Oscar du meilleur film en 2023 ?",
+   "choix": [
+    "Top Gun : Maverick",
+    "Les Banshees d'Inisherin",
+    "Everything Everywhere All at Once",
+    "The Fabelmans"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile",
+   "annee": 2023
+  },
+  {
+   "cle": "cinema-0237",
+   "texte": "Quelle actrice a reçu l'Oscar de la meilleure actrice en 2025 pour « Anora » ?",
+   "choix": [
+    "Demi Moore",
+    "Fernanda Torres",
+    "Cynthia Erivo",
+    "Mikey Madison"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "cinema-0238",
+   "texte": "Quel acteur a reçu l'Oscar du meilleur acteur en 2025 pour « The Brutalist » ?",
+   "choix": [
+    "Timothée Chalamet",
+    "Adrien Brody",
+    "Ralph Fiennes",
+    "Colman Domingo"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "cinema-0239",
+   "texte": "Quel film a remporté la Palme d'or en 2024 ?",
+   "choix": [
+    "Emilia Pérez",
+    "The Substance",
+    "Les Graines du figuier sauvage",
+    "Anora"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2024
+  },
+  {
+   "cle": "cinema-0240",
+   "texte": "Quel réalisateur iranien a remporté la Palme d'or 2025 avec « Un simple accident » ?",
+   "choix": [
+    "Asghar Farhadi",
+    "Jafar Panahi",
+    "Mohammad Rasoulof",
+    "Abbas Kiarostami"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "cinema-0241",
+   "texte": "Quel film a obtenu le César du meilleur film en 2025 ?",
+   "choix": [
+    "L'Histoire de Souleymane",
+    "Emilia Pérez",
+    "Le Comte de Monte-Cristo",
+    "L'Amour ouf"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "cinema-0242",
+   "texte": "Quel film a obtenu le César du meilleur film en 2024 ?",
+   "choix": [
+    "Le Règne animal",
+    "Anatomie d'une chute",
+    "L'Enlèvement",
+    "Chien de la casse"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2024
+  },
+  {
+   "cle": "cinema-0243",
+   "texte": "Quel acteur détient le record de César du meilleur acteur ?",
+   "choix": [
+    "Michel Serrault",
+    "Gérard Depardieu",
+    "Daniel Auteuil",
+    "Jean-Paul Belmondo"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0244",
+   "texte": "Quelle actrice détient le record de nominations aux César ?",
+   "choix": [
+    "Catherine Deneuve",
+    "Isabelle Adjani",
+    "Isabelle Huppert",
+    "Juliette Binoche"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0245",
+   "texte": "Quelle actrice a remporté cinq César de la meilleure actrice, un record ?",
+   "choix": [
+    "Isabelle Huppert",
+    "Catherine Deneuve",
+    "Sandrine Bonnaire",
+    "Isabelle Adjani"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0246",
+   "texte": "Dans quel film Isabelle Adjani joue-t-elle la sculptrice Camille Claudel en 1988 ?",
+   "choix": [
+    "L'Été meurtrier",
+    "La Reine Margot",
+    "Camille Claudel",
+    "Possession"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0247",
+   "texte": "Quel film de Claude Berri adapte Marcel Pagnol avec Yves Montand et Daniel Auteuil ?",
+   "choix": [
+    "La Gloire de mon père",
+    "Le Château de ma mère",
+    "Jean de Florette",
+    "Marius"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0248",
+   "texte": "Quel acteur incarne Cyrano dans le film de Jean-Paul Rappeneau (1990) ?",
+   "choix": [
+    "Jean-Paul Belmondo",
+    "Vincent Perez",
+    "Gérard Depardieu",
+    "Daniel Auteuil"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0249",
+   "texte": "Quel film de Jacques Tati met en scène M. Hulot dans une maison ultramoderne ?",
+   "choix": [
+    "Playtime",
+    "Les Vacances de M. Hulot",
+    "Trafic",
+    "Mon oncle"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0250",
+   "texte": "Quel réalisateur a signé « Le Mépris » avec Brigitte Bardot ?",
+   "choix": [
+    "Roger Vadim",
+    "Jean-Luc Godard",
+    "Henri-Georges Clouzot",
+    "Louis Malle"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0251",
+   "texte": "Quel film de Roger Vadim a révélé Brigitte Bardot en 1956 ?",
+   "choix": [
+    "La Vérité",
+    "Et Dieu… créa la femme",
+    "Le Mépris",
+    "Viva Maria !"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0252",
+   "texte": "Quel film d'Henri-Georges Clouzot (1953) suit des camionneurs transportant de la nitroglycérine ?",
+   "choix": [
+    "Le Salaire de la peur",
+    "Les Diaboliques",
+    "Le Corbeau",
+    "Quai des Orfèvres"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0253",
+   "texte": "Quelle actrice prononce « Atmosphère, atmosphère, est-ce que j'ai une gueule d'atmosphère ? » ?",
+   "choix": [
+    "Michèle Morgan",
+    "Simone Signoret",
+    "Danielle Darrieux",
+    "Arletty"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0254",
+   "texte": "Dans quel film de Marcel Carné entend-on « Atmosphère, atmosphère » ?",
+   "choix": [
+    "Les Enfants du paradis",
+    "Quai des brumes",
+    "Hôtel du Nord",
+    "Le jour se lève"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0255",
+   "texte": "Quel film de Marcel Carné se déroule sur le boulevard du Crime au XIXe siècle ?",
+   "choix": [
+    "Quai des brumes",
+    "Drôle de drame",
+    "Les Visiteurs du soir",
+    "Les Enfants du paradis"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0256",
+   "texte": "Quel réalisateur a signé « La Vie d'Adèle », Palme d'or 2013 ?",
+   "choix": [
+    "François Ozon",
+    "Jacques Audiard",
+    "Abdellatif Kechiche",
+    "Arnaud Desplechin"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile",
+   "annee": 2013
+  },
+  {
+   "cle": "cinema-0257",
+   "texte": "Quel film de Jacques Audiard a reçu la Palme d'or en 2015 ?",
+   "choix": [
+    "Un prophète",
+    "Dheepan",
+    "De battre mon cœur s'est arrêté",
+    "Les Olympiades"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2015
+  },
+  {
+   "cle": "cinema-0258",
+   "texte": "Quel film de Laurent Cantet a reçu la Palme d'or en 2008 ?",
+   "choix": [
+    "Entre les murs",
+    "Ressources humaines",
+    "L'Atelier",
+    "Vers le sud"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2008
+  },
+  {
+   "cle": "cinema-0259",
+   "texte": "Quelle vraie histoire raconte « Intouchables » ?",
+   "choix": [
+    "Celle d'un boxeur et de son entraîneur",
+    "Celle de Philippe Pozzo di Borgo et de son aide à domicile",
+    "Celle d'un chef cuisinier aveugle",
+    "Celle d'un détenu devenu avocat"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0260",
+   "texte": "Quel duo a réalisé « Intouchables » ?",
+   "choix": [
+    "Les frères Larrieu",
+    "Les frères Dardenne",
+    "Éric Toledano et Olivier Nakache",
+    "Kervern et Delépine"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0261",
+   "texte": "Quels frères belges ont remporté deux Palmes d'or, pour « Rosetta » et « L'Enfant » ?",
+   "choix": [
+    "Les frères Dardenne",
+    "Les frères Coen",
+    "Les frères Larrieu",
+    "Les frères Taviani"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0262",
+   "texte": "Quel film des frères Coen suit un shérif enceinte dans le Minnesota enneigé ?",
+   "choix": [
+    "No Country for Old Men",
+    "Fargo",
+    "The Big Lebowski",
+    "Blood Simple"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0263",
+   "texte": "Quel est le surnom de Jeffrey Lebowski dans « The Big Lebowski » ?",
+   "choix": [
+    "Le Boss",
+    "Le Big",
+    "Le Duc",
+    "Le Dude Jr"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0264",
+   "texte": "Quel film de David Fincher repose sur la règle « on ne parle pas du club » ?",
+   "choix": [
+    "Seven",
+    "Zodiac",
+    "The Game",
+    "Fight Club"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0265",
+   "texte": "Dans « Seven », combien de péchés capitaux structurent l'enquête ?",
+   "choix": [
+    "Six",
+    "Huit",
+    "Dix",
+    "Sept"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0266",
+   "texte": "Quel film de Stanley Kubrick suit Alex et ses « droogs » ?",
+   "choix": [
+    "Full Metal Jacket",
+    "Orange mécanique",
+    "Barry Lyndon",
+    "Eyes Wide Shut"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0267",
+   "texte": "Quel film de Kubrick s'intitule en entier « … ou comment j'ai appris à ne plus m'en faire et à aimer la bombe » ?",
+   "choix": [
+    "Les Sentiers de la gloire",
+    "Spartacus",
+    "Lolita",
+    "Docteur Folamour"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0268",
+   "texte": "Quel film de Billy Wilder se termine par la réplique « Personne n'est parfait » ?",
+   "choix": [
+    "Sunset Boulevard",
+    "La Garçonnière",
+    "Certains l'aiment chaud",
+    "Sept ans de réflexion"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0269",
+   "texte": "Dans « Casablanca », quel est le nom du café de Rick ?",
+   "choix": [
+    "Le Blue Parrot",
+    "Le Café de Paris",
+    "L'Oasis",
+    "Rick's Café Américain"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0270",
+   "texte": "Quelle actrice donne la réplique à Humphrey Bogart dans « Casablanca » ?",
+   "choix": [
+    "Lauren Bacall",
+    "Rita Hayworth",
+    "Grace Kelly",
+    "Ingrid Bergman"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0271",
+   "texte": "Quelle actrice joue Scarlett O'Hara dans « Autant en emporte le vent » ?",
+   "choix": [
+    "Olivia de Havilland",
+    "Vivien Leigh",
+    "Bette Davis",
+    "Joan Crawford"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0272",
+   "texte": "Quel film de 1927 de Fritz Lang met en scène une ville futuriste et un robot ?",
+   "choix": [
+    "Metropolis",
+    "M le maudit",
+    "Nosferatu",
+    "Le Cabinet du docteur Caligari"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0273",
+   "texte": "Quel acteur joue Charlot ?",
+   "choix": [
+    "Buster Keaton",
+    "Harold Lloyd",
+    "Stan Laurel",
+    "Charlie Chaplin"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0274",
+   "texte": "Dans quel film Chaplin parodie-t-il Hitler en 1940 ?",
+   "choix": [
+    "Les Temps modernes",
+    "La Ruée vers l'or",
+    "Les Lumières de la ville",
+    "Le Dictateur"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0275",
+   "texte": "Quel acteur a joué le plus souvent James Bond au cinéma dans la série officielle EON ?",
+   "choix": [
+    "Sean Connery",
+    "Daniel Craig",
+    "Roger Moore",
+    "Pierce Brosnan"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0276",
+   "texte": "Quel film de James Bond est le premier de la série officielle ?",
+   "choix": [
+    "Goldfinger",
+    "Bons baisers de Russie",
+    "Opération Tonnerre",
+    "James Bond 007 contre Dr. No"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0277",
+   "texte": "Quel est le prénom de la jeune fille dans « Le Voyage de Chihiro » avant que Yubaba ne le lui prenne ?",
+   "choix": [
+    "Sen",
+    "Haku",
+    "Lin",
+    "Chihiro"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0278",
+   "texte": "Quel personnage du « Voyage de Chihiro » est en réalité l'esprit d'une rivière ?",
+   "choix": [
+    "Kamaji",
+    "No-Face",
+    "Haku",
+    "Bô"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0279",
+   "texte": "Quel film d'animation de Makoto Shinkai (2016) raconte l'échange de corps entre deux lycéens ?",
+   "choix": [
+    "Your Name",
+    "Les Enfants du temps",
+    "Suzume",
+    "5 centimètres par seconde"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0280",
+   "texte": "Quel film français de 2008 a été tourné en grande partie dans le Nord avec Dany Boon et Kad Merad ?",
+   "choix": [
+    "Rien à déclarer",
+    "La Ch'tite Famille",
+    "Bienvenue chez les Ch'tis",
+    "Raid dingue"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0281",
+   "texte": "Quel film de Jean-Jacques Annaud (1988) suit un ourson orphelin ?",
+   "choix": [
+    "L'Ours",
+    "Deux frères",
+    "Le Nom de la rose",
+    "La Guerre du feu"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0282",
+   "texte": "Quel film de Jean-Jacques Annaud adapte un roman d'Umberto Eco ?",
+   "choix": [
+    "Le Nom de la rose",
+    "Sept ans au Tibet",
+    "Stalingrad",
+    "L'Amant"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0283",
+   "texte": "Quel film de Luc Besson (1997) se déroule au XXIIIe siècle avec Bruce Willis et Milla Jovovich ?",
+   "choix": [
+    "Valérian",
+    "Lucy",
+    "Subway",
+    "Le Cinquième Élément"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0284",
+   "texte": "Quel acteur joue Zorg, le méchant du « Cinquième Élément » ?",
+   "choix": [
+    "Ian Holm",
+    "Gary Oldman",
+    "Chris Tucker",
+    "Luke Perry"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0285",
+   "texte": "Quel film d'Agnès Varda (1962) suit une chanteuse en temps presque réel dans Paris ?",
+   "choix": [
+    "Sans toit ni loi",
+    "Le Bonheur",
+    "Les Glaneurs et la Glaneuse",
+    "Cléo de 5 à 7"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0286",
+   "texte": "Quelle technique de tournage caractérise « 1917 » de Sam Mendes ?",
+   "choix": [
+    "Un faux plan-séquence continu",
+    "Un tournage en noir et blanc",
+    "Une caméra subjective",
+    "Un tournage en 3D native"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0287",
+   "texte": "Quel film de Christopher Nolan se déroule à rebours, scène après scène ?",
+   "choix": [
+    "Le Prestige",
+    "Following",
+    "Memento",
+    "Insomnia"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0288",
+   "texte": "Dans « Interstellar », sur quelle planète une heure vaut-elle sept ans sur Terre ?",
+   "choix": [
+    "La planète de Miller",
+    "La planète de Mann",
+    "La planète d'Edmunds",
+    "Gargantua"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0289",
+   "texte": "Quel est le nom du trou noir dans « Interstellar » ?",
+   "choix": [
+    "Pantagruel",
+    "Endurance",
+    "Gargantua",
+    "Lazarus"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0290",
+   "texte": "Quel film de Denis Villeneuve met en scène une linguiste face à des extraterrestres ?",
+   "choix": [
+    "Sicario",
+    "Prisoners",
+    "Premier Contact",
+    "Enemy"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0291",
+   "texte": "Quel acteur joue le pilote « Maverick » dans « Top Gun » ?",
+   "choix": [
+    "Tom Cruise",
+    "Val Kilmer",
+    "Tom Skerritt",
+    "Anthony Edwards"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0292",
+   "texte": "Quel est l'indicatif du rival de Maverick dans le premier « Top Gun » ?",
+   "choix": [
+    "Goose",
+    "Viper",
+    "Rooster",
+    "Iceman"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0293",
+   "texte": "Dans « Les Évadés », dans quel objet Andy cache-t-il son marteau de géologue ?",
+   "choix": [
+    "Un oreiller",
+    "Un poster",
+    "Une Bible",
+    "Une boîte à chaussures"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0294",
+   "texte": "Quel est le nom de la ville fictive de « Retour vers le futur » ?",
+   "choix": [
+    "Twin Peaks",
+    "Hawkins",
+    "Haddonfield",
+    "Hill Valley"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0295",
+   "texte": "Quel film de Steven Spielberg (1993) a reçu l'Oscar du meilleur film ?",
+   "choix": [
+    "La Liste de Schindler",
+    "Il faut sauver le soldat Ryan",
+    "Jurassic Park",
+    "Amistad"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "cinema-0296",
+   "texte": "Quel est le budget approximatif d'« Avatar : la voie de l'eau », l'un des films les plus chers de l'histoire ?",
+   "choix": [
+    "Environ 100 millions de dollars",
+    "Entre 350 et 460 millions de dollars",
+    "Environ 50 millions de dollars",
+    "Plus d'un milliard de dollars"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2022
+  },
+  {
+   "cle": "cinema-0297",
+   "texte": "Quel film a été le plus grand succès mondial au box-office en 2024 ?",
+   "choix": [
+    "Deadpool & Wolverine",
+    "Moana 2",
+    "Vice-versa 2",
+    "Dune : Deuxième partie"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile",
+   "annee": 2024
+  },
+  {
+   "cle": "cinema-0298",
+   "texte": "Quel film chinois d'animation est devenu en 2025 le plus gros succès de l'histoire pour un film d'animation ?",
+   "choix": [
+    "Ne Zha 2",
+    "Le Voyage de Chihiro",
+    "La Reine des neiges 2",
+    "Vice-versa 2"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "cinema-0299",
+   "texte": "Quel acteur a reçu le César du meilleur acteur en 2024 ?",
+   "choix": [
+    "Swann Arlaud",
+    "Benoît Magimel",
+    "Raphaël Quenard",
+    "Arieh Worthalter"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2024
+  },
+  {
+   "cle": "cinema-0300",
+   "texte": "Quel film de Jean-Pierre Melville (1967) met en scène Alain Delon en tueur à gages solitaire ?",
+   "choix": [
+    "Le Cercle rouge",
+    "L'Armée des ombres",
+    "Le Samouraï",
+    "Le Doulos"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  }
+ ]
+}

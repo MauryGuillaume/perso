@@ -1,0 +1,100 @@
+M|En quelle année Clovis a-t-il été baptisé à Reims, selon la tradition ?|Vers 496|Vers 800|Vers 1066|Vers 732
+M|Quelle bataille de 732 a vu Charles Martel arrêter une armée omeyyade ?|La bataille de Poitiers|La bataille de Tours-sur-Marne|La bataille d'Alésia|La bataille de Bouvines
+M|En quelle année Guillaume le Conquérant a-t-il conquis l'Angleterre ?|1066|1099|1215|987
+M|Quelle tapisserie raconte la conquête de l'Angleterre par les Normands ?|La tapisserie de Bayeux|La tapisserie de l'Apocalypse|La Dame à la licorne|La tapisserie de Reims
+M|Quel roi capétien a fondé la dynastie en 987 ?|Hugues Capet|Philippe Auguste|Louis IX|Robert le Pieux
+M|Quel roi de France a été canonisé sous le nom de Saint Louis ?|Louis IX|Louis VI|Louis XI|Louis VII
+M|Combien de temps a duré la guerre de Cent Ans ?|116 ans|100 ans|99 ans|130 ans
+M|Quelle épidémie a tué un tiers de la population européenne au XIVe siècle ?|La peste noire|Le choléra|La variole|La grippe espagnole
+M|Quel événement de 1572 a vu le massacre de protestants à Paris ?|La Saint-Barthélemy|La Fronde|Les Vêpres siciliennes|La Saint-Michel
+M|Quel édit d'Henri IV a accordé la liberté de culte aux protestants en 1598 ?|L'édit de Nantes|L'édit de Fontainebleau|L'édit de Villers-Cotterêts|L'édit de Milan
+M|Quelle ordonnance de 1539 a imposé le français dans les actes officiels ?|L'ordonnance de Villers-Cotterêts|L'édit de Nantes|La pragmatique sanction|L'ordonnance de Blois
+M|Quel cardinal était le principal ministre de Louis XIII ?|Richelieu|Mazarin|Fleury|Dubois
+M|Quel ministre de Louis XIV a développé les manufactures ?|Colbert|Fouquet|Louvois|Vauban
+M|Quel ingénieur militaire de Louis XIV a fortifié les frontières ?|Vauban|Colbert|Le Nôtre|Mansart
+M|Quel jardinier a dessiné les jardins de Versailles ?|André Le Nôtre|Jules Hardouin-Mansart|Louis Le Vau|Charles Le Brun
+M|Combien de temps a régné Louis XIV ?|72 ans|50 ans|60 ans|45 ans
+M|Quel document a été adopté le 26 août 1789 ?|La Déclaration des droits de l'homme et du citoyen|La Constitution de l'an I|Le Code civil|Le serment du Jeu de paume
+M|Quel serment les députés du tiers état ont-ils prêté le 20 juin 1789 ?|Le serment du Jeu de paume|Le serment de la Bastille|Le serment de Versailles|Le serment des Horaces
+M|Quelle période de la Révolution a été marquée par Robespierre et les exécutions massives ?|La Terreur|Le Directoire|Le Consulat|La Restauration
+M|En quelle année Napoléon s'est-il sacré empereur ?|1804|1799|1810|1815
+M|Quelle victoire de Napoléon est appelée « la bataille des Trois Empereurs » ?|Austerlitz|Iéna|Wagram|Marengo
+M|Quel code de lois Napoléon a-t-il promulgué en 1804 ?|Le Code civil|Le Code pénal|Le Code de commerce|Le Code de la route
+M|Comment appelle-t-on le retour de Napoléon au pouvoir en 1815 ?|Les Cent-Jours|La Restauration|Le Retour d'Elbe|Le Second Empire
+M|Quelle révolution de 1830 a renversé Charles X ?|Les Trois Glorieuses|La révolution de Février|La Commune|La Fronde
+M|En quelle année l'esclavage a-t-il été définitivement aboli en France ?|1848|1794|1830|1905
+M|Qui a porté le décret d'abolition de l'esclavage en 1848 ?|Victor Schœlcher|Victor Hugo|Jean Jaurès|Alphonse de Lamartine
+M|Quel empereur a été le dernier monarque de France ?|Napoléon III|Louis-Philippe|Charles X|Napoléon Ier
+M|Quelle insurrection parisienne a eu lieu en 1871 ?|La Commune de Paris|Les Trois Glorieuses|La Fronde|Mai 68
+M|En quelle année a été votée la loi de séparation des Églises et de l'État ?|1905|1789|1881|1946
+M|Quel ministre a rendu l'école gratuite, laïque et obligatoire dans les années 1880 ?|Jules Ferry|Jean Jaurès|Léon Blum|Georges Clemenceau
+M|Quel capitaine a été au cœur d'une affaire d'erreur judiciaire à la fin du XIXe siècle ?|Alfred Dreyfus|Ferdinand Esterhazy|Hubert Henry|Georges Picquart
+M|Quel écrivain a publié « J'accuse… ! » dans L'Aurore en 1898 ?|Émile Zola|Victor Hugo|Anatole France|Maurice Barrès
+M|Quel homme politique socialiste a été assassiné le 31 juillet 1914 ?|Jean Jaurès|Léon Blum|Jules Guesde|Aristide Briand
+M|Quel événement a déclenché la Première Guerre mondiale ?|L'assassinat de l'archiduc François-Ferdinand à Sarajevo|L'invasion de la Pologne|Le naufrage du Lusitania|La révolution russe
+M|Quelle bataille de 1916 est le symbole des souffrances des poilus ?|Verdun|La Marne|Le Chemin des Dames|Waterloo
+M|Comment surnommait-on les soldats français de la Grande Guerre ?|Les poilus|Les grognards|Les sans-culottes|Les tommies
+M|Dans quel wagon a été signé l'armistice de 1918 ?|Le wagon de Rethondes, en forêt de Compiègne|Un wagon de l'Orient-Express à Paris|Un wagon à Versailles|Un wagon à Strasbourg
+M|Quel traité a officiellement mis fin à la Première Guerre mondiale avec l'Allemagne ?|Le traité de Versailles|Le traité de Paris|Le traité de Rome|Le traité de Vienne
+M|Quel gouvernement de 1936 a instauré les congés payés ?|Le Front populaire|Le Cartel des gauches|Le gouvernement de Vichy|Le Bloc national
+M|Quel pays l'Allemagne a-t-elle envahi le 1er septembre 1939 ?|La Pologne|La France|La Belgique|La Tchécoslovaquie
+M|Quel régime a gouverné la France occupée de 1940 à 1944 ?|Le régime de Vichy|La IVe République|Le Second Empire|Le Directoire
+M|Quel résistant a unifié la Résistance intérieure et est mort en 1943 ?|Jean Moulin|Pierre Brossolette|Lucie Aubrac|Missak Manouchian
+M|En quelle année les femmes ont-elles voté pour la première fois en France ?|1945|1936|1919|1958
+M|Quel événement a fait entrer les États-Unis dans la Seconde Guerre mondiale ?|L'attaque de Pearl Harbor|Le débarquement en Normandie|L'invasion de la Pologne|La bataille d'Angleterre
+M|Sur quelles villes japonaises ont été larguées les bombes atomiques en 1945 ?|Hiroshima et Nagasaki|Tokyo et Osaka|Kyoto et Kobe|Hiroshima et Tokyo
+M|Comment appelle-t-on la période de tension entre les États-Unis et l'URSS après 1945 ?|La guerre froide|La guerre de Cent Ans|La Détente|La guerre des étoiles
+M|En quelle année a été signé le traité de Rome fondant la CEE ?|1957|1945|1965|1992
+M|Combien de pays ont fondé la Communauté économique européenne en 1957 ?|Six|Neuf|Douze|Quatre
+M|Quel conflit s'est terminé par les accords d'Évian en 1962 ?|La guerre d'Algérie|La guerre d'Indochine|La guerre de Corée|La crise de Suez
+M|Quel événement a marqué la France en mai 1968 ?|Des grèves et manifestations étudiantes|La fin de la guerre d'Algérie|L'élection de Mitterrand|La création de l'euro
+M|En quelle année François Mitterrand a-t-il été élu président ?|1981|1974|1988|1995
+M|En quelle année la peine de mort a-t-elle été abolie en France ?|1981|1968|1975|1990
+M|Quel garde des Sceaux a porté l'abolition de la peine de mort ?|Robert Badinter|Simone Veil|Élisabeth Guigou|Christiane Taubira
+M|Quelle ministre a porté la loi sur l'IVG en 1975 ?|Simone Veil|Simone de Beauvoir|Gisèle Halimi|Édith Cresson
+M|Quelle femme a été la première Première ministre française ?|Édith Cresson|Élisabeth Borne|Ségolène Royal|Simone Veil
+M|Quel événement a eu lieu le 11 septembre 2001 ?|Des attentats contre le World Trade Center|La chute du mur de Berlin|Le lancement de l'euro|La guerre du Golfe
+M|Quel pays a déclenché une invasion à grande échelle de l'Ukraine en février 2022 ?|La Russie|La Biélorussie|La Pologne|La Turquie||2022
+M|Quel pape a été élu en mai 2025 ?|Léon XIV|François II|Jean-Paul III|Pie XIII||2025
+M|Dans quel pays est né le pape Léon XIV ?|Les États-Unis|L'Italie|L'Argentine|L'Espagne||2025
+M|Quel est le plus long fleuve d'Asie ?|Le Yangtsé|Le Gange|Le Mékong|L'Indus
+M|Quel fleuve traverse Le Caire ?|Le Nil|Le Tigre|L'Euphrate|Le Jourdain
+M|Entre quels fleuves se trouvait la Mésopotamie ?|Le Tigre et l'Euphrate|Le Nil et le Jourdain|L'Indus et le Gange|Le Tigre et le Nil
+M|Quel fleuve d'Afrique de l'Ouest traverse Bamako, Niamey et le Nigeria ?|Le Niger|Le Sénégal|Le Congo|La Volta
+M|Quel est le plus grand lac d'eau douce d'Amérique du Nord ?|Le lac Supérieur|Le lac Michigan|Le lac Ontario|Le lac Érié
+M|Quelles chutes se trouvent à la frontière entre le Canada et les États-Unis ?|Les chutes du Niagara|Les chutes Victoria|Les chutes d'Iguazú|Les chutes de l'Ange
+M|Quelles chutes se trouvent entre la Zambie et le Zimbabwe ?|Les chutes Victoria|Les chutes du Niagara|Les chutes d'Iguazú|Les chutes Kaieteur
+M|Quel détroit sépare l'Europe de l'Afrique ?|Le détroit de Gibraltar|Le Bosphore|Le détroit de Messine|Le pas de Calais
+M|Quelle ville est située à la fois en Europe et en Asie ?|Istanbul|Moscou|Athènes|Tbilissi
+M|Quel pays européen compte le plus d'habitants ?|La Russie|L'Allemagne|La France|Le Royaume-Uni
+M|Quel pays de l'Union européenne compte le plus d'habitants ?|L'Allemagne|La France|L'Italie|L'Espagne
+M|Combien de départements compte la France (métropole et outre-mer) ?|101|96|95|110
+M|Quel département porte le numéro 75 ?|Paris|Les Yvelines|Le Val-de-Marne|La Seine-Saint-Denis
+M|Quel département porte le numéro 13 ?|Les Bouches-du-Rhône|Le Var|Les Alpes-Maritimes|Le Gard
+M|Quelle est la capitale de la région Occitanie ?|Toulouse|Montpellier|Nîmes|Perpignan
+M|Quelle est la capitale de la région Grand Est ?|Strasbourg|Metz|Nancy|Reims
+M|Quelle est la capitale de la région Nouvelle-Aquitaine ?|Bordeaux|Limoges|Poitiers|La Rochelle
+M|Quelle est la capitale de la région Hauts-de-France ?|Lille|Amiens|Arras|Calais
+M|Quelle est la capitale de la Bretagne ?|Rennes|Brest|Nantes|Quimper
+M|Quel est le plus long fleuve qui coule entièrement en France ?|La Loire|La Seine|La Garonne|Le Rhône
+M|Quel massif montagneux d'origine volcanique se trouve au centre de la France ?|Le Massif central|Le Jura|Les Vosges|Le Morvan
+M|Quel est le plus haut volcan de la chaîne des Puys ?|Le puy de Dôme|Le puy Mary|Le puy de Sancy|Le puy de Pariou
+M|Quelle est la plus haute dune d'Europe ?|La dune du Pilat|La dune de Merzouga|La dune de Slowinski|La dune Marchand
+M|Quelle île française est la plus peuplée d'outre-mer ?|La Réunion|La Guadeloupe|La Martinique|Mayotte
+M|Quel archipel français se trouve près de Terre-Neuve ?|Saint-Pierre-et-Miquelon|Les Kerguelen|Wallis-et-Futuna|Les îles Chausey
+M|Dans quelle ville française se trouve le Centre spatial guyanais ?|Kourou|Cayenne|Saint-Laurent-du-Maroni|Toulouse
+M|Quel est le point culminant des Pyrénées ?|L'Aneto|Le Vignemale|Le pic du Midi|Le Canigou
+M|Quel pays compte le plus de fuseaux horaires (avec ses territoires) ?|La France|La Russie|Les États-Unis|Le Royaume-Uni
+M|Quel pays est entièrement enclavé dans l'Afrique du Sud ?|Le Lesotho|L'Eswatini|Le Botswana|Le Zimbabwe
+M|Quel pays d'Amérique du Sud n'a pas d'accès à la mer, avec la Bolivie ?|Le Paraguay|L'Uruguay|L'Équateur|Le Suriname
+M|Quel est le pays le plus peuplé d'Afrique ?|Le Nigeria|L'Égypte|L'Éthiopie|La République démocratique du Congo
+M|Quel désert est le plus aride du monde ?|Le désert d'Atacama|Le Sahara|Le désert de Gobi|Le Namib
+M|Dans quel pays se trouve la mer Morte, avec la Jordanie ?|Israël et les territoires palestiniens|L'Égypte|Le Liban|La Syrie
+M|Quelle montagne du Japon est le symbole du pays ?|Le mont Fuji|Le mont Aso|Le mont Kita|Le mont Ontake
+M|Quelle cordillère traverse l'Amérique du Sud du nord au sud ?|La cordillère des Andes|Les Rocheuses|La Sierra Madre|Les Appalaches
+M|Dans quel pays se trouve la ville de Tombouctou ?|Le Mali|Le Niger|Le Sénégal|La Mauritanie
+M|Quel président de la République est mort en cours de mandat en 1974 ?|Georges Pompidou|Charles de Gaulle|Félix Faure|Paul Doumer
+M|Quel président français a été élu en 1995 ?|Jacques Chirac|François Mitterrand|Lionel Jospin|Édouard Balladur
+M|Quelle ligne de fortifications la France a-t-elle construite face à l'Allemagne dans les années 1930 ?|La ligne Maginot|La ligne Siegfried|Le mur de l'Atlantique|La ligne Mannerheim
+M|Quel général américain a dirigé le débarquement de Normandie ?|Dwight Eisenhower|George Patton|Douglas MacArthur|Omar Bradley
+M|Quel navigateur portugais a ouvert la route maritime des Indes en 1498 ?|Vasco de Gama|Bartolomeu Dias|Magellan|Henri le Navigateur

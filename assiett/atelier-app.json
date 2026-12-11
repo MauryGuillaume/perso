@@ -1,0 +1,34 @@
+{
+  "nom": "Assiett'",
+  "description": "Qu'est-ce qu'on mange ce soir ? Recettes, planning de la semaine glissé-déposé, liste de courses consolidée partagée en direct avec le foyer, et idées de l'IA avec ce qu'il reste dans le frigo.",
+  "version": "1.0.0",
+  "kit": "app-complete",
+  "icone": "mdi-silverware-fork-knife",
+  "stack": "HTML, CSS, JavaScript + Node.js + PostgreSQL",
+  "web": "public",
+  "schema": ["noyau/migrations", "db/migrations"],
+  "admin": { "api": "/api/admin", "cle": "ADMIN_API_KEY" },
+  "env": [
+    { "cle": "DATABASE_URL", "role": "Connexion à la base PostgreSQL", "secret": true },
+    { "cle": "ADMIN_API_KEY", "role": "Clé de gestion depuis l'Atelier (générée par l'Atelier)", "secret": true },
+    { "cle": "APP_URL", "role": "Adresse publique de l'app", "secret": false },
+    { "cle": "APP_ENV", "role": "production en ligne", "secret": false },
+    { "cle": "INSCRIPTION_OUVERTE", "role": "1 : chacun crée son compte (nécessaire pour inviter son foyer)", "secret": false },
+    { "cle": "ANTHROPIC_API_KEY", "role": "Clé de l'API Claude (suggestions) ; vide = suggestions désactivées", "secret": true },
+    { "cle": "IA_MODELE", "role": "Modèle Claude des suggestions", "secret": false },
+    { "cle": "PUB_ACTIVE", "role": "1 : bandeau de pub pour le palier Gratuit (0 par défaut)", "secret": false },
+    { "cle": "PAIEMENT_ACTIF", "role": "1 : abonnement Premium achetable (0 par défaut)", "secret": false }
+  ],
+  "fonctionnalites": [
+    ["Comptes et rôles", "app-complete"],
+    ["Offre Gratuit avec pub / Premium sans pub (charte commune)", "app-complete"],
+    ["Recettes (ingrédients, étapes, portions, temps, photo)", ""],
+    ["Import d'une recette depuis une adresse web (schema.org)", ""],
+    ["Planning de la semaine glissé-déposé (midi / soir)", ""],
+    ["Liste de courses consolidée par rayon, cochée à plusieurs en direct", ""],
+    ["Ajustement des portions", ""],
+    ["Suggestions de l'IA avec ce qu'il reste dans le frigo et le budget", ""],
+    ["Foyer partagé (code d'invitation)", ""]
+  ],
+  "notes": "Liste complète des variables : .env.example. Rôles admin, vip et utilisateur du socle, aucun rôle métier (propriétaire / membre du foyer dans la table membres). Offre : Gratuit (pub, 5 suggestions IA par mois) / Premium sans pub (60 suggestions). INSCRIPTION_OUVERTE=1 conseillé."
+}

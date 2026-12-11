@@ -1,0 +1,3694 @@
+{
+ "code": "sport",
+ "titre": "Sport",
+ "theme": "Sport",
+ "icone": "sport",
+ "ordre": 6,
+ "description": "Football, rugby, tennis, Jeux olympiques et grands champions.",
+ "questions": [
+  {
+   "cle": "sport-0001",
+   "texte": "Quel pays a remporté le plus de Coupes du monde de football ?",
+   "choix": [
+    "L'Allemagne",
+    "L'Italie",
+    "L'Argentine",
+    "Le Brésil"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0002",
+   "texte": "Combien de joueurs compte une équipe de basket sur le terrain ?",
+   "choix": [
+    "6",
+    "7",
+    "4",
+    "5"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0003",
+   "texte": "Quelle forme a un ballon de rugby ?",
+   "choix": [
+    "Ovale",
+    "Ronde",
+    "Carrée",
+    "Triangulaire"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0004",
+   "texte": "Dans quel sport fait-on un « smash » au-dessus d'un grand filet, en équipe de six ?",
+   "choix": [
+    "Le volley-ball",
+    "Le tennis",
+    "Le badminton",
+    "Le handball"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0005",
+   "texte": "Combien de joueurs compte une équipe de handball sur le terrain, gardien compris ?",
+   "choix": [
+    "6",
+    "8",
+    "7",
+    "5"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0006",
+   "texte": "Dans quel sport utilise-t-on un volant ?",
+   "choix": [
+    "Le tennis",
+    "Le badminton",
+    "Le squash",
+    "Le ping-pong"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0007",
+   "texte": "Dans quel sport marque-t-on un essai ?",
+   "choix": [
+    "Le rugby",
+    "Le football",
+    "Le handball",
+    "Le basket"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0008",
+   "texte": "Dans quel sport peut-on réussir un « strike » en renversant toutes les quilles ?",
+   "choix": [
+    "Le bowling",
+    "Le golf",
+    "Le billard",
+    "La pétanque"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0009",
+   "texte": "Dans quel sport parle-t-on de « birdie » et de « par » ?",
+   "choix": [
+    "Le golf",
+    "Le tennis",
+    "Le cricket",
+    "Le baseball"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0010",
+   "texte": "Dans quel sport le cochonnet est-il la cible ?",
+   "choix": [
+    "Le curling",
+    "Le bowling",
+    "Le croquet",
+    "La pétanque"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0011",
+   "texte": "Quelle course cycliste se termine traditionnellement sur les Champs-Élysées ?",
+   "choix": [
+    "Paris-Roubaix",
+    "Le Giro",
+    "Paris-Nice",
+    "Le Tour de France"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0012",
+   "texte": "Quelle couleur de maillot porte le leader du Tour de France ?",
+   "choix": [
+    "Vert",
+    "Rose",
+    "Jaune",
+    "À pois"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0013",
+   "texte": "Que récompense le maillot à pois du Tour de France ?",
+   "choix": [
+    "Le meilleur sprinteur",
+    "Le meilleur grimpeur",
+    "Le meilleur jeune",
+    "Le plus combatif"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0014",
+   "texte": "Quel tournoi de tennis du Grand Chelem se joue sur terre battue à Paris ?",
+   "choix": [
+    "Roland-Garros",
+    "Wimbledon",
+    "L'US Open",
+    "L'Open d'Australie"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0015",
+   "texte": "Sur quelle surface se joue le tournoi de Wimbledon ?",
+   "choix": [
+    "La terre battue",
+    "Le gazon",
+    "Le dur",
+    "La moquette"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0016",
+   "texte": "Quel joueur espagnol a remporté Roland-Garros 14 fois ?",
+   "choix": [
+    "Carlos Alcaraz",
+    "David Ferrer",
+    "Carlos Moyá",
+    "Rafael Nadal"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0017",
+   "texte": "Tous les combien d'années ont lieu les Jeux olympiques d'été ?",
+   "choix": [
+    "Quatre ans",
+    "Deux ans",
+    "Trois ans",
+    "Cinq ans"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0018",
+   "texte": "Combien d'anneaux figurent sur le drapeau olympique ?",
+   "choix": [
+    "Quatre",
+    "Six",
+    "Sept",
+    "Cinq"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0019",
+   "texte": "Quelle ville a accueilli les Jeux olympiques d'été 2024 ?",
+   "choix": [
+    "Los Angeles",
+    "Paris",
+    "Tokyo",
+    "Londres"
+   ],
+   "bonne": 1,
+   "difficulte": "facile",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0020",
+   "texte": "Quelle ville accueillera les Jeux olympiques d'été 2028 ?",
+   "choix": [
+    "Los Angeles",
+    "Brisbane",
+    "Paris",
+    "Madrid"
+   ],
+   "bonne": 0,
+   "difficulte": "facile",
+   "annee": 2028
+  },
+  {
+   "cle": "sport-0021",
+   "texte": "Quel pays a remporté la Coupe du monde de football 2018 ?",
+   "choix": [
+    "La France",
+    "La Croatie",
+    "La Belgique",
+    "L'Allemagne"
+   ],
+   "bonne": 0,
+   "difficulte": "facile",
+   "annee": 2018
+  },
+  {
+   "cle": "sport-0022",
+   "texte": "Quel pays a remporté la Coupe du monde de football 2022 ?",
+   "choix": [
+    "L'Argentine",
+    "La France",
+    "Le Brésil",
+    "Le Maroc"
+   ],
+   "bonne": 0,
+   "difficulte": "facile",
+   "annee": 2022
+  },
+  {
+   "cle": "sport-0023",
+   "texte": "Quel joueur argentin a soulevé la Coupe du monde 2022 en tant que capitaine ?",
+   "choix": [
+    "Lionel Messi",
+    "Ángel Di María",
+    "Emiliano Martínez",
+    "Lautaro Martínez"
+   ],
+   "bonne": 0,
+   "difficulte": "facile",
+   "annee": 2022
+  },
+  {
+   "cle": "sport-0024",
+   "texte": "Quel joueur portugais est surnommé « CR7 » ?",
+   "choix": [
+    "Ricardo Quaresma",
+    "Bruno Fernandes",
+    "Rafael Leão",
+    "Cristiano Ronaldo"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0025",
+   "texte": "Quel attaquant français a marqué un triplé en finale de la Coupe du monde 2022 ?",
+   "choix": [
+    "Olivier Giroud",
+    "Antoine Griezmann",
+    "Kylian Mbappé",
+    "Karim Benzema"
+   ],
+   "bonne": 2,
+   "difficulte": "facile",
+   "annee": 2022
+  },
+  {
+   "cle": "sport-0026",
+   "texte": "Quel est le surnom de l'équipe de France de football ?",
+   "choix": [
+    "Les Bleus",
+    "Les Coqs",
+    "Les Tricolores bleus",
+    "Les Gaulois"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0027",
+   "texte": "Quel est le surnom de l'équipe de France de rugby ?",
+   "choix": [
+    "Les Bleus du ballon",
+    "Les Coqs ovales",
+    "Le XV de France",
+    "La Tricolore"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0028",
+   "texte": "Quel animal est l'emblème des équipes de France ?",
+   "choix": [
+    "L'aigle",
+    "Le coq",
+    "Le lion",
+    "Le loup"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0029",
+   "texte": "Quel club de football joue au Parc des Princes ?",
+   "choix": [
+    "Le Paris Saint-Germain",
+    "Le Paris FC",
+    "Le Racing Club de France",
+    "Le Red Star"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0030",
+   "texte": "Quel club de football joue au stade Vélodrome ?",
+   "choix": [
+    "L'OGC Nice",
+    "Montpellier",
+    "Le Stade Rennais",
+    "L'Olympique de Marseille"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0031",
+   "texte": "Quel est le plus grand stade de France ?",
+   "choix": [
+    "Le Vélodrome",
+    "Le Parc OL",
+    "Le Stade de France",
+    "Le Parc des Princes"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0032",
+   "texte": "Dans quel sport s'illustre Teddy Riner ?",
+   "choix": [
+    "La lutte",
+    "Le judo",
+    "Le karaté",
+    "La boxe"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0033",
+   "texte": "Dans quel sport s'illustre Léon Marchand ?",
+   "choix": [
+    "L'athlétisme",
+    "Le cyclisme",
+    "L'escrime",
+    "La natation"
+   ],
+   "bonne": 3,
+   "difficulte": "facile",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0034",
+   "texte": "Combien de médailles d'or Léon Marchand a-t-il remportées aux JO de Paris 2024 ?",
+   "choix": [
+    "Deux",
+    "Trois",
+    "Quatre",
+    "Cinq"
+   ],
+   "bonne": 2,
+   "difficulte": "facile",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0035",
+   "texte": "Dans quel sport s'illustre Victor Wembanyama ?",
+   "choix": [
+    "Le volley",
+    "Le basket",
+    "Le handball",
+    "Le tennis"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0036",
+   "texte": "Dans quel championnat joue Victor Wembanyama ?",
+   "choix": [
+    "La NBA",
+    "L'Euroligue",
+    "La Betclic Élite",
+    "La NFL"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0037",
+   "texte": "Dans quel sport s'illustre Antoine Dupont ?",
+   "choix": [
+    "Le football",
+    "Le rugby",
+    "Le handball",
+    "Le judo"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0038",
+   "texte": "Dans quelle discipline Antoine Dupont a-t-il été champion olympique en 2024 ?",
+   "choix": [
+    "Le rugby à 7",
+    "Le rugby à XV",
+    "Le rugby à XIII",
+    "Le beach rugby"
+   ],
+   "bonne": 0,
+   "difficulte": "facile",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0039",
+   "texte": "Quel sprinteur jamaïcain détient le record du monde du 100 mètres ?",
+   "choix": [
+    "Yohan Blake",
+    "Usain Bolt",
+    "Asafa Powell",
+    "Tyson Gay"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0040",
+   "texte": "Quel est le record du monde du 100 mètres masculin d'Usain Bolt ?",
+   "choix": [
+    "9,58 secondes",
+    "9,69 secondes",
+    "9,72 secondes",
+    "9,49 secondes"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0041",
+   "texte": "Quelle course d'endurance mesure 42,195 km ?",
+   "choix": [
+    "Le marathon",
+    "Le semi-marathon",
+    "Le trail",
+    "Le 10 000 mètres"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0042",
+   "texte": "Dans quel sport utilise-t-on une crosse et un palet sur la glace ?",
+   "choix": [
+    "Le hockey sur glace",
+    "Le curling",
+    "Le patinage",
+    "Le bandy"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0043",
+   "texte": "Dans quel sport fait-on glisser des pierres en balayant la glace ?",
+   "choix": [
+    "Le hockey",
+    "Le curling",
+    "Le bobsleigh",
+    "La luge"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0044",
+   "texte": "Quel sport pratique-t-on sur une vague avec une planche ?",
+   "choix": [
+    "Le surf",
+    "Le ski nautique",
+    "Le wakeboard",
+    "Le kitesurf"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0045",
+   "texte": "Quel sport combine natation, vélo et course à pied ?",
+   "choix": [
+    "Le pentathlon",
+    "Le biathlon",
+    "Le décathlon",
+    "Le triathlon"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0046",
+   "texte": "Quel sport d'hiver combine ski de fond et tir à la carabine ?",
+   "choix": [
+    "Le combiné nordique",
+    "Le saut à ski",
+    "Le skicross",
+    "Le biathlon"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0047",
+   "texte": "Quel biathlète français a remporté sept gros globes de cristal d'affilée ?",
+   "choix": [
+    "Quentin Fillon Maillet",
+    "Martin Fourcade",
+    "Simon Fourcade",
+    "Émilien Jacquelin"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0048",
+   "texte": "Quelle région accueillera les Jeux olympiques d'hiver 2030 ?",
+   "choix": [
+    "Les Pyrénées",
+    "Les Alpes françaises",
+    "Le Jura",
+    "Les Vosges"
+   ],
+   "bonne": 1,
+   "difficulte": "facile",
+   "annee": 2030
+  },
+  {
+   "cle": "sport-0049",
+   "texte": "Quelle ville a accueilli les Jeux olympiques d'hiver 2026 ?",
+   "choix": [
+    "Turin",
+    "Pékin",
+    "Sapporo",
+    "Milan et Cortina d'Ampezzo"
+   ],
+   "bonne": 3,
+   "difficulte": "facile",
+   "annee": 2026
+  },
+  {
+   "cle": "sport-0050",
+   "texte": "Combien de sets faut-il gagner pour remporter un match masculin de Grand Chelem au tennis ?",
+   "choix": [
+    "Deux",
+    "Quatre",
+    "Cinq",
+    "Trois"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0051",
+   "texte": "Comment appelle-t-on un score de 40-40 au tennis ?",
+   "choix": [
+    "Avantage",
+    "Jeu blanc",
+    "Break",
+    "Égalité"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0052",
+   "texte": "Quel sport pratique-t-on à Roland-Garros ?",
+   "choix": [
+    "Le badminton",
+    "Le tennis",
+    "Le squash",
+    "Le padel"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0053",
+   "texte": "Quel sport de raquette se joue sur un court entouré de vitres, très à la mode ?",
+   "choix": [
+    "Le squash",
+    "Le badminton",
+    "Le pickleball",
+    "Le padel"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0054",
+   "texte": "Quelle couleur de ceinture porte un judoka confirmé, de niveau maître ?",
+   "choix": [
+    "Marron",
+    "Noire",
+    "Verte",
+    "Bleue"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0055",
+   "texte": "De quel pays est originaire le judo ?",
+   "choix": [
+    "La Chine",
+    "La Corée",
+    "Le Japon",
+    "La Thaïlande"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0056",
+   "texte": "De quel pays est originaire le taekwondo ?",
+   "choix": [
+    "Le Japon",
+    "La Chine",
+    "La Corée du Sud",
+    "Le Vietnam"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0057",
+   "texte": "Quel sport pratique-t-on dans un octogone à l'UFC ?",
+   "choix": [
+    "Le MMA",
+    "La boxe anglaise",
+    "Le catch",
+    "Le sumo"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0058",
+   "texte": "Dans quel sport les lutteurs japonais s'affrontent-ils dans un cercle appelé dohyō ?",
+   "choix": [
+    "Le judo",
+    "Le kendo",
+    "Le sumo",
+    "Le karaté"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0059",
+   "texte": "Dans quel sport utilise-t-on un fleuret, une épée ou un sabre ?",
+   "choix": [
+    "L'escrime",
+    "Le kendo",
+    "Le tir",
+    "Le pentathlon"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0060",
+   "texte": "Quel est le nom de la course automobile des 24 heures en France ?",
+   "choix": [
+    "Les 24 Heures de Spa",
+    "Les 24 Heures de Daytona",
+    "Les 24 Heures de Paris",
+    "Les 24 Heures du Mans"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0061",
+   "texte": "Quel pilote britannique a remporté sept titres de champion du monde de F1 ?",
+   "choix": [
+    "Lewis Hamilton",
+    "Jenson Button",
+    "Nigel Mansell",
+    "Damon Hill"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0062",
+   "texte": "Quel pilote allemand a remporté sept titres de champion du monde de F1 ?",
+   "choix": [
+    "Sebastian Vettel",
+    "Nico Rosberg",
+    "Michael Schumacher",
+    "Ralf Schumacher"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0063",
+   "texte": "Pour quelle écurie Lewis Hamilton court-il depuis 2025 ?",
+   "choix": [
+    "Mercedes",
+    "Ferrari",
+    "McLaren",
+    "Red Bull"
+   ],
+   "bonne": 1,
+   "difficulte": "facile",
+   "annee": 2025
+  },
+  {
+   "cle": "sport-0064",
+   "texte": "Quel pilote néerlandais a été champion du monde de F1 de 2021 à 2024 ?",
+   "choix": [
+    "Lando Norris",
+    "Charles Leclerc",
+    "Oscar Piastri",
+    "Max Verstappen"
+   ],
+   "bonne": 3,
+   "difficulte": "facile",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0065",
+   "texte": "Sur quel circuit urbain se court le Grand Prix de F1 le plus célèbre d'Europe ?",
+   "choix": [
+    "Monza",
+    "Monaco",
+    "Silverstone",
+    "Spa-Francorchamps"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0066",
+   "texte": "Quel est le nom du célèbre rallye-raid qui allait autrefois de Paris à Dakar ?",
+   "choix": [
+    "Le Paris-Nice",
+    "Le Rallye des Pharaons",
+    "Le Monte-Carlo",
+    "Le Dakar"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0067",
+   "texte": "Quel sport pratique la NFL ?",
+   "choix": [
+    "Le baseball",
+    "Le hockey",
+    "Le football américain",
+    "Le basket"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0068",
+   "texte": "Comment s'appelle la finale de la NFL ?",
+   "choix": [
+    "Les World Series",
+    "Les Finales NBA",
+    "La Stanley Cup",
+    "Le Super Bowl"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0069",
+   "texte": "Quel trophée récompense le champion de la NHL au hockey ?",
+   "choix": [
+    "Le Super Bowl",
+    "La Coupe Stanley",
+    "La Coupe Davis",
+    "Le Larry O'Brien"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0070",
+   "texte": "Quel joueur de basket est surnommé « His Airness » ?",
+   "choix": [
+    "LeBron James",
+    "Michael Jordan",
+    "Kobe Bryant",
+    "Magic Johnson"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0071",
+   "texte": "Dans quelle équipe NBA a joué Michael Jordan principalement ?",
+   "choix": [
+    "Les Chicago Bulls",
+    "Les Los Angeles Lakers",
+    "Les Boston Celtics",
+    "Les New York Knicks"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0072",
+   "texte": "Quel basketteur américain a joué pour les Lakers et est surnommé « King James » ?",
+   "choix": [
+    "Kobe Bryant",
+    "Stephen Curry",
+    "Kevin Durant",
+    "LeBron James"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0073",
+   "texte": "Combien de points vaut un tir derrière la ligne à trois points ?",
+   "choix": [
+    "2",
+    "4",
+    "1",
+    "3"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0074",
+   "texte": "Combien de points vaut un essai au rugby ?",
+   "choix": [
+    "3",
+    "4",
+    "5",
+    "7"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0075",
+   "texte": "Combien de mi-temps compte un match de football ?",
+   "choix": [
+    "Deux",
+    "Trois",
+    "Quatre",
+    "Une"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0076",
+   "texte": "Que signifie un carton rouge au football ?",
+   "choix": [
+    "Un avertissement",
+    "Une expulsion",
+    "Un penalty",
+    "Un corner"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0077",
+   "texte": "Quel trophée récompense le meilleur joueur de football de l'année ?",
+   "choix": [
+    "Le Soulier d'or",
+    "Le Golden Boy",
+    "Le Ballon d'or",
+    "Le Trophée Kopa"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0078",
+   "texte": "Quel joueur français a remporté le Ballon d'or 2025 ?",
+   "choix": [
+    "Kylian Mbappé",
+    "Michael Olise",
+    "Ousmane Dembélé",
+    "William Saliba"
+   ],
+   "bonne": 2,
+   "difficulte": "facile",
+   "annee": 2025
+  },
+  {
+   "cle": "sport-0079",
+   "texte": "Quel club a remporté la Ligue des champions 2025 ?",
+   "choix": [
+    "L'Inter Milan",
+    "Le Real Madrid",
+    "Le Paris Saint-Germain",
+    "Arsenal"
+   ],
+   "bonne": 2,
+   "difficulte": "facile",
+   "annee": 2025
+  },
+  {
+   "cle": "sport-0080",
+   "texte": "Quel club a remporté le plus de Ligues des champions ?",
+   "choix": [
+    "L'AC Milan",
+    "Le FC Barcelone",
+    "Le Real Madrid",
+    "Le Bayern Munich"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0081",
+   "texte": "Quel club français a remporté la première Ligue des champions d'un club français, en 1993 ?",
+   "choix": [
+    "Le PSG",
+    "L'Olympique de Marseille",
+    "Monaco",
+    "Lyon"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0082",
+   "texte": "Quel nageur américain détient le record de 23 médailles d'or olympiques ?",
+   "choix": [
+    "Ryan Lochte",
+    "Mark Spitz",
+    "Michael Phelps",
+    "Caeleb Dressel"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0083",
+   "texte": "Quelle gymnaste américaine est considérée comme l'une des plus grandes de l'histoire ?",
+   "choix": [
+    "Simone Biles",
+    "Nadia Comăneci",
+    "Gabby Douglas",
+    "Aly Raisman"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0084",
+   "texte": "Quelle gymnaste a obtenu le premier 10 parfait aux Jeux olympiques en 1976 ?",
+   "choix": [
+    "Nadia Comăneci",
+    "Olga Korbut",
+    "Simone Biles",
+    "Larissa Latynina"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0085",
+   "texte": "Quel sport pratique Tony Parker ?",
+   "choix": [
+    "Le tennis",
+    "Le handball",
+    "Le volley",
+    "Le basket"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0086",
+   "texte": "Quel sport pratique Zinédine Zidane ?",
+   "choix": [
+    "Le football",
+    "Le rugby",
+    "Le handball",
+    "Le basket"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0087",
+   "texte": "Quel sport pratique Kevin Mayer ?",
+   "choix": [
+    "Le judo",
+    "Le cyclisme",
+    "La natation",
+    "Le décathlon"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0088",
+   "texte": "Combien d'épreuves compte un décathlon ?",
+   "choix": [
+    "7",
+    "5",
+    "12",
+    "10"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0089",
+   "texte": "Quel est le nom du tournoi de rugby annuel entre six nations européennes ?",
+   "choix": [
+    "Le Tournoi des Six Nations",
+    "La Coupe d'Europe",
+    "Le Rugby Championship",
+    "La Coupe des nations"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0090",
+   "texte": "Quel pays a remporté la Coupe du monde de rugby 2023 en France ?",
+   "choix": [
+    "L'Afrique du Sud",
+    "La Nouvelle-Zélande",
+    "La France",
+    "L'Irlande"
+   ],
+   "bonne": 0,
+   "difficulte": "facile",
+   "annee": 2023
+  },
+  {
+   "cle": "sport-0091",
+   "texte": "Quelle danse rituelle les All Blacks font-ils avant leurs matchs ?",
+   "choix": [
+    "Le haka",
+    "Le siva tau",
+    "Le cibi",
+    "La sipi tau"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0092",
+   "texte": "Quel sport pratique-t-on lors de Wimbledon ?",
+   "choix": [
+    "Le tennis",
+    "Le golf",
+    "Le cricket",
+    "Le polo"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0093",
+   "texte": "Dans quel sport compte-t-on des « innings » ?",
+   "choix": [
+    "Le baseball",
+    "Le hockey",
+    "Le rugby",
+    "Le golf"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0094",
+   "texte": "Quel sport se pratique à cheval avec un maillet ?",
+   "choix": [
+    "Le horse-ball",
+    "Le croquet",
+    "Le polo",
+    "Le cricket"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0095",
+   "texte": "Avec quoi joue-t-on au tennis de table ?",
+   "choix": [
+    "Une raquette et une petite balle",
+    "Une crosse et un palet",
+    "Une raquette et un volant",
+    "Une batte et une balle"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0096",
+   "texte": "Quelle épreuve d'athlétisme consiste à sauter le plus haut possible avec une perche ?",
+   "choix": [
+    "Le saut à la perche",
+    "Le saut en hauteur",
+    "Le triple saut",
+    "Le saut en longueur"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0097",
+   "texte": "Quel athlète suédois bat régulièrement le record du monde du saut à la perche ?",
+   "choix": [
+    "Armand Duplantis",
+    "Renaud Lavillenie",
+    "Sam Kendricks",
+    "Thiago Braz"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0098",
+   "texte": "Quel pilote britannique de McLaren a été sacré champion du monde de F1 en 2025 ?",
+   "choix": [
+    "Oscar Piastri",
+    "George Russell",
+    "Lewis Hamilton",
+    "Lando Norris"
+   ],
+   "bonne": 3,
+   "difficulte": "facile",
+   "annee": 2025
+  },
+  {
+   "cle": "sport-0099",
+   "texte": "Quel sport pratique-t-on au Tour de France ?",
+   "choix": [
+    "Le cyclisme",
+    "La course à pied",
+    "La moto",
+    "La voile"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0100",
+   "texte": "Quelle course à la voile en solitaire autour du monde part des Sables-d'Olonne ?",
+   "choix": [
+    "La Route du Rhum",
+    "La Transat Jacques Vabre",
+    "Le Vendée Globe",
+    "La Solitaire du Figaro"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "sport-0101",
+   "texte": "En quelle année la France a-t-elle remporté sa première Coupe du monde de football ?",
+   "choix": [
+    "1998",
+    "1984",
+    "2000",
+    "2006"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0102",
+   "texte": "Qui a marqué deux buts de la tête en finale de la Coupe du monde 1998 ?",
+   "choix": [
+    "Emmanuel Petit",
+    "Zinédine Zidane",
+    "Thierry Henry",
+    "Lilian Thuram"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0103",
+   "texte": "Quel était le score de la finale France-Brésil en 1998 ?",
+   "choix": [
+    "3-0",
+    "2-0",
+    "1-0",
+    "4-1"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0104",
+   "texte": "Qui était le sélectionneur de l'équipe de France championne du monde en 2018 ?",
+   "choix": [
+    "Didier Deschamps",
+    "Laurent Blanc",
+    "Raymond Domenech",
+    "Aimé Jacquet"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2018
+  },
+  {
+   "cle": "sport-0105",
+   "texte": "Quel joueur français a reçu un carton rouge pour un coup de tête en finale de la Coupe du monde 2006 ?",
+   "choix": [
+    "Thierry Henry",
+    "Patrick Vieira",
+    "Franck Ribéry",
+    "Zinédine Zidane"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0106",
+   "texte": "Quel pays a remporté l'Euro 2024 ?",
+   "choix": [
+    "L'Angleterre",
+    "La France",
+    "L'Espagne",
+    "L'Italie"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0107",
+   "texte": "Quel pays a accueilli l'Euro 2024 ?",
+   "choix": [
+    "L'Allemagne",
+    "L'Angleterre",
+    "L'Italie",
+    "L'Espagne"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0108",
+   "texte": "Quels pays ont accueilli la Coupe du monde de football 2026 ?",
+   "choix": [
+    "États-Unis seulement",
+    "Brésil et Argentine",
+    "Maroc, Espagne et Portugal",
+    "États-Unis, Canada et Mexique"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2026
+  },
+  {
+   "cle": "sport-0109",
+   "texte": "Quels pays accueilleront la Coupe du monde de football 2030 ?",
+   "choix": [
+    "Arabie saoudite",
+    "Australie et Nouvelle-Zélande",
+    "Royaume-Uni et Irlande",
+    "Maroc, Espagne et Portugal (avec trois matchs en Amérique du Sud)"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2030
+  },
+  {
+   "cle": "sport-0110",
+   "texte": "Combien d'équipes ont participé à la Coupe du monde de football 2026 ?",
+   "choix": [
+    "32",
+    "40",
+    "64",
+    "48"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2026
+  },
+  {
+   "cle": "sport-0111",
+   "texte": "Quel joueur a remporté le plus de Ballons d'or ?",
+   "choix": [
+    "Cristiano Ronaldo",
+    "Michel Platini",
+    "Lionel Messi",
+    "Johan Cruyff"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0112",
+   "texte": "Combien de Ballons d'or Lionel Messi a-t-il remportés ?",
+   "choix": [
+    "Cinq",
+    "Sept",
+    "Huit",
+    "Six"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0113",
+   "texte": "Quel joueur français a remporté trois Ballons d'or d'affilée dans les années 1980 ?",
+   "choix": [
+    "Jean-Pierre Papin",
+    "Raymond Kopa",
+    "Zinédine Zidane",
+    "Michel Platini"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0114",
+   "texte": "Quel joueur français a remporté le Ballon d'or en 2022 ?",
+   "choix": [
+    "Karim Benzema",
+    "Kylian Mbappé",
+    "N'Golo Kanté",
+    "Antoine Griezmann"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2022
+  },
+  {
+   "cle": "sport-0115",
+   "texte": "Dans quel club joue Kylian Mbappé depuis 2024 ?",
+   "choix": [
+    "Le PSG",
+    "Le FC Barcelone",
+    "Le Real Madrid",
+    "Liverpool"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0116",
+   "texte": "Quel club a remporté sept titres de champion de France consécutifs, de 2002 à 2008 ?",
+   "choix": [
+    "Le PSG",
+    "L'AS Saint-Étienne",
+    "L'Olympique lyonnais",
+    "Les Girondins de Bordeaux"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0117",
+   "texte": "Quel club de football est surnommé « les Verts » ?",
+   "choix": [
+    "Le FC Nantes",
+    "Le RC Lens",
+    "L'AS Saint-Étienne",
+    "Le Red Star"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0118",
+   "texte": "Quel club de football est surnommé « les Sang et Or » ?",
+   "choix": [
+    "Le Stade Rennais",
+    "Le RC Lens",
+    "Le FC Metz",
+    "Le Stade brestois"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0119",
+   "texte": "Quel club de football est surnommé « les Canaris » ?",
+   "choix": [
+    "Le FC Sochaux",
+    "Le Stade Rennais",
+    "Le Havre AC",
+    "Le FC Nantes"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0120",
+   "texte": "Dans quelle ville joue le club des Girondins ?",
+   "choix": [
+    "Bordeaux",
+    "Toulouse",
+    "Nantes",
+    "Montpellier"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0121",
+   "texte": "Quel est le nom du stade du FC Barcelone ?",
+   "choix": [
+    "Santiago-Bernabéu",
+    "Le Wanda Metropolitano",
+    "Le Camp Nou",
+    "La Rosaleda"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0122",
+   "texte": "Quel est le nom du stade du Real Madrid ?",
+   "choix": [
+    "Santiago-Bernabéu",
+    "Le Camp Nou",
+    "San Siro",
+    "Mestalla"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0123",
+   "texte": "Dans quel stade joue Manchester United ?",
+   "choix": [
+    "Old Trafford",
+    "Anfield",
+    "Stamford Bridge",
+    "Etihad Stadium"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0124",
+   "texte": "Comment appelle-t-on le derby entre le Real Madrid et le FC Barcelone ?",
+   "choix": [
+    "Le Derbi madrileño",
+    "Le Superclásico",
+    "Le Derby della Madonnina",
+    "El Clásico"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0125",
+   "texte": "Comment appelle-t-on le match entre l'OM et le PSG ?",
+   "choix": [
+    "Le Derby de France",
+    "Le Classique",
+    "Le Choc des titans",
+    "El Clásico français"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0126",
+   "texte": "Quel club a remporté la Ligue des champions 2024 ?",
+   "choix": [
+    "Le Borussia Dortmund",
+    "Le Real Madrid",
+    "Manchester City",
+    "Le Bayern Munich"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0127",
+   "texte": "Quel joueur norvégien est réputé pour ses records de buts en Premier League avec Manchester City ?",
+   "choix": [
+    "Erling Haaland",
+    "Martin Ødegaard",
+    "Alexander Sørloth",
+    "Ole Gunnar Solskjær"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0128",
+   "texte": "Combien de titres du Grand Chelem Novak Djokovic comptait-il à la fin de 2025 ?",
+   "choix": [
+    "22",
+    "20",
+    "24",
+    "26"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "sport-0129",
+   "texte": "Combien de titres du Grand Chelem Roger Federer a-t-il remportés ?",
+   "choix": [
+    "18",
+    "20",
+    "22",
+    "24"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0130",
+   "texte": "Quel joueur espagnol a remporté Wimbledon en 2023 et 2024 ?",
+   "choix": [
+    "Rafael Nadal",
+    "Pablo Carreño Busta",
+    "Alejandro Davidovich Fokina",
+    "Carlos Alcaraz"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0131",
+   "texte": "Quel joueur italien a été n° 1 mondial du tennis et a remporté Wimbledon en 2025 ?",
+   "choix": [
+    "Lorenzo Musetti",
+    "Matteo Berrettini",
+    "Jannik Sinner",
+    "Fabio Fognini"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "sport-0132",
+   "texte": "Quel joueur a remporté Roland-Garros en 2025 au terme d'une finale de plus de cinq heures ?",
+   "choix": [
+    "Jannik Sinner",
+    "Novak Djokovic",
+    "Alexander Zverev",
+    "Carlos Alcaraz"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "sport-0133",
+   "texte": "Quelle joueuse polonaise a remporté quatre fois Roland-Garros ?",
+   "choix": [
+    "Agnieszka Radwańska",
+    "Magda Linette",
+    "Aryna Sabalenka",
+    "Iga Świątek"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0134",
+   "texte": "Quel est le dernier Français à avoir remporté Roland-Garros en simple messieurs ?",
+   "choix": [
+    "Henri Leconte",
+    "Guy Forget",
+    "Jo-Wilfried Tsonga",
+    "Yannick Noah"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0135",
+   "texte": "En quelle année Yannick Noah a-t-il remporté Roland-Garros ?",
+   "choix": [
+    "1988",
+    "1979",
+    "1983",
+    "1991"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0136",
+   "texte": "Quelle joueuse française a remporté Wimbledon en 2013 ?",
+   "choix": [
+    "Amélie Mauresmo",
+    "Marion Bartoli",
+    "Mary Pierce",
+    "Caroline Garcia"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2013
+  },
+  {
+   "cle": "sport-0137",
+   "texte": "Quelle compétition oppose les équipes nationales masculines de tennis ?",
+   "choix": [
+    "La Fed Cup",
+    "La Laver Cup",
+    "La Hopman Cup",
+    "La Coupe Davis"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0138",
+   "texte": "Combien de Tours de France ont remporté Jacques Anquetil, Eddy Merckx, Bernard Hinault et Miguel Indurain ?",
+   "choix": [
+    "Quatre chacun",
+    "Cinq chacun",
+    "Six chacun",
+    "Sept chacun"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0139",
+   "texte": "Quel est le dernier Français vainqueur du Tour de France ?",
+   "choix": [
+    "Laurent Fignon (1984)",
+    "Richard Virenque (1997)",
+    "Bernard Hinault (1985)",
+    "Thibaut Pinot (2019)"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0140",
+   "texte": "Quel coureur slovène a remporté le Tour de France 2024 et 2025 ?",
+   "choix": [
+    "Primož Roglič",
+    "Tadej Pogačar",
+    "Matej Mohorič",
+    "Jan Tratnik"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "sport-0141",
+   "texte": "Quel coureur danois a remporté le Tour de France 2022 et 2023 ?",
+   "choix": [
+    "Mads Pedersen",
+    "Jonas Vingegaard",
+    "Jakob Fuglsang",
+    "Kasper Asgreen"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2023
+  },
+  {
+   "cle": "sport-0142",
+   "texte": "Quel col mythique du Tour de France compte 21 virages ?",
+   "choix": [
+    "L'Alpe d'Huez",
+    "Le Tourmalet",
+    "Le mont Ventoux",
+    "Le Galibier"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0143",
+   "texte": "Quel sommet est surnommé le « Géant de Provence » ?",
+   "choix": [
+    "Le mont Ventoux",
+    "Le mont Aigoual",
+    "La Sainte-Victoire",
+    "Le Tourmalet"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0144",
+   "texte": "Quelle course cycliste est surnommée « l'Enfer du Nord » ?",
+   "choix": [
+    "Paris-Roubaix",
+    "Liège-Bastogne-Liège",
+    "Le Tour des Flandres",
+    "Milan-San Remo"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0145",
+   "texte": "Quel grand tour cycliste a pour maillot de leader le maillot rose ?",
+   "choix": [
+    "La Vuelta",
+    "Le Tour de France",
+    "Le Tour d'Italie",
+    "Le Tour de Suisse"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0146",
+   "texte": "En quelle année a eu lieu le premier Tour de France ?",
+   "choix": [
+    "1896",
+    "1910",
+    "1920",
+    "1903"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0147",
+   "texte": "Où ont eu lieu les premiers Jeux olympiques modernes en 1896 ?",
+   "choix": [
+    "Paris",
+    "Londres",
+    "Athènes",
+    "Olympie"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0148",
+   "texte": "Qui a rénové les Jeux olympiques modernes ?",
+   "choix": [
+    "Jules Rimet",
+    "Pierre de Coubertin",
+    "Henri Desgrange",
+    "Juan Antonio Samaranch"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0149",
+   "texte": "Combien de fois Paris a-t-elle accueilli les Jeux olympiques d'été ?",
+   "choix": [
+    "Deux",
+    "Quatre",
+    "Trois",
+    "Une"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0150",
+   "texte": "Quel était le nom de la mascotte des JO de Paris 2024 ?",
+   "choix": [
+    "Les Phryges",
+    "Les Mariannes",
+    "Les Coqs",
+    "Les Bonnets"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0151",
+   "texte": "Où a été allumée la vasque olympique de Paris 2024 ?",
+   "choix": [
+    "Sur la tour Eiffel",
+    "Au Stade de France",
+    "Sur l'Arc de triomphe",
+    "Au jardin des Tuileries"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0152",
+   "texte": "Qui a allumé la vasque olympique de Paris 2024 ?",
+   "choix": [
+    "Zinédine Zidane et Tony Parker",
+    "Amélie Mauresmo et Thierry Henry",
+    "Laure Manaudou et Kylian Mbappé",
+    "Marie-José Pérec et Teddy Riner"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0153",
+   "texte": "Quel rang la France a-t-elle obtenu au tableau des médailles des JO de Paris 2024 ?",
+   "choix": [
+    "3e",
+    "5e",
+    "8e",
+    "2e"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0154",
+   "texte": "Combien de médailles d'or Teddy Riner a-t-il gagnées aux Jeux olympiques (individuel et équipe) ?",
+   "choix": [
+    "Trois",
+    "Quatre",
+    "Six",
+    "Cinq"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0155",
+   "texte": "Quelle athlète française a été double championne olympique en 1996 sur 200 et 400 m ?",
+   "choix": [
+    "Christine Arron",
+    "Marie-José Pérec",
+    "Muriel Hurtis",
+    "Eunice Barber"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0156",
+   "texte": "Quelle nageuse française a été championne olympique du 400 m nage libre en 2004 ?",
+   "choix": [
+    "Camille Muffat",
+    "Charlotte Bonnet",
+    "Laure Manaudou",
+    "Coralie Balmy"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0157",
+   "texte": "Quel est le surnom de l'équipe de France de handball masculine ?",
+   "choix": [
+    "Les Experts",
+    "Les Barjots",
+    "Les Costauds",
+    "Les Bronzés"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0158",
+   "texte": "Quel est le surnom de l'équipe de France masculine de handball au début des années 1990 ?",
+   "choix": [
+    "Les Experts",
+    "Les Barjots",
+    "Les Bronzés",
+    "Les Costauds"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0159",
+   "texte": "Quel gardien français est considéré comme l'un des meilleurs de l'histoire du handball ?",
+   "choix": [
+    "Thierry Omeyer",
+    "Vincent Gérard",
+    "Daniel Narcisse",
+    "Nikola Karabatic"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0160",
+   "texte": "Quel handballeur français a été élu meilleur joueur du monde trois fois ?",
+   "choix": [
+    "Nikola Karabatic",
+    "Daniel Narcisse",
+    "Jérôme Fernandez",
+    "Luc Abalo"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0161",
+   "texte": "Quel trophée Victor Wembanyama a-t-il remporté en NBA en 2024 ?",
+   "choix": [
+    "MVP de la saison",
+    "Meilleur sixième homme",
+    "Joueur ayant le plus progressé",
+    "Rookie de l'année"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0162",
+   "texte": "Avec quelle équipe Tony Parker a-t-il gagné quatre titres NBA ?",
+   "choix": [
+    "Les Dallas Mavericks",
+    "Les Houston Rockets",
+    "Les Miami Heat",
+    "Les San Antonio Spurs"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0163",
+   "texte": "Quel est le surnom de Victor Wembanyama ?",
+   "choix": [
+    "Vic",
+    "Wemby",
+    "Le Géant",
+    "Big V"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0164",
+   "texte": "Combien mesure environ Victor Wembanyama ?",
+   "choix": [
+    "2,05 m",
+    "2,10 m",
+    "2,24 m",
+    "2,35 m"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0165",
+   "texte": "Quel club a remporté le plus de titres NBA ?",
+   "choix": [
+    "Les Los Angeles Lakers",
+    "Les Chicago Bulls",
+    "Les Boston Celtics",
+    "Les Golden State Warriors"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0166",
+   "texte": "Quel basketteur est réputé pour ses tirs à trois points avec les Golden State Warriors ?",
+   "choix": [
+    "Klay Thompson",
+    "Draymond Green",
+    "Kevin Durant",
+    "Stephen Curry"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0167",
+   "texte": "Combien de titres de champion de France compte le Stade toulousain en rugby ?",
+   "choix": [
+    "Environ 10",
+    "Environ 15",
+    "Moins de 10",
+    "Plus de 20"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "sport-0168",
+   "texte": "Quel club a remporté le Top 14 en 2025 ?",
+   "choix": [
+    "L'Union Bordeaux-Bègles",
+    "Le Stade rochelais",
+    "Toulon",
+    "Le Stade toulousain"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "sport-0169",
+   "texte": "Quel club a remporté la Coupe des champions de rugby en 2025 ?",
+   "choix": [
+    "L'Union Bordeaux-Bègles",
+    "Le Stade toulousain",
+    "Le Leinster",
+    "Northampton"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "sport-0170",
+   "texte": "Quel pays a remporté le Tournoi des Six Nations 2025 ?",
+   "choix": [
+    "L'Irlande",
+    "L'Angleterre",
+    "L'Écosse",
+    "La France"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "sport-0171",
+   "texte": "Combien de fois l'Afrique du Sud a-t-elle remporté la Coupe du monde de rugby ?",
+   "choix": [
+    "Quatre",
+    "Trois",
+    "Deux",
+    "Cinq"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2023
+  },
+  {
+   "cle": "sport-0172",
+   "texte": "Quel trophée récompense le vainqueur de la Coupe du monde de rugby ?",
+   "choix": [
+    "La coupe Webb-Ellis",
+    "La coupe Stanley",
+    "La coupe Calcutta",
+    "La coupe Davis"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0173",
+   "texte": "Combien de points vaut une transformation au rugby ?",
+   "choix": [
+    "2",
+    "3",
+    "1",
+    "5"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0174",
+   "texte": "Combien de points vaut un drop au rugby ?",
+   "choix": [
+    "2",
+    "3",
+    "5",
+    "1"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0175",
+   "texte": "Quel est le surnom de l'équipe de Nouvelle-Zélande de rugby ?",
+   "choix": [
+    "Les Wallabies",
+    "Les Pumas",
+    "Les Springboks",
+    "Les All Blacks"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0176",
+   "texte": "Quel est le surnom de l'équipe d'Afrique du Sud de rugby ?",
+   "choix": [
+    "Les Wallabies",
+    "Les Pumas",
+    "Les Springboks",
+    "Les Brave Blossoms"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0177",
+   "texte": "Quel est le surnom de l'équipe d'Argentine de rugby ?",
+   "choix": [
+    "Los Jaguares",
+    "Los Leones",
+    "Los Cóndores",
+    "Los Pumas"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0178",
+   "texte": "Combien de trous compte un parcours de golf standard ?",
+   "choix": [
+    "9",
+    "12",
+    "21",
+    "18"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0179",
+   "texte": "Quel golfeur américain a remporté 15 tournois du Grand Chelem ?",
+   "choix": [
+    "Jack Nicklaus",
+    "Phil Mickelson",
+    "Arnold Palmer",
+    "Tiger Woods"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0180",
+   "texte": "Quel tournoi de golf est célèbre pour sa veste verte ?",
+   "choix": [
+    "L'US Open",
+    "L'Open britannique",
+    "Le Masters d'Augusta",
+    "Le PGA Championship"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0181",
+   "texte": "Quelle compétition masculine de golf oppose l'Europe aux États-Unis tous les deux ans ?",
+   "choix": [
+    "La Presidents Cup",
+    "La Coupe Davis",
+    "La Laver Cup",
+    "La Ryder Cup"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0182",
+   "texte": "Quel boxeur américain disait « Vole comme le papillon, pique comme l'abeille » ?",
+   "choix": [
+    "Mohamed Ali",
+    "Mike Tyson",
+    "Joe Frazier",
+    "George Foreman"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0183",
+   "texte": "Quel combat de 1974 opposa Mohamed Ali à George Foreman à Kinshasa ?",
+   "choix": [
+    "The Thrilla in Manila",
+    "The Rumble in the Jungle",
+    "The Fight of the Century",
+    "The Battle of Zaire"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0184",
+   "texte": "Quel combattant français surnommé « Bon Gamin » a été champion intérimaire des poids lourds de l'UFC ?",
+   "choix": [
+    "Benoît Saint-Denis",
+    "Cédric Doumbé",
+    "Taylor Lapilus",
+    "Ciryl Gane"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0185",
+   "texte": "Combien de rounds dure au maximum un combat de championnat du monde de boxe professionnelle ?",
+   "choix": [
+    "12",
+    "10",
+    "15",
+    "8"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0186",
+   "texte": "Quelle station française a accueilli les Jeux olympiques d'hiver de 1992 ?",
+   "choix": [
+    "Grenoble",
+    "Albertville",
+    "Chamonix",
+    "Courchevel"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0187",
+   "texte": "Quelle ville a accueilli les premiers Jeux olympiques d'hiver en 1924 ?",
+   "choix": [
+    "Chamonix",
+    "Saint-Moritz",
+    "Oslo",
+    "Lake Placid"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0188",
+   "texte": "Quel skieur français a remporté trois médailles d'or aux JO de Grenoble en 1968 ?",
+   "choix": [
+    "Guy Périllat",
+    "Jean-Claude Killy",
+    "Luc Alphand",
+    "Jean-Baptiste Grange"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0189",
+   "texte": "Quel pays domine historiquement le ski de fond et le biathlon aux JO d'hiver ?",
+   "choix": [
+    "La Norvège",
+    "La Suède",
+    "La Finlande",
+    "La Russie"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0190",
+   "texte": "Quel pilote français a remporté quatre titres de champion du monde de F1 ?",
+   "choix": [
+    "Alain Prost",
+    "Jean Alesi",
+    "René Arnoux",
+    "Didier Pironi"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0191",
+   "texte": "Quel pilote brésilien a remporté trois titres en F1 et est mort à Imola en 1994 ?",
+   "choix": [
+    "Ayrton Senna",
+    "Nelson Piquet",
+    "Emerson Fittipaldi",
+    "Rubens Barrichello"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0192",
+   "texte": "Quel pilote français court chez Alpine en 2025 ?",
+   "choix": [
+    "Pierre Gasly",
+    "Esteban Ocon",
+    "Isack Hadjar",
+    "Romain Grosjean"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "sport-0193",
+   "texte": "Quel rallye mythique se déroule chaque janvier dans les Alpes-Maritimes et à Monaco ?",
+   "choix": [
+    "Le Rallye Monte-Carlo",
+    "Le Tour de Corse",
+    "Le Rallye d'Alsace",
+    "Le Rallye du Var"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0194",
+   "texte": "Quel pilote français a remporté neuf titres de champion du monde des rallyes ?",
+   "choix": [
+    "Sébastien Ogier",
+    "Sébastien Loeb",
+    "Didier Auriol",
+    "Stéphane Peterhansel"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0195",
+   "texte": "Quel pilote français a remporté le Dakar 14 fois, à moto et en auto ?",
+   "choix": [
+    "Cyril Despres",
+    "Stéphane Peterhansel",
+    "Hubert Auriol",
+    "Sébastien Loeb"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0196",
+   "texte": "Quel navigateur a remporté le Vendée Globe 2024-2025 ?",
+   "choix": [
+    "Yoann Richomme",
+    "Charlie Dalin",
+    "Thomas Ruyant",
+    "Jérémie Beyou"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "sport-0197",
+   "texte": "Quel athlète norvégien détient le record du monde du 400 m haies ?",
+   "choix": [
+    "Jakob Ingebrigtsen",
+    "Karsten Warholm",
+    "Sondre Guttormsen",
+    "Filip Ingebrigtsen"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0198",
+   "texte": "Quelle distance sépare la ligne de lancer franc du panier au basket (environ) ?",
+   "choix": [
+    "4,6 m",
+    "3 m",
+    "6,75 m",
+    "5,8 m"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "sport-0199",
+   "texte": "Quel pays a remporté le plus de médailles d'or aux JO de Paris 2024 ?",
+   "choix": [
+    "La Chine seule",
+    "Les États-Unis (à égalité avec la Chine)",
+    "La France",
+    "Le Japon"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0200",
+   "texte": "Quel pays a remporté la Coupe d'Afrique des nations 2024, disputée début 2024 en Côte d'Ivoire ?",
+   "choix": [
+    "Le Nigeria",
+    "Le Sénégal",
+    "Le Maroc",
+    "La Côte d'Ivoire"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0201",
+   "texte": "Quel joueur détient le record de buts en une année civile, avec 91 buts en 2012 ?",
+   "choix": [
+    "Lionel Messi",
+    "Cristiano Ronaldo",
+    "Gerd Müller",
+    "Pelé"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0202",
+   "texte": "Quel joueur a marqué le plus de buts en phases finales de Coupe du monde ?",
+   "choix": [
+    "Ronaldo",
+    "Just Fontaine",
+    "Miroslav Klose",
+    "Lionel Messi"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0203",
+   "texte": "Quel Français détient le record de buts en une seule Coupe du monde, avec 13 buts en 1958 ?",
+   "choix": [
+    "Raymond Kopa",
+    "Michel Platini",
+    "Just Fontaine",
+    "Kylian Mbappé"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0204",
+   "texte": "Quel est le surnom de Pelé, triple champion du monde ?",
+   "choix": [
+    "O Fenômeno",
+    "Le Roi Pelé",
+    "El Pibe de Oro",
+    "La Saeta Rubia"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0205",
+   "texte": "Quel joueur argentin a marqué « la main de Dieu » en 1986 ?",
+   "choix": [
+    "Jorge Valdano",
+    "Mario Kempes",
+    "Gabriel Batistuta",
+    "Diego Maradona"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0206",
+   "texte": "Contre quel pays Maradona a-t-il marqué « la main de Dieu » ?",
+   "choix": [
+    "La Belgique",
+    "L'Angleterre",
+    "L'Allemagne de l'Ouest",
+    "L'Italie"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0207",
+   "texte": "Quel pays a remporté la première Coupe du monde de football en 1930 ?",
+   "choix": [
+    "Le Brésil",
+    "L'Argentine",
+    "L'Uruguay",
+    "L'Italie"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0208",
+   "texte": "Quel Français est à l'origine de la création de la Coupe du monde de football ?",
+   "choix": [
+    "Henri Delaunay",
+    "Pierre de Coubertin",
+    "Jules Rimet",
+    "Gabriel Hanot"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0209",
+   "texte": "Comment s'appelle la célèbre demi-finale France-RFA de 1982 à Séville ?",
+   "choix": [
+    "La nuit de Séville",
+    "Le drame de Séville",
+    "Le match du siècle",
+    "Le choc de Séville"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0210",
+   "texte": "Quel gardien allemand a percuté Patrick Battiston lors de la demi-finale de 1982 ?",
+   "choix": [
+    "Sepp Maier",
+    "Oliver Kahn",
+    "Bodo Illgner",
+    "Harald Schumacher"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0211",
+   "texte": "Quel club français a remporté la Coupe des coupes en 1996 ?",
+   "choix": [
+    "Le Paris Saint-Germain",
+    "L'Olympique de Marseille",
+    "Monaco",
+    "Bordeaux"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0212",
+   "texte": "Quel joueur français a été le premier lauréat français du Ballon d'or, en 1958 ?",
+   "choix": [
+    "Just Fontaine",
+    "Michel Platini",
+    "Raymond Kopa",
+    "Jean-Pierre Papin"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0213",
+   "texte": "Quel joueur de l'OM a remporté le Ballon d'or en 1991 ?",
+   "choix": [
+    "Chris Waddle",
+    "Abedi Pelé",
+    "Jean-Pierre Papin",
+    "Didier Deschamps"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0214",
+   "texte": "Quel joueur a marqué le but de la victoire de l'OM en finale de la Ligue des champions 1993 ?",
+   "choix": [
+    "Rudi Völler",
+    "Alen Bokšić",
+    "Basile Boli",
+    "Didier Deschamps"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0215",
+   "texte": "Contre quel club l'OM a-t-il remporté la Ligue des champions en 1993 ?",
+   "choix": [
+    "L'AC Milan",
+    "La Juventus",
+    "Le FC Barcelone",
+    "L'Étoile rouge de Belgrade"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0216",
+   "texte": "Quel est le score de la finale de la Ligue des champions 2025 entre le PSG et l'Inter Milan ?",
+   "choix": [
+    "3-1",
+    "2-0",
+    "4-1",
+    "5-0"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "sport-0217",
+   "texte": "Quel entraîneur espagnol a mené le PSG au sacre européen de 2025 ?",
+   "choix": [
+    "Pep Guardiola",
+    "Luis Enrique",
+    "Unai Emery",
+    "Xabi Alonso"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "sport-0218",
+   "texte": "Quel club a remporté le plus de titres de champion de France de football ?",
+   "choix": [
+    "Le Paris Saint-Germain",
+    "L'AS Saint-Étienne",
+    "L'Olympique de Marseille",
+    "L'Olympique lyonnais"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "sport-0219",
+   "texte": "Quel club anglais a fini invaincu le championnat 2003-2004 ?",
+   "choix": [
+    "Manchester United",
+    "Chelsea",
+    "Arsenal",
+    "Liverpool"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0220",
+   "texte": "Quel club de Premier League a remporté le championnat 2025 ?",
+   "choix": [
+    "Arsenal",
+    "Manchester City",
+    "Liverpool",
+    "Chelsea"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "sport-0221",
+   "texte": "Quel club a été champion d'Angleterre en 2016 à la surprise générale ?",
+   "choix": [
+    "Tottenham",
+    "Leicester City",
+    "West Ham",
+    "Everton"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2016
+  },
+  {
+   "cle": "sport-0222",
+   "texte": "Quels joueurs détiennent le record de six Ligues des champions gagnées ?",
+   "choix": [
+    "Cristiano Ronaldo et Messi",
+    "Paco Gento, Modrić, Kroos, Carvajal et Nacho",
+    "Paolo Maldini et Clarence Seedorf",
+    "Iniesta, Xavi et Busquets"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0223",
+   "texte": "Quel entraîneur a remporté le plus de Ligues des champions ?",
+   "choix": [
+    "Carlo Ancelotti",
+    "Pep Guardiola",
+    "Zinédine Zidane",
+    "Alex Ferguson"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0224",
+   "texte": "Combien de Ligues des champions consécutives Zinédine Zidane a-t-il remportées comme entraîneur du Real ?",
+   "choix": [
+    "Deux",
+    "Trois",
+    "Quatre",
+    "Cinq"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0225",
+   "texte": "Quel tennisman australien a réussi deux Grands Chelems calendaires, en 1962 et 1969 ?",
+   "choix": [
+    "Roy Emerson",
+    "Ken Rosewall",
+    "Rod Laver",
+    "John Newcombe"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0226",
+   "texte": "Quelle joueuse a réalisé le « Golden Slam » en 1988 (4 Grands Chelems et l'or olympique) ?",
+   "choix": [
+    "Martina Navrátilová",
+    "Steffi Graf",
+    "Chris Evert",
+    "Monica Seles"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0227",
+   "texte": "Quelle joueuse détient le record de 24 titres du Grand Chelem en simple ?",
+   "choix": [
+    "Serena Williams",
+    "Margaret Court",
+    "Steffi Graf",
+    "Martina Navrátilová"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0228",
+   "texte": "Combien de titres du Grand Chelem en simple Serena Williams a-t-elle remportés ?",
+   "choix": [
+    "24",
+    "22",
+    "23",
+    "21"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0229",
+   "texte": "Quel joueur détient le record de dix Open d'Australie ?",
+   "choix": [
+    "Novak Djokovic",
+    "Roger Federer",
+    "Rafael Nadal",
+    "Andre Agassi"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0230",
+   "texte": "Quel joueur détient le record de 8 titres à Wimbledon en simple messieurs ?",
+   "choix": [
+    "Novak Djokovic",
+    "Pete Sampras",
+    "Björn Borg",
+    "Roger Federer"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0231",
+   "texte": "Quel est le nom du court central de Roland-Garros ?",
+   "choix": [
+    "Le court Suzanne-Lenglen",
+    "Le court Simonne-Mathieu",
+    "Le court des Mousquetaires",
+    "Le court Philippe-Chatrier"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0232",
+   "texte": "Qui étaient les « Quatre Mousquetaires » du tennis français ?",
+   "choix": [
+    "Noah, Leconte, Forget et Pioline",
+    "Tsonga, Gasquet, Monfils et Simon",
+    "Borotra, Brugnon, Cochet et Lacoste",
+    "Lacoste, Lenglen, Borotra et Chatrier"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0233",
+   "texte": "Quel joueur de tennis a donné son nom à une célèbre marque au crocodile ?",
+   "choix": [
+    "Henri Cochet",
+    "Jean Borotra",
+    "Fred Perry",
+    "René Lacoste"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0234",
+   "texte": "Quelle épreuve a été remportée par la France en Coupe Davis en 2017 ?",
+   "choix": [
+    "La finale contre la Croatie",
+    "La finale contre la Suisse",
+    "La finale contre l'Australie",
+    "La finale contre la Belgique"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2017
+  },
+  {
+   "cle": "sport-0235",
+   "texte": "Quel coureur a remporté le plus d'étapes du Tour de France ?",
+   "choix": [
+    "Mark Cavendish",
+    "Eddy Merckx",
+    "Bernard Hinault",
+    "André Darrigade"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0236",
+   "texte": "Combien d'étapes du Tour de France Mark Cavendish a-t-il gagnées ?",
+   "choix": [
+    "34",
+    "30",
+    "35",
+    "40"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0237",
+   "texte": "Quel coureur a perdu le Tour de France 1989 pour 8 secondes face à Greg LeMond ?",
+   "choix": [
+    "Pedro Delgado",
+    "Laurent Fignon",
+    "Bernard Hinault",
+    "Charly Mottet"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0238",
+   "texte": "Quel coureur français surnommé « l'éternel second » n'a jamais porté le maillot jaune ?",
+   "choix": [
+    "Raymond Poulidor",
+    "Laurent Fignon",
+    "Jacques Anquetil",
+    "Richard Virenque"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0239",
+   "texte": "Combien de maillots à pois Richard Virenque a-t-il remportés ?",
+   "choix": [
+    "Sept",
+    "Cinq",
+    "Six",
+    "Huit"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0240",
+   "texte": "Quel coureur s'est vu retirer ses sept Tours de France pour dopage ?",
+   "choix": [
+    "Lance Armstrong",
+    "Jan Ullrich",
+    "Marco Pantani",
+    "Floyd Landis"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0241",
+   "texte": "Quelle grande affaire de dopage a secoué le Tour de France en 1998 ?",
+   "choix": [
+    "L'affaire Puerto",
+    "L'affaire Armstrong",
+    "L'affaire Cofidis",
+    "L'affaire Festina"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0242",
+   "texte": "Quel coureur belge est surnommé « le Cannibale » ?",
+   "choix": [
+    "Eddy Merckx",
+    "Tom Boonen",
+    "Roger De Vlaeminck",
+    "Rik Van Looy"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0243",
+   "texte": "Quel athlète américain a remporté quatre médailles d'or aux JO de Berlin en 1936 ?",
+   "choix": [
+    "Carl Lewis",
+    "Ralph Metcalfe",
+    "Jesse Owens",
+    "Jim Thorpe"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0244",
+   "texte": "Quel athlète a remporté neuf médailles d'or olympiques en athlétisme, dont quatre fois la longueur ?",
+   "choix": [
+    "Usain Bolt",
+    "Paavo Nurmi",
+    "Michael Johnson",
+    "Carl Lewis"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0245",
+   "texte": "Quel est le record du monde du saut en longueur masculin de Mike Powell depuis 1991 ?",
+   "choix": [
+    "8,90 m",
+    "8,95 m",
+    "9,02 m",
+    "8,74 m"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0246",
+   "texte": "Quel est le record du monde masculin du saut à la perche d'Armand Duplantis en septembre 2025 ?",
+   "choix": [
+    "6,20 m",
+    "6,30 m",
+    "6,25 m",
+    "6,15 m"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "sport-0247",
+   "texte": "Quel athlète kényan a couru le premier marathon sous les deux heures (hors homologation) en 2019 ?",
+   "choix": [
+    "Kelvin Kiptum",
+    "Kenenisa Bekele",
+    "Eliud Kipchoge",
+    "Geoffrey Mutai"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile",
+   "annee": 2019
+  },
+  {
+   "cle": "sport-0248",
+   "texte": "Quelle gymnaste roumaine a obtenu sept 10 parfaits aux JO de 1976 ?",
+   "choix": [
+    "Ecaterina Szabo",
+    "Nadia Comăneci",
+    "Lavinia Miloșovici",
+    "Simona Amânar"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0249",
+   "texte": "Quel Français a remporté le décathlon aux championnats du monde 2017 et détient le record du monde (9 126 points) ?",
+   "choix": [
+    "Romain Barras",
+    "Christian Plaziat",
+    "Bastien Auzeil",
+    "Kevin Mayer"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0250",
+   "texte": "Quel nageur français a remporté l'or olympique du 50 m nage libre en 2012 ?",
+   "choix": [
+    "Yannick Agnel",
+    "Florent Manaudou",
+    "Fred Bousquet",
+    "Alain Bernard"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2012
+  },
+  {
+   "cle": "sport-0251",
+   "texte": "Quel nageur français a remporté l'or olympique du 100 m nage libre en 2008 ?",
+   "choix": [
+    "Florent Manaudou",
+    "Frédérick Bousquet",
+    "Alain Bernard",
+    "Fabien Gilot"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile",
+   "annee": 2008
+  },
+  {
+   "cle": "sport-0252",
+   "texte": "Combien de médailles Léon Marchand a-t-il remportées au total aux JO de Paris 2024 ?",
+   "choix": [
+    "Cinq",
+    "Quatre",
+    "Six",
+    "Trois"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0253",
+   "texte": "Quelles épreuves Léon Marchand a-t-il gagnées le même soir aux JO de Paris 2024 ?",
+   "choix": [
+    "Le 200 m et le 400 m 4 nages",
+    "Le 200 m brasse et le 200 m 4 nages",
+    "Le 200 m papillon et le 200 m brasse",
+    "Le 100 m et le 200 m papillon"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0254",
+   "texte": "Quelle judokate française a été championne olympique des -63 kg en 2021 ?",
+   "choix": [
+    "Amandine Buchard",
+    "Clarisse Agbégnénou",
+    "Romane Dicko",
+    "Madeleine Malonga"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2021
+  },
+  {
+   "cle": "sport-0255",
+   "texte": "Quelle discipline a offert à la France sa première médaille d'or aux JO de Paris 2024 ?",
+   "choix": [
+    "L'escrime",
+    "Le judo",
+    "La natation",
+    "Le rugby à 7"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0256",
+   "texte": "Quelle sabreuse française a remporté l'or olympique en 2024 ?",
+   "choix": [
+    "Manon Apithy-Brunet",
+    "Sara Balzer",
+    "Cécilia Berder",
+    "Charlotte Lembach"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0257",
+   "texte": "Quel sport a fait son entrée aux Jeux olympiques à Paris en 2024 ?",
+   "choix": [
+    "Le surf",
+    "Le skateboard",
+    "L'escalade",
+    "Le breaking"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0258",
+   "texte": "Quel sport absent depuis 1900 fera son retour aux JO de Los Angeles 2028 ?",
+   "choix": [
+    "Le cricket",
+    "Le karaté",
+    "Le breaking",
+    "Le kitesurf"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2028
+  },
+  {
+   "cle": "sport-0259",
+   "texte": "Quel est le pays qui a remporté le plus de médailles d'or aux JO d'hiver de 2022 ?",
+   "choix": [
+    "La Norvège",
+    "L'Allemagne",
+    "La Chine",
+    "Les États-Unis"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2022
+  },
+  {
+   "cle": "sport-0260",
+   "texte": "Quel skieur suisse a remporté quatre gros globes de cristal d'affilée, de 2022 à 2025 ?",
+   "choix": [
+    "Loïc Meillard",
+    "Marco Odermatt",
+    "Beat Feuz",
+    "Justin Murisier"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "sport-0261",
+   "texte": "Quel skieur autrichien a remporté huit gros globes de cristal d'affilée ?",
+   "choix": [
+    "Hermann Maier",
+    "Benjamin Raich",
+    "Marcel Hirscher",
+    "Marc Girardelli"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0262",
+   "texte": "Quelle skieuse américaine détient le record de victoires en Coupe du monde ?",
+   "choix": [
+    "Lindsey Vonn",
+    "Julia Mancuso",
+    "Mikaela Shiffrin",
+    "Bode Miller"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0263",
+   "texte": "Quel cap de victoires en Coupe du monde Mikaela Shiffrin a-t-elle franchi en février 2025 ?",
+   "choix": [
+    "90",
+    "80",
+    "100",
+    "120"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "sport-0264",
+   "texte": "Quel patineur artistique français a remporté l'or olympique en danse sur glace en 2022 ?",
+   "choix": [
+    "Philippe Candeloro",
+    "Brian Joubert",
+    "Guillaume Cizeron, avec Gabriella Papadakis",
+    "Kevin Aymoz"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile",
+   "annee": 2022
+  },
+  {
+   "cle": "sport-0265",
+   "texte": "Quel patineur français est célèbre pour son programme « D'Artagnan » aux JO de 1998 ?",
+   "choix": [
+    "Brian Joubert",
+    "Alain Calmat",
+    "Philippe Candeloro",
+    "Florent Amodio"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0266",
+   "texte": "Combien de médailles d'or olympiques Martin Fourcade a-t-il gagnées ?",
+   "choix": [
+    "Trois",
+    "Quatre",
+    "Cinq",
+    "Six"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0267",
+   "texte": "Quel pilote détient le record de victoires en Grand Prix de F1 ?",
+   "choix": [
+    "Michael Schumacher",
+    "Max Verstappen",
+    "Lewis Hamilton",
+    "Sebastian Vettel"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "sport-0268",
+   "texte": "Quel pilote a été le plus jeune champion du monde de F1 ?",
+   "choix": [
+    "Sebastian Vettel",
+    "Lewis Hamilton",
+    "Max Verstappen",
+    "Fernando Alonso"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0269",
+   "texte": "Sur quel circuit se court le Grand Prix d'Italie de F1 ?",
+   "choix": [
+    "Monza",
+    "Imola",
+    "Mugello",
+    "Misano"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0270",
+   "texte": "Quel circuit accueille le Grand Prix de Belgique de F1 ?",
+   "choix": [
+    "Zolder",
+    "Nivelles",
+    "Spa-Francorchamps",
+    "Zandvoort"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0271",
+   "texte": "Quel est le circuit du Grand Prix de France de F1 au Castellet ?",
+   "choix": [
+    "Magny-Cours",
+    "Le circuit de Nevers",
+    "Le circuit Paul-Ricard",
+    "Le circuit Bugatti"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0272",
+   "texte": "Quel virage du circuit de Spa est célèbre pour sa montée raide ?",
+   "choix": [
+    "La Source",
+    "Blanchimont",
+    "Pouhon",
+    "L'Eau Rouge"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0273",
+   "texte": "Quelle écurie a remporté le championnat constructeurs de F1 en 2024 et 2025 ?",
+   "choix": [
+    "Ferrari",
+    "McLaren",
+    "Red Bull",
+    "Mercedes"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "sport-0274",
+   "texte": "Quel pilote français a remporté le Grand Prix de Monaco en 1996 ?",
+   "choix": [
+    "Jean Alesi",
+    "Olivier Panis",
+    "Alain Prost",
+    "Jacques Laffite"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0275",
+   "texte": "Quel pilote français a remporté le Grand Prix d'Italie 2020 au volant d'une AlphaTauri ?",
+   "choix": [
+    "Esteban Ocon",
+    "Pierre Gasly",
+    "Romain Grosjean",
+    "Jean-Éric Vergne"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2020
+  },
+  {
+   "cle": "sport-0276",
+   "texte": "Quel constructeur a remporté le plus de fois les 24 Heures du Mans ?",
+   "choix": [
+    "Audi",
+    "Ferrari",
+    "Toyota",
+    "Porsche"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0277",
+   "texte": "Combien de pilotes partagent une voiture aux 24 Heures du Mans en catégorie Hypercar ?",
+   "choix": [
+    "Deux",
+    "Quatre",
+    "Un",
+    "Trois"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0278",
+   "texte": "Quel nombre de points obtient-on au tir à l'arc en touchant le centre de la cible ?",
+   "choix": [
+    "10",
+    "5",
+    "12",
+    "100"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0279",
+   "texte": "Combien de balles au maximum peut-on jouer dans un over au cricket (balles valides) ?",
+   "choix": [
+    "Cinq",
+    "Huit",
+    "Dix",
+    "Six"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0280",
+   "texte": "Quel est le score maximum possible en une seule fois au billard snooker (break maximal) ?",
+   "choix": [
+    "155",
+    "100",
+    "147",
+    "180"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0281",
+   "texte": "Quel est le score maximum avec trois fléchettes ?",
+   "choix": [
+    "150",
+    "160",
+    "180",
+    "200"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0282",
+   "texte": "Combien de pierres chaque équipe lance-t-elle par manche au curling ?",
+   "choix": [
+    "Six",
+    "Dix",
+    "Quatre",
+    "Huit"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0283",
+   "texte": "Comment appelle-t-on la zone où l'on marque un touchdown au football américain ?",
+   "choix": [
+    "Le home run",
+    "La touchline",
+    "L'end zone",
+    "Le pitch"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0284",
+   "texte": "Combien de points vaut un touchdown au football américain ?",
+   "choix": [
+    "6",
+    "7",
+    "3",
+    "5"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0285",
+   "texte": "Quel club de NFL a remporté le plus de Super Bowls (six) à égalité ?",
+   "choix": [
+    "Les Dallas Cowboys",
+    "Les New England Patriots et les Pittsburgh Steelers",
+    "Les San Francisco 49ers",
+    "Les Kansas City Chiefs"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0286",
+   "texte": "Quel quarterback a remporté sept Super Bowls ?",
+   "choix": [
+    "Patrick Mahomes",
+    "Joe Montana",
+    "Peyton Manning",
+    "Tom Brady"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0287",
+   "texte": "Quelle équipe a remporté le Super Bowl 2025 ?",
+   "choix": [
+    "Les Kansas City Chiefs",
+    "Les Buffalo Bills",
+    "Les Detroit Lions",
+    "Les Philadelphia Eagles"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "sport-0288",
+   "texte": "Quel joueur de baseball a frappé 762 coups de circuit, record de la MLB ?",
+   "choix": [
+    "Babe Ruth",
+    "Barry Bonds",
+    "Hank Aaron",
+    "Alex Rodriguez"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0289",
+   "texte": "Quel joueur japonais excelle à la fois comme lanceur et frappeur en MLB ?",
+   "choix": [
+    "Ichiro Suzuki",
+    "Shohei Ohtani",
+    "Yu Darvish",
+    "Hideki Matsui"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0290",
+   "texte": "Quelle équipe de NBA a remporté le titre 2025 ?",
+   "choix": [
+    "Les Indiana Pacers",
+    "Les Boston Celtics",
+    "Les Denver Nuggets",
+    "Le Thunder d'Oklahoma City"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "sport-0291",
+   "texte": "Quel joueur détient le record de points en carrière en NBA ?",
+   "choix": [
+    "Kareem Abdul-Jabbar",
+    "Karl Malone",
+    "Kobe Bryant",
+    "LeBron James"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0292",
+   "texte": "Quel joueur a marqué 100 points en un match NBA en 1962 ?",
+   "choix": [
+    "Bill Russell",
+    "Elgin Baylor",
+    "Jerry West",
+    "Wilt Chamberlain"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0293",
+   "texte": "Quel est le nom de la « Dream Team » de basket américaine ?",
+   "choix": [
+    "L'équipe des Bulls de 1996",
+    "L'équipe des Lakers de 1987",
+    "L'équipe olympique des États-Unis de 1992",
+    "L'équipe olympique de 2008"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0294",
+   "texte": "Quel pays a battu la France en finale du tournoi olympique de basket 2024 ?",
+   "choix": [
+    "La Serbie",
+    "L'Allemagne",
+    "Le Canada",
+    "Les États-Unis"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2024
+  },
+  {
+   "cle": "sport-0295",
+   "texte": "Quel est le surnom de Zinédine Zidane ?",
+   "choix": [
+    "Zinzin",
+    "Le Kabyle",
+    "Yaz",
+    "Zizou"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0296",
+   "texte": "Quel ancien demi de mêlée est sélectionneur du XV de France depuis 2020 ?",
+   "choix": [
+    "Fabien Galthié",
+    "Bernard Laporte",
+    "Philippe Saint-André",
+    "Guy Novès"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile",
+   "annee": 2025
+  },
+  {
+   "cle": "sport-0297",
+   "texte": "Quel stade a accueilli la finale de la Coupe du monde de rugby 2023 ?",
+   "choix": [
+    "Le Vélodrome",
+    "Le Groupama Stadium",
+    "Le stade Pierre-Mauroy",
+    "Le Stade de France"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2023
+  },
+  {
+   "cle": "sport-0298",
+   "texte": "Quel pays a éliminé la France en quart de finale de la Coupe du monde de rugby 2023 ?",
+   "choix": [
+    "La Nouvelle-Zélande",
+    "L'Afrique du Sud",
+    "L'Irlande",
+    "L'Angleterre"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2023
+  },
+  {
+   "cle": "sport-0299",
+   "texte": "Quel joueur de rugby détient le record de sélections avec le XV de France ?",
+   "choix": [
+    "Philippe Sella",
+    "Fabien Pelous",
+    "Serge Blanco",
+    "Thierry Dusautoir"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "sport-0300",
+   "texte": "Quel trophée est remis au champion de France de rugby (Top 14) ?",
+   "choix": [
+    "La coupe Webb-Ellis",
+    "Le challenge Yves-du-Manoir",
+    "La coupe Gaudermen",
+    "Le bouclier de Brennus"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  }
+ ]
+}

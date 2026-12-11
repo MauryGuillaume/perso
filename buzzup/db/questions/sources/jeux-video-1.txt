@@ -1,0 +1,100 @@
+F|Quel plombier moustachu est la mascotte de Nintendo ?|Mario|Luigi|Wario|Toad
+F|Comment s'appelle le frère de Mario ?|Luigi|Wario|Yoshi|Toad
+F|Quelle princesse Mario doit-il souvent sauver ?|Peach|Zelda|Daisy|Rosalina
+F|Comment s'appelle le grand méchant tortue de « Super Mario » ?|Bowser|Ganon|Wario|Donkey Kong
+F|Quel dinosaure vert accompagne Mario ?|Yoshi|Rex|Birdo|Dino
+F|Quel champignon fait grandir Mario ?|Le Super Champignon|La Fleur de feu|L'Étoile|Le Champignon 1-Up
+F|Quel héros de Nintendo porte une tunique verte et une épée ?|Link|Zelda|Ganondorf|Pit
+F|Dans quelle série de jeux évolue Link ?|The Legend of Zelda|Final Fantasy|Dragon Quest|Kingdom Hearts
+F|Quel hérisson bleu est la mascotte de Sega ?|Sonic|Tails|Knuckles|Shadow
+F|Comment s'appelle le renard à deux queues ami de Sonic ?|Tails|Knuckles|Amy|Silver
+F|Quel jeu de construction en blocs est le plus vendu de l'histoire ?|Minecraft|Roblox|Terraria|Lego Worlds
+F|Dans « Minecraft », quel monstre vert explose quand il s'approche ?|Le Creeper|Le Zombie|L'Enderman|Le Squelette
+F|Quel jeu de bataille royale met en scène un bus volant et des constructions ?|Fortnite|PUBG|Apex Legends|Call of Duty : Warzone
+F|Quel jeu de Nintendo permet de capturer des créatures dans des Poké Balls ?|Pokémon|Digimon|Yo-kai Watch|Monster Hunter
+F|Quel jeu de tétriminos venu d'URSS consiste à compléter des lignes ?|Tetris|Puyo Puyo|Columns|Dr. Mario
+F|Quel personnage jaune et rond mange des pac-gommes dans un labyrinthe ?|Pac-Man|Kirby|Q*bert|Dig Dug
+F|Quels fantômes poursuivent Pac-Man ?|Blinky, Pinky, Inky et Clyde|Boo, Bob, Bill et Ben|Sam, Tom, Jim et Joe|Red, Blue, Green et Yellow
+F|Quel personnage rose de Nintendo peut aspirer ses ennemis ?|Kirby|Jigglypuff|Yoshi|Peach
+F|Quel gorille de Nintendo lance des tonneaux ?|Donkey Kong|Diddy Kong|King K. Rool|Funky Kong
+F|Quelle console de Nintendo est sortie en 2017 et peut être portable ou de salon ?|La Nintendo Switch|La Wii U|La Nintendo 3DS|La Wii
+F|Quelle console Nintendo est sortie en juin 2025 ?|La Nintendo Switch 2|La Switch Pro|La Wii 2|La Nintendo NX||2025
+F|Quelle entreprise fabrique la PlayStation ?|Sony|Microsoft|Nintendo|Sega
+F|Quelle entreprise fabrique la Xbox ?|Microsoft|Sony|Nintendo|Apple
+F|Quelle console a été lancée par Sony en 2020 ?|La PlayStation 5|La PlayStation 4|La PS Vita|La PlayStation 3||2020
+F|Quel jeu de course de Nintendo met en scène Mario en kart ?|Mario Kart|Super Mario Run|Crash Team Racing|Sonic Racing
+F|Dans « Mario Kart », quelle carapace vise le joueur en tête ?|La carapace bleue|La carapace verte|La carapace rouge|La carapace dorée
+F|Quel jeu de football est publié chaque année par EA Sports, sous le nom « EA Sports FC » ?|EA Sports FC|PES|eFootball|Football Manager
+F|Quel était l'ancien nom de la série « EA Sports FC » ?|FIFA|PES|Winning Eleven|Goal!
+F|Quel jeu de simulation de vie permet de créer des personnages et de gérer leur maison ?|Les Sims|SimCity|Animal Crossing|Stardew Valley
+F|Quel jeu de Nintendo se déroule sur une île peuplée d'animaux, avec Tom Nook ?|Animal Crossing|Stardew Valley|Harvest Moon|Les Sims
+F|Quel jeu de tir multijoueur oppose les « Innocents » et un « Imposteur » dans un vaisseau ?|Among Us|Fall Guys|Phasmophobia|Lethal Company
+F|Quel jeu de 2020 met en scène des personnages en forme de haricot dans des courses d'obstacles ?|Fall Guys|Among Us|Gang Beasts|Stumble Guys
+F|Quel jeu de Rockstar se déroule à Los Santos ?|GTA V|Red Dead Redemption 2|Max Payne 3|Bully
+F|Que signifie « GTA » ?|Grand Theft Auto|Great Turbo Action|Gangster Town Assault|Grand Tour of America
+F|Quel jeu de Rockstar se déroule dans l'État fictif de Leonida, inspiré de la Floride ?|GTA VI|Red Dead Redemption 3|Bully 2|Max Payne 4
+F|Quel jeu de western de Rockstar suit Arthur Morgan ?|Red Dead Redemption 2|GTA V|Call of Juarez|Desperados
+F|Quel personnage de jeu vidéo est une archéologue aventurière ?|Lara Croft|Samus Aran|Jill Valentine|Aloy
+F|Quelle chasseuse de primes en armure est l'héroïne de « Metroid » ?|Samus Aran|Lara Croft|Bayonetta|Chun-Li
+F|Quel jeu de combat oppose Ryu, Ken et Chun-Li ?|Street Fighter|Tekken|Mortal Kombat|King of Fighters
+F|Quel jeu de combat de Nintendo réunit Mario, Link, Pikachu et bien d'autres ?|Super Smash Bros.|Mario Party|Nintendo Land|Brawlhalla
+F|Quel jeu de société numérique de Nintendo se joue avec des mini-jeux sur un plateau ?|Mario Party|Mario Kart|Wii Sports|Mario Tennis
+F|Quel jeu de la Wii faisait jouer au bowling et au tennis avec une manette à détection de mouvement ?|Wii Sports|Wii Fit|Wii Party|Just Dance
+F|Quel jeu de danse d'Ubisoft fait reproduire des chorégraphies ?|Just Dance|Dance Dance Revolution|SingStar|Guitar Hero
+F|Quel éditeur français a créé « Assassin's Creed » et « Rayman » ?|Ubisoft|Gameloft|Quantic Dream|Focus Entertainment
+F|Quel personnage sans bras ni jambes est la mascotte d'Ubisoft ?|Rayman|Globox|Barbara|Murfy
+F|Quels lapins fous apparaissent dans « Rayman » puis dans leur propre série ?|Les Lapins crétins|Les Lapins Bourrins|Les Raving Bunnies|Les Lapins fous
+F|Quelle série de jeux d'Ubisoft fait voyager des assassins à travers l'histoire ?|Assassin's Creed|Prince of Persia|Far Cry|Watch Dogs
+F|Quel jeu de Valve oppose terroristes et antiterroristes ?|Counter-Strike|Half-Life|Team Fortress|Left 4 Dead
+F|Quel jeu de Riot Games oppose deux équipes de cinq champions sur une carte ?|League of Legends|Dota 2|Valorant|Overwatch
+F|Quel jeu de tir de Riot Games mêle tir tactique et pouvoirs d'agents ?|Valorant|Overwatch|Apex Legends|Rainbow Six Siege
+F|Quel jeu d'Epic Games a été lancé en 2017 avec un mode « Battle Royale » gratuit ?|Fortnite|Unreal Tournament|Paragon|Gears of War
+F|Quel jeu de Blizzard se déroule dans l'univers d'Azeroth en ligne ?|World of Warcraft|Diablo|StarCraft|Overwatch
+F|Quel jeu mobile fait aligner des bonbons ?|Candy Crush Saga|Bejeweled|Angry Birds|Cut the Rope
+F|Quel jeu mobile fait lancer des oiseaux sur des cochons ?|Angry Birds|Flappy Bird|Cut the Rope|Fruit Ninja
+F|Quel jeu mobile de 2016 fait chasser des Pokémon dans la vraie vie ?|Pokémon GO|Pokémon Sleep|Pokémon Unite|Pokémon Café
+F|Quel jeu fait courir un personnage sur des rails de métro en fuyant un inspecteur ?|Subway Surfers|Temple Run|Jetpack Joyride|Crossy Road
+F|Quel jeu fait trancher des fruits avec le doigt ?|Fruit Ninja|Cut the Rope|Candy Crush|Bejeweled
+F|Quelle plateforme de jeux permet aux joueurs de créer leurs propres jeux, avec des « Robux » ?|Roblox|Minecraft|Steam|Dreams
+F|Quelle est la plateforme de jeux PC de Valve ?|Steam|Origin|Uplay|GOG
+F|Quelle plateforme de streaming de jeux appartient à Amazon ?|Twitch|YouTube Gaming|Kick|Discord
+F|Quel streamer français a organisé le ZEvent pour des associations ?|ZeratoR|Squeezie|Gotaga|Michou
+F|Quel youtubeur français organise le GP Explorer, une course de F4 entre influenceurs ?|Squeezie|ZeratoR|Inoxtag|Amixem
+F|Quel youtubeur français a gravi l'Everest et en a tiré le film « Kaizen » ?|Inoxtag|Squeezie|Michou|Joyca||2024
+F|Dans quel jeu de Mojang peut-on se rendre dans le Nether ?|Minecraft|Terraria|Roblox|Valheim
+F|Quel genre de jeu est « Tetris » ?|Un jeu de réflexion|Un jeu de combat|Un jeu de course|Un jeu de tir
+F|Que signifie l'expression « Game Over » ?|La partie est terminée|Niveau suivant|Pause|Victoire
+F|Comment appelle-t-on un personnage non joueur ?|Un PNJ|Un PJ|Un boss|Un avatar
+F|Comment appelle-t-on l'ennemi puissant à la fin d'un niveau ?|Le boss|Le noob|Le PNJ|Le spawn
+F|Comment appelle-t-on un joueur débutant dans le jargon ?|Un noob|Un pro|Un tryhard|Un boss
+F|Que gagne-t-on souvent en ramassant un champignon vert dans « Super Mario » ?|Une vie supplémentaire|De l'invincibilité|Un tir de feu|Une étoile
+F|Quel jeu de Nintendo de 1985 a popularisé Mario dans des niveaux à défilement horizontal ?|Super Mario Bros.|Donkey Kong|Mario Bros.|Super Mario World
+F|Quelle console de Nintendo de 1989 était portable avec un écran vert ?|La Game Boy|La Game Gear|La Lynx|La DS
+F|Quel jeu était fourni avec la Game Boy en Occident ?|Tetris|Super Mario Land|Pokémon Rouge|Kirby
+F|Quelle console portable de Nintendo avait deux écrans dont un tactile ?|La Nintendo DS|La Game Boy Advance|La PSP|La Switch Lite
+F|Quel jeu de Nintendo fait travailler son cerveau avec le Dr Kawashima ?|Programme d'entraînement cérébral|Big Brain Academy|Professeur Layton|WarioWare
+F|Quel professeur résout des énigmes avec son apprenti Luke ?|Le professeur Layton|Le professeur Chen|Le docteur Eggman|Le professeur Kawashima
+F|Quel docteur moustachu est l'ennemi de Sonic ?|Le Dr Eggman (Robotnik)|Le Dr Wily|Le Dr Neo Cortex|Le Dr Light
+F|Quel marsupial orange est le héros d'une série de plates-formes de Naughty Dog ?|Crash Bandicoot|Spyro|Ratchet|Jak
+F|Quel petit dragon violet est le héros d'une série de jeux PlayStation ?|Spyro|Charizard|Puff|Drago
+F|Quel robot bleu de Capcom combat le Dr Wily ?|Mega Man|Astro Boy|Bomberman|Zero
+F|Quel personnage pose des bombes dans des labyrinthes ?|Bomberman|Mega Man|Dig Dug|Lode Runner
+F|Quel est le nom de la princesse de la série « The Legend of Zelda » ?|Zelda|Peach|Daisy|Rosalina
+F|Quel méchant affronte Link dans la plupart des « Zelda » ?|Ganon (Ganondorf)|Bowser|Ridley|Dark Link
+F|Quel jeu de Nintendo est sorti en 2023 et fait suite à « Breath of the Wild » ?|Tears of the Kingdom|Skyward Sword|Echoes of Wisdom|Majora's Mask||2023
+F|Quelle héroïne joue-t-on pour la première fois dans « Zelda : Echoes of Wisdom » (2024) ?|Zelda|Impa|Midna|Tetra||2024
+F|Quel jeu de 2017 suit Mario accompagné d'une casquette vivante nommée Cappy ?|Super Mario Odyssey|Super Mario Galaxy|Super Mario Sunshine|Super Mario 3D World
+F|Quel jeu de Nintendo met en scène des encres colorées et des calmars ?|Splatoon|Inkopolis|Squid Wars|Paint Party
+F|Quel film de 2023 adapte Mario au cinéma ?|Super Mario Bros. le film|Mario Odyssey|Le Monde de Mario|Mario Kart le film||2023
+F|Quel film de 2025 adapte le jeu « Minecraft » au cinéma, avec Jack Black ?|Minecraft, le film|Minecraft : l'Aventure|Le Monde de Minecraft|Creeper||2025
+F|Quel acteur double Bowser en anglais dans « Super Mario Bros. le film » ?|Jack Black|Chris Pratt|Seth Rogen|Keegan-Michael Key||2023
+F|Quel jeu de course de voitures de Sony est sous-titré « The Real Driving Simulator » ?|Gran Turismo|Forza Motorsport|Need for Speed|Project Cars
+F|Quel jeu de course de Microsoft se déroule en monde ouvert dans des festivals automobiles ?|Forza Horizon|Gran Turismo|The Crew|Burnout
+F|Quelle série d'Activision se jouait avec une manette en forme de guitare, à partir de 2005 ?|Guitar Hero|SingStar|Just Dance|Buzz!
+F|Quel jeu de karaoké de Sony se jouait avec des micros ?|SingStar|Just Dance|Guitar Hero|Lips
+F|Quelle série de jeux de tir militaire d'Activision est l'une des plus vendues ?|Call of Duty|Battlefield|Medal of Honor|Halo
+F|Quel soldat en armure verte, le Master Chief, est le héros de la série ?|Halo|Gears of War|Destiny|Doom
+F|Dans quel jeu de Nintendo des petites créatures colorées, les Pikmin, aident un capitaine ?|Pikmin|Kirby|Yoshi's Island|Chibi-Robo
+F|Quel jeu de plates-formes d'escalade met en scène une jeune femme nommée Madeline ?|Celeste|Hollow Knight|Ori|Cuphead
+F|Quel jeu en style dessin animé des années 1930 oppose deux tasses à des boss ?|Cuphead|Hollow Knight|Rayman Legends|Enter the Gungeon
+F|Quel jeu de ferme de 2016 permet de cultiver et de vivre à Pelican Town ?|Stardew Valley|Harvest Moon|Animal Crossing|Farming Simulator

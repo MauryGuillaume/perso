@@ -1,0 +1,98 @@
+D|Quel est le symbole chimique du potassium ?|K|P|Po|Pt
+D|En quelle année l'homme a-t-il marché sur la Lune pour la première fois ?|1969|1965|1972|1959
+D|Quel est le nom de la peur des araignées ?|L'arachnophobie|L'agoraphobie|La claustrophobie|L'acrophobie
+D|Combien de muscles environ compte le corps humain ?|Plus de 600|Environ 200|Environ 1 500|Environ 100
+D|Quel est le seul nombre premier pair ?|2|0|4|1
+D|Quel est l'auteur de « À la recherche du temps perdu » ?|Marcel Proust|André Gide|Gustave Flaubert|Stendhal
+D|Quel est l'élément chimique de numéro atomique 1 ?|L'hydrogène|L'hélium|Le lithium|Le carbone
+D|Quelle est la capitale de la Nouvelle-Zélande ?|Wellington|Auckland|Christchurch|Queenstown
+D|Combien de temps faut-il à la Lune pour faire le tour de la Terre, environ ?|27 jours|7 jours|365 jours|14 jours
+D|Quel est le plus petit os du corps humain ?|L'étrier|Le marteau|L'enclume|Le coccyx
+D|Qui a écrit « Le Rouge et le Noir » ?|Stendhal|Balzac|Flaubert|Zola
+D|Quel est le nom du supercontinent qui regroupait toutes les terres émergées il y a environ 300 millions d'années ?|La Pangée|Le Gondwana|La Laurasia|La Rodinia
+D|Quel savant grec aurait crié « Eurêka ! » ?|Archimède|Pythagore|Euclide|Thalès
+D|Quelle est la valeur de pi arrondie au centième ?|3,14|3,16|3,12|3,41
+D|Combien de valves compte le cœur humain ?|4|2|3|6
+D|Dans quel pays se trouve le site de Petra ?|Jordanie|Égypte|Syrie|Liban
+D|Quelle est la capitale du Kenya ?|Nairobi|Mombasa|Kampala|Addis-Abeba
+D|Qui a composé « La Flûte enchantée » ?|Mozart|Haydn|Schubert|Wagner
+D|Quel est le nom du processus par lequel les plantes fabriquent leur nourriture grâce à la lumière ?|La photosynthèse|La respiration|La transpiration|La germination
+D|Quelle est la plus grande lune du système solaire ?|Ganymède|Titan|Callisto|Io
+D|Combien de carats compte l'or pur ?|24|18|22|14
+D|Quel peintre a réalisé « La Nuit étoilée » ?|Vincent van Gogh|Edvard Munch|Gustav Klimt|Paul Signac
+D|De quoi la phobie appelée acrophobie est-elle la peur ?|Du vide et des hauteurs|De la foule|Des espaces clos|Du noir
+D|Quel est le nom de la ligne imaginaire qui sépare la Terre en hémisphères Nord et Sud ?|L'équateur|Le méridien de Greenwich|Le tropique du Cancer|Le cercle polaire
+D|Quel est l'auteur du « Discours de la méthode » ?|René Descartes|Blaise Pascal|Montaigne|Spinoza
+D|Quel est le nom de l'unité de mesure de la fréquence ?|Le hertz|Le newton|Le pascal|Le joule
+D|Quel animal possède le cerveau le plus lourd ?|Le cachalot|L'éléphant d'Afrique|La baleine bleue|L'être humain
+D|Quelle est la langue officielle de l'Iran ?|Le persan|L'arabe|Le turc|L'ourdou
+D|Qui a écrit « 1984 » ?|George Orwell|Aldous Huxley|Ray Bradbury|H. G. Wells
+D|Quel est le plus long os du bras ?|L'humérus|Le radius|Le cubitus|La clavicule
+D|Quel élément chimique a pour symbole « W » ?|Le tungstène|Le tantale|Le vanadium|Le xénon
+D|Quel est le nom du célèbre théorème sur les triangles rectangles : a² + b² = c² ?|Le théorème de Pythagore|Le théorème de Thalès|Le théorème de Fermat|Le théorème d'Euclide
+D|Quelle est la capitale du Maroc ?|Rabat|Casablanca|Marrakech|Fès
+D|Quel est le nom de la plus haute chute d'eau du monde ?|Le Salto Ángel|Les chutes Victoria|Les chutes du Niagara|Les chutes d'Iguazú
+D|Combien d'atomes d'oxygène y a-t-il dans une molécule d'ozone ?|3|2|1|4
+D|Qui a peint « Le Radeau de La Méduse » ?|Théodore Géricault|Eugène Delacroix|Jacques-Louis David|Gustave Courbet
+D|Quel est le nom grec de la déesse de la sagesse ?|Athéna|Aphrodite|Héra|Artémis
+D|Quel organe produit l'insuline ?|Le pancréas|Le foie|La thyroïde|Les reins
+D|Combien de pièces compte un jeu d'échecs complet (les deux camps) ?|32|16|24|36
+D|Quelle est la capitale de la Norvège ?|Oslo|Bergen|Stockholm|Copenhague
+D|Qui a formulé les trois lois du mouvement ?|Isaac Newton|Galilée|Johannes Kepler|Copernic
+D|Quel est le nom du mouvement artistique de Salvador Dalí ?|Le surréalisme|Le cubisme|L'impressionnisme|Le fauvisme
+D|Combien de temps dure une olympiade ?|4 ans|2 ans|1 an|5 ans
+D|Quel architecte a conçu la pyramide du Louvre ?|Ieoh Ming Pei|Jean Nouvel|Renzo Piano|Frank Gehry
+D|Quel est le nom du célèbre carnet de croquis et d'inventions de Léonard de Vinci conservé par Bill Gates ?|Le Codex Leicester|Le Codex Atlanticus|Le Codex Arundel|Le Codex Madrid
+D|Quelle est la capitale de l'Islande ?|Reykjavik|Akureyri|Nuuk|Tórshavn
+D|Quel gaz les plantes absorbent-elles pour la photosynthèse ?|Le dioxyde de carbone|L'oxygène|L'azote|L'hydrogène
+D|Combien de symphonies Beethoven a-t-il achevées ?|9|5|12|7
+D|Qui a écrit « Les Fleurs du mal » ?|Charles Baudelaire|Arthur Rimbaud|Paul Verlaine|Stéphane Mallarmé
+D|Quelle est l'unité de mesure de la résistance électrique ?|L'ohm|Le volt|Le watt|Le coulomb
+D|Quel est le nom de la plus grande forêt tropicale du monde ?|L'Amazonie|Le bassin du Congo|Bornéo|La Daintree
+D|Combien de kilomètres mesure un marathon, environ ?|42,195 km|40 km|45 km|38,5 km
+D|Quelle est la capitale de la Colombie ?|Bogota|Medellín|Cali|Carthagène
+D|Quel est le nom du langage des signaux composés de points et de traits ?|Le morse|Le braille|Le sémaphore|Le binaire
+D|Dans quel organe se trouve l'hypophyse ?|Le cerveau|Le cœur|Le foie|Les reins
+D|Quel est le nom de la fusée qui a emmené les astronautes d'Apollo 11 ?|Saturn V|Ariane 5|Soyouz|Atlas
+D|Qui a écrit « Madame Bovary » ?|Gustave Flaubert|Guy de Maupassant|George Sand|Émile Zola
+D|Quel est le plus grand désert du monde, tous types confondus ?|L'Antarctique|Le Sahara|L'Arctique|Le Gobi
+D|Combien de kilomètres mesure environ la circonférence de la Terre à l'équateur ?|40 000 km|20 000 km|100 000 km|12 000 km
+D|Quel est le nom du compositeur du « Boléro » ?|Maurice Ravel|Claude Debussy|Erik Satie|Hector Berlioz
+D|Quel est l'animal terrestre le plus lourd ?|L'éléphant d'Afrique|L'hippopotame|Le rhinocéros blanc|La girafe
+D|Quelle est la capitale du Vietnam ?|Hanoï|Hô Chi Minh-Ville|Hué|Da Nang
+D|Quel physicien a découvert la radioactivité naturelle en 1896 ?|Henri Becquerel|Pierre Curie|Ernest Rutherford|Wilhelm Röntgen
+D|Quel est le nom du plus long fleuve d'Europe ?|La Volga|Le Danube|Le Rhin|Le Dniepr
+D|Quel est le pluriel de « œil » ?|Yeux|Œils|Œuils|Yeuxs
+D|Quel est le nom de l'ère géologique des dinosaures ?|Le Mésozoïque|Le Paléozoïque|Le Cénozoïque|Le Précambrien
+D|Combien de pattes a un homard ?|10|8|6|12
+D|Qui a peint « Le Déjeuner sur l'herbe » (1863) ?|Édouard Manet|Claude Monet|Auguste Renoir|Camille Pissarro
+D|Quelle est la capitale de la Finlande ?|Helsinki|Turku|Tallinn|Tampere
+D|Quel est le nom de l'instrument qui mesure la pression atmosphérique ?|Le baromètre|L'hygromètre|L'anémomètre|Le sismographe
+D|Quel écrivain a créé le personnage de Gargantua ?|François Rabelais|Montaigne|Voltaire|Cyrano de Bergerac
+D|Quel est le nom du point le plus profond des océans ?|La fosse des Mariannes|La fosse de Porto Rico|La fosse des Tonga|La fosse du Japon
+D|Combien de dimensions a un tesseract ?|4|3|5|6
+D|Quelle est la capitale du Pérou ?|Lima|Cuzco|Quito|La Paz
+D|Quel scientifique a proposé la théorie de l'évolution par la sélection naturelle ?|Charles Darwin|Jean-Baptiste de Lamarck|Gregor Mendel|Alfred Wegener
+D|Quel est le nom de la membrane qui sépare le thorax de l'abdomen ?|Le diaphragme|La plèvre|Le péritoine|Le péricarde
+D|Combien de cordes compte une harpe de concert, environ ?|47|22|36|60
+D|Qui a écrit « Candide » ?|Voltaire|Rousseau|Diderot|Montesquieu
+D|Quel est le nom de la constellation qui contient l'étoile Polaire ?|La Petite Ourse|La Grande Ourse|Orion|Cassiopée
+D|Quel métal a pour symbole chimique « Pb » ?|Le plomb|Le platine|Le palladium|Le phosphore
+D|Quelle est la capitale de l'Indonésie (jusqu'au transfert vers Nusantara) ?|Jakarta|Bali|Surabaya|Bandung
+D|Quel est le nom du premier satellite artificiel lancé en 1957 ?|Spoutnik 1|Explorer 1|Vostok 1|Telstar
+D|Combien d'os compose la colonne vertébrale humaine (vertèbres) en général ?|33|24|28|40
+D|Qui a écrit « Cyrano de Bergerac » ?|Edmond Rostand|Molière|Pierre Corneille|Alfred de Musset
+D|Quelle est la température du zéro absolu en degrés Celsius ?|−273,15 °C|−100 °C|−459,67 °C|−200 °C
+D|Quel est le nom de l'énergie produite par le noyau des atomes ?|L'énergie nucléaire|L'énergie cinétique|L'énergie potentielle|L'énergie thermique
+D|Quelle est la capitale des Philippines ?|Manille|Cebu|Davao|Quezon City
+D|Quel est le nom du dieu égyptien du soleil ?|Râ|Osiris|Anubis|Horus
+D|Combien de sonnets a écrit Shakespeare, environ ?|154|54|254|100
+D|Quel peintre espagnol a réalisé « Les Ménines » ?|Diego Velázquez|Francisco Goya|El Greco|Bartolomé Murillo
+D|Quel est le nom de la particule de charge négative de l'atome ?|L'électron|Le proton|Le neutron|Le photon
+D|Quelle est la plus grande ville du Canada en population ?|Toronto|Montréal|Vancouver|Ottawa
+D|Quel est le nom de la célèbre pierre qui a permis de déchiffrer les hiéroglyphes ?|La pierre de Rosette|La pierre de Gizeh|La stèle de Mesha|La pierre de Palerme
+D|Qui a découvert la loi de la gravitation universelle ?|Isaac Newton|Albert Einstein|Galilée|Kepler
+D|Combien de temps dure environ une journée sur Mars ?|24 h 37 min|10 heures|58 jours|36 heures
+D|Quel est le nom de l'écrivain des « Trois Mousquetaires » ?|Alexandre Dumas|Victor Hugo|Eugène Sue|Théophile Gautier
+D|Quelle est la capitale du Chili ?|Santiago|Valparaíso|Lima|Buenos Aires
+D|Quel est le nom du groupe sanguin dit « donneur universel » ?|O négatif|AB positif|A négatif|B positif

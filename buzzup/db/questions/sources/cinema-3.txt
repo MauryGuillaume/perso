@@ -1,0 +1,100 @@
+D|Quel est le premier film de l'histoire projeté par les frères Lumière en 1895 ?|La Sortie de l'usine Lumière à Lyon|L'Arrivée d'un train en gare de La Ciotat|L'Arroseur arrosé|Le Repas de bébé
+D|Quel pionnier français a réalisé « Le Voyage dans la Lune » en 1902 ?|Georges Méliès|Louis Lumière|Léon Gaumont|Charles Pathé
+D|Quel a été le premier long métrage parlant de l'histoire, en 1927 ?|Le Chanteur de jazz|Metropolis|Les Temps modernes|Nosferatu
+D|Quel film a remporté le tout premier Oscar du meilleur film ?|Les Ailes|Autant en emporte le vent|Le Chanteur de jazz|Ben-Hur
+D|Quels films détiennent le record de 11 Oscars ?|Ben-Hur, Titanic et Le Retour du roi|Titanic, Avatar et Gladiator|Ben-Hur, Autant en emporte le vent et Titanic|Le Parrain, Titanic et Le Retour du roi
+D|Quelle actrice détient le record de quatre Oscars de la meilleure actrice ?|Katharine Hepburn|Meryl Streep|Bette Davis|Ingrid Bergman
+D|Quel réalisateur a remporté deux fois la Palme d'or, pour « Le Vent se lève » et « Moi, Daniel Blake » ?|Ken Loach|Mike Leigh|Stephen Frears|Danny Boyle
+D|Quelle réalisatrice a été la première femme à recevoir la Palme d'or, en 1993 ?|Jane Campion|Agnès Varda|Sofia Coppola|Kathryn Bigelow
+D|Quel film de Julia Ducournau a reçu la Palme d'or en 2021 ?|Titane|Grave|Annette|Les Olympiades||2021
+D|Quel est le prénom du personnage joué par Jean-Paul Belmondo dans « À bout de souffle » ?|Michel|Pierrot|Ferdinand|Jean
+D|Quel mouvement cinématographique français est associé à Godard et Truffaut ?|La Nouvelle Vague|Le Réalisme poétique|Le Cinéma du look|L'Avant-garde
+D|Quel film de François Truffaut suit l'enfance d'Antoine Doinel ?|Les Quatre Cents Coups|Jules et Jim|L'Argent de poche|La Nuit américaine
+D|Quel film de Jean Renoir de 1937 se déroule dans un camp de prisonniers de la Grande Guerre ?|La Grande Illusion|La Règle du jeu|Partie de campagne|La Bête humaine
+D|Quel est le nom du traîneau évoqué au début de « Citizen Kane » ?|Rosebud|Xanadu|Snowflake|Kane
+D|Quel réalisateur japonais a signé « Les Sept Samouraïs » ?|Akira Kurosawa|Yasujirō Ozu|Kenji Mizoguchi|Takeshi Kitano
+D|Quel western de Sergio Leone se termine par un duel à trois dans un cimetière ?|Le Bon, la Brute et le Truand|Il était une fois dans l'Ouest|Pour une poignée de dollars|Et pour quelques dollars de plus
+D|Quel compositeur a signé la musique des westerns de Sergio Leone ?|Ennio Morricone|Nino Rota|John Williams|Maurice Jarre
+D|Quel compositeur a écrit la musique de « Star Wars », « Jurassic Park » et « Harry Potter » ?|John Williams|Hans Zimmer|Howard Shore|James Horner
+D|Quel compositeur a créé la musique d'« Inception » et d'« Interstellar » ?|Hans Zimmer|Ludwig Göransson|Alexandre Desplat|Danny Elfman
+D|Quel compositeur français a reçu l'Oscar pour « The Grand Budapest Hotel » et « La Forme de l'eau » ?|Alexandre Desplat|Michel Legrand|Éric Serra|Gabriel Yared
+D|Qui a composé la musique des « Parapluies de Cherbourg » ?|Michel Legrand|Francis Lai|Vladimir Cosma|Georges Delerue
+D|Quel réalisateur a signé « Les Parapluies de Cherbourg » ?|Jacques Demy|Claude Lelouch|Louis Malle|Éric Rohmer
+D|Quel film de Claude Lelouch a reçu la Palme d'or en 1966 ?|Un homme et une femme|Les Uns et les Autres|Itinéraire d'un enfant gâté|Le Voyou
+D|Dans « 2001 : l'Odyssée de l'espace », comment s'appelle l'ordinateur de bord ?|HAL 9000|Skynet|Mother|Joshua
+D|Quel roman de Philip K. Dick a inspiré « Blade Runner » ?|Les androïdes rêvent-ils de moutons électriques ?|Ubik|Le Maître du Haut Château|Substance Mort
+D|Quel acteur joue Rick Deckard dans « Blade Runner » (1982) ?|Harrison Ford|Rutger Hauer|Kurt Russell|Michael Douglas
+D|Quel est le nom du vaisseau dans « Alien » (1979) ?|Le Nostromo|Le Sulaco|L'Event Horizon|Le Prometheus
+D|Dans « Le Parrain », quel cadeau macabre est retrouvé dans le lit du producteur Woltz ?|Une tête de cheval|Une tête de chien|Un poisson mort|Une main coupée
+D|Dans « Pulp Fiction », que contient la mystérieuse mallette ?|On ne le sait jamais|Des diamants|De l'or|Un cœur humain
+D|Quel est le vrai nom de « The Bride » dans « Kill Bill » ?|Beatrix Kiddo|O-Ren Ishii|Elle Driver|Vernita Green
+D|Quel film coréen de Park Chan-wook (2003) a reçu le Grand Prix à Cannes ?|Old Boy|Mademoiselle|Sympathy for Mr. Vengeance|Joint Security Area
+D|Quel réalisateur a remporté l'Oscar du meilleur réalisateur pour « Parasite » ?|Bong Joon-ho|Park Chan-wook|Kim Ki-duk|Lee Chang-dong||2020
+D|Quel réalisateur mexicain a signé « Gravity » et « Roma » ?|Alfonso Cuarón|Alejandro González Iñárritu|Guillermo del Toro|Carlos Reygadas
+D|Quel film de Guillermo del Toro a remporté l'Oscar du meilleur film en 2018 ?|La Forme de l'eau|Le Labyrinthe de Pan|Nightmare Alley|Pinocchio||2018
+D|Quel film a remporté l'Oscar du meilleur film en 2024 ?|Oppenheimer|Pauvres Créatures|Killers of the Flower Moon|Anatomie d'une chute||2024
+D|Quel film a remporté l'Oscar du meilleur film en 2023 ?|Everything Everywhere All at Once|Top Gun : Maverick|Les Banshees d'Inisherin|The Fabelmans||2023
+D|Quelle actrice a reçu l'Oscar de la meilleure actrice en 2025 pour « Anora » ?|Mikey Madison|Demi Moore|Fernanda Torres|Cynthia Erivo||2025
+D|Quel acteur a reçu l'Oscar du meilleur acteur en 2025 pour « The Brutalist » ?|Adrien Brody|Timothée Chalamet|Ralph Fiennes|Colman Domingo||2025
+D|Quel film a remporté la Palme d'or en 2024 ?|Anora|Emilia Pérez|The Substance|Les Graines du figuier sauvage||2024
+D|Quel réalisateur iranien a remporté la Palme d'or 2025 avec « Un simple accident » ?|Jafar Panahi|Asghar Farhadi|Mohammad Rasoulof|Abbas Kiarostami||2025
+D|Quel film a obtenu le César du meilleur film en 2025 ?|Emilia Pérez|L'Histoire de Souleymane|Le Comte de Monte-Cristo|L'Amour ouf||2025
+D|Quel film a obtenu le César du meilleur film en 2024 ?|Anatomie d'une chute|Le Règne animal|L'Enlèvement|Chien de la casse||2024
+D|Quel acteur détient le record de César du meilleur acteur ?|Michel Serrault|Gérard Depardieu|Daniel Auteuil|Jean-Paul Belmondo
+D|Quelle actrice détient le record de nominations aux César ?|Isabelle Huppert|Catherine Deneuve|Isabelle Adjani|Juliette Binoche
+D|Quelle actrice a remporté cinq César de la meilleure actrice, un record ?|Isabelle Adjani|Isabelle Huppert|Catherine Deneuve|Sandrine Bonnaire
+D|Dans quel film Isabelle Adjani joue-t-elle la sculptrice Camille Claudel en 1988 ?|Camille Claudel|L'Été meurtrier|La Reine Margot|Possession
+D|Quel film de Claude Berri adapte Marcel Pagnol avec Yves Montand et Daniel Auteuil ?|Jean de Florette|La Gloire de mon père|Le Château de ma mère|Marius
+D|Quel acteur incarne Cyrano dans le film de Jean-Paul Rappeneau (1990) ?|Gérard Depardieu|Jean-Paul Belmondo|Vincent Perez|Daniel Auteuil
+D|Quel film de Jacques Tati met en scène M. Hulot dans une maison ultramoderne ?|Mon oncle|Playtime|Les Vacances de M. Hulot|Trafic
+D|Quel réalisateur a signé « Le Mépris » avec Brigitte Bardot ?|Jean-Luc Godard|Roger Vadim|Henri-Georges Clouzot|Louis Malle
+D|Quel film de Roger Vadim a révélé Brigitte Bardot en 1956 ?|Et Dieu… créa la femme|La Vérité|Le Mépris|Viva Maria !
+D|Quel film d'Henri-Georges Clouzot (1953) suit des camionneurs transportant de la nitroglycérine ?|Le Salaire de la peur|Les Diaboliques|Le Corbeau|Quai des Orfèvres
+D|Quelle actrice prononce « Atmosphère, atmosphère, est-ce que j'ai une gueule d'atmosphère ? » ?|Arletty|Michèle Morgan|Simone Signoret|Danielle Darrieux
+D|Dans quel film de Marcel Carné entend-on « Atmosphère, atmosphère » ?|Hôtel du Nord|Les Enfants du paradis|Quai des brumes|Le jour se lève
+D|Quel film de Marcel Carné se déroule sur le boulevard du Crime au XIXe siècle ?|Les Enfants du paradis|Quai des brumes|Drôle de drame|Les Visiteurs du soir
+D|Quel réalisateur a signé « La Vie d'Adèle », Palme d'or 2013 ?|Abdellatif Kechiche|François Ozon|Jacques Audiard|Arnaud Desplechin||2013
+D|Quel film de Jacques Audiard a reçu la Palme d'or en 2015 ?|Dheepan|Un prophète|De battre mon cœur s'est arrêté|Les Olympiades||2015
+D|Quel film de Laurent Cantet a reçu la Palme d'or en 2008 ?|Entre les murs|Ressources humaines|L'Atelier|Vers le sud||2008
+D|Quelle vraie histoire raconte « Intouchables » ?|Celle de Philippe Pozzo di Borgo et de son aide à domicile|Celle d'un boxeur et de son entraîneur|Celle d'un chef cuisinier aveugle|Celle d'un détenu devenu avocat
+D|Quel duo a réalisé « Intouchables » ?|Éric Toledano et Olivier Nakache|Les frères Larrieu|Les frères Dardenne|Kervern et Delépine
+D|Quels frères belges ont remporté deux Palmes d'or, pour « Rosetta » et « L'Enfant » ?|Les frères Dardenne|Les frères Coen|Les frères Larrieu|Les frères Taviani
+D|Quel film des frères Coen suit un shérif enceinte dans le Minnesota enneigé ?|Fargo|No Country for Old Men|The Big Lebowski|Blood Simple
+D|Quel est le surnom de Jeffrey Lebowski dans « The Big Lebowski » ?|Le Duc|Le Boss|Le Big|Le Dude Jr
+D|Quel film de David Fincher repose sur la règle « on ne parle pas du club » ?|Fight Club|Seven|Zodiac|The Game
+D|Dans « Seven », combien de péchés capitaux structurent l'enquête ?|Sept|Six|Huit|Dix
+D|Quel film de Stanley Kubrick suit Alex et ses « droogs » ?|Orange mécanique|Full Metal Jacket|Barry Lyndon|Eyes Wide Shut
+D|Quel film de Kubrick s'intitule en entier « … ou comment j'ai appris à ne plus m'en faire et à aimer la bombe » ?|Docteur Folamour|Les Sentiers de la gloire|Spartacus|Lolita
+D|Quel film de Billy Wilder se termine par la réplique « Personne n'est parfait » ?|Certains l'aiment chaud|Sunset Boulevard|La Garçonnière|Sept ans de réflexion
+D|Dans « Casablanca », quel est le nom du café de Rick ?|Rick's Café Américain|Le Blue Parrot|Le Café de Paris|L'Oasis
+D|Quelle actrice donne la réplique à Humphrey Bogart dans « Casablanca » ?|Ingrid Bergman|Lauren Bacall|Rita Hayworth|Grace Kelly
+D|Quelle actrice joue Scarlett O'Hara dans « Autant en emporte le vent » ?|Vivien Leigh|Olivia de Havilland|Bette Davis|Joan Crawford
+D|Quel film de 1927 de Fritz Lang met en scène une ville futuriste et un robot ?|Metropolis|M le maudit|Nosferatu|Le Cabinet du docteur Caligari
+D|Quel acteur joue Charlot ?|Charlie Chaplin|Buster Keaton|Harold Lloyd|Stan Laurel
+D|Dans quel film Chaplin parodie-t-il Hitler en 1940 ?|Le Dictateur|Les Temps modernes|La Ruée vers l'or|Les Lumières de la ville
+D|Quel acteur a joué le plus souvent James Bond au cinéma dans la série officielle EON ?|Roger Moore|Sean Connery|Daniel Craig|Pierce Brosnan
+D|Quel film de James Bond est le premier de la série officielle ?|James Bond 007 contre Dr. No|Goldfinger|Bons baisers de Russie|Opération Tonnerre
+D|Quel est le prénom de la jeune fille dans « Le Voyage de Chihiro » avant que Yubaba ne le lui prenne ?|Chihiro|Sen|Haku|Lin
+D|Quel personnage du « Voyage de Chihiro » est en réalité l'esprit d'une rivière ?|Haku|Kamaji|No-Face|Bô
+D|Quel film d'animation de Makoto Shinkai (2016) raconte l'échange de corps entre deux lycéens ?|Your Name|Les Enfants du temps|Suzume|5 centimètres par seconde
+D|Quel film français de 2008 a été tourné en grande partie dans le Nord avec Dany Boon et Kad Merad ?|Bienvenue chez les Ch'tis|Rien à déclarer|La Ch'tite Famille|Raid dingue
+D|Quel film de Jean-Jacques Annaud (1988) suit un ourson orphelin ?|L'Ours|Deux frères|Le Nom de la rose|La Guerre du feu
+D|Quel film de Jean-Jacques Annaud adapte un roman d'Umberto Eco ?|Le Nom de la rose|Sept ans au Tibet|Stalingrad|L'Amant
+D|Quel film de Luc Besson (1997) se déroule au XXIIIe siècle avec Bruce Willis et Milla Jovovich ?|Le Cinquième Élément|Valérian|Lucy|Subway
+D|Quel acteur joue Zorg, le méchant du « Cinquième Élément » ?|Gary Oldman|Ian Holm|Chris Tucker|Luke Perry
+D|Quel film d'Agnès Varda (1962) suit une chanteuse en temps presque réel dans Paris ?|Cléo de 5 à 7|Sans toit ni loi|Le Bonheur|Les Glaneurs et la Glaneuse
+D|Quelle technique de tournage caractérise « 1917 » de Sam Mendes ?|Un faux plan-séquence continu|Un tournage en noir et blanc|Une caméra subjective|Un tournage en 3D native
+D|Quel film de Christopher Nolan se déroule à rebours, scène après scène ?|Memento|Le Prestige|Following|Insomnia
+D|Dans « Interstellar », sur quelle planète une heure vaut-elle sept ans sur Terre ?|La planète de Miller|La planète de Mann|La planète d'Edmunds|Gargantua
+D|Quel est le nom du trou noir dans « Interstellar » ?|Gargantua|Pantagruel|Endurance|Lazarus
+D|Quel film de Denis Villeneuve met en scène une linguiste face à des extraterrestres ?|Premier Contact|Sicario|Prisoners|Enemy
+D|Quel acteur joue le pilote « Maverick » dans « Top Gun » ?|Tom Cruise|Val Kilmer|Tom Skerritt|Anthony Edwards
+D|Quel est l'indicatif du rival de Maverick dans le premier « Top Gun » ?|Iceman|Goose|Viper|Rooster
+D|Dans « Les Évadés », dans quel objet Andy cache-t-il son marteau de géologue ?|Une Bible|Un oreiller|Un poster|Une boîte à chaussures
+D|Quel est le nom de la ville fictive de « Retour vers le futur » ?|Hill Valley|Twin Peaks|Hawkins|Haddonfield
+D|Quel film de Steven Spielberg (1993) a reçu l'Oscar du meilleur film ?|La Liste de Schindler|Il faut sauver le soldat Ryan|Jurassic Park|Amistad
+D|Quel est le budget approximatif d'« Avatar : la voie de l'eau », l'un des films les plus chers de l'histoire ?|Entre 350 et 460 millions de dollars|Environ 100 millions de dollars|Environ 50 millions de dollars|Plus d'un milliard de dollars||2022
+D|Quel film a été le plus grand succès mondial au box-office en 2024 ?|Vice-versa 2|Deadpool & Wolverine|Moana 2|Dune : Deuxième partie||2024
+D|Quel film chinois d'animation est devenu en 2025 le plus gros succès de l'histoire pour un film d'animation ?|Ne Zha 2|Le Voyage de Chihiro|La Reine des neiges 2|Vice-versa 2||2025
+D|Quel acteur a reçu le César du meilleur acteur en 2024 ?|Arieh Worthalter|Swann Arlaud|Benoît Magimel|Raphaël Quenard||2024
+D|Quel film de Jean-Pierre Melville (1967) met en scène Alain Delon en tueur à gages solitaire ?|Le Samouraï|Le Cercle rouge|L'Armée des ombres|Le Doulos

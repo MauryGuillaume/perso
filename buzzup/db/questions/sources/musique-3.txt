@@ -1,0 +1,100 @@
+D|Quel est le vrai nom de Freddie Mercury ?|Farrokh Bulsara|Frederick Bulsara|Farid Mercurio|Fred Bulsar
+D|Dans quel pays est né Freddie Mercury ?|Zanzibar (actuelle Tanzanie)|Inde|Royaume-Uni|Iran
+D|Quel est le vrai nom d'Elton John ?|Reginald Dwight|Robert Dwight|Richard Jones|Ronald Johnson
+D|Quel est le vrai nom de David Bowie ?|David Jones|David Bowman|David Brown|David Johnson
+D|Quel est le vrai nom de Bono ?|Paul Hewson|Paul Bonovan|Peter Hewson|Patrick Bono
+D|Quel est le vrai nom de Sting ?|Gordon Sumner|Gordon Stinger|George Sumner|Graham Summers
+D|Quel est le vrai nom de Bob Dylan ?|Robert Zimmerman|Robert Allen|Bob Dillon|Robert Dylan Thomas
+D|Quel prix Bob Dylan a-t-il reçu en 2016, une première pour un musicien ?|Le prix Nobel de littérature|Le prix Pulitzer|Le prix Goncourt|Le Polar Music Prize
+D|Quel est le vrai nom de Barbara ?|Monique Serf|Barbara Brodsky|Simone Kaminker|Yolanda Gigliotti
+D|Quel est le vrai nom de Dalida ?|Yolanda Gigliotti|Monique Serf|Mireille Hartuch|Lucienne Garcia
+D|Dans quel pays est née Dalida ?|L'Égypte|L'Italie|La Grèce|Le Liban
+D|Quel est le vrai nom de Serge Gainsbourg ?|Lucien Ginsburg|Serge Ginsberg|Lucien Gainsbourg|Serge Gainsberg
+D|Quel est le vrai nom d'Eddy Mitchell ?|Claude Moine|Claude Michel|Eddy Moinet|Michel Claude
+D|Quel est le vrai nom d'Édith Piaf ?|Édith Giovanna Gassion|Édith Marguerite Piaf|Édith Gabrielle Gassin|Édith Louise Piaf
+D|Quel chanteur était surnommé « le Fou chantant » ?|Charles Trenet|Bourvil|Maurice Chevalier|Yves Montand
+D|Quel chanteur a écrit « Douce France » ?|Charles Trenet|Charles Aznavour|Maurice Chevalier|Tino Rossi
+D|Quel chanteur a reçu un hommage national aux Invalides en octobre 2018 ?|Charles Aznavour|Johnny Hallyday|Michel Legrand|Jacques Higelin||2018
+D|Quel chanteur est mort en 2017 et a reçu un « hommage populaire » sur les Champs-Élysées ?|Johnny Hallyday|Charles Aznavour|Michel Delpech|Jean-Jacques Goldman||2017
+D|Combien de spectateurs a réuni Johnny Hallyday au pied de la tour Eiffel le 15 juin 2000 ?|Environ 500 000|Environ 50 000|Environ 100 000|Environ 2 millions
+D|Quel album de Johnny Hallyday est sorti à titre posthume en 2018 ?|Mon pays c'est l'amour|De l'amour|Rester vivant|Sang pour sang||2018
+D|Quel chanteur québécois a créé le rôle de Quasimodo dans « Notre-Dame de Paris » ?|Garou|Bruno Pelletier|Daniel Lavoie|Roch Voisine
+D|Qui a écrit les paroles de « Notre-Dame de Paris » (1998) ?|Luc Plamondon|Richard Cocciante|Michel Berger|Gérard Presgurvic
+D|Qui a composé la musique de « Notre-Dame de Paris » (1998) ?|Richard Cocciante|Luc Plamondon|Michel Legrand|Pascal Obispo
+D|Quelle comédie musicale française a révélé Damien Sargue et Cécilia Cara en 2001 ?|Roméo et Juliette, de la haine à l'amour|Les Dix Commandements|Le Roi Soleil|Mozart, l'opéra rock
+D|Quel compositeur a écrit l'hymne national français, « La Marseillaise » ?|Rouget de Lisle|Hector Berlioz|Étienne Méhul|François-Joseph Gossec
+D|En quelle année « La Marseillaise » a-t-elle été composée ?|1792|1789|1795|1815
+D|Quel était le titre original de « La Marseillaise » ?|Chant de guerre pour l'armée du Rhin|Hymne des fédérés|Chant du départ|Le Réveil du peuple
+D|Quel compositeur a écrit « Le Sacre du printemps », qui fit scandale à Paris en 1913 ?|Igor Stravinsky|Sergueï Prokofiev|Maurice Ravel|Claude Debussy
+D|Quel compositeur polonais a passé une grande partie de sa vie à Paris et y est enterré ?|Frédéric Chopin|Franz Liszt|Ignacy Paderewski|Karol Szymanowski
+D|Où repose le cœur de Chopin ?|À Varsovie|À Paris|À Vienne|À Cracovie
+D|Quel compositeur a écrit « Pierre et le Loup » ?|Sergueï Prokofiev|Dmitri Chostakovitch|Nikolaï Rimski-Korsakov|Igor Stravinsky
+D|Quel compositeur a écrit « La Moldau » ?|Bedřich Smetana|Antonín Dvořák|Leoš Janáček|Gustav Mahler
+D|Quelle symphonie de Dvořák est surnommée « Du Nouveau Monde » ?|La Neuvième|La Cinquième|La Septième|La Huitième
+D|Quel compositeur a écrit « Les Tableaux d'une exposition » ?|Modeste Moussorgski|Alexandre Borodine|Piotr Tchaïkovski|Mili Balakirev
+D|Quel compositeur a orchestré les « Tableaux d'une exposition » dans leur version la plus jouée ?|Maurice Ravel|Claude Debussy|Igor Stravinsky|Leopold Stokowski
+D|Quel compositeur a écrit la « Symphonie fantastique » ?|Hector Berlioz|César Franck|Camille Saint-Saëns|Georges Bizet
+D|Quel opéra de Mozart met en scène le séducteur Don Juan ?|Don Giovanni|Les Noces de Figaro|Così fan tutte|L'Enlèvement au sérail
+D|Quel compositeur a écrit « Le Barbier de Séville » ?|Gioachino Rossini|Wolfgang Amadeus Mozart|Gaetano Donizetti|Giuseppe Verdi
+D|Quel opéra de Puccini se déroule au Japon ?|Madame Butterfly|Turandot|Tosca|La Bohème
+D|Quel opéra de Puccini contient l'air « Nessun dorma » ?|Turandot|Tosca|La Bohème|Manon Lescaut
+D|Quel ténor italien a rendu « Nessun dorma » populaire lors du Mondial 1990 ?|Luciano Pavarotti|Andrea Bocelli|José Carreras|Plácido Domingo
+D|Quel compositeur baroque a écrit « Le Messie » et son célèbre « Alléluia » ?|Georg Friedrich Haendel|Jean-Sébastien Bach|Henry Purcell|Antonio Vivaldi
+D|Quel compositeur français a écrit « Les Indes galantes » ?|Jean-Philippe Rameau|Jean-Baptiste Lully|François Couperin|Marc-Antoine Charpentier
+D|Quel compositeur était surintendant de la musique de Louis XIV ?|Jean-Baptiste Lully|Jean-Philippe Rameau|Marin Marais|André Campra
+D|Comment est mort Jean-Baptiste Lully ?|D'une gangrène après s'être frappé le pied avec son bâton de direction|Empoisonné|Dans un duel|D'une chute de cheval
+D|Combien de fois se répète le thème du « Boléro » de Ravel, sur un crescendo continu ?|18 fois|8 fois|12 fois|24 fois
+D|Quel instrument a été inventé par Adolphe Sax vers 1840 ?|Le saxophone|Le sousaphone|Le cornet à pistons|La clarinette basse
+D|De quel pays était originaire Adolphe Sax ?|La Belgique|La France|L'Allemagne|Les Pays-Bas
+D|Quel est l'intervalle entre deux notes séparées de huit degrés ?|Une octave|Une quinte|Une septième|Une neuvième
+D|Quel accord est formé des notes do, mi, sol ?|Do majeur|La mineur|Mi mineur|Sol majeur
+D|Combien de dièses compte la tonalité de ré majeur ?|Deux|Un|Trois|Aucun
+D|À quelle fréquence est fixé le « la » de référence (la 3) dans la plupart des orchestres ?|440 Hz|432 Hz|400 Hz|480 Hz
+D|Que signifie l'indication « pianissimo » ?|Très doucement|Très vite|En liant les notes|Très fort
+D|Quel genre musical jamaïcain a précédé le reggae dans les années 1960 ?|Le ska|Le dub|Le calypso|Le dancehall
+D|Quelle ville est considérée comme le berceau de la techno ?|Detroit|Chicago|Berlin|Manchester
+D|Quelle ville américaine est le berceau de la house music ?|Chicago|Detroit|New York|Miami
+D|Dans quel quartier de New York est né le hip-hop dans les années 1970 ?|Le Bronx|Brooklyn|Harlem|Queens
+D|Quel DJ est considéré comme le père fondateur du hip-hop ?|DJ Kool Herc|Grandmaster Flash|Afrika Bambaataa|DJ Premier
+D|Quel festival mythique a eu lieu en août 1969 près de Bethel, dans l'État de New York ?|Woodstock|Monterey Pop|Altamont|Isle of Wight
+D|Quel guitariste a joué l'hymne américain à la guitare électrique à Woodstock ?|Jimi Hendrix|Carlos Santana|Eric Clapton|Jimmy Page
+D|Quel label de Detroit a lancé Stevie Wonder, les Jackson Five et Marvin Gaye ?|Motown|Stax|Atlantic|Def Jam
+D|Quel groupe a sorti l'album « OK Computer » en 1997 ?|Radiohead|Blur|Muse|Placebo
+D|Quel groupe français a sorti « Moon Safari » en 1998 ?|Air|Daft Punk|Phoenix|Cassius
+D|Quel groupe versaillais a remporté le Grammy du meilleur album alternatif en 2010 ?|Phoenix|Air|Justice|M83||2010
+D|Quel groupe de métal français a joué à la cérémonie d'ouverture des JO de Paris 2024 à la Conciergerie ?|Gojira|Mass Hysteria|Shaka Ponk|Trust||2024
+D|Quel groupe de métal a remporté un Grammy en 2025 pour sa prestation aux JO de Paris ?|Gojira|Metallica|Rammstein|Ghost||2025
+D|Quel artiste a sorti l'album « Hit Me Hard and Soft » en 2024 ?|Billie Eilish|Olivia Rodrigo|Sabrina Carpenter|Chappell Roan||2024
+D|Quelle chanson de Charles Aznavour évoque Montmartre et les peintres ?|La Bohème|Emmenez-moi|Hier encore|For me formidable
+D|Combien de chansons environ Charles Aznavour a-t-il écrites ?|Plus de 1 000|Environ 200|Environ 400|Environ 5 000
+D|Quelle chanteuse d'Avignon a été révélée en 1965 par l'émission « Le Jeu de la chance » ?|Mireille Mathieu|Sheila|Nicoletta|Dalida
+D|Quel est le prénom du chanteur Christophe, auteur des « Mots bleus » ?|Daniel|Christophe|Michel|Jean
+D|Quel chanteur a écrit et chanté « Le Sud » ?|Nino Ferrer|Michel Fugain|Michel Delpech|Gérard Lenorman
+D|Quel chanteur américain installé en France a chanté « Le Lac Majeur » ?|Mort Shuman|Joe Dassin|Mike Brant|Dave
+D|Quelle chanteuse a enregistré « Mon mec à moi » en 1988 ?|Patricia Kaas|Mylène Farmer|Elsa|Jeanne Mas
+D|Quel groupe a sorti l'album « Tostaky » en 1992 ?|Noir Désir|Téléphone|Indochine|Louise Attaque
+D|Quel est le chanteur d'Indochine ?|Nicola Sirkis|Bertrand Cantat|Jean-Louis Aubert|Daniel Darc
+D|Quel groupe français des années 1980 était mené par Jean-Louis Aubert ?|Téléphone|Trust|Indochine|Les Rita Mitsouko
+D|Quel duo formaient Catherine Ringer et Fred Chichin ?|Les Rita Mitsouko|Niagara|Elli et Jacno|Les Négresses vertes
+D|Quel groupe français a chanté « J't'emmène au vent » en 1997 ?|Louise Attaque|Tryo|Les Wriggles|Matmatah
+D|Quel groupe breton a chanté « L'Apologie » en 1998 ?|Matmatah|Tryo|Louise Attaque|Merzhin
+D|Quel est le vrai nom du chanteur -M- ?|Matthieu Chedid|Mathias Malzieu|Marc Lavoine|Mathieu Boogaerts
+D|Quel est le nom du père de -M-, lui aussi chanteur ?|Louis Chedid|Andrée Chedid|Joseph Chedid|Anna Chedid
+D|Quel chanteur malien aveugle forme un duo célèbre avec Mariam ?|Amadou|Salif Keita|Ali Farka Touré|Toumani Diabaté
+D|Quelle chanteuse capverdienne était surnommée « la diva aux pieds nus » ?|Cesária Évora|Miriam Makeba|Angélique Kidjo|Oumou Sangaré
+D|Quelle chanteuse sud-africaine était surnommée « Mama Africa » ?|Miriam Makeba|Brenda Fassie|Cesária Évora|Angélique Kidjo
+D|Quel genre musical portugais est associé à Amália Rodrigues ?|Le fado|Le flamenco|La morna|Le tango
+D|Quel genre musical est associé à Cuba et au Buena Vista Social Club ?|Le son cubain|La bossa nova|Le merengue|La bachata
+D|Quel genre musical brésilien est né à la fin des années 1950 avec João Gilberto ?|La bossa nova|La samba|La lambada|Le forró
+D|Quelle chanson de Tom Jobim et Vinícius de Moraes est l'une des plus reprises au monde ?|La Fille d'Ipanema|Mas que nada|Aquarela do Brasil|Tico-Tico
+D|Quel saxophoniste de jazz était surnommé « Bird » ?|Charlie Parker|John Coltrane|Sonny Rollins|Lester Young
+D|Quel trompettiste a enregistré « Kind of Blue » en 1959 ?|Miles Davis|Dizzy Gillespie|Chet Baker|Louis Armstrong
+D|Quel jazzman était surnommé « Satchmo » ?|Louis Armstrong|Duke Ellington|Count Basie|Fats Waller
+D|Quel guitariste de jazz manouche belge a joué avec seulement deux doigts valides à la main gauche ?|Django Reinhardt|Biréli Lagrène|Stéphane Grappelli|Thomas Dutronc
+D|Quelle chanteuse de jazz était surnommée « Lady Day » ?|Billie Holiday|Ella Fitzgerald|Sarah Vaughan|Nina Simone
+D|Quel est le single le plus vendu de tous les temps selon le Guinness ?|White Christmas de Bing Crosby|Candle in the Wind 1997 d'Elton John|Thriller de Michael Jackson|Shape of You d'Ed Sheeran
+D|Quel album est considéré comme le plus vendu de tous les temps ?|Thriller|Back in Black|The Dark Side of the Moon|Bad
+D|Quelle chanson est la plus écoutée de l'histoire de Spotify en 2025 ?|Blinding Lights|Shape of You|Someone You Loved|Sunflower||2025
+D|Quel est le nom de scène de la chanteuse Héloïse Letissier ?|Christine and the Queens|Jain|Fishbach|Pomme
+D|Quel compositeur a écrit la « Lettre à Élise » ?|Beethoven|Mozart|Schubert|Schumann
+D|Quel violoniste et compositeur italien était surnommé « le violoniste du diable » ?|Niccolò Paganini|Arcangelo Corelli|Giuseppe Tartini|Antonio Vivaldi

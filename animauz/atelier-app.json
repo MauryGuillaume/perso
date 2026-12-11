@@ -1,0 +1,109 @@
+{
+  "nom": "Animauz",
+  "description": "Animauz : on s’en occupe. Une fiche par animal (chiens, chats, NAC), vaccins et traitements avec périodicité et rappels par e-mail et notification, courbe de poids, ordonnances et factures, fiche à partager temporairement avec la pension ou le pet-sitter.",
+  "version": "1.1.0",
+  "kit": "app-complete",
+  "icone": "mdi-paw",
+  "stack": "HTML, CSS, JavaScript + Node.js + PostgreSQL",
+  "web": "public",
+  "schema": [
+    "noyau/migrations",
+    "db/migrations"
+  ],
+  "admin": {
+    "api": "/api/admin",
+    "cle": "ADMIN_API_KEY"
+  },
+  "env": [
+    {
+      "cle": "DATABASE_URL",
+      "role": "Connexion à la base PostgreSQL",
+      "secret": true
+    },
+    {
+      "cle": "ADMIN_API_KEY",
+      "role": "Clé de gestion depuis l'Atelier (générée par l'Atelier)",
+      "secret": true
+    },
+    {
+      "cle": "APP_URL",
+      "role": "Adresse publique de l'app",
+      "secret": false
+    },
+    {
+      "cle": "APP_ENV",
+      "role": "production en ligne",
+      "secret": false
+    },
+    {
+      "cle": "INSCRIPTION_OUVERTE",
+      "role": "1 en production : chaque propriétaire crée son compte",
+      "secret": false
+    },
+    {
+      "cle": "PUB_ACTIVE",
+      "role": "1 : bandeau de pub pour le palier Gratuit (0 par défaut)",
+      "secret": false
+    },
+    {
+      "cle": "PAIEMENT_ACTIF",
+      "role": "1 : abonnement Premium achetable (0 par défaut)",
+      "secret": false
+    },
+    {
+      "cle": "BREVO_API_KEY",
+      "role": "Clé API Brevo (rappels par e-mail)",
+      "secret": true
+    },
+    {
+      "cle": "EMAIL_EXPEDITEUR",
+      "role": "Adresse d’expédition des rappels (validée chez Brevo)",
+      "secret": false
+    },
+    {
+      "cle": "VAPID_PUBLIQUE",
+      "role": "Clé publique des notifications (npm run vapid)",
+      "secret": false
+    },
+    {
+      "cle": "VAPID_PRIVEE",
+      "role": "Clé privée des notifications (npm run vapid)",
+      "secret": true
+    }
+  ],
+  "fonctionnalites": [
+    [
+      "Comptes et rôles",
+      "app-complete"
+    ],
+    [
+      "Offre Gratuit / Premium (charte commune)",
+      "app-complete"
+    ],
+    [
+      "Animaux : espèce, race, naissance, identification, vétérinaire, consignes",
+      ""
+    ],
+    [
+      "Vaccins et traitements avec périodicité, prochain soin calculé",
+      ""
+    ],
+    [
+      "Rappels par e-mail (Brevo) et notification web push, tâche quotidienne",
+      ""
+    ],
+    [
+      "Courbe de poids",
+      ""
+    ],
+    [
+      "Documents : ordonnances, factures, analyses (dans la base)",
+      ""
+    ],
+    [
+      "Fiche à partager au gardien, avec date d’expiration (Premium)",
+      ""
+    ]
+  ],
+  "notes": "Liste complète des variables : .env.example. Rôles admin, vip et utilisateur du socle, aucun rôle métier ; le gardien n’a pas de compte (lien /fiche.html#<jeton>). Offre : Gratuit (pub, 2 animaux, 3 documents, courbe sur 6 mois) / Premium 1,99 €/mois ou 14,99 €/an (illimité, partage). Documents gardés dans PostgreSQL (colonne contenu masquée). Aucun conseil médical : l’app rappelle, le vétérinaire prescrit."
+}

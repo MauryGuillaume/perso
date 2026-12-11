@@ -1,0 +1,308 @@
+{
+  "$kit": "Fiche des stores de l'app (KIT.md § 18). Claude la remplit avec l'app ; tu la relis. « node outils/store-app.js » génère tout le reste du dossier store/ et les pages publiques, « node outils/store-visuels.js postgres://…/postgres » les visuels.",
+  "langue": "fr-FR",
+  "identifiant": "fr.techview.animauz",
+  "nom": "Animauz",
+  "sousTitre": "Vaccins, soins, poids, rappels",
+  "descriptionCourte": "Le carnet de santé de vos animaux : vaccins, traitements, poids et rappels.",
+  "description": "Animauz : on s’en occupe. Le carnet de santé de votre chien, de votre chat ou de votre NAC, toujours dans votre poche.\n\nNotez chaque vaccin, vermifuge, antiparasitaire ou traitement avec sa périodicité : Animauz calcule la date du prochain soin et vous prévient quelques jours avant, par e-mail et par notification. Fini les rappels de vaccin oubliés.\n\nCE QUE VOUS POUVEZ FAIRE\n• Une fiche par animal : espèce, race, date de naissance, numéro de puce ou de tatouage, vétérinaire, habitudes\n• Vaccins et traitements avec périodicité : le prochain soin se calcule tout seul\n• Rappels par e-mail et notification, le nombre de jours avant que vous choisissez\n• Courbe de poids, avec l’écart depuis la dernière pesée\n• Ordonnances, factures et analyses rangées par animal (photo ou PDF)\n• Une fiche à partager avec la pension ou le pet-sitter, par un simple lien qui expire à la date choisie (Premium)\n\nPAS DE CONSEIL MÉDICAL\nAnimauz rappelle, votre vétérinaire prescrit : l’app enregistre ce que votre vétérinaire a décidé et vous rappelle les dates. Elle ne donne aucun conseil de santé.\n\nGRATUIT OU PREMIUM\nL’offre Gratuite suit 2 animaux et 3 documents, avec la courbe de poids sur 6 mois et un bandeau publicitaire discret. Premium supprime les limites et la publicité, garde tout l’historique du poids et ouvre la fiche à partager.\n\nVOS DONNÉES\nVos données restent les vôtres : elles ne sont jamais revendues, et vous pouvez supprimer votre compte et toutes vos données depuis l’app, à tout moment.",
+  "motsCles": [
+    "chien",
+    "chat",
+    "vaccin",
+    "vermifuge",
+    "veterinaire",
+    "carnet de sante",
+    "animaux",
+    "rappel",
+    "poids",
+    "nac",
+    "pet-sitter"
+  ],
+  "textePromo": "Plus jamais un rappel de vaccin oublié : Animauz vous prévient avant chaque soin de votre chien ou de votre chat.",
+  "nouveautes": "Première version d’Animauz.",
+  "categorie": "style-de-vie",
+  "categorie2": "productivite",
+  "appareils": "iphone-ipad",
+  "prix": "gratuit",
+  "editeur": {
+    "nom": "⟦Ton nom ou ta société⟧",
+    "email": "⟦contact@ton-domaine.fr⟧",
+    "site": "",
+    "telephone": "",
+    "adresse": "⟦Adresse postale (obligatoire pour un compte organisation et pour vendre dans l'UE)⟧",
+    "pays": "France"
+  },
+  "copyright": "2026 ⟦Ton nom ou ta société⟧",
+  "urls": {
+    "app": "⟦https://animauz.ton-domaine.fr⟧",
+    "marketing": ""
+  },
+  "soustraitants": [
+    {
+      "nom": "⟦Hébergeur (Scalingo, Render…)⟧",
+      "role": "hébergement de l'app, de sa base de données et des documents",
+      "pays": "⟦France (Union européenne)⟧"
+    },
+    {
+      "nom": "Brevo",
+      "role": "envoi des e-mails de rappel",
+      "pays": "France (Union européenne)"
+    }
+  ],
+  "public": {
+    "age": "13+",
+    "enfants": false
+  },
+  "contenu": {
+    "violence": false,
+    "peur": false,
+    "sexe": false,
+    "langage": false,
+    "drogues": false,
+    "jeuxArgent": false,
+    "medical": false,
+    "contenusPartages": false,
+    "messagerie": false,
+    "positionPartagee": false,
+    "navigateurWeb": false
+  },
+  "donnees": [
+    {
+      "type": "contenu",
+      "pourquoi": "les fiches de vos animaux (nom, espèce, race, naissance, identification, vétérinaire, consignes), leurs soins et leurs pesées",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": false,
+      "conservation": "tant que le compte existe ; supprimées avec le compte"
+    },
+    {
+      "type": "fichiers",
+      "pourquoi": "les documents que vous ajoutez (ordonnances, factures, analyses)",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": true,
+      "conservation": "tant que le compte existe ; supprimés avec le compte"
+    },
+    {
+      "type": "photos",
+      "pourquoi": "les photos de documents que vous ajoutez (ordonnances, factures)",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": true,
+      "conservation": "tant que le compte existe ; supprimées avec le compte"
+    },
+    {
+      "type": "idAppareil",
+      "pourquoi": "l'adresse de notification de votre appareil, si vous activez les rappels en notification",
+      "finalites": [
+        "fonctionnement",
+        "communications"
+      ],
+      "facultatif": true,
+      "conservation": "tant que les notifications sont activées sur l’appareil"
+    }
+  ],
+  "pub": {
+    "admob": false,
+    "personnalisee": false
+  },
+  "revue": {
+    "compteDemo": "demo@animauz.fr",
+    "notes": "Animauz est le carnet de santé des animaux de compagnie : une fiche par animal, les vaccins et traitements avec leur périodicité, des rappels par e-mail et notification, la courbe de poids, les documents (ordonnances, factures) et une fiche à partager temporairement avec un gardien. L'app ne donne aucun conseil médical : elle enregistre ce que le vétérinaire a prescrit et rappelle les dates. Toute l'app demande un compte : utilisez le compte de démonstration ci-dessus, qui contient déjà deux animaux avec leurs soins et leurs pesées. La fiche partagée s'ouvre sans compte par un lien temporaire (écran Partage d'un animal).",
+    "contact": {
+      "prenom": "⟦Prénom⟧",
+      "nom": "⟦Nom⟧",
+      "telephone": "⟦+33 6 00 00 00 00⟧",
+      "email": "⟦contact@ton-domaine.fr⟧"
+    }
+  },
+  "captures": {
+    "$doc": "Compte de démo à l'offre la plus haute (offre), données créées par l'API comme dans l'app ({{garder.chemin}} reprend une réponse, {{jour-3}} une date) ; un écran avec \"compte\": \"gratuit\" est pris avec un compte vide à l'offre gratuite.",
+    "offre": "premium",
+    "donnees": [
+      {
+        "garder": "a1",
+        "methode": "POST",
+        "chemin": "/api/animaux",
+        "corps": {
+          "nom": "Pixel",
+          "espece": "chat",
+          "race": "Européen",
+          "sexe": "male",
+          "sterilise": true,
+          "naissance": "2021-04-12",
+          "puce": "250268500123456",
+          "veterinaire": "Clinique vétérinaire des Tilleuls · 01 23 45 67 89",
+          "notes": "Croquettes matin et soir. Adore les cachettes, a peur de l’aspirateur."
+        }
+      },
+      {
+        "garder": "a2",
+        "methode": "POST",
+        "chemin": "/api/animaux",
+        "corps": {
+          "nom": "Moka",
+          "espece": "chien",
+          "race": "Berger australien",
+          "sexe": "femelle",
+          "naissance": "2019-09-03",
+          "puce": "250268500654321",
+          "veterinaire": "Dr Martin · 01 98 76 54 32",
+          "notes": "Deux promenades par jour, laisse obligatoire en ville."
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/soins",
+        "corps": {
+          "animal_id": "{{a1.animal.id}}",
+          "type": "vaccin",
+          "produit": "Typhus, coryza",
+          "date_le": "{{jour-358}}",
+          "periodicite_jours": 365,
+          "rappel_jours": 7
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/soins",
+        "corps": {
+          "animal_id": "{{a1.animal.id}}",
+          "type": "vermifuge",
+          "produit": "Vermifuge comprimé",
+          "date_le": "{{jour-80}}",
+          "periodicite_jours": 90,
+          "rappel_jours": 3
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/soins",
+        "corps": {
+          "animal_id": "{{a1.animal.id}}",
+          "type": "antiparasitaire",
+          "produit": "Pipette antipuces",
+          "date_le": "{{jour-12}}",
+          "periodicite_jours": 30,
+          "rappel_jours": 3
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/soins",
+        "corps": {
+          "animal_id": "{{a2.animal.id}}",
+          "type": "vaccin",
+          "produit": "Rage",
+          "date_le": "{{jour-340}}",
+          "periodicite_jours": 365,
+          "rappel_jours": 14
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/soins",
+        "corps": {
+          "animal_id": "{{a2.animal.id}}",
+          "type": "visite",
+          "produit": "Bilan annuel",
+          "date_le": "{{jour-200}}",
+          "periodicite_jours": 365
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/pesees",
+        "corps": {
+          "animal_id": "{{a1.animal.id}}",
+          "date_le": "{{jour-150}}",
+          "poids_kg": "4,1"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/pesees",
+        "corps": {
+          "animal_id": "{{a1.animal.id}}",
+          "date_le": "{{jour-110}}",
+          "poids_kg": "4,3"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/pesees",
+        "corps": {
+          "animal_id": "{{a1.animal.id}}",
+          "date_le": "{{jour-75}}",
+          "poids_kg": "4,6"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/pesees",
+        "corps": {
+          "animal_id": "{{a1.animal.id}}",
+          "date_le": "{{jour-40}}",
+          "poids_kg": "4,5"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/pesees",
+        "corps": {
+          "animal_id": "{{a1.animal.id}}",
+          "date_le": "{{jour-10}}",
+          "poids_kg": "4,4"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/pesees",
+        "corps": {
+          "animal_id": "{{a2.animal.id}}",
+          "date_le": "{{jour-20}}",
+          "poids_kg": "21,8"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/animaux/{{a1.animal.id}}/partage",
+        "corps": {
+          "destinataire": "Pension Les Pins",
+          "jours": 10
+        }
+      }
+    ],
+    "ecrans": [
+      {
+        "route": "#/animaux",
+        "legende": "Tous vos compagnons, au même endroit"
+      },
+      {
+        "route": "#/animaux/{{a1.animal.id}}",
+        "legende": "Vaccins et traitements, sans rien oublier"
+      },
+      {
+        "route": "#/rappels",
+        "legende": "Prévenu avant chaque soin"
+      },
+      {
+        "route": "#/animaux/{{a1.animal.id}}/poids",
+        "legende": "La courbe de poids en un coup d’œil"
+      },
+      {
+        "route": "#/animaux/{{a1.animal.id}}/partage",
+        "legende": "Une fiche pour la pension, qui expire seule"
+      },
+      {
+        "route": "#/abonnement",
+        "legende": "Gratuit pour 2 animaux, Premium sans limite",
+        "compte": "gratuit"
+      }
+    ]
+  }
+}

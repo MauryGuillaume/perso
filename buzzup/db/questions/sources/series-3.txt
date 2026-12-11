@@ -1,0 +1,100 @@
+D|Quelle série française de 1963 suit un chevalier rebelle pendant la guerre de Cent Ans ?|Thierry la Fronde|Ivanhoé|Le Chevalier de Maison-Rouge|Les Chevaliers du ciel
+D|Quel feuilleton français de 1965 se déroule au musée du Louvre ?|Belphégor ou le Fantôme du Louvre|Les Compagnons de Jéhu|Vidocq|Rocambole
+D|Quelle actrice jouait Belphégor en 1965 ?|Juliette Gréco|Jeanne Moreau|Simone Signoret|Brigitte Bardot
+D|Quelle série américaine des années 1960 suit Napoléon Solo et Illya Kouriakine ?|Des agents très spéciaux|Mission impossible|Chapeau melon et bottes de cuir|Les Mystères de l'Ouest
+D|Quels sont les deux agents de « Chapeau melon et bottes de cuir » les plus célèbres ?|John Steed et Emma Peel|James West et Artemus Gordon|Napoléon Solo et Illya Kouriakine|Starsky et Hutch
+D|Quelle série britannique de 1967 suit le Numéro 6, prisonnier d'un mystérieux village ?|Le Prisonnier|Destination danger|Le Saint|Amicalement vôtre
+D|Quel est le nom du village dans « Le Prisonnier » ?|Le Village|Portmeirion|Le Hameau|La Colonie
+D|Quels acteurs forment le duo d'« Amicalement vôtre » ?|Roger Moore et Tony Curtis|Roger Moore et Patrick Macnee|Sean Connery et Tony Curtis|Michael Caine et Robert Vaughn
+D|Quel acteur a incarné le lieutenant Columbo ?|Peter Falk|Telly Savalas|Raymond Burr|William Conrad
+D|Quel inspecteur au crâne rasé suce une sucette ?|Kojak|Columbo|Cannon|Mannix
+D|Quel acteur a joué Magnum, le détective à Hawaï ?|Tom Selleck|Burt Reynolds|Don Johnson|Lee Majors
+D|Quelle série des années 1980 suit deux policiers de Miami en costumes pastel ?|Deux flics à Miami|Starsky et Hutch|Hooker|Rick Hunter
+D|Quelle série des années 1960 suit l'équipage du vaisseau USS Enterprise ?|Star Trek|Cosmos 1999|Battlestar Galactica|Perdus dans l'espace
+D|Quel est le personnage vulcain de « Star Trek » ?|Spock|Kirk|Sulu|Uhura
+D|Quelle série suit la famille Ewing au Texas, avec le machiavélique J.R. ?|Dallas|Dynastie|Côte Ouest|Falcon Crest
+D|Quelle question a tenu le public en haleine en 1980 dans « Dallas » ?|Qui a tiré sur J.R. ?|Qui a tué Bobby ?|Qui est le père de John Ross ?|Où est passée Sue Ellen ?
+D|Quel est le feuilleton américain diffusé le plus longtemps aux États-Unis ?|Haine et Passion (Guiding Light)|Les Feux de l'amour|Amour, Gloire et Beauté|Santa Barbara
+D|Quel feuilleton américain se déroule dans la ville fictive de Genoa City ?|Les Feux de l'amour|Amour, Gloire et Beauté|Santa Barbara|Des jours et des vies
+D|Quelle série met en scène l'entreprise de mode Forrester Creations ?|Amour, Gloire et Beauté|Les Feux de l'amour|Dynastie|Ugly Betty
+D|Quelle série de 1999 sur une famille mafieuse est souvent citée comme le début de l'âge d'or des séries ?|Les Soprano|Sur écoute|Oz|Six Feet Under
+D|Quelle série d'HBO suit une famille de croque-morts à Los Angeles ?|Six Feet Under|The Leftovers|Big Love|Carnivàle
+D|Quelle série d'HBO montre le monde après la disparition soudaine de 2 % de la population ?|The Leftovers|Lost|Manifest|The 4400
+D|Quels nombres maudits reviennent dans « Lost » ?|4, 8, 15, 16, 23, 42|3, 7, 11, 19, 27, 44|1, 2, 3, 5, 8, 13|7, 14, 21, 28, 35, 42
+D|Comment s'appelle l'organisation scientifique présente sur l'île de « Lost » ?|Le projet Dharma|Umbrella|Massive Dynamic|Monarch
+D|Quel est le nom de la ville fictive de « Twin Peaks » ? |Twin Peaks, dans l'État de Washington|Twin Peaks, dans l'Oregon|Twin Peaks, dans le Montana|Twin Peaks, en Alaska
+D|Quel agent du FBI enquête sur la mort de Laura Palmer dans « Twin Peaks » ?|Dale Cooper|Fox Mulder|Will Graham|Clarice Starling
+D|Quelle boisson l'agent Cooper adore-t-il dans « Twin Peaks » ?|Le café noir|Le thé vert|Le whisky|Le lait
+D|Dans « Breaking Bad », quelle est la couleur de la méthamphétamine de Walter White ?|Bleue|Blanche|Rose|Verte
+D|Dans « Breaking Bad », quelle chaîne de restauration rapide dirige Gus Fring ?|Los Pollos Hermanos|Taco Loco|El Pollo Diablo|Burrito Bros
+D|Quel est le nom du créateur de « Breaking Bad » ?|Vince Gilligan|David Chase|Matthew Weiner|Vince Vaughn
+D|Quel est le titre de l'épisode final de « Breaking Bad » ?|Felina|Ozymandias|Granite State|Say My Name
+D|Dans « Game of Thrones », comment s'appelle l'épée de Jon Snow ?|Grand-Griffe|Glace|Aiguille|Longclaw de Valyrie
+D|Dans « Game of Thrones », comment s'appelle l'épée d'Arya ?|Aiguille|Glace|Fidèle Serment|Veuve-de-son-Loup
+D|Dans « Game of Thrones », quel personnage répète « Hodor » ?|Hodor|Grand Jon|Gendry|Podrick
+D|Que signifie réellement « Hodor » dans « Game of Thrones » ?|Hold the door|Hold on|Hodor est son vrai nom|Hold the horse
+D|Dans « Game of Thrones », quel personnage prononce « Valar Morghulis » en premier face à Arya ?|Jaqen H'ghar|Syrio Forel|Le Limier|Melisandre
+D|Que signifie « Valar Morghulis » ?|Tous les hommes doivent mourir|Tous les hommes doivent servir|L'hiver vient|Le feu et le sang
+D|Dans quel pays a été tournée une grande partie des scènes de Winterfell de « Game of Thrones » ?|L'Irlande du Nord|L'Écosse|L'Islande|La Croatie
+D|Quelle ville a servi de décor à Port-Réal dans « Game of Thrones » ?|Dubrovnik|Séville|Malte|Split
+D|Quel acteur joue Daemon Targaryen dans « House of the Dragon » ?|Matt Smith|Paddy Considine|Rhys Ifans|Ewan Mitchell
+D|Quelle série de 2008 de la BBC suit un jeune Merlin à Camelot ?|Merlin|Kaamelott|The Mists of Avalon|Camelot
+D|Quel acteur a incarné le onzième Docteur dans « Doctor Who » ?|Matt Smith|David Tennant|Peter Capaldi|Christopher Eccleston
+D|Quel acteur a incarné le quinzième Docteur dans « Doctor Who », de 2023 à 2025 ?|Ncuti Gatwa|David Tennant|Peter Capaldi|Matt Smith||2025
+D|Quelle est la première femme à incarner le Docteur dans « Doctor Who » ?|Jodie Whittaker|Michelle Gomez|Karen Gillan|Jenna Coleman
+D|Quelle chaîne a produit « Black Mirror » avant Netflix ?|Channel 4|BBC One|ITV|Sky One
+D|Quel épisode interactif de « Black Mirror » permettait au spectateur de faire des choix ?|Bandersnatch|San Junipero|USS Callister|Nosedive
+D|Quel est le nom de la série de Phoebe Waller-Bridge qui brise le quatrième mur ?|Fleabag|Killing Eve|Crashing|Chewing Gum
+D|Quelle série met en scène une tueuse nommée Villanelle ?|Killing Eve|Fleabag|Hanna|Luther
+D|Quel acteur joue le détective John Luther ?|Idris Elba|David Tennant|Paddy Considine|Jason Statham
+D|Dans « Sherlock », comment s'appelle l'ennemi juré de Holmes ?|Moriarty|Mycroft|Magnussen|Irene Adler
+D|Quelle série danoise a lancé la vague des séries policières nordiques ?|The Killing (Forbrydelsen)|Bron|Borgen|Wallander
+D|Quelle série dano-suédoise commence par un corps trouvé sur le pont de l'Øresund ?|Bron (The Bridge)|The Killing|Real Humans|Trapped
+D|Quelle série danoise suit une Première ministre ?|Borgen|The Killing|Rita|Bron
+D|Quelle série allemande de Netflix se déroule à Winden avec des voyages dans le temps ?|Dark|Babylon Berlin|Deutschland 83|How to Sell Drugs Online (Fast)
+D|Tous les combien d'années les voyages dans le temps de « Dark » ont-ils lieu ?|33 ans|25 ans|42 ans|50 ans
+D|Quelle série israélienne a inspiré « Homeland » ?|Hatufim (Prisonniers de guerre)|Fauda|Shtisel|Tehran
+D|Quelle série israélienne suit une unité infiltrée en Cisjordanie ?|Fauda|Hatufim|Tehran|Shtisel
+D|Quelle série française de 2005 suit l'enquête de la police judiciaire parisienne, avec Laure Berthaud ?|Engrenages|Braquo|Les Bleus|PJ
+D|Quel réalisateur a créé « Le Bureau des légendes » ?|Éric Rochant|Olivier Marchal|Fred Cavayé|Cédric Klapisch
+D|Quel est le nom de code de Mathieu Kassovitz dans « Le Bureau des légendes » ?|Malotru|Phénomène|Mille Sabords|Cyclone
+D|Quelle a été la première série française produite par Netflix ?|Marseille|Lupin|Dix pour cent|Osmosis
+D|Quel duo a créé « En thérapie » ?|Éric Toledano et Olivier Nakache|Alain Chabat et Dominique Farrugia|Les frères Bogdanoff|Kervern et Delépine
+D|Quel feuilleton de TF1, sorti en 2021, se déroule dans une école de cuisine ?|Ici tout commence|Demain nous appartient|Un si grand soleil|Plus belle la vie||2021
+D|Dans quelle ville se déroule « Ici tout commence » ?|Calvières (Camargue)|Sète|Montpellier|Nîmes||2021
+D|Quelle chaîne américaine a diffusé « Friends » ?|NBC|CBS|ABC|FOX
+D|Combien d'épisodes compte « Friends » ?|236|200|250|180
+D|En quelle année a été diffusé le dernier épisode de « Friends » ?|2004|2002|2006|2001
+D|Combien d'épisodes compte « Game of Thrones » ?|73|80|65|90
+D|Quelle série détient le record d'Emmy Awards pour une série dramatique, avec 59 statuettes ?|Game of Thrones|À la Maison-Blanche|Breaking Bad|Mad Men
+D|Quelle série d'Aaron Sorkin suit le cabinet d'un président américain fictif ?|À la Maison-Blanche|House of Cards|Veep|Scandal
+D|Quel acteur joue Frank Underwood dans « House of Cards » ?|Kevin Spacey|Kevin Costner|Michael Douglas|Bryan Cranston
+D|Quelle série britannique a inspiré « House of Cards » ?|House of Cards de la BBC (1990)|Yes Minister|The Thick of It|Borgen
+D|Quelle série politique avec Kevin Spacey a lancé les grandes productions originales de Netflix en 2013 ?|House of Cards|Orange Is the New Black|Narcos|Stranger Things
+D|Quelle série a remporté cinq années de suite l'Emmy de la meilleure comédie, de 2010 à 2014 ?|Modern Family|The Big Bang Theory|30 Rock|Veep
+D|Comment s'appelle la famille de « Modern Family » ?|Les Pritchett-Dunphy|Les Bluth|Les Bundy|Les Conner
+D|Quelle série suit la famille Bluth après l'arrestation du père ?|Arrested Development|Modern Family|Schitt's Creek|The Middle
+D|Quelle série canadienne a remporté toutes les grandes catégories comiques aux Emmy en 2020 ?|Schitt's Creek|Kim's Convenience|Letterkenny|Corner Gas||2020
+D|Quelle série suit la vie de quatre amis dont Jerry, Elaine, George et Kramer ?|Seinfeld|Friends|Mad About You|Frasier
+D|Dans « Seinfeld », pourquoi la série est-elle célèbre ?|C'est « une série sur rien »|Elle n'a aucun rire enregistré|Elle est tournée en une seule prise|Elle n'a pas de générique
+D|Comment s'appellent les deux fils de Ned Flanders dans « Les Simpson » ?|Rod et Todd|Bart et Milhouse|Ralph et Martin|Nelson et Jimbo
+D|Quelle série britannique suit les débuts du jeune inspecteur Morse à Oxford ?|Les Enquêtes de Morse|Inspecteur Barnaby|Les Enquêtes de Murdoch|Inspecteur Lewis
+D|Dans quel comté fictif enquête l'inspecteur Barnaby ?|Midsomer|Broadchurch|Kingsbridge|Wessex
+D|Quelle série britannique se déroule sur l'île caribéenne fictive de Sainte-Marie ?|Meurtres au paradis|Shetland|Les Enquêtes de Murdoch|Jersey Affair
+D|Quel acteur joue Saul Goodman dans « Breaking Bad » et « Better Call Saul » ?|Bob Odenkirk|Bryan Cranston|Aaron Paul|Giancarlo Esposito
+D|Quel acteur joue Gus Fring dans « Breaking Bad » ?|Giancarlo Esposito|Jonathan Banks|Dean Norris|Raymond Cruz
+D|Quel est le prénom de la femme de Walter White dans « Breaking Bad » ?|Skyler|Marie|Jane|Lydia
+D|Quelle série de David Simon se déroule à La Nouvelle-Orléans après l'ouragan Katrina ?|Treme|The Wire|The Deuce|Generation Kill
+D|Quelle série suit un médecin légiste de Miami qui est aussi tueur en série ?|Dexter|Hannibal|Mindhunter|Bones
+D|Quelle série de David Fincher suit les débuts du profilage criminel au FBI ?|Mindhunter|Criminal Minds|True Detective|Zodiac
+D|Quels acteurs forment le duo de la première saison de « True Detective » ?|Matthew McConaughey et Woody Harrelson|Colin Farrell et Vince Vaughn|Mahershala Ali et Stephen Dorff|Jodie Foster et Kali Reis
+D|Dans quel État américain se déroule la première saison de « True Detective » ?|La Louisiane|Le Texas|Le Mississippi|L'Arkansas
+D|Quelle série de 2019 d'HBO retrace la catastrophe nucléaire de 1986 ?|Chernobyl|The Pacific|Band of Brothers|Years and Years
+D|Quelle mini-série de 2001 suit la Easy Company pendant la Seconde Guerre mondiale ?|Frères d'armes|The Pacific|Masters of the Air|Generation Kill
+D|Quelle série de Netflix de 2020 a fait exploser les ventes de jeux d'échecs ?|Le Jeu de la dame|The Crown|Ozark|Dark||2020
+D|Quelle actrice joue Beth Harmon dans « Le Jeu de la dame » ?|Anya Taylor-Joy|Florence Pugh|Thomasin McKenzie|Sadie Sink||2020
+D|Quelle série de Netflix de 2023 adapte le manga « One Piece » en prises de vues réelles ?|One Piece|Cowboy Bebop|Alice in Borderland|Yu Yu Hakusho||2023
+D|Quelle série britannique de 2024 sur Netflix, inspirée d'une histoire vraie, suit un humoriste harcelé ?|Baby Reindeer|Adolescence|Fool Me Once|Eric||2024
+D|Quel acteur joue Carmy Berzatto dans « The Bear » ?|Jeremy Allen White|Ebon Moss-Bachrach|Oliver Platt|Matty Matheson
+D|Quelle série d'HBO de 2025 a vu Pedro Pascal reprendre son rôle pour une saison 2 ?|The Last of Us|The Mandalorian|Narcos|Fantastic Four||2025
+D|Quel acteur a joué le premier Docteur dans « Doctor Who » en 1963 ?|William Hartnell|Patrick Troughton|Tom Baker|Jon Pertwee

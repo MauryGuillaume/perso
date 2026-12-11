@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob: https://data.geopf.fr; style-src 'self'; script-src 'self'; connect-src 'self' https://data.geopf.fr; font-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
+  <title>Cairn</title>
+  <meta name="description" content="Suivez la trace, gardez le cap. Importe ou trace ta rando, lis son profil et sa durée, garde la carte IGN hors ligne et suis ta position avec une alerte si tu t'écartes.">
+  <meta name="theme-color" content="#2D6A4F">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Cairn">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icone.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icone-180.png">
+  <link rel="preload" href="/polices/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="lib/leaflet/leaflet.css">
+  <link rel="stylesheet" href="univers.css">
+  <link rel="stylesheet" href="charte.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="barre"><span class="barre-logo"><img src="icone-180.png" alt=""></span><span class="barre-titre" id="titre">Cairn</span></header>
+  <main id="vue" class="vue" tabindex="-1"></main>
+  <nav class="onglets" id="onglets" aria-label="Navigation principale"></nav>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><p class="vide">Cairn a besoin de JavaScript.</p></noscript>
+  <script src="config.js"></script>
+  <script src="lib/leaflet/leaflet.js"></script>
+  <script src="cairn-donnees.js"></script>
+  <script src="cairn-geo.js"></script>
+  <script src="cairn-gpx.js"></script>
+  <script src="cairn-ign.js"></script>
+  <script src="cairn-gps.js"></script>
+  <script src="cairn-carte.js"></script>
+  <script src="ecran-commun.js"></script>
+  <script src="ecran-accueil.js"></script>
+  <script src="ecran-itineraires.js"></script>
+  <script src="ecran-carte.js"></script>
+  <script src="ecran-itineraire.js"></script>
+  <script src="ecran-rando.js"></script>
+  <script src="ecran-sortie.js"></script>
+  <script src="ecran-zones.js"></script>
+  <script src="ecran-reglages.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

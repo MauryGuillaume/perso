@@ -1,0 +1,3625 @@
+{
+ "code": "histoire-geo",
+ "titre": "Histoire et Géographie",
+ "theme": "Histoire-Géo",
+ "icone": "monde",
+ "ordre": 7,
+ "description": "Dates, personnages, pays, capitales et merveilles du monde.",
+ "questions": [
+  {
+   "cle": "histoire-geo-0001",
+   "texte": "En quelle année a eu lieu la prise de la Bastille ?",
+   "choix": [
+    "1789",
+    "1792",
+    "1776",
+    "1815"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0002",
+   "texte": "Quel jour est la fête nationale française ?",
+   "choix": [
+    "Le 11 novembre",
+    "Le 14 juillet",
+    "Le 8 mai",
+    "Le 1er mai"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0003",
+   "texte": "Quel roi de France a été guillotiné en 1793 ?",
+   "choix": [
+    "Louis XIV",
+    "Louis XV",
+    "Charles X",
+    "Louis XVI"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0004",
+   "texte": "Quelle reine, épouse de Louis XVI, a été guillotinée ?",
+   "choix": [
+    "Marie-Antoinette",
+    "Catherine de Médicis",
+    "Anne d'Autriche",
+    "Joséphine"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0005",
+   "texte": "Quel roi de France était surnommé le Roi-Soleil ?",
+   "choix": [
+    "Louis XIII",
+    "Louis XIV",
+    "Henri IV",
+    "François Ier"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0006",
+   "texte": "Quel château Louis XIV a-t-il fait agrandir pour y installer la cour ?",
+   "choix": [
+    "Versailles",
+    "Chambord",
+    "Fontainebleau",
+    "Le Louvre"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0007",
+   "texte": "Quel empereur français a perdu la bataille de Waterloo ?",
+   "choix": [
+    "Napoléon III",
+    "Charlemagne",
+    "Louis XVIII",
+    "Napoléon Ier"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0008",
+   "texte": "Sur quelle île Napoléon est-il mort en exil ?",
+   "choix": [
+    "L'île d'Elbe",
+    "La Corse",
+    "Sainte-Hélène",
+    "La Réunion"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0009",
+   "texte": "Sur quelle île est né Napoléon Bonaparte ?",
+   "choix": [
+    "La Sardaigne",
+    "L'île d'Elbe",
+    "La Corse",
+    "Sainte-Hélène"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0010",
+   "texte": "Quelle héroïne française a libéré Orléans en 1429 ?",
+   "choix": [
+    "Aliénor d'Aquitaine",
+    "Jeanne d'Arc",
+    "Catherine de Médicis",
+    "Marie Curie"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0011",
+   "texte": "Dans quelle ville Jeanne d'Arc a-t-elle été brûlée ?",
+   "choix": [
+    "Orléans",
+    "Rouen",
+    "Reims",
+    "Paris"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0012",
+   "texte": "Quel empereur a été couronné en l'an 800 ?",
+   "choix": [
+    "Clovis",
+    "Charlemagne",
+    "Napoléon",
+    "Jules César"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0013",
+   "texte": "Quel chef gaulois a affronté Jules César à Alésia ?",
+   "choix": [
+    "Astérix",
+    "Brennus",
+    "Vercingétorix",
+    "Ambiorix"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0014",
+   "texte": "Quel général romain a conquis la Gaule ?",
+   "choix": [
+    "Auguste",
+    "Jules César",
+    "Néron",
+    "Hannibal"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0015",
+   "texte": "Quel peuple a construit les pyramides de Gizeh ?",
+   "choix": [
+    "Les Égyptiens",
+    "Les Romains",
+    "Les Grecs",
+    "Les Mayas"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0016",
+   "texte": "Comment appelle-t-on les rois de l'Égypte antique ?",
+   "choix": [
+    "Les tsars",
+    "Les sultans",
+    "Les shoguns",
+    "Les pharaons"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0017",
+   "texte": "Quel jeune pharaon est célèbre pour son tombeau découvert intact en 1922 ?",
+   "choix": [
+    "Toutânkhamon",
+    "Ramsès II",
+    "Khéops",
+    "Akhenaton"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0018",
+   "texte": "Quel monument romain servait aux combats de gladiateurs à Rome ?",
+   "choix": [
+    "Le Colisée",
+    "Le Panthéon",
+    "Le Forum",
+    "Le Circus Maximus"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0019",
+   "texte": "Quelle ville romaine a été ensevelie par le Vésuve en 79 ?",
+   "choix": [
+    "Ostie",
+    "Paestum",
+    "Ravenne",
+    "Pompéi"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0020",
+   "texte": "Quel navigateur a atteint l'Amérique en 1492 ?",
+   "choix": [
+    "Christophe Colomb",
+    "Vasco de Gama",
+    "Magellan",
+    "Amerigo Vespucci"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0021",
+   "texte": "Quels guerriers scandinaves naviguaient sur des drakkars ?",
+   "choix": [
+    "Les Normands de Sicile",
+    "Les Celtes",
+    "Les Saxons",
+    "Les Vikings"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0022",
+   "texte": "En quelle année a commencé la Première Guerre mondiale ?",
+   "choix": [
+    "1914",
+    "1912",
+    "1918",
+    "1939"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0023",
+   "texte": "En quelle année s'est terminée la Seconde Guerre mondiale ?",
+   "choix": [
+    "1944",
+    "1946",
+    "1945",
+    "1949"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0024",
+   "texte": "Que commémore-t-on le 11 novembre en France ?",
+   "choix": [
+    "L'armistice de 1918",
+    "La victoire de 1945",
+    "La prise de la Bastille",
+    "La Libération de Paris"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0025",
+   "texte": "Que commémore-t-on le 8 mai en France ?",
+   "choix": [
+    "L'armistice de 1918",
+    "Le débarquement",
+    "La fête du Travail",
+    "La victoire de 1945"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0026",
+   "texte": "Sur quelles plages a eu lieu le débarquement allié du 6 juin 1944 ?",
+   "choix": [
+    "En Bretagne",
+    "En Provence",
+    "Dans le Nord",
+    "En Normandie"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0027",
+   "texte": "Quel général a lancé l'appel du 18 juin 1940 ?",
+   "choix": [
+    "Philippe Pétain",
+    "Jean Moulin",
+    "Leclerc",
+    "Charles de Gaulle"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0028",
+   "texte": "En quelle année est tombé le mur de Berlin ?",
+   "choix": [
+    "1991",
+    "1989",
+    "1985",
+    "1979"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0029",
+   "texte": "Quel pays a envoyé le premier homme dans l'espace ?",
+   "choix": [
+    "Les États-Unis",
+    "La Chine",
+    "L'URSS",
+    "La France"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0030",
+   "texte": "Qui a été le premier homme dans l'espace ?",
+   "choix": [
+    "Neil Armstrong",
+    "Buzz Aldrin",
+    "Alexeï Leonov",
+    "Youri Gagarine"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0031",
+   "texte": "Qui a été le premier homme à marcher sur la Lune ?",
+   "choix": [
+    "Buzz Aldrin",
+    "Youri Gagarine",
+    "Neil Armstrong",
+    "Michael Collins"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0032",
+   "texte": "Quel président américain a été assassiné à Dallas en 1963 ?",
+   "choix": [
+    "John F. Kennedy",
+    "Abraham Lincoln",
+    "Richard Nixon",
+    "Ronald Reagan"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0033",
+   "texte": "Quel pasteur américain a prononcé le discours « I have a dream » ?",
+   "choix": [
+    "Martin Luther King",
+    "Malcolm X",
+    "Barack Obama",
+    "Rosa Parks"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0034",
+   "texte": "Quel homme est devenu le premier président noir d'Afrique du Sud en 1994 ?",
+   "choix": [
+    "Desmond Tutu",
+    "Thabo Mbeki",
+    "Nelson Mandela",
+    "Jacob Zuma"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0035",
+   "texte": "Qui a été le premier président noir des États-Unis ?",
+   "choix": [
+    "Joe Biden",
+    "Colin Powell",
+    "Kamala Harris",
+    "Barack Obama"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0036",
+   "texte": "Qui est président des États-Unis depuis janvier 2025 ?",
+   "choix": [
+    "Donald Trump",
+    "Joe Biden",
+    "Kamala Harris",
+    "Barack Obama"
+   ],
+   "bonne": 0,
+   "difficulte": "facile",
+   "annee": 2025
+  },
+  {
+   "cle": "histoire-geo-0037",
+   "texte": "Qui est président de la République française en 2026 ?",
+   "choix": [
+    "François Hollande",
+    "Nicolas Sarkozy",
+    "Emmanuel Macron",
+    "Édouard Philippe"
+   ],
+   "bonne": 2,
+   "difficulte": "facile",
+   "annee": 2026
+  },
+  {
+   "cle": "histoire-geo-0038",
+   "texte": "Quel président a créé la Ve République en 1958 ?",
+   "choix": [
+    "Georges Pompidou",
+    "Charles de Gaulle",
+    "Vincent Auriol",
+    "René Coty"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0039",
+   "texte": "Quelle monnaie a remplacé le franc en France en 2002 ?",
+   "choix": [
+    "L'euro",
+    "Le dollar",
+    "L'écu",
+    "Le mark"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0040",
+   "texte": "Quel est le plus long fleuve du monde (selon la plupart des mesures) ?",
+   "choix": [
+    "L'Amazone",
+    "Le Nil",
+    "Le Mississippi",
+    "Le Yangtsé"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0041",
+   "texte": "Sur quel continent se trouve l'Égypte ?",
+   "choix": [
+    "L'Asie",
+    "L'Afrique",
+    "L'Europe",
+    "Le Moyen-Orient"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0042",
+   "texte": "Quel océan borde la côte ouest de la France ?",
+   "choix": [
+    "L'océan Indien",
+    "L'océan Pacifique",
+    "L'océan Arctique",
+    "L'océan Atlantique"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0043",
+   "texte": "Quelle mer borde le sud de la France ?",
+   "choix": [
+    "La Manche",
+    "La mer du Nord",
+    "La mer Noire",
+    "La Méditerranée"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0044",
+   "texte": "Quelle mer sépare la France de l'Angleterre ?",
+   "choix": [
+    "La mer du Nord",
+    "La Baltique",
+    "La Manche",
+    "La mer d'Irlande"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0045",
+   "texte": "Quel tunnel relie la France à l'Angleterre ?",
+   "choix": [
+    "Le tunnel sous la Manche",
+    "Le tunnel du Mont-Blanc",
+    "Le tunnel du Fréjus",
+    "Le tunnel de l'Atlantique"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0046",
+   "texte": "Quelle est la plus haute montagne de France ?",
+   "choix": [
+    "Le Vignemale",
+    "La Meije",
+    "Le mont Blanc",
+    "Le mont Ventoux"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0047",
+   "texte": "Quelle chaîne de montagnes sépare la France de l'Espagne ?",
+   "choix": [
+    "Les Alpes",
+    "Le Jura",
+    "Les Vosges",
+    "Les Pyrénées"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0048",
+   "texte": "Quel fleuve traverse Paris ?",
+   "choix": [
+    "La Seine",
+    "La Loire",
+    "Le Rhône",
+    "La Garonne"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0049",
+   "texte": "Quel fleuve traverse Lyon avec la Saône ?",
+   "choix": [
+    "La Seine",
+    "La Loire",
+    "La Garonne",
+    "Le Rhône"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0050",
+   "texte": "Quel fleuve traverse Bordeaux ?",
+   "choix": [
+    "La Dordogne",
+    "La Loire",
+    "La Garonne",
+    "Le Lot"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0051",
+   "texte": "Quelle est la deuxième ville de France par la population ?",
+   "choix": [
+    "Marseille",
+    "Lyon",
+    "Toulouse",
+    "Nice"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0052",
+   "texte": "Combien de régions compte la France métropolitaine depuis 2016 ?",
+   "choix": [
+    "22",
+    "13",
+    "18",
+    "12"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0053",
+   "texte": "Dans quelle région se trouve le Mont-Saint-Michel ?",
+   "choix": [
+    "La Bretagne",
+    "Les Pays de la Loire",
+    "Les Hauts-de-France",
+    "La Normandie"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0054",
+   "texte": "Quelle île française de Méditerranée est surnommée « l'île de Beauté » ?",
+   "choix": [
+    "La Réunion",
+    "Porquerolles",
+    "Belle-Île",
+    "La Corse"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0055",
+   "texte": "Dans quel océan se trouve l'île de La Réunion ?",
+   "choix": [
+    "L'océan Atlantique",
+    "L'océan Pacifique",
+    "L'océan Indien",
+    "La mer des Caraïbes"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0056",
+   "texte": "Quelle île française se trouve dans les Antilles ?",
+   "choix": [
+    "La Réunion",
+    "Mayotte",
+    "Tahiti",
+    "La Martinique"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0057",
+   "texte": "Dans quel océan se trouve Tahiti ?",
+   "choix": [
+    "L'océan Indien",
+    "L'océan Atlantique",
+    "La mer des Caraïbes",
+    "L'océan Pacifique"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0058",
+   "texte": "Sur quel continent se trouve la Guyane française ?",
+   "choix": [
+    "L'Afrique",
+    "L'Amérique du Nord",
+    "L'Amérique du Sud",
+    "L'Océanie"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0059",
+   "texte": "Quel fleuve traverse Vienne, Budapest et Belgrade ?",
+   "choix": [
+    "Le Rhin",
+    "Le Danube",
+    "L'Elbe",
+    "La Vistule"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0060",
+   "texte": "Quel continent est presque entièrement recouvert de glace ?",
+   "choix": [
+    "L'Antarctique",
+    "L'Océanie",
+    "L'Europe",
+    "L'Asie"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0061",
+   "texte": "Quel pays a la plus grande population du monde en 2026 ?",
+   "choix": [
+    "La Chine",
+    "Les États-Unis",
+    "L'Inde",
+    "L'Indonésie"
+   ],
+   "bonne": 2,
+   "difficulte": "facile",
+   "annee": 2026
+  },
+  {
+   "cle": "histoire-geo-0062",
+   "texte": "Quel pays est surnommé « le pays du Soleil-Levant » ?",
+   "choix": [
+    "La Chine",
+    "La Corée du Sud",
+    "La Thaïlande",
+    "Le Japon"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0063",
+   "texte": "Dans quel pays se trouve la Grande Muraille ?",
+   "choix": [
+    "Le Japon",
+    "La Mongolie",
+    "La Chine",
+    "L'Inde"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0064",
+   "texte": "Dans quel pays se trouve le Taj Mahal ?",
+   "choix": [
+    "Le Pakistan",
+    "L'Iran",
+    "Le Népal",
+    "L'Inde"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0065",
+   "texte": "Dans quel pays se trouve le Machu Picchu ?",
+   "choix": [
+    "La Bolivie",
+    "Le Mexique",
+    "Le Pérou",
+    "Le Chili"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0066",
+   "texte": "Dans quel pays se trouve la ville de Venise ?",
+   "choix": [
+    "La Croatie",
+    "L'Italie",
+    "La Grèce",
+    "L'Espagne"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0067",
+   "texte": "Dans quelle ville se trouve la statue de la Liberté ?",
+   "choix": [
+    "Washington",
+    "Boston",
+    "Philadelphie",
+    "New York"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0068",
+   "texte": "Dans quelle ville se trouve Big Ben ?",
+   "choix": [
+    "Londres",
+    "Édimbourg",
+    "Dublin",
+    "Manchester"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0069",
+   "texte": "Dans quelle ville se trouve le Colisée ?",
+   "choix": [
+    "Athènes",
+    "Naples",
+    "Rome",
+    "Milan"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0070",
+   "texte": "Dans quelle ville se trouve l'Acropole ?",
+   "choix": [
+    "Rome",
+    "Istanbul",
+    "Athènes",
+    "Sparte"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0071",
+   "texte": "Dans quelle ville se trouve la Sagrada Família ?",
+   "choix": [
+    "Madrid",
+    "Séville",
+    "Valence",
+    "Barcelone"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0072",
+   "texte": "Dans quelle ville se trouve la porte de Brandebourg ?",
+   "choix": [
+    "Munich",
+    "Berlin",
+    "Vienne",
+    "Hambourg"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0073",
+   "texte": "Quel canal relie la mer Méditerranée à la mer Rouge ?",
+   "choix": [
+    "Le canal de Panama",
+    "Le canal de Suez",
+    "Le canal de Corinthe",
+    "Le canal du Midi"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0074",
+   "texte": "Quel canal relie l'Atlantique au Pacifique en Amérique centrale ?",
+   "choix": [
+    "Le canal de Suez",
+    "Le canal de Panama",
+    "Le canal de Kiel",
+    "Le canal du Nicaragua"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0075",
+   "texte": "Quelle est la plus grande forêt tropicale du monde ?",
+   "choix": [
+    "Le bassin du Congo",
+    "Bornéo",
+    "L'Amazonie",
+    "La forêt de Sumatra"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0076",
+   "texte": "Quel pays est le plus grand d'Amérique du Sud ?",
+   "choix": [
+    "L'Argentine",
+    "Le Pérou",
+    "La Colombie",
+    "Le Brésil"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0077",
+   "texte": "Quel pays est composé de deux îles principales, Nord et Sud ?",
+   "choix": [
+    "Le Japon",
+    "Les Philippines",
+    "La Nouvelle-Zélande",
+    "L'Islande"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0078",
+   "texte": "Quel animal symbolise l'Australie et porte ses petits dans une poche ?",
+   "choix": [
+    "Le koala",
+    "L'ornithorynque",
+    "Le kangourou",
+    "Le wombat"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0079",
+   "texte": "Quel est le plus haut sommet d'Afrique ?",
+   "choix": [
+    "Le mont Kenya",
+    "Le mont Cameroun",
+    "Le Kilimandjaro",
+    "Le Toubkal"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0080",
+   "texte": "Quel pays européen a pour capitale Amsterdam ?",
+   "choix": [
+    "La Belgique",
+    "Le Danemark",
+    "Les Pays-Bas",
+    "La Suède"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0081",
+   "texte": "Quel pays a pour drapeau une feuille d'érable rouge ?",
+   "choix": [
+    "Le Canada",
+    "La Suisse",
+    "Le Japon",
+    "L'Autriche"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0082",
+   "texte": "Quelles sont les couleurs du drapeau français, de la hampe vers l'extérieur ?",
+   "choix": [
+    "Rouge, blanc, bleu",
+    "Blanc, bleu, rouge",
+    "Bleu, blanc, rouge",
+    "Bleu, rouge, blanc"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0083",
+   "texte": "Quel pays a un drapeau blanc avec un disque rouge au centre ?",
+   "choix": [
+    "La Corée du Sud",
+    "Le Japon",
+    "Le Bangladesh",
+    "La Suisse"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0084",
+   "texte": "Quel est l'hymne national de la France ?",
+   "choix": [
+    "La Marseillaise",
+    "Le Chant des partisans",
+    "L'Internationale",
+    "Le Chant du départ"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0085",
+   "texte": "Quelle est la devise de la République française ?",
+   "choix": [
+    "Travail, Famille, Patrie",
+    "Unité, Progrès, Justice",
+    "Liberté, Égalité, Fraternité",
+    "Paix, Justice, Liberté"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0086",
+   "texte": "Quel symbole féminin représente la République française ?",
+   "choix": [
+    "Jeanne",
+    "Marianne",
+    "Gabrielle",
+    "Louise"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0087",
+   "texte": "Dans quelle ville siège le Parlement européen (siège officiel) ?",
+   "choix": [
+    "Bruxelles",
+    "Luxembourg",
+    "Strasbourg",
+    "Genève"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0088",
+   "texte": "Combien de pays compte l'Union européenne en 2026 ?",
+   "choix": [
+    "28",
+    "25",
+    "30",
+    "27"
+   ],
+   "bonne": 3,
+   "difficulte": "facile",
+   "annee": 2026
+  },
+  {
+   "cle": "histoire-geo-0089",
+   "texte": "Quel pays a quitté l'Union européenne en 2020 ?",
+   "choix": [
+    "La Suisse",
+    "Le Royaume-Uni",
+    "La Norvège",
+    "La Grèce"
+   ],
+   "bonne": 1,
+   "difficulte": "facile",
+   "annee": 2020
+  },
+  {
+   "cle": "histoire-geo-0090",
+   "texte": "Dans quelle ville se trouve le siège de l'ONU ?",
+   "choix": [
+    "Genève",
+    "New York",
+    "Paris",
+    "Washington"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0091",
+   "texte": "Quelle muraille construite par les Romains traversait le nord de l'Angleterre ?",
+   "choix": [
+    "Le mur d'Antonin",
+    "Le limes du Rhin",
+    "Le mur de Constantin",
+    "Le mur d'Hadrien"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0092",
+   "texte": "Quel peuple précolombien a fondé Tenochtitlan, l'actuelle Mexico ?",
+   "choix": [
+    "Les Incas",
+    "Les Mayas",
+    "Les Olmèques",
+    "Les Aztèques"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0093",
+   "texte": "Quel peuple a bâti l'empire dont la capitale était Cuzco ?",
+   "choix": [
+    "Les Incas",
+    "Les Aztèques",
+    "Les Mayas",
+    "Les Toltèques"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0094",
+   "texte": "Quelle période historique commence avec l'invention de l'écriture ?",
+   "choix": [
+    "La Préhistoire",
+    "Le Moyen Âge",
+    "L'Antiquité",
+    "L'époque moderne"
+   ],
+   "bonne": 2,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0095",
+   "texte": "Quelle grotte française est célèbre pour ses peintures préhistoriques découvertes en 1940 ?",
+   "choix": [
+    "Lascaux",
+    "Chauvet",
+    "Niaux",
+    "Cosquer"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0096",
+   "texte": "Quel bateau a coulé lors de son premier voyage en 1912 ?",
+   "choix": [
+    "Le Titanic",
+    "Le Lusitania",
+    "Le Normandie",
+    "Le Britannic"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0097",
+   "texte": "Quel savant français a mis au point le vaccin contre la rage ?",
+   "choix": [
+    "Marie Curie",
+    "Louis Pasteur",
+    "Claude Bernard",
+    "Robert Koch"
+   ],
+   "bonne": 1,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0098",
+   "texte": "Quelle scientifique a reçu deux prix Nobel, en physique et en chimie ?",
+   "choix": [
+    "Irène Joliot-Curie",
+    "Rosalind Franklin",
+    "Lise Meitner",
+    "Marie Curie"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0099",
+   "texte": "Quel roi de France a été surnommé « le bon roi » et assassiné par Ravaillac en 1610 ?",
+   "choix": [
+    "Henri III",
+    "Louis XIII",
+    "François Ier",
+    "Henri IV"
+   ],
+   "bonne": 3,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0100",
+   "texte": "Quel roi de France a fait construire le château de Chambord ?",
+   "choix": [
+    "François Ier",
+    "Louis XIV",
+    "Henri II",
+    "Charles VIII"
+   ],
+   "bonne": 0,
+   "difficulte": "facile"
+  },
+  {
+   "cle": "histoire-geo-0101",
+   "texte": "En quelle année Clovis a-t-il été baptisé à Reims, selon la tradition ?",
+   "choix": [
+    "Vers 800",
+    "Vers 496",
+    "Vers 1066",
+    "Vers 732"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0102",
+   "texte": "Quelle bataille de 732 a vu Charles Martel arrêter une armée omeyyade ?",
+   "choix": [
+    "La bataille de Tours-sur-Marne",
+    "La bataille d'Alésia",
+    "La bataille de Poitiers",
+    "La bataille de Bouvines"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0103",
+   "texte": "En quelle année Guillaume le Conquérant a-t-il conquis l'Angleterre ?",
+   "choix": [
+    "1099",
+    "1215",
+    "1066",
+    "987"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0104",
+   "texte": "Quelle tapisserie raconte la conquête de l'Angleterre par les Normands ?",
+   "choix": [
+    "La tapisserie de l'Apocalypse",
+    "La Dame à la licorne",
+    "La tapisserie de Reims",
+    "La tapisserie de Bayeux"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0105",
+   "texte": "Quel roi capétien a fondé la dynastie en 987 ?",
+   "choix": [
+    "Hugues Capet",
+    "Philippe Auguste",
+    "Louis IX",
+    "Robert le Pieux"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0106",
+   "texte": "Quel roi de France a été canonisé sous le nom de Saint Louis ?",
+   "choix": [
+    "Louis VI",
+    "Louis IX",
+    "Louis XI",
+    "Louis VII"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0107",
+   "texte": "Combien de temps a duré la guerre de Cent Ans ?",
+   "choix": [
+    "100 ans",
+    "99 ans",
+    "116 ans",
+    "130 ans"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0108",
+   "texte": "Quelle épidémie a tué un tiers de la population européenne au XIVe siècle ?",
+   "choix": [
+    "Le choléra",
+    "La peste noire",
+    "La variole",
+    "La grippe espagnole"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0109",
+   "texte": "Quel événement de 1572 a vu le massacre de protestants à Paris ?",
+   "choix": [
+    "La Fronde",
+    "La Saint-Barthélemy",
+    "Les Vêpres siciliennes",
+    "La Saint-Michel"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0110",
+   "texte": "Quel édit d'Henri IV a accordé la liberté de culte aux protestants en 1598 ?",
+   "choix": [
+    "L'édit de Fontainebleau",
+    "L'édit de Villers-Cotterêts",
+    "L'édit de Nantes",
+    "L'édit de Milan"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0111",
+   "texte": "Quelle ordonnance de 1539 a imposé le français dans les actes officiels ?",
+   "choix": [
+    "L'édit de Nantes",
+    "La pragmatique sanction",
+    "L'ordonnance de Villers-Cotterêts",
+    "L'ordonnance de Blois"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0112",
+   "texte": "Quel cardinal était le principal ministre de Louis XIII ?",
+   "choix": [
+    "Mazarin",
+    "Richelieu",
+    "Fleury",
+    "Dubois"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0113",
+   "texte": "Quel ministre de Louis XIV a développé les manufactures ?",
+   "choix": [
+    "Fouquet",
+    "Louvois",
+    "Colbert",
+    "Vauban"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0114",
+   "texte": "Quel ingénieur militaire de Louis XIV a fortifié les frontières ?",
+   "choix": [
+    "Colbert",
+    "Le Nôtre",
+    "Mansart",
+    "Vauban"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0115",
+   "texte": "Quel jardinier a dessiné les jardins de Versailles ?",
+   "choix": [
+    "Jules Hardouin-Mansart",
+    "André Le Nôtre",
+    "Louis Le Vau",
+    "Charles Le Brun"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0116",
+   "texte": "Combien de temps a régné Louis XIV ?",
+   "choix": [
+    "50 ans",
+    "60 ans",
+    "72 ans",
+    "45 ans"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0117",
+   "texte": "Quel document a été adopté le 26 août 1789 ?",
+   "choix": [
+    "La Constitution de l'an I",
+    "Le Code civil",
+    "La Déclaration des droits de l'homme et du citoyen",
+    "Le serment du Jeu de paume"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0118",
+   "texte": "Quel serment les députés du tiers état ont-ils prêté le 20 juin 1789 ?",
+   "choix": [
+    "Le serment du Jeu de paume",
+    "Le serment de la Bastille",
+    "Le serment de Versailles",
+    "Le serment des Horaces"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0119",
+   "texte": "Quelle période de la Révolution a été marquée par Robespierre et les exécutions massives ?",
+   "choix": [
+    "Le Directoire",
+    "La Terreur",
+    "Le Consulat",
+    "La Restauration"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0120",
+   "texte": "En quelle année Napoléon s'est-il sacré empereur ?",
+   "choix": [
+    "1799",
+    "1804",
+    "1810",
+    "1815"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0121",
+   "texte": "Quelle victoire de Napoléon est appelée « la bataille des Trois Empereurs » ?",
+   "choix": [
+    "Iéna",
+    "Wagram",
+    "Austerlitz",
+    "Marengo"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0122",
+   "texte": "Quel code de lois Napoléon a-t-il promulgué en 1804 ?",
+   "choix": [
+    "Le Code civil",
+    "Le Code pénal",
+    "Le Code de commerce",
+    "Le Code de la route"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0123",
+   "texte": "Comment appelle-t-on le retour de Napoléon au pouvoir en 1815 ?",
+   "choix": [
+    "La Restauration",
+    "Le Retour d'Elbe",
+    "Les Cent-Jours",
+    "Le Second Empire"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0124",
+   "texte": "Quelle révolution de 1830 a renversé Charles X ?",
+   "choix": [
+    "La révolution de Février",
+    "Les Trois Glorieuses",
+    "La Commune",
+    "La Fronde"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0125",
+   "texte": "En quelle année l'esclavage a-t-il été définitivement aboli en France ?",
+   "choix": [
+    "1848",
+    "1794",
+    "1830",
+    "1905"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0126",
+   "texte": "Qui a porté le décret d'abolition de l'esclavage en 1848 ?",
+   "choix": [
+    "Victor Schœlcher",
+    "Victor Hugo",
+    "Jean Jaurès",
+    "Alphonse de Lamartine"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0127",
+   "texte": "Quel empereur a été le dernier monarque de France ?",
+   "choix": [
+    "Louis-Philippe",
+    "Charles X",
+    "Napoléon Ier",
+    "Napoléon III"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0128",
+   "texte": "Quelle insurrection parisienne a eu lieu en 1871 ?",
+   "choix": [
+    "Les Trois Glorieuses",
+    "La Commune de Paris",
+    "La Fronde",
+    "Mai 68"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0129",
+   "texte": "En quelle année a été votée la loi de séparation des Églises et de l'État ?",
+   "choix": [
+    "1789",
+    "1905",
+    "1881",
+    "1946"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0130",
+   "texte": "Quel ministre a rendu l'école gratuite, laïque et obligatoire dans les années 1880 ?",
+   "choix": [
+    "Jean Jaurès",
+    "Léon Blum",
+    "Jules Ferry",
+    "Georges Clemenceau"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0131",
+   "texte": "Quel capitaine a été au cœur d'une affaire d'erreur judiciaire à la fin du XIXe siècle ?",
+   "choix": [
+    "Ferdinand Esterhazy",
+    "Alfred Dreyfus",
+    "Hubert Henry",
+    "Georges Picquart"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0132",
+   "texte": "Quel écrivain a publié « J'accuse… ! » dans L'Aurore en 1898 ?",
+   "choix": [
+    "Victor Hugo",
+    "Émile Zola",
+    "Anatole France",
+    "Maurice Barrès"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0133",
+   "texte": "Quel homme politique socialiste a été assassiné le 31 juillet 1914 ?",
+   "choix": [
+    "Jean Jaurès",
+    "Léon Blum",
+    "Jules Guesde",
+    "Aristide Briand"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0134",
+   "texte": "Quel événement a déclenché la Première Guerre mondiale ?",
+   "choix": [
+    "L'invasion de la Pologne",
+    "Le naufrage du Lusitania",
+    "L'assassinat de l'archiduc François-Ferdinand à Sarajevo",
+    "La révolution russe"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0135",
+   "texte": "Quelle bataille de 1916 est le symbole des souffrances des poilus ?",
+   "choix": [
+    "La Marne",
+    "Verdun",
+    "Le Chemin des Dames",
+    "Waterloo"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0136",
+   "texte": "Comment surnommait-on les soldats français de la Grande Guerre ?",
+   "choix": [
+    "Les poilus",
+    "Les grognards",
+    "Les sans-culottes",
+    "Les tommies"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0137",
+   "texte": "Dans quel wagon a été signé l'armistice de 1918 ?",
+   "choix": [
+    "Le wagon de Rethondes, en forêt de Compiègne",
+    "Un wagon de l'Orient-Express à Paris",
+    "Un wagon à Versailles",
+    "Un wagon à Strasbourg"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0138",
+   "texte": "Quel traité a officiellement mis fin à la Première Guerre mondiale avec l'Allemagne ?",
+   "choix": [
+    "Le traité de Paris",
+    "Le traité de Rome",
+    "Le traité de Versailles",
+    "Le traité de Vienne"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0139",
+   "texte": "Quel gouvernement de 1936 a instauré les congés payés ?",
+   "choix": [
+    "Le Cartel des gauches",
+    "Le Front populaire",
+    "Le gouvernement de Vichy",
+    "Le Bloc national"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0140",
+   "texte": "Quel pays l'Allemagne a-t-elle envahi le 1er septembre 1939 ?",
+   "choix": [
+    "La France",
+    "La Belgique",
+    "La Tchécoslovaquie",
+    "La Pologne"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0141",
+   "texte": "Quel régime a gouverné la France occupée de 1940 à 1944 ?",
+   "choix": [
+    "La IVe République",
+    "Le Second Empire",
+    "Le régime de Vichy",
+    "Le Directoire"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0142",
+   "texte": "Quel résistant a unifié la Résistance intérieure et est mort en 1943 ?",
+   "choix": [
+    "Jean Moulin",
+    "Pierre Brossolette",
+    "Lucie Aubrac",
+    "Missak Manouchian"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0143",
+   "texte": "En quelle année les femmes ont-elles voté pour la première fois en France ?",
+   "choix": [
+    "1936",
+    "1945",
+    "1919",
+    "1958"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0144",
+   "texte": "Quel événement a fait entrer les États-Unis dans la Seconde Guerre mondiale ?",
+   "choix": [
+    "Le débarquement en Normandie",
+    "L'attaque de Pearl Harbor",
+    "L'invasion de la Pologne",
+    "La bataille d'Angleterre"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0145",
+   "texte": "Sur quelles villes japonaises ont été larguées les bombes atomiques en 1945 ?",
+   "choix": [
+    "Hiroshima et Nagasaki",
+    "Tokyo et Osaka",
+    "Kyoto et Kobe",
+    "Hiroshima et Tokyo"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0146",
+   "texte": "Comment appelle-t-on la période de tension entre les États-Unis et l'URSS après 1945 ?",
+   "choix": [
+    "La guerre de Cent Ans",
+    "La guerre froide",
+    "La Détente",
+    "La guerre des étoiles"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0147",
+   "texte": "En quelle année a été signé le traité de Rome fondant la CEE ?",
+   "choix": [
+    "1957",
+    "1945",
+    "1965",
+    "1992"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0148",
+   "texte": "Combien de pays ont fondé la Communauté économique européenne en 1957 ?",
+   "choix": [
+    "Neuf",
+    "Six",
+    "Douze",
+    "Quatre"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0149",
+   "texte": "Quel conflit s'est terminé par les accords d'Évian en 1962 ?",
+   "choix": [
+    "La guerre d'Indochine",
+    "La guerre d'Algérie",
+    "La guerre de Corée",
+    "La crise de Suez"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0150",
+   "texte": "Quel événement a marqué la France en mai 1968 ?",
+   "choix": [
+    "La fin de la guerre d'Algérie",
+    "L'élection de Mitterrand",
+    "La création de l'euro",
+    "Des grèves et manifestations étudiantes"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0151",
+   "texte": "En quelle année François Mitterrand a-t-il été élu président ?",
+   "choix": [
+    "1981",
+    "1974",
+    "1988",
+    "1995"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0152",
+   "texte": "En quelle année la peine de mort a-t-elle été abolie en France ?",
+   "choix": [
+    "1981",
+    "1968",
+    "1975",
+    "1990"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0153",
+   "texte": "Quel garde des Sceaux a porté l'abolition de la peine de mort ?",
+   "choix": [
+    "Simone Veil",
+    "Robert Badinter",
+    "Élisabeth Guigou",
+    "Christiane Taubira"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0154",
+   "texte": "Quelle ministre a porté la loi sur l'IVG en 1975 ?",
+   "choix": [
+    "Simone de Beauvoir",
+    "Simone Veil",
+    "Gisèle Halimi",
+    "Édith Cresson"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0155",
+   "texte": "Quelle femme a été la première Première ministre française ?",
+   "choix": [
+    "Élisabeth Borne",
+    "Ségolène Royal",
+    "Simone Veil",
+    "Édith Cresson"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0156",
+   "texte": "Quel événement a eu lieu le 11 septembre 2001 ?",
+   "choix": [
+    "La chute du mur de Berlin",
+    "Des attentats contre le World Trade Center",
+    "Le lancement de l'euro",
+    "La guerre du Golfe"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0157",
+   "texte": "Quel pays a déclenché une invasion à grande échelle de l'Ukraine en février 2022 ?",
+   "choix": [
+    "La Biélorussie",
+    "La Russie",
+    "La Pologne",
+    "La Turquie"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen",
+   "annee": 2022
+  },
+  {
+   "cle": "histoire-geo-0158",
+   "texte": "Quel pape a été élu en mai 2025 ?",
+   "choix": [
+    "François II",
+    "Jean-Paul III",
+    "Pie XIII",
+    "Léon XIV"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "histoire-geo-0159",
+   "texte": "Dans quel pays est né le pape Léon XIV ?",
+   "choix": [
+    "Les États-Unis",
+    "L'Italie",
+    "L'Argentine",
+    "L'Espagne"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen",
+   "annee": 2025
+  },
+  {
+   "cle": "histoire-geo-0160",
+   "texte": "Quel est le plus long fleuve d'Asie ?",
+   "choix": [
+    "Le Gange",
+    "Le Yangtsé",
+    "Le Mékong",
+    "L'Indus"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0161",
+   "texte": "Quel fleuve traverse Le Caire ?",
+   "choix": [
+    "Le Tigre",
+    "Le Nil",
+    "L'Euphrate",
+    "Le Jourdain"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0162",
+   "texte": "Entre quels fleuves se trouvait la Mésopotamie ?",
+   "choix": [
+    "Le Nil et le Jourdain",
+    "Le Tigre et l'Euphrate",
+    "L'Indus et le Gange",
+    "Le Tigre et le Nil"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0163",
+   "texte": "Quel fleuve d'Afrique de l'Ouest traverse Bamako, Niamey et le Nigeria ?",
+   "choix": [
+    "Le Sénégal",
+    "Le Niger",
+    "Le Congo",
+    "La Volta"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0164",
+   "texte": "Quel est le plus grand lac d'eau douce d'Amérique du Nord ?",
+   "choix": [
+    "Le lac Michigan",
+    "Le lac Ontario",
+    "Le lac Érié",
+    "Le lac Supérieur"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0165",
+   "texte": "Quelles chutes se trouvent à la frontière entre le Canada et les États-Unis ?",
+   "choix": [
+    "Les chutes Victoria",
+    "Les chutes d'Iguazú",
+    "Les chutes du Niagara",
+    "Les chutes de l'Ange"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0166",
+   "texte": "Quelles chutes se trouvent entre la Zambie et le Zimbabwe ?",
+   "choix": [
+    "Les chutes du Niagara",
+    "Les chutes Victoria",
+    "Les chutes d'Iguazú",
+    "Les chutes Kaieteur"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0167",
+   "texte": "Quel détroit sépare l'Europe de l'Afrique ?",
+   "choix": [
+    "Le Bosphore",
+    "Le détroit de Gibraltar",
+    "Le détroit de Messine",
+    "Le pas de Calais"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0168",
+   "texte": "Quelle ville est située à la fois en Europe et en Asie ?",
+   "choix": [
+    "Moscou",
+    "Athènes",
+    "Istanbul",
+    "Tbilissi"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0169",
+   "texte": "Quel pays européen compte le plus d'habitants ?",
+   "choix": [
+    "L'Allemagne",
+    "La France",
+    "Le Royaume-Uni",
+    "La Russie"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0170",
+   "texte": "Quel pays de l'Union européenne compte le plus d'habitants ?",
+   "choix": [
+    "L'Allemagne",
+    "La France",
+    "L'Italie",
+    "L'Espagne"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0171",
+   "texte": "Combien de départements compte la France (métropole et outre-mer) ?",
+   "choix": [
+    "96",
+    "101",
+    "95",
+    "110"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0172",
+   "texte": "Quel département porte le numéro 75 ?",
+   "choix": [
+    "Les Yvelines",
+    "Le Val-de-Marne",
+    "Paris",
+    "La Seine-Saint-Denis"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0173",
+   "texte": "Quel département porte le numéro 13 ?",
+   "choix": [
+    "Le Var",
+    "Les Alpes-Maritimes",
+    "Le Gard",
+    "Les Bouches-du-Rhône"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0174",
+   "texte": "Quelle est la capitale de la région Occitanie ?",
+   "choix": [
+    "Toulouse",
+    "Montpellier",
+    "Nîmes",
+    "Perpignan"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0175",
+   "texte": "Quelle est la capitale de la région Grand Est ?",
+   "choix": [
+    "Metz",
+    "Nancy",
+    "Strasbourg",
+    "Reims"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0176",
+   "texte": "Quelle est la capitale de la région Nouvelle-Aquitaine ?",
+   "choix": [
+    "Bordeaux",
+    "Limoges",
+    "Poitiers",
+    "La Rochelle"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0177",
+   "texte": "Quelle est la capitale de la région Hauts-de-France ?",
+   "choix": [
+    "Amiens",
+    "Arras",
+    "Lille",
+    "Calais"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0178",
+   "texte": "Quelle est la capitale de la Bretagne ?",
+   "choix": [
+    "Brest",
+    "Nantes",
+    "Quimper",
+    "Rennes"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0179",
+   "texte": "Quel est le plus long fleuve qui coule entièrement en France ?",
+   "choix": [
+    "La Seine",
+    "La Garonne",
+    "La Loire",
+    "Le Rhône"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0180",
+   "texte": "Quel massif montagneux d'origine volcanique se trouve au centre de la France ?",
+   "choix": [
+    "Le Jura",
+    "Les Vosges",
+    "Le Morvan",
+    "Le Massif central"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0181",
+   "texte": "Quel est le plus haut volcan de la chaîne des Puys ?",
+   "choix": [
+    "Le puy de Dôme",
+    "Le puy Mary",
+    "Le puy de Sancy",
+    "Le puy de Pariou"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0182",
+   "texte": "Quelle est la plus haute dune d'Europe ?",
+   "choix": [
+    "La dune du Pilat",
+    "La dune de Merzouga",
+    "La dune de Slowinski",
+    "La dune Marchand"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0183",
+   "texte": "Quelle île française est la plus peuplée d'outre-mer ?",
+   "choix": [
+    "La Réunion",
+    "La Guadeloupe",
+    "La Martinique",
+    "Mayotte"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0184",
+   "texte": "Quel archipel français se trouve près de Terre-Neuve ?",
+   "choix": [
+    "Les Kerguelen",
+    "Wallis-et-Futuna",
+    "Les îles Chausey",
+    "Saint-Pierre-et-Miquelon"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0185",
+   "texte": "Dans quelle ville française se trouve le Centre spatial guyanais ?",
+   "choix": [
+    "Cayenne",
+    "Kourou",
+    "Saint-Laurent-du-Maroni",
+    "Toulouse"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0186",
+   "texte": "Quel est le point culminant des Pyrénées ?",
+   "choix": [
+    "Le Vignemale",
+    "L'Aneto",
+    "Le pic du Midi",
+    "Le Canigou"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0187",
+   "texte": "Quel pays compte le plus de fuseaux horaires (avec ses territoires) ?",
+   "choix": [
+    "La Russie",
+    "Les États-Unis",
+    "La France",
+    "Le Royaume-Uni"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0188",
+   "texte": "Quel pays est entièrement enclavé dans l'Afrique du Sud ?",
+   "choix": [
+    "L'Eswatini",
+    "Le Botswana",
+    "Le Lesotho",
+    "Le Zimbabwe"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0189",
+   "texte": "Quel pays d'Amérique du Sud n'a pas d'accès à la mer, avec la Bolivie ?",
+   "choix": [
+    "L'Uruguay",
+    "Le Paraguay",
+    "L'Équateur",
+    "Le Suriname"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0190",
+   "texte": "Quel est le pays le plus peuplé d'Afrique ?",
+   "choix": [
+    "L'Égypte",
+    "Le Nigeria",
+    "L'Éthiopie",
+    "La République démocratique du Congo"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0191",
+   "texte": "Quel désert est le plus aride du monde ?",
+   "choix": [
+    "Le Sahara",
+    "Le désert de Gobi",
+    "Le Namib",
+    "Le désert d'Atacama"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0192",
+   "texte": "Dans quel pays se trouve la mer Morte, avec la Jordanie ?",
+   "choix": [
+    "L'Égypte",
+    "Le Liban",
+    "La Syrie",
+    "Israël et les territoires palestiniens"
+   ],
+   "bonne": 3,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0193",
+   "texte": "Quelle montagne du Japon est le symbole du pays ?",
+   "choix": [
+    "Le mont Aso",
+    "Le mont Kita",
+    "Le mont Fuji",
+    "Le mont Ontake"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0194",
+   "texte": "Quelle cordillère traverse l'Amérique du Sud du nord au sud ?",
+   "choix": [
+    "Les Rocheuses",
+    "La cordillère des Andes",
+    "La Sierra Madre",
+    "Les Appalaches"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0195",
+   "texte": "Dans quel pays se trouve la ville de Tombouctou ?",
+   "choix": [
+    "Le Niger",
+    "Le Sénégal",
+    "Le Mali",
+    "La Mauritanie"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0196",
+   "texte": "Quel président de la République est mort en cours de mandat en 1974 ?",
+   "choix": [
+    "Charles de Gaulle",
+    "Félix Faure",
+    "Georges Pompidou",
+    "Paul Doumer"
+   ],
+   "bonne": 2,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0197",
+   "texte": "Quel président français a été élu en 1995 ?",
+   "choix": [
+    "François Mitterrand",
+    "Jacques Chirac",
+    "Lionel Jospin",
+    "Édouard Balladur"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0198",
+   "texte": "Quelle ligne de fortifications la France a-t-elle construite face à l'Allemagne dans les années 1930 ?",
+   "choix": [
+    "La ligne Maginot",
+    "La ligne Siegfried",
+    "Le mur de l'Atlantique",
+    "La ligne Mannerheim"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0199",
+   "texte": "Quel général américain a dirigé le débarquement de Normandie ?",
+   "choix": [
+    "George Patton",
+    "Dwight Eisenhower",
+    "Douglas MacArthur",
+    "Omar Bradley"
+   ],
+   "bonne": 1,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0200",
+   "texte": "Quel navigateur portugais a ouvert la route maritime des Indes en 1498 ?",
+   "choix": [
+    "Vasco de Gama",
+    "Bartolomeu Dias",
+    "Magellan",
+    "Henri le Navigateur"
+   ],
+   "bonne": 0,
+   "difficulte": "moyen"
+  },
+  {
+   "cle": "histoire-geo-0201",
+   "texte": "Quel traité de 843 a partagé l'empire de Charlemagne entre ses petits-fils ?",
+   "choix": [
+    "Le traité de Verdun",
+    "Le traité de Meersen",
+    "Le traité d'Aix-la-Chapelle",
+    "Le serment de Strasbourg"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0202",
+   "texte": "Quel texte de 842 est considéré comme le plus ancien document en langue romane (ancêtre du français) ?",
+   "choix": [
+    "Les Serments de Strasbourg",
+    "La Chanson de Roland",
+    "La Séquence de sainte Eulalie",
+    "Le Roman de la Rose"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0203",
+   "texte": "Quelle bataille de 1214 a vu Philippe Auguste vaincre une coalition anglo-germanique ?",
+   "choix": [
+    "Crécy",
+    "Bouvines",
+    "Azincourt",
+    "Castillon"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0204",
+   "texte": "Quelle bataille de 1415 a été un désastre pour la chevalerie française face aux archers anglais ?",
+   "choix": [
+    "Crécy",
+    "Azincourt",
+    "Poitiers",
+    "Castillon"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0205",
+   "texte": "Quelle bataille de 1453 marque la fin de la guerre de Cent Ans ?",
+   "choix": [
+    "Formigny",
+    "Azincourt",
+    "Castillon",
+    "Patay"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0206",
+   "texte": "Quelle ville a été prise par les Ottomans en 1453, marquant la fin de l'Empire byzantin ?",
+   "choix": [
+    "Antioche",
+    "Jérusalem",
+    "Constantinople",
+    "Nicée"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0207",
+   "texte": "Quel sultan ottoman a pris Constantinople ?",
+   "choix": [
+    "Soliman le Magnifique",
+    "Mehmed II",
+    "Bayezid Ier",
+    "Selim Ier"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0208",
+   "texte": "Quelle charte anglaise de 1215 a limité le pouvoir du roi ?",
+   "choix": [
+    "La Magna Carta",
+    "L'Habeas Corpus",
+    "Le Bill of Rights",
+    "Les Provisions d'Oxford"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0209",
+   "texte": "Quel roi d'Angleterre a rompu avec Rome et eu six épouses ?",
+   "choix": [
+    "Édouard VI",
+    "Richard III",
+    "Jacques Ier",
+    "Henri VIII"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0210",
+   "texte": "Quelle reine d'Angleterre était surnommée « la reine vierge » ?",
+   "choix": [
+    "Marie Tudor",
+    "Victoria",
+    "Élisabeth Ire",
+    "Anne"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0211",
+   "texte": "Quelle bataille navale de 1588 a vu la défaite de l'« Invincible Armada » espagnole ?",
+   "choix": [
+    "La bataille de Lépante",
+    "La bataille de Gravelines",
+    "La bataille de Trafalgar",
+    "La bataille de l'Écluse"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0212",
+   "texte": "Quelle bataille navale de 1805 a vu la victoire de Nelson sur la flotte franco-espagnole ?",
+   "choix": [
+    "Aboukir",
+    "Trafalgar",
+    "Lépante",
+    "Navarin"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0213",
+   "texte": "Quel moine allemand a lancé la Réforme protestante en 1517 ?",
+   "choix": [
+    "Martin Luther",
+    "Jean Calvin",
+    "Ulrich Zwingli",
+    "Jan Hus"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0214",
+   "texte": "Dans quelle ville Jean Calvin a-t-il développé sa Réforme ?",
+   "choix": [
+    "Strasbourg",
+    "Zurich",
+    "Genève",
+    "Bâle"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0215",
+   "texte": "Quel traité de 1648 a mis fin à la guerre de Trente Ans ?",
+   "choix": [
+    "Les traités de Westphalie",
+    "Le traité des Pyrénées",
+    "Le traité d'Utrecht",
+    "La paix d'Augsbourg"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0216",
+   "texte": "Quel roi de France a révoqué l'édit de Nantes en 1685 ?",
+   "choix": [
+    "Louis XIV",
+    "Louis XIII",
+    "Louis XV",
+    "Henri IV"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0217",
+   "texte": "Quelle guerre de 1756 à 1763 a fait perdre le Canada à la France ?",
+   "choix": [
+    "La guerre de Succession d'Espagne",
+    "La guerre de Succession d'Autriche",
+    "La guerre de Sept Ans",
+    "La guerre d'Indépendance américaine"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0218",
+   "texte": "Quel traité de 1763 a cédé la Nouvelle-France aux Britanniques ?",
+   "choix": [
+    "Le traité de Paris",
+    "Le traité d'Utrecht",
+    "Le traité de Versailles",
+    "Le traité d'Aix-la-Chapelle"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0219",
+   "texte": "Quel territoire Napoléon a-t-il vendu aux États-Unis en 1803 ?",
+   "choix": [
+    "La Floride",
+    "Le Texas",
+    "La Louisiane",
+    "Le Québec"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0220",
+   "texte": "Quel marquis français a combattu pour l'indépendance américaine ?",
+   "choix": [
+    "Rochambeau",
+    "Montcalm",
+    "La Fayette",
+    "De Grasse"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0221",
+   "texte": "En quelle année a été signée la Déclaration d'indépendance des États-Unis ?",
+   "choix": [
+    "1783",
+    "1789",
+    "1776",
+    "1774"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0222",
+   "texte": "Quel était le calendrier adopté en France en 1793 ?",
+   "choix": [
+    "Le calendrier julien",
+    "Le calendrier grégorien réformé",
+    "Le calendrier républicain",
+    "Le calendrier napoléonien"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0223",
+   "texte": "Quel mois du calendrier républicain correspond à la fin de l'été et au coup d'État de Napoléon ?",
+   "choix": [
+    "Brumaire",
+    "Thermidor",
+    "Fructidor",
+    "Vendémiaire"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0224",
+   "texte": "Quel coup d'État a porté Bonaparte au pouvoir en 1799 ?",
+   "choix": [
+    "Le 9 Thermidor",
+    "Le 2 Décembre",
+    "Le 18 Fructidor",
+    "Le 18 Brumaire"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0225",
+   "texte": "Quel coup d'État de Louis-Napoléon Bonaparte date du 2 décembre 1851 ?",
+   "choix": [
+    "Le coup d'État du 2 décembre",
+    "Le 18 Brumaire",
+    "Le coup de Prairial",
+    "Le coup d'État de Germinal"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0226",
+   "texte": "Quelle bataille de 1870 a vu la capture de Napoléon III ?",
+   "choix": [
+    "Gravelotte",
+    "Sedan",
+    "Metz",
+    "Reichshoffen"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0227",
+   "texte": "Quelles provinces la France a-t-elle perdues en 1871 ?",
+   "choix": [
+    "La Lorraine et la Savoie",
+    "L'Alsace et la Moselle",
+    "La Savoie et Nice",
+    "L'Alsace et la Franche-Comté"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0228",
+   "texte": "Dans quelle galerie a été proclamé l'Empire allemand en 1871 ?",
+   "choix": [
+    "Le palais de Sanssouci",
+    "La galerie des Glaces de Versailles",
+    "La porte de Brandebourg",
+    "Le Reichstag"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0229",
+   "texte": "Quel chancelier a unifié l'Allemagne au XIXe siècle ?",
+   "choix": [
+    "Guillaume II",
+    "Metternich",
+    "Otto von Bismarck",
+    "Frédéric II"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0230",
+   "texte": "Quelle conférence de 1884-1885 a organisé le partage de l'Afrique entre Européens ?",
+   "choix": [
+    "Le congrès de Vienne",
+    "La conférence de Berlin",
+    "La conférence d'Algésiras",
+    "La conférence de Yalta"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0231",
+   "texte": "Quel congrès de 1815 a redessiné l'Europe après Napoléon ?",
+   "choix": [
+    "Le congrès de Vienne",
+    "Le congrès de Berlin",
+    "Le traité de Paris",
+    "Le congrès d'Aix-la-Chapelle"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0232",
+   "texte": "Quelle révolution russe a porté les bolcheviks au pouvoir ?",
+   "choix": [
+    "La révolution d'Octobre 1917",
+    "La révolution de 1905",
+    "La révolution de Février 1917",
+    "La révolution de 1825"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0233",
+   "texte": "Quel tsar a été le dernier de Russie ?",
+   "choix": [
+    "Alexandre III",
+    "Pierre le Grand",
+    "Nicolas II",
+    "Alexandre II"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0234",
+   "texte": "Quelle conférence de février 1945 a réuni Roosevelt, Churchill et Staline ?",
+   "choix": [
+    "Potsdam",
+    "Téhéran",
+    "Yalta",
+    "Munich"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0235",
+   "texte": "Quels accords de 1938 ont livré les Sudètes à l'Allemagne ?",
+   "choix": [
+    "Les accords de Munich",
+    "Le pacte germano-soviétique",
+    "Les accords de Locarno",
+    "Le traité de Versailles"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0236",
+   "texte": "Quel pacte de 1939 a lié l'Allemagne nazie et l'URSS ?",
+   "choix": [
+    "Le pacte d'Acier",
+    "Le pacte anti-Komintern",
+    "Le pacte de Varsovie",
+    "Le pacte germano-soviétique"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0237",
+   "texte": "Quel nom de code portait le débarquement en Normandie ?",
+   "choix": [
+    "Dragoon",
+    "Overlord",
+    "Torch",
+    "Barbarossa"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0238",
+   "texte": "Quel nom de code portait l'invasion de l'URSS par l'Allemagne en 1941 ?",
+   "choix": [
+    "Overlord",
+    "Typhon",
+    "Barbarossa",
+    "Citadelle"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0239",
+   "texte": "Quelle bataille de 1942-1943 a marqué le tournant de la guerre à l'Est ?",
+   "choix": [
+    "Koursk",
+    "Leningrad",
+    "Moscou",
+    "Stalingrad"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0240",
+   "texte": "Quel général a libéré Paris en août 1944 avec la 2e DB ?",
+   "choix": [
+    "De Lattre de Tassigny",
+    "Juin",
+    "Koenig",
+    "Leclerc"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0241",
+   "texte": "Quel débarquement allié a eu lieu en Provence en août 1944 ?",
+   "choix": [
+    "L'opération Overlord",
+    "L'opération Dragoon",
+    "L'opération Torch",
+    "L'opération Husky"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0242",
+   "texte": "Quel procès a jugé les dignitaires nazis à partir de 1945 ?",
+   "choix": [
+    "Le procès de Berlin",
+    "Le procès de Nuremberg",
+    "Le procès de Tokyo",
+    "Le procès de Riom"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0243",
+   "texte": "En quelle année a été créée l'ONU ?",
+   "choix": [
+    "1919",
+    "1948",
+    "1945",
+    "1950"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0244",
+   "texte": "Quelle bataille de 1954 a marqué la fin de l'Indochine française ?",
+   "choix": [
+    "Hanoï",
+    "Saïgon",
+    "Diên Biên Phu",
+    "Hué"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0245",
+   "texte": "Quelle crise de 1962 a opposé les États-Unis et l'URSS à propos de missiles ?",
+   "choix": [
+    "La crise de Berlin",
+    "La crise de Suez",
+    "La crise de Corée",
+    "La crise de Cuba"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0246",
+   "texte": "Quel dirigeant soviétique a lancé la perestroïka ?",
+   "choix": [
+    "Leonid Brejnev",
+    "Mikhaïl Gorbatchev",
+    "Boris Eltsine",
+    "Nikita Khrouchtchev"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0247",
+   "texte": "En quelle année l'URSS a-t-elle été dissoute ?",
+   "choix": [
+    "1989",
+    "1991",
+    "1993",
+    "1985"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0248",
+   "texte": "Quel traité de 1992 a créé l'Union européenne ?",
+   "choix": [
+    "Le traité de Rome",
+    "Le traité de Lisbonne",
+    "Le traité de Maastricht",
+    "Le traité d'Amsterdam"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0249",
+   "texte": "En quelle année les pièces et billets en euros ont-ils été mis en circulation ?",
+   "choix": [
+    "2002",
+    "1999",
+    "2000",
+    "2004"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0250",
+   "texte": "Quel génocide a eu lieu au Rwanda en 1994 ?",
+   "choix": [
+    "Le génocide arménien",
+    "Le génocide des Hutu",
+    "Le génocide des Tutsi",
+    "Le génocide cambodgien"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0251",
+   "texte": "Quel régime a ravagé le Cambodge de 1975 à 1979 ?",
+   "choix": [
+    "Le Viêt-minh",
+    "Le Pathet Lao",
+    "Le Kuomintang",
+    "Les Khmers rouges"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0252",
+   "texte": "Quelle dynastie chinoise a construit l'essentiel de la Grande Muraille visible aujourd'hui ?",
+   "choix": [
+    "Les Qin",
+    "Les Han",
+    "Les Tang",
+    "Les Ming"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0253",
+   "texte": "Quel empereur chinois est célèbre pour son armée de terre cuite ?",
+   "choix": [
+    "Kubilai Khan",
+    "Wu Zetian",
+    "Yongle",
+    "Qin Shi Huang"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0254",
+   "texte": "Quel conquérant mongol a fondé le plus grand empire continu de l'histoire ?",
+   "choix": [
+    "Gengis Khan",
+    "Tamerlan",
+    "Attila",
+    "Kubilai Khan"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0255",
+   "texte": "Quel marchand vénitien a raconté son voyage en Chine au XIIIe siècle ?",
+   "choix": [
+    "Ibn Battûta",
+    "Marco Polo",
+    "Christophe Colomb",
+    "Niccolò Machiavel"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0256",
+   "texte": "Quel roi macédonien a conquis un empire jusqu'à l'Indus ?",
+   "choix": [
+    "Alexandre le Grand",
+    "Philippe II",
+    "Darius III",
+    "Ptolémée Ier"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0257",
+   "texte": "Quel général carthaginois a franchi les Alpes avec des éléphants ?",
+   "choix": [
+    "Hamilcar",
+    "Hannibal",
+    "Scipion",
+    "Hasdrubal"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0258",
+   "texte": "Quel empereur romain a fait de Byzance sa capitale, renommée Constantinople ?",
+   "choix": [
+    "Justinien",
+    "Théodose",
+    "Dioclétien",
+    "Constantin"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0259",
+   "texte": "En quelle année l'Empire romain d'Occident a-t-il pris fin ?",
+   "choix": [
+    "410",
+    "395",
+    "800",
+    "476"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0260",
+   "texte": "Quelle reine d'Égypte s'est alliée à Jules César puis à Marc Antoine ?",
+   "choix": [
+    "Néfertiti",
+    "Hatchepsout",
+    "Cléopâtre VII",
+    "Bérénice"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0261",
+   "texte": "Quel savant a déchiffré les hiéroglyphes en 1822 ?",
+   "choix": [
+    "Jean-François Champollion",
+    "Auguste Mariette",
+    "Howard Carter",
+    "Gaston Maspero"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0262",
+   "texte": "Quelle pierre a permis de déchiffrer les hiéroglyphes ?",
+   "choix": [
+    "La pierre de Rosette",
+    "La pierre de Palerme",
+    "La stèle de Mesha",
+    "Le code d'Hammurabi"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0263",
+   "texte": "Quel roi babylonien est connu pour un code de lois gravé sur une stèle ?",
+   "choix": [
+    "Nabuchodonosor II",
+    "Sargon d'Akkad",
+    "Hammurabi",
+    "Gilgamesh"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0264",
+   "texte": "Quelle ville grecque était célèbre pour sa discipline militaire ?",
+   "choix": [
+    "Athènes",
+    "Sparte",
+    "Corinthe",
+    "Thèbes"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0265",
+   "texte": "Quelle bataille de 480 av. J.-C. a vu 300 Spartiates résister aux Perses ?",
+   "choix": [
+    "Marathon",
+    "Salamine",
+    "Les Thermopyles",
+    "Platées"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0266",
+   "texte": "Quel pays possède le plus grand nombre d'habitants en Amérique du Sud ?",
+   "choix": [
+    "La Colombie",
+    "L'Argentine",
+    "Le Brésil",
+    "Le Pérou"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0267",
+   "texte": "Quel est le pays le plus vaste d'Afrique ?",
+   "choix": [
+    "La République démocratique du Congo",
+    "Le Soudan",
+    "L'Algérie",
+    "La Libye"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0268",
+   "texte": "Quel est le plus petit pays d'Afrique continentale ?",
+   "choix": [
+    "Le Rwanda",
+    "La Gambie",
+    "Djibouti",
+    "Le Lesotho"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0269",
+   "texte": "Quel est le lac le plus profond du monde ?",
+   "choix": [
+    "Le lac Tanganyika",
+    "La mer Caspienne",
+    "Le lac Supérieur",
+    "Le lac Baïkal"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0270",
+   "texte": "Quelle est la plus grande étendue d'eau fermée du monde ?",
+   "choix": [
+    "Le lac Supérieur",
+    "Le lac Victoria",
+    "La mer Caspienne",
+    "La mer d'Aral"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0271",
+   "texte": "Quelle mer intérieure d'Asie centrale s'est en grande partie asséchée ?",
+   "choix": [
+    "La mer Caspienne",
+    "La mer Noire",
+    "Le lac Balkhach",
+    "La mer d'Aral"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0272",
+   "texte": "Quelle est la plus grande île du monde (hors continent) ?",
+   "choix": [
+    "La Nouvelle-Guinée",
+    "Le Groenland",
+    "Bornéo",
+    "Madagascar"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0273",
+   "texte": "Quel pays possède le Groenland ?",
+   "choix": [
+    "Le Danemark",
+    "La Norvège",
+    "L'Islande",
+    "Le Canada"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0274",
+   "texte": "Quel est le plus haut sommet d'Amérique du Sud ?",
+   "choix": [
+    "Le Chimborazo",
+    "Le Huascarán",
+    "L'Aconcagua",
+    "L'Illimani"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0275",
+   "texte": "Quel est le plus haut sommet d'Amérique du Nord ?",
+   "choix": [
+    "Le mont Logan",
+    "Le mont Whitney",
+    "Le Denali",
+    "Le Pico de Orizaba"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0276",
+   "texte": "Quel est le plus haut sommet d'Europe, si l'on inclut le Caucase ?",
+   "choix": [
+    "Le mont Blanc",
+    "L'Elbrouz",
+    "Le Kazbek",
+    "Le Mont-Rose"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0277",
+   "texte": "Quelle est la profondeur approximative de la fosse des Mariannes ?",
+   "choix": [
+    "Environ 8 000 m",
+    "Environ 11 000 m",
+    "Environ 5 000 m",
+    "Environ 15 000 m"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0278",
+   "texte": "Quelle est la ville la plus haute capitale du monde (siège du gouvernement) ?",
+   "choix": [
+    "Quito",
+    "Bogota",
+    "Katmandou",
+    "La Paz"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0279",
+   "texte": "Quel pays a la plus longue côte du monde ?",
+   "choix": [
+    "La Russie",
+    "L'Indonésie",
+    "Le Canada",
+    "L'Australie"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0280",
+   "texte": "Combien de pays traverse le Danube ?",
+   "choix": [
+    "Dix",
+    "Six",
+    "Huit",
+    "Douze"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0281",
+   "texte": "Dans quel pays prend sa source le Rhin ?",
+   "choix": [
+    "La Suisse",
+    "L'Allemagne",
+    "L'Autriche",
+    "La France"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0282",
+   "texte": "Quelle ville française est la préfecture de la Corse-du-Sud ?",
+   "choix": [
+    "Bastia",
+    "Porto-Vecchio",
+    "Corte",
+    "Ajaccio"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0283",
+   "texte": "Quelle est la préfecture du département de l'Aveyron ?",
+   "choix": [
+    "Rodez",
+    "Millau",
+    "Villefranche-de-Rouergue",
+    "Aurillac"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0284",
+   "texte": "Quel est le département français le plus étendu ?",
+   "choix": [
+    "La Guyane",
+    "La Gironde",
+    "Les Landes",
+    "La Dordogne"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0285",
+   "texte": "Quel est le département métropolitain le plus étendu ?",
+   "choix": [
+    "La Gironde",
+    "Les Landes",
+    "La Dordogne",
+    "La Côte-d'Or"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0286",
+   "texte": "Quelle ville est la préfecture du Lot ?",
+   "choix": [
+    "Figeac",
+    "Cahors",
+    "Gourdon",
+    "Souillac"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0287",
+   "texte": "Quel fleuve forme la frontière entre la France et l'Allemagne sur une partie de son cours ?",
+   "choix": [
+    "La Moselle",
+    "La Meuse",
+    "Le Rhin",
+    "La Sarre"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0288",
+   "texte": "Quel territoire français du Pacifique a voté trois fois contre l'indépendance (2018, 2020, 2021) ?",
+   "choix": [
+    "La Polynésie française",
+    "Wallis-et-Futuna",
+    "La Nouvelle-Calédonie",
+    "Clipperton"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0289",
+   "texte": "Quelle île française est le département le plus récent, depuis 2011 ?",
+   "choix": [
+    "La Réunion",
+    "La Guadeloupe",
+    "Mayotte",
+    "Saint-Martin"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile",
+   "annee": 2011
+  },
+  {
+   "cle": "histoire-geo-0290",
+   "texte": "Quel cyclone a dévasté Mayotte en décembre 2024 ?",
+   "choix": [
+    "Belal",
+    "Chido",
+    "Freddy",
+    "Batsirai"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2024
+  },
+  {
+   "cle": "histoire-geo-0291",
+   "texte": "Quel pays a rejoint l'OTAN en 2024, après la Finlande en 2023 ?",
+   "choix": [
+    "L'Autriche",
+    "La Suède",
+    "L'Irlande",
+    "La Suisse"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2024
+  },
+  {
+   "cle": "histoire-geo-0292",
+   "texte": "Quel pays a rejoint la zone euro en 2023 ?",
+   "choix": [
+    "La Bulgarie",
+    "La Croatie",
+    "La Roumanie",
+    "La Pologne"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2023
+  },
+  {
+   "cle": "histoire-geo-0293",
+   "texte": "Quel pays a rejoint la zone euro le 1er janvier 2026 ?",
+   "choix": [
+    "La Roumanie",
+    "La Hongrie",
+    "La Tchéquie",
+    "La Bulgarie"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile",
+   "annee": 2026
+  },
+  {
+   "cle": "histoire-geo-0294",
+   "texte": "Quel monarque britannique a été couronné en mai 2023 ?",
+   "choix": [
+    "William V",
+    "Charles III",
+    "George VII",
+    "Édouard IX"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile",
+   "annee": 2023
+  },
+  {
+   "cle": "histoire-geo-0295",
+   "texte": "Quel édit de 313 a accordé la liberté de culte aux chrétiens dans l'Empire romain ?",
+   "choix": [
+    "L'édit de Nantes",
+    "L'édit de Milan",
+    "L'édit de Thessalonique",
+    "L'édit de Caracalla"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0296",
+   "texte": "Quelle dynastie a succédé aux Mérovingiens en 751 ?",
+   "choix": [
+    "Les Capétiens",
+    "Les Valois",
+    "Les Bourbons",
+    "Les Carolingiens"
+   ],
+   "bonne": 3,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0297",
+   "texte": "Quelle dynastie régnait en France lors de la Révolution ?",
+   "choix": [
+    "Les Valois",
+    "Les Bourbons",
+    "Les Capétiens directs",
+    "Les Orléans"
+   ],
+   "bonne": 1,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0298",
+   "texte": "Quel président de la IIIe République a été assassiné à Lyon en 1894 ?",
+   "choix": [
+    "Sadi Carnot",
+    "Félix Faure",
+    "Paul Doumer",
+    "Jules Grévy"
+   ],
+   "bonne": 0,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0299",
+   "texte": "Quel président de la République a été assassiné en 1932 ?",
+   "choix": [
+    "Sadi Carnot",
+    "Gaston Doumergue",
+    "Paul Doumer",
+    "Albert Lebrun"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile"
+  },
+  {
+   "cle": "histoire-geo-0300",
+   "texte": "Quel accord de 2015 sur le climat a été adopté lors de la COP21 ?",
+   "choix": [
+    "Le protocole de Kyoto",
+    "L'accord de Glasgow",
+    "L'accord de Paris",
+    "Le pacte de Copenhague"
+   ],
+   "bonne": 2,
+   "difficulte": "difficile",
+   "annee": 2015
+  }
+ ]
+}

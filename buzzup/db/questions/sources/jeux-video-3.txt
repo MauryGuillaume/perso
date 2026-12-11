@@ -1,0 +1,100 @@
+D|Quel est considéré comme l'un des tout premiers jeux vidéo, créé en 1958 sur un oscilloscope ?|Tennis for Two|Spacewar!|Pong|OXO
+D|Quel jeu de 1962 créé au MIT est l'un des premiers jeux sur ordinateur ?|Spacewar!|Tennis for Two|Adventure|Colossal Cave
+D|Quelle première console de salon commerciale a été lancée en 1972 ?|La Magnavox Odyssey|L'Atari 2600|La Coleco Telstar|La Fairchild Channel F
+D|Quel ingénieur est surnommé « le père du jeu vidéo » pour l'Odyssey ?|Ralph Baer|Nolan Bushnell|Gunpei Yokoi|Al Alcorn
+D|Qui a fondé Atari en 1972 ?|Nolan Bushnell et Ted Dabney|Steve Jobs et Steve Wozniak|Ralph Baer|Gunpei Yokoi
+D|Quel jeu a été enterré en masse dans le désert du Nouveau-Mexique après le krach de 1983 ?|E.T. l'extra-terrestre|Pac-Man|Pong|Pitfall!
+D|Quel jeu d'Atari 2600 contient l'un des premiers « easter eggs » connus ?|Adventure|Pitfall!|Asteroids|Combat
+D|Quel ingénieur de Nintendo a créé la Game Boy ?|Gunpei Yokoi|Shigeru Miyamoto|Satoru Iwata|Masayuki Uemura
+D|Quel président de Nintendo, décédé en 2015, disait « Dans mon esprit, je suis un joueur » ?|Satoru Iwata|Hiroshi Yamauchi|Tatsumi Kimishima|Shuntaro Furukawa
+D|Quel était le nom de code de la Nintendo Wii ?|Revolution|Dolphin|Project Reality|NX
+D|Quel était le nom de code de la Nintendo Switch ?|NX|Revolution|Dolphin|Project Café
+D|Quel était le nom de code de la Nintendo 64 ?|Project Reality|Dolphin|Revolution|Ultra Famicom
+D|Quel accessoire de la Nintendo 64 faisait vibrer la manette ?|Le Rumble Pak|Le Transfer Pak|L'Expansion Pak|Le Controller Pak
+D|Quelle console de Nintendo de 1995 affichait des graphismes rouges en 3D et a été un échec ?|Le Virtual Boy|La Game Boy Color|La Nintendo 64DD|Le Pokémon Mini
+D|Quel jeu Nintendo 64 de 1997 a popularisé le FPS sur console ?|GoldenEye 007|Perfect Dark|Turok|Quake 64
+D|Quel est le nom du compositeur des musiques de « Super Mario Bros. » et « Zelda » ?|Kōji Kondō|Nobuo Uematsu|Yōko Shimomura|Koichi Sugiyama
+D|Quel compositeur a signé la musique de la plupart des « Final Fantasy » classiques ?|Nobuo Uematsu|Kōji Kondō|Yasunori Mitsuda|Akira Yamaoka
+D|Quel compositeur a créé la musique de « Minecraft » ?|C418|Toby Fox|Lena Raine|Darren Korb
+D|Quel créateur a conçu presque seul le jeu « Undertale » ?|Toby Fox|Eric Barone|Markus Persson|Jonathan Blow
+D|Quel développeur a créé seul « Stardew Valley » ?|Eric Barone (ConcernedApe)|Toby Fox|Lucas Pope|Derek Yu
+D|Qui a créé « Minecraft » ?|Markus « Notch » Persson|Jens Bergensten|Phil Spencer|Gabe Newell
+D|Quel est le nom de l'ancien PDG de Valve, souvent appelé Gaben ?|Gabe Newell|Mike Harrington|Doug Lombardi|Erik Johnson
+D|Quel est le nom du célèbre bug de « Pac-Man » au niveau 256 ?|Le kill screen (écran coupé en deux)|Le Minus World|Le MissingNo|La World 9
+D|Quel Pokémon glitch célèbre apparaît dans « Pokémon Rouge et Bleu » ?|MissingNo.|Glitchmon|Bugmon|Mew bis
+D|Quel Pokémon était caché dans les cartouches de la première génération ?|Mew|Mewtwo|Celebi|Ditto
+D|Quel est le numéro de Pikachu dans le Pokédex national ?|25|1|150|52
+D|Quel était le nom original japonais de « Pokémon » ?|Pocket Monsters|Capsule Monsters|Poké Monsters|Monster Ball
+D|Quel studio développe les jeux Pokémon principaux ?|Game Freak|Creatures Inc.|HAL Laboratory|Intelligent Systems
+D|Quel studio de Nintendo a créé Kirby et « Super Smash Bros. » ?|HAL Laboratory|Retro Studios|Game Freak|Monolith Soft
+D|Quel concepteur a créé Kirby et dirigé « Super Smash Bros. » ?|Masahiro Sakurai|Shigeru Miyamoto|Eiji Aonuma|Koichi Hayashida
+D|Quel studio texan a créé « Metroid Prime » ?|Retro Studios|Bungie|Rare|Naughty Dog
+D|Quel studio britannique a créé « GoldenEye 007 » et « Banjo-Kazooie » ?|Rare|Rocksteady|Codemasters|Psygnosis
+D|Quel studio a créé « Halo » avant de le céder à 343 Industries ?|Bungie|Rare|Valve|Epic Games
+D|Quel studio écossais a créé la série « GTA » ?|Rockstar North (ex-DMA Design)|Rockstar Leeds|Rockstar San Diego|Codemasters
+D|Dans quelle ville écossaise est installé Rockstar North ?|Édimbourg|Glasgow|Dundee|Aberdeen
+D|Dans quelle ville fictive inspirée de Miami se déroule « GTA : Vice City » ?|Vice City|Liberty City|San Andreas|Los Santos
+D|Dans quel jeu de Rockstar le joueur incarne-t-il CJ ?|GTA : San Andreas|GTA IV|GTA : Vice City|GTA III
+D|Quel est le nom du protagoniste de « GTA IV » ?|Niko Bellic|Tommy Vercetti|Claude|Michael De Santa
+D|Combien de personnages jouables principaux compte « GTA V » ?|Trois|Deux|Un|Quatre
+D|Quel jeu a été en 2013 le produit culturel le plus rapide à atteindre un milliard de dollars de ventes ?|GTA V|Call of Duty : Ghosts|Minecraft|FIFA 14
+D|Quel studio de Montpellier a créé « Rayman » ?|Ubisoft Montpellier|Ubisoft Annecy|Ubisoft Paris|Ubisoft Bordeaux
+D|Quel créateur français a imaginé Rayman ?|Michel Ancel|Frédérick Raynal|Éric Chahi|Paul Cuisset
+D|Quel jeu français de 1992 de Frédérick Raynal a été cité comme pionnier de la 3D ?|Alone in the Dark|Little Big Adventure|Flashback|Another World
+D|Quel jeu de Paul Cuisset (1992) suit Conrad B. Hart ?|Flashback|Another World|Fade to Black|Heart of Darkness
+D|Quel studio français a créé « Dishonored » ?|Arkane Studios|Quantic Dream|Dontnod|Cyanide
+D|Quel studio bordelais a créé « Dead Cells » ?|Motion Twin|Dontnod|Sandfall Interactive|Spiders
+D|Quel jeu français de 2022 met en scène un chat errant dans une ville peuplée de robots ?|Stray|Little Kitty, Big City|Cat Quest|Neko Atsume||2022
+D|Quel studio montpelliérain a créé « Stray » ?|BlueTwelve Studio|Sandfall Interactive|Ubisoft Montpellier|Kylotonn||2022
+D|Quel studio suédois a créé « Mirror's Edge » et « Battlefield » ?|DICE|Avalanche Studios|Massive Entertainment|Starbreeze
+D|Quel jeu de Michel Ancel suit la journaliste Jade ?|Beyond Good & Evil|Rayman 2|King Kong|Prince of Persia
+D|Quel acteur danois incarne Cliff dans « Death Stranding » ?|Mads Mikkelsen|Lars Mikkelsen|Nikolaj Coster-Waldau|Ulrich Thomsen
+D|Quel jeu de 2019 d'un studio indépendant fait revivre une boucle temporelle de 22 minutes dans un système solaire ?|Outer Wilds|The Outer Worlds|No Man's Sky|Returnal
+D|Quel jeu de Lucas Pope fait contrôler des passeports à une frontière ?|Papers, Please|Return of the Obra Dinn|This War of Mine|Beholder
+D|Quel jeu de Jonathan Blow joue avec le temps dans un monde de plates-formes ?|Braid|Limbo|Fez|Super Meat Boy
+D|Quel jeu de 2010 en noir et blanc fait traverser une forêt sombre à un garçon ?|Limbo|Inside|Braid|Little Nightmares
+D|Quel streamer espagnol organise « La Velada del Año », record d'audience sur Twitch ?|Ibai|xQc|Ninja|Kai Cenat||2025
+D|Quel événement caritatif de streamers français a dépassé 10 millions d'euros de dons en 2022 ?|Le ZEvent|Le Speedons|Le GP Explorer|Le Popcorn||2022
+D|Quel est le nom du marathon caritatif de speedrun le plus célèbre ?|Games Done Quick|Speedons|ZEvent|Desert Bus
+D|Comment appelle-t-on le fait de finir un jeu le plus vite possible ?|Le speedrun|Le grinding|Le farming|Le rush
+D|Que désigne le « grinding » dans un jeu ?|Répéter des actions pour progresser|Finir un jeu très vite|Tricher|Jouer sans mourir
+D|Que désigne un « roguelike » ?|Un jeu à mort permanente et niveaux générés aléatoirement|Un jeu de course|Un jeu de cartes|Un jeu de tir à la première personne
+D|Quel jeu de 1980 a donné son nom au genre « roguelike » ?|Rogue|NetHack|Hack|Moria
+D|Que désigne un « metroidvania » ?|Un jeu d'exploration en 2D aux zones débloquées par des capacités|Un jeu de vampires|Un jeu de tir spatial|Un jeu de rythme
+D|Quel jeu a donné, avec « Metroid », son nom au genre metroidvania ?|Castlevania|Contra|Mega Man|Ninja Gaiden
+D|Que signifie « NPC » en anglais ?|Non-Player Character|New Player Content|Network Play Console|Next Power Charge
+D|Quel est le code de triche le plus célèbre de Konami ?|Haut, haut, bas, bas, gauche, droite, gauche, droite, B, A|A, B, A, B, haut, bas|Start, Select, A, B|Bas, bas, haut, haut, A, B
+D|Quelle organisation attribue les classifications d'âge des jeux vidéo en Europe ?|PEGI|ESRB|CERO|USK
+D|Quel âge minimum indique un logo PEGI rouge marqué 18 ?|18 ans|16 ans|12 ans|21 ans
+D|Combien d'exemplaires de « Minecraft » ont été vendus environ ?|Plus de 300 millions|Environ 100 millions|Environ 50 millions|Plus d'un milliard||2025
+D|Quelle est la console de salon la plus vendue de Nintendo ?|La Nintendo Switch|La Wii|La NES|La Super Nintendo||2025
+D|Combien de Nintendo Switch 2 ont été vendues lors de ses quatre premiers jours, un record ?|Plus de 3,5 millions|Environ 1 million|Environ 500 000|Plus de 10 millions||2025
+D|Quel est le prix de lancement de la Nintendo Switch 2 en France (sans jeu) ?|469,99 €|399,99 €|299,99 €|549,99 €||2025
+D|Quel jeu culte de Nintendo sur Super Nintendo met en scène le jeune Ness ?|EarthBound|Mother 3|Star Fox|F-Zero
+D|Quel jeu de la série « Mother » n'est jamais sorti officiellement hors du Japon ?|Mother 3|EarthBound|Mother 1|EarthBound Beginnings
+D|Quel vaisseau pilote Fox McCloud ?|L'Arwing|Le Wolfen|Le Blue Falcon|Le Great Fox
+D|Quel pilote de F-Zero conduit le Blue Falcon ?|Captain Falcon|Fox McCloud|Samurai Goroh|Pico
+D|Quelle est la célèbre réplique d'un PNJ de « Zelda » (1986) donnant l'épée ?|« It's dangerous to go alone! Take this. »|« The cake is a lie »|« All your base are belong to us »|« Do a barrel roll! »
+D|De quel jeu vient la phrase « All your base are belong to us » ?|Zero Wing|Contra|R-Type|Gradius
+D|Quel personnage de « Star Fox 64 » dit « Do a barrel roll! » ?|Peppy Hare|Fox McCloud|Falco Lombardi|Slippy Toad
+D|Quel jeu culte des années 2000 propose de tuer des ennemis avec un pistolet à gravité ?|Half-Life 2|Doom 3|Portal|BioShock
+D|Quel jeu de 2004 de Valve a introduit la plateforme Steam comme obligatoire ?|Half-Life 2|Counter-Strike : Source|Portal|Team Fortress 2
+D|Quelle célèbre réplique de « BioShock » sert de phrase-clé de contrôle mental ?|« Would you kindly »|« War never changes »|« The right man in the wrong place »|« Stay a while and listen »
+D|Quelle phrase ouvre chaque jeu « Fallout » ?|« War. War never changes. »|« Would you kindly »|« Wake up, Mr. Freeman »|« Hey, you. You're finally awake. »
+D|Quel jeu commence par « Hey, you. You're finally awake. » ?|Skyrim|Oblivion|Fallout 3|Dragon Age
+D|Quel jeu a introduit le personnage d'Agent 47 ?|Hitman|Splinter Cell|Metal Gear Solid|Max Payne
+D|Quel studio danois a créé « Hitman » ?|IO Interactive|Remedy|Playdead|Avalanche
+D|Quel studio finlandais a créé « Max Payne » et « Alan Wake » ?|Remedy Entertainment|Housemarque|Rovio|Supercell
+D|Quel studio finlandais a créé « Angry Birds » ?|Rovio|Supercell|Remedy|Housemarque
+D|Quel jeu de 2018 de Rockstar a coûté plusieurs centaines de millions de dollars et suit la bande de Dutch ?|Red Dead Redemption 2|GTA V|L.A. Noire|Max Payne 3||2018
+D|Quel créateur de jeux est surnommé « PlayerUnknown » ?|Brendan Greene|Vince Zampella|Cliff Bleszinski|John Romero
+D|Quel cofondateur d'id Software est associé à « Doom » et « Quake » ?|John Carmack|Gabe Newell|Sid Meier|Will Wright
+D|Quel créateur a imaginé « SimCity » et « Les Sims » ?|Will Wright|Sid Meier|Peter Molyneux|Richard Garriott
+D|Quel créateur a donné son nom à la série « Civilization » ?|Sid Meier|Will Wright|Peter Molyneux|Brian Reynolds
+D|Quel est le nom de Ganon sous sa forme humaine dans « Zelda » ?|Ganondorf|Vaati|Zant|Demise
+D|Quel jeu de 1993 de LucasArts envoie trois héros à travers le temps grâce à des Chron-o-Johns ?|Day of the Tentacle|Monkey Island 2|Sam & Max|Full Throttle
+D|Quel pirate maladroit est le héros de « The Secret of Monkey Island » ?|Guybrush Threepwood|LeChuck|Elaine Marley|Stan
+D|Quel jeu de rôle de 1997 sur PC suit la quête du Vault Dweller ?|Fallout|Diablo|Baldur's Gate|Ultima Online
+D|Quel jeu de Blizzard de 1996 fait descendre sous la cathédrale de Tristram ?|Diablo|Warcraft II|StarCraft|Hexen
+D|Quel jeu de rythme de Harmonix utilisait une batterie, une guitare et un micro en groupe ?|Rock Band|Guitar Hero|SingStar|Donkey Konga
+D|Quel est le nom de la ville flottante de « BioShock Infinite » ?|Columbia|Rapture|Elysium|Laputa

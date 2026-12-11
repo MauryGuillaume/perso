@@ -1,0 +1,100 @@
+F|En quelle année a eu lieu la prise de la Bastille ?|1789|1792|1776|1815
+F|Quel jour est la fête nationale française ?|Le 14 juillet|Le 11 novembre|Le 8 mai|Le 1er mai
+F|Quel roi de France a été guillotiné en 1793 ?|Louis XVI|Louis XIV|Louis XV|Charles X
+F|Quelle reine, épouse de Louis XVI, a été guillotinée ?|Marie-Antoinette|Catherine de Médicis|Anne d'Autriche|Joséphine
+F|Quel roi de France était surnommé le Roi-Soleil ?|Louis XIV|Louis XIII|Henri IV|François Ier
+F|Quel château Louis XIV a-t-il fait agrandir pour y installer la cour ?|Versailles|Chambord|Fontainebleau|Le Louvre
+F|Quel empereur français a perdu la bataille de Waterloo ?|Napoléon Ier|Napoléon III|Charlemagne|Louis XVIII
+F|Sur quelle île Napoléon est-il mort en exil ?|Sainte-Hélène|L'île d'Elbe|La Corse|La Réunion
+F|Sur quelle île est né Napoléon Bonaparte ?|La Corse|La Sardaigne|L'île d'Elbe|Sainte-Hélène
+F|Quelle héroïne française a libéré Orléans en 1429 ?|Jeanne d'Arc|Aliénor d'Aquitaine|Catherine de Médicis|Marie Curie
+F|Dans quelle ville Jeanne d'Arc a-t-elle été brûlée ?|Rouen|Orléans|Reims|Paris
+F|Quel empereur a été couronné en l'an 800 ?|Charlemagne|Clovis|Napoléon|Jules César
+F|Quel chef gaulois a affronté Jules César à Alésia ?|Vercingétorix|Astérix|Brennus|Ambiorix
+F|Quel général romain a conquis la Gaule ?|Jules César|Auguste|Néron|Hannibal
+F|Quel peuple a construit les pyramides de Gizeh ?|Les Égyptiens|Les Romains|Les Grecs|Les Mayas
+F|Comment appelle-t-on les rois de l'Égypte antique ?|Les pharaons|Les tsars|Les sultans|Les shoguns
+F|Quel jeune pharaon est célèbre pour son tombeau découvert intact en 1922 ?|Toutânkhamon|Ramsès II|Khéops|Akhenaton
+F|Quel monument romain servait aux combats de gladiateurs à Rome ?|Le Colisée|Le Panthéon|Le Forum|Le Circus Maximus
+F|Quelle ville romaine a été ensevelie par le Vésuve en 79 ?|Pompéi|Ostie|Paestum|Ravenne
+F|Quel navigateur a atteint l'Amérique en 1492 ?|Christophe Colomb|Vasco de Gama|Magellan|Amerigo Vespucci
+F|Quels guerriers scandinaves naviguaient sur des drakkars ?|Les Vikings|Les Normands de Sicile|Les Celtes|Les Saxons
+F|En quelle année a commencé la Première Guerre mondiale ?|1914|1912|1918|1939
+F|En quelle année s'est terminée la Seconde Guerre mondiale ?|1945|1944|1946|1949
+F|Que commémore-t-on le 11 novembre en France ?|L'armistice de 1918|La victoire de 1945|La prise de la Bastille|La Libération de Paris
+F|Que commémore-t-on le 8 mai en France ?|La victoire de 1945|L'armistice de 1918|Le débarquement|La fête du Travail
+F|Sur quelles plages a eu lieu le débarquement allié du 6 juin 1944 ?|En Normandie|En Bretagne|En Provence|Dans le Nord
+F|Quel général a lancé l'appel du 18 juin 1940 ?|Charles de Gaulle|Philippe Pétain|Jean Moulin|Leclerc
+F|En quelle année est tombé le mur de Berlin ?|1989|1991|1985|1979
+F|Quel pays a envoyé le premier homme dans l'espace ?|L'URSS|Les États-Unis|La Chine|La France
+F|Qui a été le premier homme dans l'espace ?|Youri Gagarine|Neil Armstrong|Buzz Aldrin|Alexeï Leonov
+F|Qui a été le premier homme à marcher sur la Lune ?|Neil Armstrong|Buzz Aldrin|Youri Gagarine|Michael Collins
+F|Quel président américain a été assassiné à Dallas en 1963 ?|John F. Kennedy|Abraham Lincoln|Richard Nixon|Ronald Reagan
+F|Quel pasteur américain a prononcé le discours « I have a dream » ?|Martin Luther King|Malcolm X|Barack Obama|Rosa Parks
+F|Quel homme est devenu le premier président noir d'Afrique du Sud en 1994 ?|Nelson Mandela|Desmond Tutu|Thabo Mbeki|Jacob Zuma
+F|Qui a été le premier président noir des États-Unis ?|Barack Obama|Joe Biden|Colin Powell|Kamala Harris
+F|Qui est président des États-Unis depuis janvier 2025 ?|Donald Trump|Joe Biden|Kamala Harris|Barack Obama||2025
+F|Qui est président de la République française en 2026 ?|Emmanuel Macron|François Hollande|Nicolas Sarkozy|Édouard Philippe||2026
+F|Quel président a créé la Ve République en 1958 ?|Charles de Gaulle|Georges Pompidou|Vincent Auriol|René Coty
+F|Quelle monnaie a remplacé le franc en France en 2002 ?|L'euro|Le dollar|L'écu|Le mark
+F|Quel est le plus long fleuve du monde (selon la plupart des mesures) ?|Le Nil|L'Amazone|Le Mississippi|Le Yangtsé
+F|Sur quel continent se trouve l'Égypte ?|L'Afrique|L'Asie|L'Europe|Le Moyen-Orient
+F|Quel océan borde la côte ouest de la France ?|L'océan Atlantique|L'océan Indien|L'océan Pacifique|L'océan Arctique
+F|Quelle mer borde le sud de la France ?|La Méditerranée|La Manche|La mer du Nord|La mer Noire
+F|Quelle mer sépare la France de l'Angleterre ?|La Manche|La mer du Nord|La Baltique|La mer d'Irlande
+F|Quel tunnel relie la France à l'Angleterre ?|Le tunnel sous la Manche|Le tunnel du Mont-Blanc|Le tunnel du Fréjus|Le tunnel de l'Atlantique
+F|Quelle est la plus haute montagne de France ?|Le mont Blanc|Le Vignemale|La Meije|Le mont Ventoux
+F|Quelle chaîne de montagnes sépare la France de l'Espagne ?|Les Pyrénées|Les Alpes|Le Jura|Les Vosges
+F|Quel fleuve traverse Paris ?|La Seine|La Loire|Le Rhône|La Garonne
+F|Quel fleuve traverse Lyon avec la Saône ?|Le Rhône|La Seine|La Loire|La Garonne
+F|Quel fleuve traverse Bordeaux ?|La Garonne|La Dordogne|La Loire|Le Lot
+F|Quelle est la deuxième ville de France par la population ?|Marseille|Lyon|Toulouse|Nice
+F|Combien de régions compte la France métropolitaine depuis 2016 ?|13|22|18|12
+F|Dans quelle région se trouve le Mont-Saint-Michel ?|La Normandie|La Bretagne|Les Pays de la Loire|Les Hauts-de-France
+F|Quelle île française de Méditerranée est surnommée « l'île de Beauté » ?|La Corse|La Réunion|Porquerolles|Belle-Île
+F|Dans quel océan se trouve l'île de La Réunion ?|L'océan Indien|L'océan Atlantique|L'océan Pacifique|La mer des Caraïbes
+F|Quelle île française se trouve dans les Antilles ?|La Martinique|La Réunion|Mayotte|Tahiti
+F|Dans quel océan se trouve Tahiti ?|L'océan Pacifique|L'océan Indien|L'océan Atlantique|La mer des Caraïbes
+F|Sur quel continent se trouve la Guyane française ?|L'Amérique du Sud|L'Afrique|L'Amérique du Nord|L'Océanie
+F|Quel fleuve traverse Vienne, Budapest et Belgrade ?|Le Danube|Le Rhin|L'Elbe|La Vistule
+F|Quel continent est presque entièrement recouvert de glace ?|L'Antarctique|L'Océanie|L'Europe|L'Asie
+F|Quel pays a la plus grande population du monde en 2026 ?|L'Inde|La Chine|Les États-Unis|L'Indonésie||2026
+F|Quel pays est surnommé « le pays du Soleil-Levant » ?|Le Japon|La Chine|La Corée du Sud|La Thaïlande
+F|Dans quel pays se trouve la Grande Muraille ?|La Chine|Le Japon|La Mongolie|L'Inde
+F|Dans quel pays se trouve le Taj Mahal ?|L'Inde|Le Pakistan|L'Iran|Le Népal
+F|Dans quel pays se trouve le Machu Picchu ?|Le Pérou|La Bolivie|Le Mexique|Le Chili
+F|Dans quel pays se trouve la ville de Venise ?|L'Italie|La Croatie|La Grèce|L'Espagne
+F|Dans quelle ville se trouve la statue de la Liberté ?|New York|Washington|Boston|Philadelphie
+F|Dans quelle ville se trouve Big Ben ?|Londres|Édimbourg|Dublin|Manchester
+F|Dans quelle ville se trouve le Colisée ?|Rome|Athènes|Naples|Milan
+F|Dans quelle ville se trouve l'Acropole ?|Athènes|Rome|Istanbul|Sparte
+F|Dans quelle ville se trouve la Sagrada Família ?|Barcelone|Madrid|Séville|Valence
+F|Dans quelle ville se trouve la porte de Brandebourg ?|Berlin|Munich|Vienne|Hambourg
+F|Quel canal relie la mer Méditerranée à la mer Rouge ?|Le canal de Suez|Le canal de Panama|Le canal de Corinthe|Le canal du Midi
+F|Quel canal relie l'Atlantique au Pacifique en Amérique centrale ?|Le canal de Panama|Le canal de Suez|Le canal de Kiel|Le canal du Nicaragua
+F|Quelle est la plus grande forêt tropicale du monde ?|L'Amazonie|Le bassin du Congo|Bornéo|La forêt de Sumatra
+F|Quel pays est le plus grand d'Amérique du Sud ?|Le Brésil|L'Argentine|Le Pérou|La Colombie
+F|Quel pays est composé de deux îles principales, Nord et Sud ?|La Nouvelle-Zélande|Le Japon|Les Philippines|L'Islande
+F|Quel animal symbolise l'Australie et porte ses petits dans une poche ?|Le kangourou|Le koala|L'ornithorynque|Le wombat
+F|Quel est le plus haut sommet d'Afrique ?|Le Kilimandjaro|Le mont Kenya|Le mont Cameroun|Le Toubkal
+F|Quel pays européen a pour capitale Amsterdam ?|Les Pays-Bas|La Belgique|Le Danemark|La Suède
+F|Quel pays a pour drapeau une feuille d'érable rouge ?|Le Canada|La Suisse|Le Japon|L'Autriche
+F|Quelles sont les couleurs du drapeau français, de la hampe vers l'extérieur ?|Bleu, blanc, rouge|Rouge, blanc, bleu|Blanc, bleu, rouge|Bleu, rouge, blanc
+F|Quel pays a un drapeau blanc avec un disque rouge au centre ?|Le Japon|La Corée du Sud|Le Bangladesh|La Suisse
+F|Quel est l'hymne national de la France ?|La Marseillaise|Le Chant des partisans|L'Internationale|Le Chant du départ
+F|Quelle est la devise de la République française ?|Liberté, Égalité, Fraternité|Travail, Famille, Patrie|Unité, Progrès, Justice|Paix, Justice, Liberté
+F|Quel symbole féminin représente la République française ?|Marianne|Jeanne|Gabrielle|Louise
+F|Dans quelle ville siège le Parlement européen (siège officiel) ?|Strasbourg|Bruxelles|Luxembourg|Genève
+F|Combien de pays compte l'Union européenne en 2026 ?|27|28|25|30||2026
+F|Quel pays a quitté l'Union européenne en 2020 ?|Le Royaume-Uni|La Suisse|La Norvège|La Grèce||2020
+F|Dans quelle ville se trouve le siège de l'ONU ?|New York|Genève|Paris|Washington
+F|Quelle muraille construite par les Romains traversait le nord de l'Angleterre ?|Le mur d'Hadrien|Le mur d'Antonin|Le limes du Rhin|Le mur de Constantin
+F|Quel peuple précolombien a fondé Tenochtitlan, l'actuelle Mexico ?|Les Aztèques|Les Incas|Les Mayas|Les Olmèques
+F|Quel peuple a bâti l'empire dont la capitale était Cuzco ?|Les Incas|Les Aztèques|Les Mayas|Les Toltèques
+F|Quelle période historique commence avec l'invention de l'écriture ?|L'Antiquité|La Préhistoire|Le Moyen Âge|L'époque moderne
+F|Quelle grotte française est célèbre pour ses peintures préhistoriques découvertes en 1940 ?|Lascaux|Chauvet|Niaux|Cosquer
+F|Quel bateau a coulé lors de son premier voyage en 1912 ?|Le Titanic|Le Lusitania|Le Normandie|Le Britannic
+F|Quel savant français a mis au point le vaccin contre la rage ?|Louis Pasteur|Marie Curie|Claude Bernard|Robert Koch
+F|Quelle scientifique a reçu deux prix Nobel, en physique et en chimie ?|Marie Curie|Irène Joliot-Curie|Rosalind Franklin|Lise Meitner
+F|Quel roi de France a été surnommé « le bon roi » et assassiné par Ravaillac en 1610 ?|Henri IV|Henri III|Louis XIII|François Ier
+F|Quel roi de France a fait construire le château de Chambord ?|François Ier|Louis XIV|Henri II|Charles VIII

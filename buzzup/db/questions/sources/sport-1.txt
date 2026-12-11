@@ -1,0 +1,100 @@
+F|Quel pays a remporté le plus de Coupes du monde de football ?|Le Brésil|L'Allemagne|L'Italie|L'Argentine
+F|Combien de joueurs compte une équipe de basket sur le terrain ?|5|6|7|4
+F|Quelle forme a un ballon de rugby ?|Ovale|Ronde|Carrée|Triangulaire
+F|Dans quel sport fait-on un « smash » au-dessus d'un grand filet, en équipe de six ?|Le volley-ball|Le tennis|Le badminton|Le handball
+F|Combien de joueurs compte une équipe de handball sur le terrain, gardien compris ?|7|6|8|5
+F|Dans quel sport utilise-t-on un volant ?|Le badminton|Le tennis|Le squash|Le ping-pong
+F|Dans quel sport marque-t-on un essai ?|Le rugby|Le football|Le handball|Le basket
+F|Dans quel sport peut-on réussir un « strike » en renversant toutes les quilles ?|Le bowling|Le golf|Le billard|La pétanque
+F|Dans quel sport parle-t-on de « birdie » et de « par » ?|Le golf|Le tennis|Le cricket|Le baseball
+F|Dans quel sport le cochonnet est-il la cible ?|La pétanque|Le curling|Le bowling|Le croquet
+F|Quelle course cycliste se termine traditionnellement sur les Champs-Élysées ?|Le Tour de France|Paris-Roubaix|Le Giro|Paris-Nice
+F|Quelle couleur de maillot porte le leader du Tour de France ?|Jaune|Vert|Rose|À pois
+F|Que récompense le maillot à pois du Tour de France ?|Le meilleur grimpeur|Le meilleur sprinteur|Le meilleur jeune|Le plus combatif
+F|Quel tournoi de tennis du Grand Chelem se joue sur terre battue à Paris ?|Roland-Garros|Wimbledon|L'US Open|L'Open d'Australie
+F|Sur quelle surface se joue le tournoi de Wimbledon ?|Le gazon|La terre battue|Le dur|La moquette
+F|Quel joueur espagnol a remporté Roland-Garros 14 fois ?|Rafael Nadal|Carlos Alcaraz|David Ferrer|Carlos Moyá
+F|Tous les combien d'années ont lieu les Jeux olympiques d'été ?|Quatre ans|Deux ans|Trois ans|Cinq ans
+F|Combien d'anneaux figurent sur le drapeau olympique ?|Cinq|Quatre|Six|Sept
+F|Quelle ville a accueilli les Jeux olympiques d'été 2024 ?|Paris|Los Angeles|Tokyo|Londres||2024
+F|Quelle ville accueillera les Jeux olympiques d'été 2028 ?|Los Angeles|Brisbane|Paris|Madrid||2028
+F|Quel pays a remporté la Coupe du monde de football 2018 ?|La France|La Croatie|La Belgique|L'Allemagne||2018
+F|Quel pays a remporté la Coupe du monde de football 2022 ?|L'Argentine|La France|Le Brésil|Le Maroc||2022
+F|Quel joueur argentin a soulevé la Coupe du monde 2022 en tant que capitaine ?|Lionel Messi|Ángel Di María|Emiliano Martínez|Lautaro Martínez||2022
+F|Quel joueur portugais est surnommé « CR7 » ?|Cristiano Ronaldo|Ricardo Quaresma|Bruno Fernandes|Rafael Leão
+F|Quel attaquant français a marqué un triplé en finale de la Coupe du monde 2022 ?|Kylian Mbappé|Olivier Giroud|Antoine Griezmann|Karim Benzema||2022
+F|Quel est le surnom de l'équipe de France de football ?|Les Bleus|Les Coqs|Les Tricolores bleus|Les Gaulois
+F|Quel est le surnom de l'équipe de France de rugby ?|Le XV de France|Les Bleus du ballon|Les Coqs ovales|La Tricolore
+F|Quel animal est l'emblème des équipes de France ?|Le coq|L'aigle|Le lion|Le loup
+F|Quel club de football joue au Parc des Princes ?|Le Paris Saint-Germain|Le Paris FC|Le Racing Club de France|Le Red Star
+F|Quel club de football joue au stade Vélodrome ?|L'Olympique de Marseille|L'OGC Nice|Montpellier|Le Stade Rennais
+F|Quel est le plus grand stade de France ?|Le Stade de France|Le Vélodrome|Le Parc OL|Le Parc des Princes
+F|Dans quel sport s'illustre Teddy Riner ?|Le judo|La lutte|Le karaté|La boxe
+F|Dans quel sport s'illustre Léon Marchand ?|La natation|L'athlétisme|Le cyclisme|L'escrime||2024
+F|Combien de médailles d'or Léon Marchand a-t-il remportées aux JO de Paris 2024 ?|Quatre|Deux|Trois|Cinq||2024
+F|Dans quel sport s'illustre Victor Wembanyama ?|Le basket|Le volley|Le handball|Le tennis
+F|Dans quel championnat joue Victor Wembanyama ?|La NBA|L'Euroligue|La Betclic Élite|La NFL
+F|Dans quel sport s'illustre Antoine Dupont ?|Le rugby|Le football|Le handball|Le judo
+F|Dans quelle discipline Antoine Dupont a-t-il été champion olympique en 2024 ?|Le rugby à 7|Le rugby à XV|Le rugby à XIII|Le beach rugby||2024
+F|Quel sprinteur jamaïcain détient le record du monde du 100 mètres ?|Usain Bolt|Yohan Blake|Asafa Powell|Tyson Gay
+F|Quel est le record du monde du 100 mètres masculin d'Usain Bolt ?|9,58 secondes|9,69 secondes|9,72 secondes|9,49 secondes
+F|Quelle course d'endurance mesure 42,195 km ?|Le marathon|Le semi-marathon|Le trail|Le 10 000 mètres
+F|Dans quel sport utilise-t-on une crosse et un palet sur la glace ?|Le hockey sur glace|Le curling|Le patinage|Le bandy
+F|Dans quel sport fait-on glisser des pierres en balayant la glace ?|Le curling|Le hockey|Le bobsleigh|La luge
+F|Quel sport pratique-t-on sur une vague avec une planche ?|Le surf|Le ski nautique|Le wakeboard|Le kitesurf
+F|Quel sport combine natation, vélo et course à pied ?|Le triathlon|Le pentathlon|Le biathlon|Le décathlon
+F|Quel sport d'hiver combine ski de fond et tir à la carabine ?|Le biathlon|Le combiné nordique|Le saut à ski|Le skicross
+F|Quel biathlète français a remporté sept gros globes de cristal d'affilée ?|Martin Fourcade|Quentin Fillon Maillet|Simon Fourcade|Émilien Jacquelin
+F|Quelle région accueillera les Jeux olympiques d'hiver 2030 ?|Les Alpes françaises|Les Pyrénées|Le Jura|Les Vosges||2030
+F|Quelle ville a accueilli les Jeux olympiques d'hiver 2026 ?|Milan et Cortina d'Ampezzo|Turin|Pékin|Sapporo||2026
+F|Combien de sets faut-il gagner pour remporter un match masculin de Grand Chelem au tennis ?|Trois|Deux|Quatre|Cinq
+F|Comment appelle-t-on un score de 40-40 au tennis ?|Égalité|Avantage|Jeu blanc|Break
+F|Quel sport pratique-t-on à Roland-Garros ?|Le tennis|Le badminton|Le squash|Le padel
+F|Quel sport de raquette se joue sur un court entouré de vitres, très à la mode ?|Le padel|Le squash|Le badminton|Le pickleball
+F|Quelle couleur de ceinture porte un judoka confirmé, de niveau maître ?|Noire|Marron|Verte|Bleue
+F|De quel pays est originaire le judo ?|Le Japon|La Chine|La Corée|La Thaïlande
+F|De quel pays est originaire le taekwondo ?|La Corée du Sud|Le Japon|La Chine|Le Vietnam
+F|Quel sport pratique-t-on dans un octogone à l'UFC ?|Le MMA|La boxe anglaise|Le catch|Le sumo
+F|Dans quel sport les lutteurs japonais s'affrontent-ils dans un cercle appelé dohyō ?|Le sumo|Le judo|Le kendo|Le karaté
+F|Dans quel sport utilise-t-on un fleuret, une épée ou un sabre ?|L'escrime|Le kendo|Le tir|Le pentathlon
+F|Quel est le nom de la course automobile des 24 heures en France ?|Les 24 Heures du Mans|Les 24 Heures de Spa|Les 24 Heures de Daytona|Les 24 Heures de Paris
+F|Quel pilote britannique a remporté sept titres de champion du monde de F1 ?|Lewis Hamilton|Jenson Button|Nigel Mansell|Damon Hill
+F|Quel pilote allemand a remporté sept titres de champion du monde de F1 ?|Michael Schumacher|Sebastian Vettel|Nico Rosberg|Ralf Schumacher
+F|Pour quelle écurie Lewis Hamilton court-il depuis 2025 ?|Ferrari|Mercedes|McLaren|Red Bull||2025
+F|Quel pilote néerlandais a été champion du monde de F1 de 2021 à 2024 ?|Max Verstappen|Lando Norris|Charles Leclerc|Oscar Piastri||2024
+F|Sur quel circuit urbain se court le Grand Prix de F1 le plus célèbre d'Europe ?|Monaco|Monza|Silverstone|Spa-Francorchamps
+F|Quel est le nom du célèbre rallye-raid qui allait autrefois de Paris à Dakar ?|Le Dakar|Le Paris-Nice|Le Rallye des Pharaons|Le Monte-Carlo
+F|Quel sport pratique la NFL ?|Le football américain|Le baseball|Le hockey|Le basket
+F|Comment s'appelle la finale de la NFL ?|Le Super Bowl|Les World Series|Les Finales NBA|La Stanley Cup
+F|Quel trophée récompense le champion de la NHL au hockey ?|La Coupe Stanley|Le Super Bowl|La Coupe Davis|Le Larry O'Brien
+F|Quel joueur de basket est surnommé « His Airness » ?|Michael Jordan|LeBron James|Kobe Bryant|Magic Johnson
+F|Dans quelle équipe NBA a joué Michael Jordan principalement ?|Les Chicago Bulls|Les Los Angeles Lakers|Les Boston Celtics|Les New York Knicks
+F|Quel basketteur américain a joué pour les Lakers et est surnommé « King James » ?|LeBron James|Kobe Bryant|Stephen Curry|Kevin Durant
+F|Combien de points vaut un tir derrière la ligne à trois points ?|3|2|4|1
+F|Combien de points vaut un essai au rugby ?|5|3|4|7
+F|Combien de mi-temps compte un match de football ?|Deux|Trois|Quatre|Une
+F|Que signifie un carton rouge au football ?|Une expulsion|Un avertissement|Un penalty|Un corner
+F|Quel trophée récompense le meilleur joueur de football de l'année ?|Le Ballon d'or|Le Soulier d'or|Le Golden Boy|Le Trophée Kopa
+F|Quel joueur français a remporté le Ballon d'or 2025 ?|Ousmane Dembélé|Kylian Mbappé|Michael Olise|William Saliba||2025
+F|Quel club a remporté la Ligue des champions 2025 ?|Le Paris Saint-Germain|L'Inter Milan|Le Real Madrid|Arsenal||2025
+F|Quel club a remporté le plus de Ligues des champions ?|Le Real Madrid|L'AC Milan|Le FC Barcelone|Le Bayern Munich
+F|Quel club français a remporté la première Ligue des champions d'un club français, en 1993 ?|L'Olympique de Marseille|Le PSG|Monaco|Lyon
+F|Quel nageur américain détient le record de 23 médailles d'or olympiques ?|Michael Phelps|Ryan Lochte|Mark Spitz|Caeleb Dressel
+F|Quelle gymnaste américaine est considérée comme l'une des plus grandes de l'histoire ?|Simone Biles|Nadia Comăneci|Gabby Douglas|Aly Raisman
+F|Quelle gymnaste a obtenu le premier 10 parfait aux Jeux olympiques en 1976 ?|Nadia Comăneci|Olga Korbut|Simone Biles|Larissa Latynina
+F|Quel sport pratique Tony Parker ?|Le basket|Le tennis|Le handball|Le volley
+F|Quel sport pratique Zinédine Zidane ?|Le football|Le rugby|Le handball|Le basket
+F|Quel sport pratique Kevin Mayer ?|Le décathlon|Le judo|Le cyclisme|La natation
+F|Combien d'épreuves compte un décathlon ?|10|7|5|12
+F|Quel est le nom du tournoi de rugby annuel entre six nations européennes ?|Le Tournoi des Six Nations|La Coupe d'Europe|Le Rugby Championship|La Coupe des nations
+F|Quel pays a remporté la Coupe du monde de rugby 2023 en France ?|L'Afrique du Sud|La Nouvelle-Zélande|La France|L'Irlande||2023
+F|Quelle danse rituelle les All Blacks font-ils avant leurs matchs ?|Le haka|Le siva tau|Le cibi|La sipi tau
+F|Quel sport pratique-t-on lors de Wimbledon ?|Le tennis|Le golf|Le cricket|Le polo
+F|Dans quel sport compte-t-on des « innings » ?|Le baseball|Le hockey|Le rugby|Le golf
+F|Quel sport se pratique à cheval avec un maillet ?|Le polo|Le horse-ball|Le croquet|Le cricket
+F|Avec quoi joue-t-on au tennis de table ?|Une raquette et une petite balle|Une crosse et un palet|Une raquette et un volant|Une batte et une balle
+F|Quelle épreuve d'athlétisme consiste à sauter le plus haut possible avec une perche ?|Le saut à la perche|Le saut en hauteur|Le triple saut|Le saut en longueur
+F|Quel athlète suédois bat régulièrement le record du monde du saut à la perche ?|Armand Duplantis|Renaud Lavillenie|Sam Kendricks|Thiago Braz
+F|Quel pilote britannique de McLaren a été sacré champion du monde de F1 en 2025 ?|Lando Norris|Oscar Piastri|George Russell|Lewis Hamilton||2025
+F|Quel sport pratique-t-on au Tour de France ?|Le cyclisme|La course à pied|La moto|La voile
+F|Quelle course à la voile en solitaire autour du monde part des Sables-d'Olonne ?|Le Vendée Globe|La Route du Rhum|La Transat Jacques Vabre|La Solitaire du Figaro
