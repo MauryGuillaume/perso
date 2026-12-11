@@ -1,0 +1,192 @@
+{
+  "$kit": "Fiche des stores de l'app (KIT.md § 18). Claude la remplit avec l'app ; tu la relis. « node outils/store-app.js » génère tout le reste du dossier store/ et les pages publiques, « node outils/store-visuels.js postgres://…/postgres » les visuels.",
+  "langue": "fr-FR",
+  "identifiant": "fr.techview.flashevent",
+  "nom": "FlashEvent",
+  "sousTitre": "Les photos de tes invités",
+  "descriptionCourte": "Un QR code sur les tables et toutes les photos de tes invités dans un album.",
+  "description": "FlashEvent : l'événement en un clin d'œil, toutes les photos en un lieu.\n\nTu crées ton événement en une minute, tu imprimes la carte avec son QR code et tu la poses sur les tables. Tes invités scannent, choisissent leurs photos et vidéos et les envoient en qualité originale depuis leur téléphone : pas d'application à installer, pas de compte à créer.\n\nCE QUE TU PEUX FAIRE\n• Créer un événement : mariage, anniversaire, baptême, voyage entre amis\n• Imprimer la carte de table avec le QR code et le code d'accès\n• Recevoir les photos en qualité originale, même par dizaines à la fois, avec reprise automatique si le réseau coupe\n• Afficher un diaporama en direct sur un écran ou un vidéoprojecteur (Premium)\n• Masquer une photo d'un geste, ou tout valider avant publication (Premium)\n• Recueillir les mots doux de tes invités dans le livre d'or\n• Télécharger tout l'album en un seul fichier ZIP\n\nGRATUIT OU PREMIUM\nL'offre Gratuite accueille un événement et jusqu'à 150 photos, gardées un mois, avec un bandeau publicitaire discret. Premium débloque les photos illimitées, les vidéos, le diaporama, la modération avant publication et garde l'album 12 mois. Un événement passé en Premium le reste jusqu'à son expiration.\n\nTES SOUVENIRS RESTENT LES TIENS\nL'album est privé : seules les personnes qui ont le code y accèdent. Les photos ne sont jamais revendues ni utilisées pour de la publicité, et l'album est effacé automatiquement à son expiration. Tu peux supprimer ton compte et tous tes albums depuis l'app, à tout moment.",
+  "motsCles": [
+    "mariage",
+    "photos",
+    "invités",
+    "QR code",
+    "album",
+    "diaporama",
+    "anniversaire",
+    "baptême",
+    "souvenirs",
+    "partage"
+  ],
+  "textePromo": "Pose un QR code sur les tables : les photos de tous tes invités arrivent dans un seul album, en qualité originale.",
+  "nouveautes": "Première version de FlashEvent.",
+  "categorie": "photo",
+  "categorie2": "evenements",
+  "appareils": "iphone-ipad",
+  "prix": "gratuit",
+  "editeur": {
+    "nom": "⟦Ton nom ou ta société⟧",
+    "email": "⟦contact@ton-domaine.fr⟧",
+    "site": "",
+    "telephone": "",
+    "adresse": "⟦Adresse postale (obligatoire pour un compte organisation et pour vendre dans l'UE)⟧",
+    "pays": "France"
+  },
+  "copyright": "2026 ⟦Ton nom ou ta société⟧",
+  "urls": {
+    "app": "⟦https://flashevent.onrender.com⟧",
+    "marketing": ""
+  },
+  "soustraitants": [
+    {
+      "nom": "⟦Hébergeur (Render, base Neon)⟧",
+      "role": "hébergement de l'app et de sa base de données",
+      "pays": "⟦Union européenne (région Europe)⟧"
+    },
+    {
+      "nom": "⟦Stockage objet (Cloudflare R2 ou Scaleway)⟧",
+      "role": "stockage des photos, vidéos et albums ZIP",
+      "pays": "⟦Union européenne⟧"
+    }
+  ],
+  "public": {
+    "age": "18+",
+    "enfants": false
+  },
+  "contenu": {
+    "violence": false,
+    "peur": false,
+    "sexe": false,
+    "langage": false,
+    "drogues": false,
+    "jeuxArgent": false,
+    "medical": false,
+    "contenusPartages": true,
+    "messagerie": false,
+    "positionPartagee": false,
+    "navigateurWeb": false
+  },
+  "donnees": [
+    {
+      "type": "photos",
+      "pourquoi": "les photos envoyées par les invités de tes événements",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": false,
+      "conservation": "jusqu'à l'expiration de l'album (1 mois après l'événement en Gratuit, 12 mois en Premium)"
+    },
+    {
+      "type": "videos",
+      "pourquoi": "les vidéos envoyées par les invités (Premium)",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": true,
+      "conservation": "jusqu'à l'expiration de l'album"
+    },
+    {
+      "type": "nom",
+      "pourquoi": "le prénom que l'invité peut ajouter à ses photos et à son message",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": true,
+      "conservation": "jusqu'à l'expiration de l'album"
+    },
+    {
+      "type": "messages",
+      "pourquoi": "les messages du livre d'or",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": true,
+      "conservation": "jusqu'à l'expiration de l'album"
+    },
+    {
+      "type": "contenu",
+      "pourquoi": "tes événements (titre, date, mot d'accueil, réglages)",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": false,
+      "conservation": "jusqu'à l'expiration de l'album"
+    }
+  ],
+  "pub": {
+    "admob": false,
+    "personnalisee": false
+  },
+  "revue": {
+    "compteDemo": "demo@flashevent.fr",
+    "notes": "FlashEvent permet à un organisateur (mariage, anniversaire…) de recevoir les photos de ses invités. L'organisateur se connecte avec le compte de démonstration ci-dessus, qui contient déjà un événement. Les invités n'ont pas de compte : ils scannent le QR code de l'événement (écran Événement › carte de table), qui ouvre une page web où ils envoient leurs photos avec le code affiché. Les contenus envoyés sont modérés par l'organisateur (masquer, validation avant publication) et chaque invité peut signaler une photo ou un message.",
+    "contact": {
+      "prenom": "⟦Prénom⟧",
+      "nom": "⟦Nom⟧",
+      "telephone": "⟦+33 6 00 00 00 00⟧",
+      "email": "⟦contact@ton-domaine.fr⟧"
+    }
+  },
+  "captures": {
+    "$doc": "Compte de démo à l'offre la plus haute (offre), données créées par l'API comme dans l'app ({{garder.chemin}} reprend une réponse, {{jour-3}} une date) ; un écran avec \"compte\": \"gratuit\" est pris avec un compte vide à l'offre gratuite.",
+    "offre": "premium",
+    "donnees": [
+      {
+        "garder": "e1",
+        "methode": "POST",
+        "chemin": "/api/evenements",
+        "corps": {
+          "titre": "Mariage de Léa et Hugo",
+          "date_le": "{{jour+12}}",
+          "accueil": "Merci d'être là ! Partagez vos plus belles photos de la journée.",
+          "moderation": "apres",
+          "galerie_invites": true
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/evenements",
+        "corps": {
+          "titre": "Les 40 ans de Camille",
+          "date_le": "{{jour-20}}",
+          "accueil": "Vos photos de la soirée, ici !",
+          "moderation": "apres",
+          "galerie_invites": true
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/evenements",
+        "corps": {
+          "titre": "Week-end à Biarritz",
+          "date_le": "{{jour-60}}",
+          "moderation": "apres",
+          "galerie_invites": true
+        }
+      }
+    ],
+    "ecrans": [
+      {
+        "route": "#/evenements",
+        "legende": "Tous tes albums, au même endroit"
+      },
+      {
+        "route": "#/evenements/{{e1.evenement.id}}",
+        "legende": "Un QR code sur les tables, et c'est parti"
+      },
+      {
+        "route": "#/evenements/{{e1.evenement.id}}/moderation",
+        "legende": "Tu gardes la main sur ce qui s'affiche"
+      },
+      {
+        "route": "#/evenements/{{e1.evenement.id}}/telecharger",
+        "legende": "Tout l'album en un seul fichier ZIP"
+      },
+      {
+        "route": "#/abonnement",
+        "legende": "Gratuit pour un événement, Premium sans limite",
+        "compte": "gratuit"
+      }
+    ]
+  }
+}

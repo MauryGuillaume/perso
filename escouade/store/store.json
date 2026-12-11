@@ -1,0 +1,820 @@
+{
+  "$kit": "Fiche des stores de l'app (KIT.md § 18). Claude la remplit avec l'app ; tu la relis. « node outils/store-app.js » génère tout le reste du dossier store/ et les pages publiques, « node outils/store-visuels.js postgres://…/postgres » les visuels.",
+  "langue": "fr-FR",
+  "identifiant": "fr.techview.escouade",
+  "nom": "Escouade",
+  "sousTitre": "Défis de pas entre proches",
+  "descriptionCourte": "Défis de pas entre amis, en famille ou entre collègues : classement et trophées.",
+  "description": "Escouade transforme la marche en jeu entre proches. Crée un défi en quelques secondes, envoie le lien à ta bande et suivez le classement jour après jour. Vos proches sont votre meilleur entraîneur !\n\nCRÉE TON DÉFI\n• Choisis ce qui compte : pas, distance, minutes actives ou régularité (jours où tu atteins ton objectif)\n• Fixe l’objectif, la durée (jusqu’à 3 mois) et la règle : le plus haut total gagne, ou tous ceux qui atteignent l’objectif\n• Joue en solo ou en équipes\n• Invite par un simple lien : tes proches créent leur compte et te rejoignent\n\nSUIS LE CLASSEMENT\n• Classement du jour et de toute la période, mis à jour pendant que tu regardes\n• Podium, classement des équipes et ta place en un coup d’œil\n• Ta série de jours à l’objectif et ta semaine sur l’écran d’accueil\n\nENCOURAGE TA BANDE\n• Envoie un emoji à un participant : 👏 🔥 💪 🏆 😂 🚀\n• Le fil du défi rassemble tous les encouragements\n• Gagne des trophées : 10 000 pas, séries de 7 et 30 jours, marathon, podium, victoire…\n\nTES PAS, SANS EFFORT\n• L’app peut lire tes pas et ta distance du jour depuis les données de santé de ton téléphone, avec ton accord\n• Ou saisis-les en un geste\n• Des plafonds par jour et un bouton « Signaler » gardent la compétition loyale\n\nDÉFIS DE LA SAISON\nRejoins les défis publics de la saison et mesure-toi à toute la communauté.\n\nGRATUIT\nToutes les fonctions sont gratuites, avec un bandeau publicitaire discret. L’abonnement Premium retire la publicité.\n\nTES DONNÉES\nEscouade ne lit que le total de chaque jour (pas, distance, minutes actives) : jamais ta fréquence cardiaque, ta position ni le détail de tes heures. Ces totaux sont hébergés dans l’Union européenne, vus seulement par les participants de tes défis, effacés au bout de 13 mois, et jamais revendus. Tu peux tout effacer, ou supprimer ton compte, depuis l’app.",
+  "motsCles": [
+    "pas",
+    "podometre",
+    "marche",
+    "defi",
+    "classement",
+    "amis",
+    "famille",
+    "collegues",
+    "motivation",
+    "trophees"
+  ],
+  "textePromo": "Lance un défi de pas à tes proches en 30 secondes : classement du jour, équipes, trophées et encouragements.",
+  "nouveautes": "Première version d’Escouade : défis de pas, distance, minutes actives et régularité, invitation par lien, classement du jour, équipes, réactions, trophées et défis de la saison.",
+  "categorie": "sante-forme",
+  "categorie2": "social",
+  "appareils": "iphone-ipad",
+  "prix": "gratuit",
+  "editeur": {
+    "nom": "⟦Ton nom ou ta société⟧",
+    "email": "⟦contact@ton-domaine.fr⟧",
+    "site": "",
+    "telephone": "",
+    "adresse": "⟦Adresse postale (obligatoire pour un compte organisation et pour vendre dans l'UE)⟧",
+    "pays": "France"
+  },
+  "copyright": "2026 ⟦Ton nom ou ta société⟧",
+  "urls": {
+    "app": "⟦https://escouade.onrender.com⟧",
+    "marketing": ""
+  },
+  "soustraitants": [
+    {
+      "nom": "Render",
+      "role": "hébergement de l’app",
+      "pays": "Allemagne (Francfort, Union européenne)"
+    },
+    {
+      "nom": "Neon",
+      "role": "hébergement de la base de données",
+      "pays": "Allemagne (Francfort, Union européenne)"
+    },
+    {
+      "nom": "Google Firebase Cloud Messaging",
+      "role": "envoi des notifications sur le téléphone (jeton de l’appareil et texte de la notification)",
+      "pays": "États-Unis (clauses contractuelles types)"
+    }
+  ],
+  "public": {
+    "age": "13+",
+    "enfants": false
+  },
+  "contenu": {
+    "violence": false,
+    "peur": false,
+    "sexe": false,
+    "langage": false,
+    "drogues": false,
+    "jeuxArgent": false,
+    "medical": false,
+    "contenusPartages": true,
+    "messagerie": false,
+    "positionPartagee": false,
+    "navigateurWeb": false
+  },
+  "donnees": [
+    {
+      "type": "forme",
+      "pourquoi": "tes totaux du jour (pas, distance, minutes actives), saisis ou lus avec ton accord dans les données de santé du téléphone, pour les classements, ta série et tes trophées",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": false,
+      "conservation": "13 mois après le jour concerné",
+      "partage": []
+    },
+    {
+      "type": "nom",
+      "pourquoi": "ton pseudo et ton avatar (emoji), vus par les participants de tes défis",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": false,
+      "conservation": "jusqu’à la suppression du compte",
+      "partage": []
+    },
+    {
+      "type": "interactions",
+      "pourquoi": "tes défis, tes participations, tes trophées et tes signalements anti-triche",
+      "finalites": [
+        "fonctionnement",
+        "securite"
+      ],
+      "facultatif": false,
+      "conservation": "jusqu’à la suppression du compte",
+      "partage": []
+    },
+    {
+      "type": "contenu",
+      "pourquoi": "les encouragements (emojis) envoyés dans le fil des défis",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": true,
+      "conservation": "jusqu’à la suppression du compte",
+      "partage": []
+    },
+    {
+      "type": "idAppareil",
+      "pourquoi": "le jeton de notification du téléphone, si tu actives les notifications",
+      "finalites": [
+        "communications"
+      ],
+      "facultatif": true,
+      "conservation": "90 jours sans ouverture de l’app",
+      "partage": []
+    }
+  ],
+  "pub": {
+    "admob": false,
+    "personnalisee": false
+  },
+  "revue": {
+    "compteDemo": "demo@escouade.app",
+    "notes": "Escouade permet de lancer des défis de pas entre proches. Toute l’app demande un compte : utilisez le compte de démonstration ci-dessus, qui participe déjà à des défis avec d’autres comptes.\n\nDonnées de santé : avec l’accord de l’utilisateur (écran Réglages › Données de santé), l’app lit uniquement les totaux quotidiens de pas, de distance et de minutes d’exercice dans HealthKit / Health Connect, pour les classements des défis. Ces données ne servent ni à la publicité, ni au profilage, ne sont jamais vendues, et sont effacées au bout de 13 mois ou sur demande dans l’app. Sans autorisation, l’utilisateur saisit ses pas à la main.\n\nContenus entre utilisateurs : uniquement un pseudo, un emoji d’avatar et des réactions par emoji (pas de texte libre). Un bouton « Signaler » permet de contester le total d’un participant ; l’équipe le traite.",
+    "contact": {
+      "prenom": "⟦Prénom⟧",
+      "nom": "⟦Nom⟧",
+      "telephone": "⟦+33 6 00 00 00 00⟧",
+      "email": "⟦contact@ton-domaine.fr⟧"
+    }
+  },
+  "captures": {
+    "$doc": "Compte de démo à l'offre la plus haute (offre), données créées par l'API comme dans l'app ({{garder.chemin}} reprend une réponse, {{jour-3}} une date) ; un écran avec \"compte\": \"gratuit\" est pris avec un compte vide à l'offre gratuite. Escouade : le compte de démo est créé admin (role) pour poser les autres participants par l’API d’administration, puis repasse « utilisateur » à la dernière étape.",
+    "offre": "premium",
+    "role": "admin",
+    "nom": "Camille Martin",
+    "donnees": [
+      {
+        "garder": "p",
+        "methode": "PUT",
+        "chemin": "/api/profil",
+        "corps": {
+          "pseudo": "Camille",
+          "avatar": "🦊",
+          "objectif_jour": 8000
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/activites",
+        "corps": {
+          "source": "manuel",
+          "activites": [
+            {
+              "jour": "{{jour-29}}",
+              "pas": 6200,
+              "distance_m": 4588,
+              "minutes": 34
+            },
+            {
+              "jour": "{{jour-28}}",
+              "pas": 7400,
+              "distance_m": 5476,
+              "minutes": 41
+            },
+            {
+              "jour": "{{jour-27}}",
+              "pas": 8900,
+              "distance_m": 6586,
+              "minutes": 49
+            },
+            {
+              "jour": "{{jour-26}}",
+              "pas": 5100,
+              "distance_m": 3774,
+              "minutes": 28
+            },
+            {
+              "jour": "{{jour-25}}",
+              "pas": 9300,
+              "distance_m": 6882,
+              "minutes": 51
+            },
+            {
+              "jour": "{{jour-24}}",
+              "pas": 10400,
+              "distance_m": 7696,
+              "minutes": 57
+            },
+            {
+              "jour": "{{jour-23}}",
+              "pas": 7800,
+              "distance_m": 5772,
+              "minutes": 43
+            },
+            {
+              "jour": "{{jour-22}}",
+              "pas": 8600,
+              "distance_m": 6364,
+              "minutes": 47
+            },
+            {
+              "jour": "{{jour-21}}",
+              "pas": 6900,
+              "distance_m": 5106,
+              "minutes": 38
+            },
+            {
+              "jour": "{{jour-20}}",
+              "pas": 11200,
+              "distance_m": 8288,
+              "minutes": 62
+            },
+            {
+              "jour": "{{jour-19}}",
+              "pas": 9700,
+              "distance_m": 7178,
+              "minutes": 53
+            },
+            {
+              "jour": "{{jour-18}}",
+              "pas": 4800,
+              "distance_m": 3552,
+              "minutes": 26
+            },
+            {
+              "jour": "{{jour-17}}",
+              "pas": 8300,
+              "distance_m": 6142,
+              "minutes": 46
+            },
+            {
+              "jour": "{{jour-16}}",
+              "pas": 9100,
+              "distance_m": 6734,
+              "minutes": 50
+            },
+            {
+              "jour": "{{jour-15}}",
+              "pas": 12400,
+              "distance_m": 9176,
+              "minutes": 68
+            },
+            {
+              "jour": "{{jour-14}}",
+              "pas": 7600,
+              "distance_m": 5624,
+              "minutes": 42
+            },
+            {
+              "jour": "{{jour-13}}",
+              "pas": 8800,
+              "distance_m": 6512,
+              "minutes": 48
+            },
+            {
+              "jour": "{{jour-12}}",
+              "pas": 10100,
+              "distance_m": 7474,
+              "minutes": 56
+            },
+            {
+              "jour": "{{jour-11}}",
+              "pas": 6400,
+              "distance_m": 4736,
+              "minutes": 35
+            },
+            {
+              "jour": "{{jour-10}}",
+              "pas": 9900,
+              "distance_m": 7326,
+              "minutes": 55
+            },
+            {
+              "jour": "{{jour-9}}",
+              "pas": 8200,
+              "distance_m": 6068,
+              "minutes": 45
+            },
+            {
+              "jour": "{{jour-8}}",
+              "pas": 8700,
+              "distance_m": 6438,
+              "minutes": 48
+            },
+            {
+              "jour": "{{jour-7}}",
+              "pas": 9400,
+              "distance_m": 6956,
+              "minutes": 52
+            },
+            {
+              "jour": "{{jour-6}}",
+              "pas": 10800,
+              "distance_m": 7992,
+              "minutes": 60
+            },
+            {
+              "jour": "{{jour-5}}",
+              "pas": 8100,
+              "distance_m": 5994,
+              "minutes": 45
+            },
+            {
+              "jour": "{{jour-4}}",
+              "pas": 9600,
+              "distance_m": 7104,
+              "minutes": 53
+            },
+            {
+              "jour": "{{jour-3}}",
+              "pas": 11300,
+              "distance_m": 8362,
+              "minutes": 62
+            },
+            {
+              "jour": "{{jour-2}}",
+              "pas": 8400,
+              "distance_m": 6216,
+              "minutes": 46
+            },
+            {
+              "jour": "{{jour-1}}",
+              "pas": 9200,
+              "distance_m": 6808,
+              "minutes": 51
+            },
+            {
+              "jour": "{{jour}}",
+              "pas": 7350,
+              "distance_m": 5439,
+              "minutes": 40
+            }
+          ]
+        }
+      },
+      {
+        "garder": "d1",
+        "methode": "POST",
+        "chemin": "/api/defis",
+        "corps": {
+          "titre": "Les marcheurs du bureau",
+          "type": "pas",
+          "regle": "cumul",
+          "objectif": 70000,
+          "debut": "{{jour-4}}",
+          "fin": "{{jour+2}}",
+          "equipes": "Compta, Marketing"
+        }
+      },
+      {
+        "garder": "d2",
+        "methode": "POST",
+        "chemin": "/api/defis",
+        "corps": {
+          "titre": "Famille en forme",
+          "type": "regularite",
+          "regle": "objectif",
+          "objectif": 10,
+          "objectif_jour": 7000,
+          "debut": "{{jour-5}}",
+          "fin": "{{jour+8}}"
+        }
+      },
+      {
+        "garder": "u1",
+        "methode": "POST",
+        "chemin": "/api/admin/utilisateurs",
+        "corps": {
+          "email": "lea@exemple.fr",
+          "nom": "Léa Moreau",
+          "mdp": "Exemple-visuels-2026"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/profils",
+        "corps": {
+          "compte_id": "{{u1.utilisateur.id}}",
+          "pseudo": "Léa",
+          "avatar": "🐯"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/participants",
+        "corps": {
+          "defi_id": "{{d1.defi.id}}",
+          "compte_id": "{{u1.utilisateur.id}}",
+          "equipe": "Marketing"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/activites",
+        "corps": {
+          "compte_id": "{{u1.utilisateur.id}}",
+          "jour": "{{jour-4}}",
+          "pas": 9800,
+          "distance_m": 7252,
+          "minutes": 49
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/activites",
+        "corps": {
+          "compte_id": "{{u1.utilisateur.id}}",
+          "jour": "{{jour-3}}",
+          "pas": 11200,
+          "distance_m": 8288,
+          "minutes": 56
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/activites",
+        "corps": {
+          "compte_id": "{{u1.utilisateur.id}}",
+          "jour": "{{jour-2}}",
+          "pas": 8700,
+          "distance_m": 6438,
+          "minutes": 43
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/activites",
+        "corps": {
+          "compte_id": "{{u1.utilisateur.id}}",
+          "jour": "{{jour-1}}",
+          "pas": 10300,
+          "distance_m": 7622,
+          "minutes": 51
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/activites",
+        "corps": {
+          "compte_id": "{{u1.utilisateur.id}}",
+          "jour": "{{jour}}",
+          "pas": 6100,
+          "distance_m": 4514,
+          "minutes": 30
+        }
+      },
+      {
+        "garder": "u2",
+        "methode": "POST",
+        "chemin": "/api/admin/utilisateurs",
+        "corps": {
+          "email": "hugo@exemple.fr",
+          "nom": "Hugo Bernard",
+          "mdp": "Exemple-visuels-2026"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/profils",
+        "corps": {
+          "compte_id": "{{u2.utilisateur.id}}",
+          "pseudo": "Hugo",
+          "avatar": "🚴"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/participants",
+        "corps": {
+          "defi_id": "{{d1.defi.id}}",
+          "compte_id": "{{u2.utilisateur.id}}",
+          "equipe": "Compta"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/activites",
+        "corps": {
+          "compte_id": "{{u2.utilisateur.id}}",
+          "jour": "{{jour-4}}",
+          "pas": 7200,
+          "distance_m": 5328,
+          "minutes": 36
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/activites",
+        "corps": {
+          "compte_id": "{{u2.utilisateur.id}}",
+          "jour": "{{jour-3}}",
+          "pas": 6900,
+          "distance_m": 5106,
+          "minutes": 34
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/activites",
+        "corps": {
+          "compte_id": "{{u2.utilisateur.id}}",
+          "jour": "{{jour-2}}",
+          "pas": 9100,
+          "distance_m": 6734,
+          "minutes": 45
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/activites",
+        "corps": {
+          "compte_id": "{{u2.utilisateur.id}}",
+          "jour": "{{jour-1}}",
+          "pas": 8800,
+          "distance_m": 6512,
+          "minutes": 44
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/activites",
+        "corps": {
+          "compte_id": "{{u2.utilisateur.id}}",
+          "jour": "{{jour}}",
+          "pas": 5400,
+          "distance_m": 3996,
+          "minutes": 27
+        }
+      },
+      {
+        "garder": "u3",
+        "methode": "POST",
+        "chemin": "/api/admin/utilisateurs",
+        "corps": {
+          "email": "ines@exemple.fr",
+          "nom": "Inès Petit",
+          "mdp": "Exemple-visuels-2026"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/profils",
+        "corps": {
+          "compte_id": "{{u3.utilisateur.id}}",
+          "pseudo": "Inès",
+          "avatar": "🦄"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/participants",
+        "corps": {
+          "defi_id": "{{d1.defi.id}}",
+          "compte_id": "{{u3.utilisateur.id}}",
+          "equipe": "Marketing"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/activites",
+        "corps": {
+          "compte_id": "{{u3.utilisateur.id}}",
+          "jour": "{{jour-4}}",
+          "pas": 12100,
+          "distance_m": 8954,
+          "minutes": 60
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/activites",
+        "corps": {
+          "compte_id": "{{u3.utilisateur.id}}",
+          "jour": "{{jour-3}}",
+          "pas": 8300,
+          "distance_m": 6142,
+          "minutes": 41
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/activites",
+        "corps": {
+          "compte_id": "{{u3.utilisateur.id}}",
+          "jour": "{{jour-2}}",
+          "pas": 7600,
+          "distance_m": 5624,
+          "minutes": 38
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/activites",
+        "corps": {
+          "compte_id": "{{u3.utilisateur.id}}",
+          "jour": "{{jour-1}}",
+          "pas": 9900,
+          "distance_m": 7326,
+          "minutes": 49
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/activites",
+        "corps": {
+          "compte_id": "{{u3.utilisateur.id}}",
+          "jour": "{{jour}}",
+          "pas": 7200,
+          "distance_m": 5328,
+          "minutes": 36
+        }
+      },
+      {
+        "garder": "u4",
+        "methode": "POST",
+        "chemin": "/api/admin/utilisateurs",
+        "corps": {
+          "email": "malik@exemple.fr",
+          "nom": "Malik Roux",
+          "mdp": "Exemple-visuels-2026"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/profils",
+        "corps": {
+          "compte_id": "{{u4.utilisateur.id}}",
+          "pseudo": "Malik",
+          "avatar": "⚡"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/participants",
+        "corps": {
+          "defi_id": "{{d1.defi.id}}",
+          "compte_id": "{{u4.utilisateur.id}}",
+          "equipe": "Compta"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/activites",
+        "corps": {
+          "compte_id": "{{u4.utilisateur.id}}",
+          "jour": "{{jour-4}}",
+          "pas": 5600,
+          "distance_m": 4144,
+          "minutes": 28
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/activites",
+        "corps": {
+          "compte_id": "{{u4.utilisateur.id}}",
+          "jour": "{{jour-3}}",
+          "pas": 7700,
+          "distance_m": 5698,
+          "minutes": 38
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/activites",
+        "corps": {
+          "compte_id": "{{u4.utilisateur.id}}",
+          "jour": "{{jour-2}}",
+          "pas": 6300,
+          "distance_m": 4662,
+          "minutes": 31
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/activites",
+        "corps": {
+          "compte_id": "{{u4.utilisateur.id}}",
+          "jour": "{{jour-1}}",
+          "pas": 8100,
+          "distance_m": 5994,
+          "minutes": 40
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/activites",
+        "corps": {
+          "compte_id": "{{u4.utilisateur.id}}",
+          "jour": "{{jour}}",
+          "pas": 3900,
+          "distance_m": 2886,
+          "minutes": 19
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/participants",
+        "corps": {
+          "defi_id": "{{d2.defi.id}}",
+          "compte_id": "{{u1.utilisateur.id}}"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/participants",
+        "corps": {
+          "defi_id": "{{d2.defi.id}}",
+          "compte_id": "{{u3.utilisateur.id}}"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/reactions",
+        "corps": {
+          "defi_id": "{{d1.defi.id}}",
+          "auteur_id": "{{u1.utilisateur.id}}",
+          "cible_id": "{{p.profil.compte_id}}",
+          "emoji": "🔥"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/reactions",
+        "corps": {
+          "defi_id": "{{d1.defi.id}}",
+          "auteur_id": "{{u3.utilisateur.id}}",
+          "cible_id": "{{p.profil.compte_id}}",
+          "emoji": "💪"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/reactions",
+        "corps": {
+          "defi_id": "{{d1.defi.id}}",
+          "auteur_id": "{{u2.utilisateur.id}}",
+          "cible_id": "{{u1.utilisateur.id}}",
+          "emoji": "👏"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/reactions",
+        "corps": {
+          "defi_id": "{{d1.defi.id}}",
+          "auteur_id": "{{u4.utilisateur.id}}",
+          "cible_id": "{{p.profil.compte_id}}",
+          "emoji": "🚀"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/admin/tables/reactions",
+        "corps": {
+          "defi_id": "{{d1.defi.id}}",
+          "auteur_id": "{{u1.utilisateur.id}}",
+          "cible_id": "{{u3.utilisateur.id}}",
+          "emoji": "🏆"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/reactions",
+        "corps": {
+          "defi_id": "{{d1.defi.id}}",
+          "cible_id": "{{u2.utilisateur.id}}",
+          "emoji": "💪"
+        }
+      },
+      {
+        "methode": "PATCH",
+        "chemin": "/api/admin/utilisateurs/{{p.profil.compte_id}}",
+        "corps": {
+          "role": "utilisateur"
+        }
+      }
+    ],
+    "ecrans": [
+      {
+        "route": "#/accueil",
+        "legende": "Ta série et ta journée en un coup d’œil"
+      },
+      {
+        "route": "#/defis/{{d1.defi.id}}",
+        "legende": "Le classement du jour, entre proches"
+      },
+      {
+        "route": "#/defis/{{d1.defi.id}}/fil",
+        "legende": "Encourage ta bande d’un emoji"
+      },
+      {
+        "route": "#/activite",
+        "legende": "Tes pas, synchronisés ou saisis en un geste"
+      },
+      {
+        "route": "#/trophees",
+        "legende": "Un trophée pour chaque progrès"
+      },
+      {
+        "route": "#/defis",
+        "legende": "Tous tes défis, en solo ou en équipes"
+      },
+      {
+        "route": "#/abonnement",
+        "legende": "Tout est gratuit, Premium retire la pub"
+      }
+    ]
+  }
+}

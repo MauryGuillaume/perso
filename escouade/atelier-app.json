@@ -1,0 +1,121 @@
+{
+  "nom": "Escouade",
+  "description": "Défis de pas entre proches : invitation par lien, classement du jour, équipes, réactions, trophées, lecture Santé / Health Connect dans l’app mobile.",
+  "version": "1.0.0",
+  "kit": "app-complete",
+  "icone": "mdi-shoe-sneaker",
+  "stack": "HTML, CSS, JavaScript + Node.js + PostgreSQL",
+  "web": "public",
+  "schema": [
+    "noyau/migrations",
+    "db/migrations"
+  ],
+  "admin": {
+    "api": "/api/admin",
+    "cle": "ADMIN_API_KEY"
+  },
+  "env": [
+    {
+      "cle": "DATABASE_URL",
+      "role": "Connexion à la base PostgreSQL",
+      "secret": true
+    },
+    {
+      "cle": "ADMIN_API_KEY",
+      "role": "Clé de gestion depuis l'Atelier (générée par l'Atelier)",
+      "secret": true
+    },
+    {
+      "cle": "APP_URL",
+      "role": "Adresse publique de l'app",
+      "secret": false
+    },
+    {
+      "cle": "APP_ENV",
+      "role": "production en ligne",
+      "secret": false
+    },
+    {
+      "cle": "INSCRIPTION_OUVERTE",
+      "role": "1 : chacun crée son compte (obligatoire pour rejoindre un défi par lien)",
+      "secret": false
+    },
+    {
+      "cle": "CLASSEMENT_RAFRAICHIR_S",
+      "role": "Secondes entre deux rafraîchissements du classement (30)",
+      "secret": false
+    },
+    {
+      "cle": "FUSEAU_DEFAUT",
+      "role": "Fuseau pour « aujourd’hui » (Europe/Paris)",
+      "secret": false
+    },
+    {
+      "cle": "FCM_PROJET",
+      "role": "Projet Firebase des notifications (vide = aucune)",
+      "secret": false
+    },
+    {
+      "cle": "FCM_COMPTE_SERVICE",
+      "role": "Clé du compte de service Firebase (JSON ou base64)",
+      "secret": true
+    },
+    {
+      "cle": "PUB_ACTIVE",
+      "role": "1 : bandeau de pub pour le palier Gratuit (0 par défaut)",
+      "secret": false
+    },
+    {
+      "cle": "PAIEMENT_ACTIF",
+      "role": "1 : abonnement Premium achetable (0 par défaut)",
+      "secret": false
+    }
+  ],
+  "fonctionnalites": [
+    [
+      "Comptes et rôles",
+      "app-complete"
+    ],
+    [
+      "Offre Gratuit / Premium (charte commune)",
+      "app-complete"
+    ],
+    [
+      "Défis (pas, distance, minutes, régularité)",
+      ""
+    ],
+    [
+      "Invitation par lien",
+      ""
+    ],
+    [
+      "Classement du jour et de la période, équipes",
+      ""
+    ],
+    [
+      "Activités : saisie, Santé, Health Connect",
+      ""
+    ],
+    [
+      "Réactions et fil du défi",
+      ""
+    ],
+    [
+      "Trophées",
+      ""
+    ],
+    [
+      "Anti-triche : plafonds et signalements",
+      ""
+    ],
+    [
+      "Défis publics saisonniers",
+      ""
+    ],
+    [
+      "Notifications (Firebase Cloud Messaging)",
+      ""
+    ]
+  ],
+  "notes": "Liste complète des variables : .env.example. Gestion des données, comptes, journal, RGPD et sauvegarde depuis l’Atelier (Gestion de l’app). Rôles admin, vip et utilisateur du socle, aucun rôle métier. Offre : Gratuit (pub, tout débloqué) / Premium (sans pub, 1,99 € / mois, 14,99 € / an). Signalements à traiter dans Données › signalements (statut retenu / rejete)."
+}

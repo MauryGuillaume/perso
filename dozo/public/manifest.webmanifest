@@ -1,0 +1,17 @@
+{
+  "name": "Dozo",
+  "short_name": "Dozo",
+  "description": "Dozo : une dose de mieux par jour. Chaque jour, une gélule à ouvrir et un mini-défi de 2 minutes, seul ou en tribu.",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F3F7FE",
+  "theme_color": "#0B53B9",
+  "icons": [
+    { "src": "/icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

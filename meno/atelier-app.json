@@ -1,0 +1,113 @@
+{
+  "nom": "Meno",
+  "description": "Le jeu de rôle où tout le monde participe : l’hôte ouvre un salon, les joueurs rejoignent avec un code à 4 chiffres, chacun reçoit son rôle en secret sur son téléphone, la nuit et les votes se jouent sur les téléphones, le téléphone de l’hôte fait la voix du narrateur et l’ambiance. 66 rôles (jeu de base, extensions, jeux du même style), rôles maison, compositions proposées.",
+  "version": "1.0.0",
+  "kit": "app-complete",
+  "icone": "mdi-wolf",
+  "stack": "HTML, CSS, JavaScript + Node.js + PostgreSQL",
+  "web": "public",
+  "schema": [
+    "noyau/migrations",
+    "db/migrations"
+  ],
+  "admin": {
+    "api": "/api/admin",
+    "cle": "ADMIN_API_KEY"
+  },
+  "env": [
+    {
+      "cle": "DATABASE_URL",
+      "role": "Connexion à la base PostgreSQL",
+      "secret": true
+    },
+    {
+      "cle": "ADMIN_API_KEY",
+      "role": "Clé de gestion depuis l'Atelier (générée par l'Atelier)",
+      "secret": true
+    },
+    {
+      "cle": "APP_URL",
+      "role": "Adresse publique de l'app",
+      "secret": false
+    },
+    {
+      "cle": "APP_ENV",
+      "role": "production en ligne",
+      "secret": false
+    },
+    {
+      "cle": "JOUEURS_MAX",
+      "role": "Joueurs par partie au plus (Premium), hôte compris",
+      "secret": false
+    },
+    {
+      "cle": "DUREE_ETAPE_NUIT",
+      "role": "Secondes par étape de nuit proposées par défaut",
+      "secret": false
+    },
+    {
+      "cle": "DUREE_DEBAT",
+      "role": "Secondes de débat proposées par défaut",
+      "secret": false
+    },
+    {
+      "cle": "JOUEURS_JOURS",
+      "role": "Jours avant l’effacement des prénoms d’une partie finie",
+      "secret": false
+    },
+    {
+      "cle": "PARTIE_INACTIVE_HEURES",
+      "role": "Heures sans activité avant qu’une partie soit abandonnée",
+      "secret": false
+    },
+    {
+      "cle": "PUB_ACTIVE",
+      "role": "Laisser à 0 : Meno n’a aucune pub",
+      "secret": false
+    },
+    {
+      "cle": "PAIEMENT_ACTIF",
+      "role": "1 : abonnement Premium (3 € / semaine) achetable (0 par défaut)",
+      "secret": false
+    }
+  ],
+  "fonctionnalites": [
+    [
+      "Comptes et rôles",
+      "app-complete"
+    ],
+    [
+      "Offre Gratuit / Premium (charte commune)",
+      "app-complete"
+    ],
+    [
+      "Salon avec code à 4 chiffres et QR, joueurs sans compte",
+      ""
+    ],
+    [
+      "Rôle secret sur chaque téléphone, fiche « Mon rôle » pendant le jeu",
+      ""
+    ],
+    [
+      "Nuit, débat chronométré et votes sur les téléphones",
+      ""
+    ],
+    [
+      "Narration vocale en français et 3 ambiances sonores",
+      ""
+    ],
+    [
+      "66 rôles et 3 compositions proposées",
+      ""
+    ],
+    [
+      "Rôles maison (Premium)",
+      ""
+    ],
+    [
+      "Durées réglables (nuit, chaque rôle, débat, vote)",
+      ""
+    ]
+  ],
+  "notes": "Liste complète des variables : .env.example. Rôles du socle seuls (admin, vip, utilisateur) ; les joueurs n’ont pas de compte (jouer.html, routes /api/table publiques justifiées dans le README). Offre : Gratuit (rôles du jeu de base, 8 joueurs, 1 composition, sans pub) / Premium 3 € par semaine. Moteur de partie : app/moteur.js ; recette du moteur : node outils/simuler-parties.js."
+}

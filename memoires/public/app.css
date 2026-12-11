@@ -1,0 +1,62 @@
+/* app.css — mise en page propre aux écrans de Mémoires. Uniquement les jetons d'univers.css (règle 24) : aucune couleur,
+   police ni ombre écrite en dur. */
+.centre-texte { text-align: center; }
+.petit { font-size: var(--t-petit); }
+.danger { color: var(--danger); }
+.btn-secondaire.danger { border-color: currentColor; }
+
+/* Question montrée au grand-parent : très lisible */
+.question-geante { font-size: calc(var(--t-grand-titre) + 2px); font-weight: var(--graisse-titres); line-height: 1.25;
+  letter-spacing: var(--lettrage-titres); margin: var(--e4) 0 var(--e5); }
+.question-carte { font-size: var(--t-titre); font-weight: 700; line-height: 1.35; margin: var(--e1) 0 var(--e2); }
+.gros-boutons { display: grid; grid-template-columns: 1fr 1fr; gap: var(--e3); margin-bottom: var(--e5); }
+.gros-boutons .btn { min-height: 72px; white-space: normal; text-align: center; font-size: calc(var(--t-normal) + 1px); }
+.panneau { scroll-margin-top: var(--e4); }
+
+/* Enregistreur */
+.enregistreur { display: grid; justify-items: center; gap: var(--e2); padding: var(--e3) 0; }
+.rond { width: 132px; height: 132px; border-radius: 50%; border: 0; background: var(--btn-fond); color: var(--sur-accent);
+  font: inherit; font-weight: 700; font-size: var(--t-titre); box-shadow:var(--btn-ombre); cursor: pointer;
+  transition: transform var(--duree) var(--courbe); }
+.rond[aria-pressed="true"] { background: var(--danger); transform: scale(1.06); }
+.rond:disabled { opacity: .7; cursor: progress; }
+.minuteur { font-size: var(--t-chiffre); font-weight: 800; font-variant-numeric: tabular-nums; margin: 0; }
+audio { width: 100%; margin-bottom: var(--e2); }
+
+/* Choix d'un fichier dans un bouton */
+.fichier { position: relative; overflow: hidden; cursor: pointer; }
+.fichier input[type=file] { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+
+/* Cases à cocher */
+.case { gap: var(--e3); cursor: pointer; align-items: flex-start; flex-wrap: nowrap; }
+.case > span { flex: 1; min-width: 0; }
+.case input { width: 22px; height: 22px; margin-top: 2px; flex: none; accent-color: var(--accent); }
+
+/* Calendrier des questions */
+.questions .ordre { display: flex; gap: var(--e1); }
+.questions .ordre button { min-width: 44px; min-height: 44px; padding: 0; font-size: var(--t-titre); }
+.themes { flex-wrap: wrap; }
+.themes > button { flex: 1 0 auto; }
+.barre-action { position: sticky; bottom: var(--e3); margin-top: var(--e3); }
+.extrait { margin: var(--e2) 0 0; color: var(--doux); overflow-wrap: anywhere; }
+
+/* Photos */
+.photos-grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--e3); margin: var(--e3) 0; }
+.photos-grille figure { margin: 0; }
+.photos-grille img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: var(--rayon-champ); display: block; margin-bottom: var(--e2); }
+.photos-grille figcaption { font-size: var(--t-petit); color: var(--doux); }
+
+/* Aperçu du livre */
+.page-livre { padding: var(--e5); }
+.page-livre h2 { color: var(--accent); }
+.page-livre p { line-height: 1.6; }
+.page-livre figure { margin: var(--e4) 0; text-align: center; }
+.page-livre img { max-width: 100%; max-height: 360px; border-radius: var(--rayon-champ); }
+.page-livre figcaption { font-size: var(--t-petit); color: var(--doux); font-style: italic; margin-top: var(--e1); }
+.couverture { text-align: center; padding: var(--e6) var(--e5); background: var(--degrade-teinte); }
+.titre-livre { font-size: var(--t-grand-titre); font-weight: var(--graisse-titres); color: var(--accent); line-height: 1.2; }
+.etapes { padding-left: var(--e5); line-height: 1.6; }
+.etapes li { margin-bottom: var(--e2); }
+
+@media (max-width: 360px) { .gros-boutons { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .rond { transition: none; } .rond[aria-pressed="true"] { transform: none; } }

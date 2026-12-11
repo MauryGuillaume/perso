@@ -1,0 +1,74 @@
+/* app.css — mise en page des écrans d'Escouade. Uniquement les jetons d'univers.css (aucune couleur, police ni ombre en dur). */
+
+/* Accueil et listes de défis */
+.chiffre-cle small { font-size: var(--t-normal); font-weight: 600; color: var(--doux); letter-spacing: 0; }
+a.defi-ligne, .defi-ligne { display: flex; align-items: center; gap: var(--e3); color: var(--texte); text-decoration: none; margin-bottom: var(--e3); }
+.defi-ligne .pousse { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.rang-pastille { flex: none; display: grid; place-items: center; min-width: 52px; min-height: 52px; border-radius: 50%; background: var(--degrade-primaire); color: var(--sur-primaire);
+  font-weight: var(--graisse-titres); font-style: var(--style-titres); font-size: var(--t-titre); }
+.actions-defi { margin: 0 0 var(--e4); }
+
+/* Formulaires */
+.champs-ligne { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 0 var(--e3); }
+fieldset.champ { border: 0; padding: 0; margin: 0 0 var(--e3); min-width: 0; }
+fieldset.champ legend { font-size: var(--t-petit); font-weight: 600; color: var(--doux); margin-bottom: var(--e1); padding: 0; }
+.segments .choix { flex: 1; position: relative; display: flex; }
+.segments .choix input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.segments .choix span { flex: 1; display: grid; place-items: center; min-height: 44px; border-radius: var(--rayon-champ); font-size: var(--t-petit); font-weight: 600; color: var(--doux); text-align: center; padding: 0 var(--e1); }
+.segments .choix input:checked + span { background: var(--carte); color: var(--texte); box-shadow:var(--ombre); }
+.segments .choix input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
+.case-ligne { display: flex; align-items: center; gap: var(--e3); min-height: 44px; }
+.case-ligne input { width: 22px; height: 22px; flex: none; accent-color: var(--accent); }
+.lien-invitation { background: var(--champ-fond); border-radius: var(--rayon-champ); padding: var(--e3); overflow-wrap: anywhere; font-size: var(--t-petit); user-select: all; }
+
+/* Classement */
+.navigation-jour { display: flex; align-items: center; justify-content: space-between; gap: var(--e2); margin: 0 0 var(--e3); }
+.navigation-jour .btn { min-width: 44px; font-size: var(--t-titre); }
+.podium { display: flex; align-items: flex-end; justify-content: center; gap: var(--e2); margin: var(--e4) 0; }
+.marche { flex: 1; max-width: 140px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 2px; min-width: 0; }
+.marche strong { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.marche .doux { font-size: var(--t-petit); }
+.podium-avatar { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--carte); box-shadow:var(--ombre); font-size: 28px; margin-bottom: var(--e1); }
+.marche-socle { width: 100%; display: grid; place-items: center; margin-top: var(--e2); border-radius: calc(var(--rayon) - 8px) calc(var(--rayon) - 8px) 0 0; background: var(--degrade-accent); color: var(--sur-accent);
+  font-weight: var(--graisse-titres); font-style: var(--style-titres); font-size: var(--t-grand-titre); }
+.marche-1 .marche-socle { min-height: 110px; background: var(--degrade-primaire); color: var(--sur-primaire); }
+.marche-2 .marche-socle { min-height: 80px; }
+.marche-3 .marche-socle { min-height: 60px; }
+.classement { padding: 0; }
+.ligne-classement { display: flex; align-items: center; gap: var(--e3); }
+.ligne-classement .pousse { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.ligne-classement.moi { background: var(--teinte); }
+.rang { flex: none; width: 28px; text-align: center; font-weight: var(--graisse-titres); font-style: var(--style-titres); color: var(--accent); }
+.avatar { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--couleur-2); font-size: 20px; }
+.progres-fin { display: block; height: 6px; margin: var(--e1) 0 0; }
+.reagir { flex: none; display: flex; gap: 2px; }
+.btn-emoji, .btn-plus { min-width: 44px; min-height: 44px; border: 0; border-radius: 50%; background: transparent; font: inherit; font-size: 20px; cursor: pointer; color: var(--texte); }
+.btn-emoji:hover, .btn-plus:hover { background: var(--teinte); }
+.emojis > button { font-size: 26px; min-height: 52px; min-width: 52px; }
+
+/* Fil */
+.fil .ligne { flex-wrap: nowrap; }
+.emoji-grand { font-size: 28px; flex: none; }
+
+/* Activité */
+.histogramme { display: flex; align-items: flex-end; gap: 2px; height: 140px; margin-bottom: var(--e2); }
+.baton { flex: 1; height: 100%; display: flex; align-items: flex-end; border: 0; padding: 0; background: transparent; cursor: pointer; min-width: 0; }
+.baton i { display: block; width: 100%; border-radius: 4px 4px 0 0; background: var(--couleur-2); transition: height var(--duree) var(--courbe); }
+.baton.atteint i { background: var(--btn-fond); }
+.baton:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+/* Trophées */
+.trophees { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--e3); margin-bottom: var(--e4); }
+.trophee { margin: 0; display: flex; flex-direction: column; align-items: center; text-align: center; gap: var(--e1); }
+.trophee .doux { font-size: var(--t-petit); }
+.trophee-icone { font-size: 40px; line-height: 1.2; filter: grayscale(1); opacity: .45; }
+.trophee.obtenu { background: var(--degrade-teinte); }
+.trophee.obtenu .trophee-icone { filter: none; opacity: 1; }
+
+/* Réglages : avatars */
+.avatars { display: grid; grid-template-columns: repeat(auto-fill, minmax(48px, 1fr)); gap: var(--e1); }
+.choix-avatar { position: relative; display: block; }
+.choix-avatar input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.choix-avatar span { display: grid; place-items: center; min-height: 48px; border-radius: 50%; background: var(--champ-fond); font-size: 24px; }
+.choix-avatar input:checked + span { background: var(--teinte); outline: 2px solid var(--accent); outline-offset: -2px; }
+.choix-avatar input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Meno · Rejoindre une partie</title>
+  <meta name="theme-color" content="#A68018">
+  <meta name="robots" content="noindex">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icone.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/icone-180.png">
+  <link rel="stylesheet" href="/univers.css">
+  <link rel="stylesheet" href="/charte.css">
+  <link rel="stylesheet" href="/socle.css">
+  <link rel="stylesheet" href="/app.css">
+  <!-- Page des joueurs (sans compte) : code, prénom, puis la partie en direct. Aucun script ni style en ligne (CSP). -->
+  <script src="/roles.js" defer></script>
+  <script src="/narration.js" defer></script>
+  <script src="/jeu.js" defer></script>
+  <script src="/jouer.js" defer></script>
+</head>
+<body>
+  <header class="barre"><span class="barre-logo"><img src="/icone.svg" alt=""></span><span class="barre-titre">Meno</span></header>
+  <main id="vue" class="vue sans-onglets" tabindex="-1"><p class="vide">Chargement…</p></main>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><p class="vide">Cette page a besoin de JavaScript.</p></noscript>
+</body>
+</html>

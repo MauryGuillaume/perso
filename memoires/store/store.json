@@ -1,0 +1,268 @@
+{
+  "$kit": "Fiche des stores de l'app (KIT.md § 18). Claude la remplit avec l'app ; tu la relis. « node outils/store-app.js » génère tout le reste du dossier store/ et les pages publiques, « node outils/store-visuels.js postgres://…/postgres » les visuels.",
+  "langue": "fr-FR",
+  "identifiant": "fr.techview.memoires",
+  "nom": "Mémoires : livre de souvenirs",
+  "sousTitre": "La voix de vos aînés en livre",
+  "descriptionCourte": "Posez vos questions à vos aînés et faites de leurs souvenirs un vrai livre.",
+  "description": "Mémoires vous aide à garder les souvenirs de vos grands-parents, de vos parents ou de toute personne qui compte, et à en faire un vrai livre.\n\nChoisissez des questions, posez-les en direct (à côté de la personne, la question s'affiche en très gros) ou envoyez-les par message. Gardez chaque réponse : écrite, dictée, collée depuis un message, ou en note vocale importée. Relisez, ajoutez les photos de famille avec leurs légendes, et téléchargez le livre en PDF, prêt à imprimer.\n\nCE QUE VOUS POUVEZ FAIRE\n• Choisir parmi près de 60 questions rangées par thème : enfance, jeunesse, amour, famille, travail, lieux, traditions, époque, conseils\n• Écrire vos propres questions et suivre le calendrier : une question par semaine, par quinzaine ou à votre rythme\n• Poser la question en direct, ou l'envoyer par SMS ou WhatsApp en un geste\n• Garder la réponse en texte (tapé, dicté ou collé) ou en audio (note vocale, dictaphone)\n• Réécouter la voix et relire chaque histoire avant de la mettre dans le livre\n• Ajouter les photos de famille et les placer à côté des histoires\n• Voir le livre page par page et le télécharger en PDF\n\nGRATUIT OU PREMIUM\nMémoires est gratuit pour un livre, avec un bandeau publicitaire discret. Premium retire la publicité et les limites : livres et photos illimités, transcription automatique des enregistrements, livre sans la mention « Fait avec Mémoires ».\n\nVOS DONNÉES\nLes souvenirs restent les vôtres : seul votre compte y a accès, rien n'est revendu, et vous pouvez supprimer votre compte et tous vos livres depuis l'app, à tout moment.",
+  "motsCles": [
+    "souvenirs",
+    "grands-parents",
+    "mamie",
+    "papi",
+    "famille",
+    "histoire",
+    "biographie",
+    "cadeau",
+    "noel",
+    "memoire",
+    "voix"
+  ],
+  "textePromo": "Le plus beau cadeau pour Noël ou la fête des grands-mères : leurs souvenirs, racontés par eux, réunis dans un livre.",
+  "nouveautes": "Première version de Mémoires : banque de questions, réponses en texte ou en audio, relecture, photos et livre en PDF.",
+  "categorie": "style-de-vie",
+  "categorie2": "livres",
+  "appareils": "iphone-ipad",
+  "prix": "gratuit",
+  "editeur": {
+    "nom": "⟦Ton nom ou ta société⟧",
+    "email": "⟦contact@ton-domaine.fr⟧",
+    "site": "",
+    "telephone": "",
+    "adresse": "⟦Adresse postale (obligatoire pour un compte organisation et pour vendre dans l'UE)⟧",
+    "pays": "France"
+  },
+  "copyright": "2026 ⟦Ton nom ou ta société⟧",
+  "urls": {
+    "app": "⟦https://memoires.ton-domaine.fr⟧",
+    "marketing": ""
+  },
+  "soustraitants": [
+    {
+      "nom": "⟦Hébergeur (Scalingo, Render…)⟧",
+      "role": "hébergement de l'app et de sa base de données",
+      "pays": "⟦France (Union européenne)⟧"
+    }
+  ],
+  "public": {
+    "age": "13+",
+    "enfants": false
+  },
+  "contenu": {
+    "violence": false,
+    "peur": false,
+    "sexe": false,
+    "langage": false,
+    "drogues": false,
+    "jeuxArgent": false,
+    "medical": false,
+    "contenusPartages": false,
+    "messagerie": false,
+    "positionPartagee": false,
+    "navigateurWeb": false
+  },
+  "donnees": [
+    {
+      "type": "nom",
+      "pourquoi": "le prénom ou le surnom de la personne qui raconte, sur la couverture du livre",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": false,
+      "conservation": "tant que le livre existe ; effacé avec le livre"
+    },
+    {
+      "type": "contenu",
+      "pourquoi": "les livres : questions, récits et légendes que vous écrivez",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": false,
+      "conservation": "tant que le livre existe ; un livre retiré est effacé 12 mois plus tard"
+    },
+    {
+      "type": "audio",
+      "pourquoi": "les réponses enregistrées ou les notes vocales que vous importez, pour les réécouter et les transcrire",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": true,
+      "conservation": "tant que le livre existe ; un livre retiré est effacé 12 mois plus tard"
+    },
+    {
+      "type": "photos",
+      "pourquoi": "les photos de famille que vous ajoutez au livre",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": true,
+      "conservation": "tant que le livre existe ; un livre retiré est effacé 12 mois plus tard"
+    }
+  ],
+  "pub": {
+    "admob": false,
+    "personnalisee": false
+  },
+  "revue": {
+    "compteDemo": "demo@memoires.fr",
+    "notes": "Mémoires aide une personne à recueillir les souvenirs d'un proche âgé (grand-parent) pour en faire un livre. Le proche âgé n'utilise pas l'app : la personne qui crée le livre lui pose les questions en direct ou par message, puis saisit la réponse (texte) ou importe une note vocale. Toute l'app demande un compte : utilisez le compte de démonstration, qui contient déjà un livre, des questions, des réponses et des photos. Le PDF se télécharge depuis l'onglet Livre d'un livre. Aucun achat physique n'est vendu dans l'app.",
+    "contact": {
+      "prenom": "⟦Prénom⟧",
+      "nom": "⟦Nom⟧",
+      "telephone": "⟦+33 6 00 00 00 00⟧",
+      "email": "⟦contact@ton-domaine.fr⟧"
+    }
+  },
+  "captures": {
+    "$doc": "Compte de démo à l'offre la plus haute (offre), données créées par l'API comme dans l'app ({{garder.chemin}} reprend une réponse, {{jour-3}} une date) ; un écran avec \"compte\": \"gratuit\" est pris avec un compte vide à l'offre gratuite.",
+    "offre": "premium",
+    "donnees": [
+      {
+        "garder": "l1",
+        "methode": "POST",
+        "chemin": "/api/livres",
+        "corps": {
+          "titre": "Les souvenirs de Mamie Jeanne",
+          "conteur_nom": "Mamie Jeanne",
+          "rythme": "hebdo"
+        }
+      },
+      {
+        "garder": "l2",
+        "methode": "POST",
+        "chemin": "/api/livres",
+        "corps": {
+          "titre": "Papi Lucien raconte",
+          "conteur_nom": "Papi Lucien",
+          "rythme": "quinzaine"
+        }
+      },
+      {
+        "garder": "b",
+        "methode": "GET",
+        "chemin": "/api/banque?theme=enfance"
+      },
+      {
+        "garder": "q",
+        "methode": "POST",
+        "chemin": "/api/livres/{{l1.livre.id}}/questions",
+        "corps": {
+          "banque_ids": [
+            "{{b.questions.0.id}}",
+            "{{b.questions.1.id}}",
+            "{{b.questions.4.id}}",
+            "{{b.questions.6.id}}"
+          ]
+        }
+      },
+      {
+        "garder": "q5",
+        "methode": "POST",
+        "chemin": "/api/livres/{{l1.livre.id}}/questions",
+        "corps": {
+          "texte": "Comment as-tu rencontré Papi ?"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/livres/{{l1.livre.id}}/questions",
+        "corps": {
+          "texte": "Raconte-moi ton premier métier, à la mercerie."
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/livres/{{l2.livre.id}}/questions",
+        "corps": {
+          "texte": "Raconte-moi ton service militaire."
+        }
+      },
+      {
+        "garder": "r1",
+        "methode": "POST",
+        "chemin": "/api/questions/{{q.questions.0.id}}/reponses",
+        "corps": {
+          "relue": true,
+          "texte": "Je suis née en 1942 à Quimper, dans une petite maison au bord de l'Odet. Mon père était cordonnier, son atelier donnait sur la rue, et l'odeur du cuir montait jusque dans nos chambres.\n\nIl y avait un grand jardin derrière, avec un poirier que mon grand-père avait planté. L'été, on mangeait dehors, et les voisins passaient par-dessus la haie pour boire le café."
+        }
+      },
+      {
+        "garder": "r2",
+        "methode": "POST",
+        "chemin": "/api/questions/{{q.questions.1.id}}/reponses",
+        "corps": {
+          "relue": true,
+          "texte": "Ma maîtresse, Mademoiselle Le Goff, nous lisait une histoire chaque samedi. Un jour, elle m'a laissée la lire à toute la classe. J'étais si fière que je l'ai racontée à ma mère trois fois de suite !"
+        }
+      },
+      {
+        "garder": "r3",
+        "methode": "POST",
+        "chemin": "/api/questions/{{q5.questions.0.id}}/reponses",
+        "corps": {
+          "contenu": "T2dnUwACAAAAAAAAAABK965XAAAAAAFrR+IBE09wdXNIZWFkAQE4AYC7AAAAAABPZ2dTAAAAAAAAAAAAAEr3rlcBAAAAYpKf6gE+T3B1c1RhZ3MNAAAATGF2ZjYwLjE2LjEwMAEAAAAdAAAAZW5jb2Rlcj1MYXZjNjAuMzEuMTAyIGxpYm9wdXNPZ2dTAACAuwAAAAAAAEr3rlcCAAAAsfpT8TJMMCsxMTktKy8oKSUnJiQrIRoaMyEgICAgIiEhIiIjIyMjIyQjIyMjJCMjIyMkIyMjI3iB1NHB9ZUxBgLtF9/SsaQ1StHsuZPRJfvZYijrbAcqPdeE2qXX4QUHK87pezSp5FxQkMaH/ygz0/v+xKd0EGo5viz/dFbi3gEUXCd4oz/3PTSNtCq9zekQ+F8vhtaBMAMisZ7b7PpFdK+MELrubVuOPhCfG6Gg3fvx31N4m6MSVtOPiOdkXCudg0uh38y9zcONjZGTGsjtCQHCn/QFSePnpHGISiFIeJujElbTj9dD+hd0pa7sHGleC9EJDJjADdkEn8NRNMwWesxHLfNDX3YxXtKEBl8tUHiboxJW04+44jimCu5/IynEMIzPIQDuqmyWB+j9eSmjHpTwAyUu+eazPT1vQhVF9mh4m6MSU7iSTmi70QjLfdRw5fOvosV5li0NotrfNev/ZkDHuAILUzMw1+DwUnufzlqP20+CdsaGuDF4m6MSU7iLhTdQykOYezZnLl5f2Bm7bHbvVB9MvYJUTC74O8WzfOtzBzvx3yh4m6MSVtOK7XSFfwnQTnjYh8eJQ51M14muWuECJ393Pj9rnjZ1uxGEKwDQeJujElbTj9aSsslZF53wUtHx18NMsWZZZzKEpWlbx+frUZ21lF3zqVq/zpZfLVBImyrSVtOPuMteDuwla/bPjDNkvCWl3lfI0tR2/GBAEqJ8jhZP52u8SJsq0lbTj7jxejtmaQqA/irKpF3J0Pfup1RLqiUa/IhWuW8OPXyvizVImyrSVtONJhmHfm3lX8rFN2nTpsuvcXt7d7diakKPofcknXcwSJsq0lbTiu//1LmvMcarlLFCkWa39AafNcnES/z3ZGBqFiAXve2ASJsq0lbTj7admRlcSWpzygYEyDzzmjCm2FFmc2rYYKHGhuw0p0BImyrSVtOPuMp7bznO+/cLG7NLOl2l5e100wJkqvs9fQ1n07BImyrSVtOSkjWA62OePpAf9QmmkfKEd+1QyG1nTDr2Sk3F3eP1MH8Cd2RcSJsq0lbTj4cQ7Jtku9bL2Y7kvuW96npt/PfHKTRJfcjQSJsq0lbTj7jVGtOYgJyKzgGRtvJqUjFjMJBImyrSVtOP1pMZa7VU955q77fUG9wwPp2feEibBiCUDdLwUnCZMwnG6g0/ndK12/CLvyheOWB/E0V7ga2NXwtcyVCIUjGkAy4M4yQAsJjCpGcPngDg6crEdkoEzh7Fytnb53/mGhpBFHl0NUjbE5jFuP1RfMR8CmCcW1+Xt9ydbEkp4NjKyhUApT+VcasTmMW4CwMdxkDRwUpngIoLeWgN+8Me48uVQrUpv369+xKYxbfxfvV/ugFa9xsflM9bYVWz3tzbglAoDsqzfWn3EpjA+4kqKr1scV87kdwzpJFWs/YHPsMVC7TB3xi9AIMTmMMDOVxOCTq44S7THJ6+6c8VCSotN8uasU9KbhnoKiRPEpjDArqvwmcPuz3EcgHeqZ4yXvQuIc4bxlCqvwqqqbmHE5jFuAsDUsfvnIo/8HxWRybFBQfOGJwjy5VCtSm/er37EpjFt/F/whD7Qyin6KzqMW5Q3WWPe9mdwAbP8n6HLfrT7xKYwPuI1U9VCVkEhEIO+QavmTW93wBvlIqBOqZMFToCAQcTmMMDOVxOCP2V9ZIhJ7/bVrAHk1jFpvlhVQ8HSm4crVRImxKYwwK6r8JnENgjUDyy8cJhwhNf1S4hziXxGgZQMzVVU3MPE5jFuAsDUtClpAZ5mXyU/xd1MHGJuBicKXLl2Cs1gbPWvfsSmMW38X+93nr8hX728aaOr3hLy05h770twAbOgP0WFNlp9xKYwPuJRGSw/KVvpPEnhXwTWs2WbWcAb+GKgTtMmD3PCQCDE5jDAzlcTeUh9wGslm1jwI7WXVILjItN8gmqHg6U3DlarEibEpjDArqvwW+LpoRjERpd0JJw81XKlCDnY3iNAqr8Pg/TuYcTmMW4CwNS0KWkBnmZfJT/F3OFcaW4GJwpcuXYKzWBs9a9+xKYxbfxf73eevyFfvbxpo6veEvLTmHvZi3ABs6A/RYU2Wn3EpjA+4lEZLD8pW+k8SeFfBNazZZsXwBv4YqBO0yYPc8JAIMTmMMDOVxN5SH3AayWbWPAjtZdUguMi03yCaoeDpTcOVqsSJsSmMMCuq/Bb4umhGMRGl3QknDzVcqUIOdjeI0Cqvw+D9O5hxOYxbgLA1LQpaQGeZl8lP8Xc4VxpbgYnCly5dgrNYGz1r37EpjFt/F/vd56/IV+9vGmjq94S8tOYe9mLcAGzoD9FhTZafcSmMD7iURksPylb6TxJ4V8E1rNlmxfAG/hioE7TJg9zwkAgxOYwwM5XE3lIfcBrJZtY8CO1l1SC4yLTfIJqh4OlNw5WqxImxKYwwK6r8Fvi6aEYxEaXdCScPNVypQg52N4jQKq/D4P07mHE5jFuAsDUtClpAZ5mX7JT2dzhXGluBicOXLl2Cs1gbPWvfsSmMW38X+93nr8hX728aaOr3hLy05h770twAbOgP0WFNlp9xKYwPuJRGSw/KVvpPEnhXwTWs2WbF8Ab+GKgTtMmD3PCQCDE09nZ1MAAAB3AQAAAAAASveuVwMAAAA6COU2MiQjIyMjJCMjIyIkIyMjIyQjIyMiJCMjIyMkIyMjIyQjIyMjJCMjIyMkIyMjIyQkIyMjmMMDOVxN5SH3AayWbWPAjtZdUguMi03yCaoeDpTcOVqsSJsSmMMCuq/Bb4umhGMRGl3QknDzVcqUIOdjeI0Cqvw+D9O5hxOYxbgLA1LQpaQGeZl+yU9nc4VxpbgYnDly5dgrNYGz1r37EpjFt/F/vd56/IV+9vGmjq94S8tOYe+9LcAGzoD9FhTZafcSmMD7iURksPylb6TxJ4V8E1rNlmxfAG/hioE7TJg9zwkAgxOYwwM5XE3lIfcBrJZtY8CO1l1SC4yLTfIJqh4OlNw5WqxImxKYwwK6r8Fvi6aEYxEaXdCScPNVypQg52N4jQKq/D4P07mHE5jFuAsDUtClpAZ5mX7JT2dzhXGluBicOXLl2Cs1gbPWvfsSmMW38X+93nr8hX728aaOr3hLy05h770twAbOgP0WFNlp9xKYwPuI6K0Ok/Vrsc951cpJnoend2KjfKRULtMmCp0xAIMTmMMDOVxN5SH3AayWbWPAh99Ukq+Ou03yCaoeDpTcOVqsSJsSmMMCuq/Bb4umhGMRGl3QknH7WwqUIOdjeI0Cqvw+D9m5hxOYxbgLA1LQpaQGeZl8lP8Xc4XxpbgYnCly5dgrNYGz3r37EpjFt/F/vd56/IV+9vGmjq94SstOYe+9LcAGzoD9FhTZafcSmMD7iUbrJWVNhOLzZW7k2+0D+nazgDfKRUE7TJg9z2kAgxOYwwM5XE3lIfcBrJZtY8CH32bSC467TfIJqh4OlNw5WqxImxKYwwK6r8Fvi6aEYxEaXdTyfHnWypTs52N4jQKq/D4P2bmHE5jFuAsDUtClpAZ5mX7JT2dzhXGluBicOXLl2Cs1gbPevfsSmMW38X+93nr8hX728aaOrrY5y1ph770twAbOgP0WFNlp9xKYwPuI1TjqZ9uXitQcgwkQ06uL2TAG/hioLtMmCp0BAIMTmMMDOVxOCP4G19e89enNpjiW/V8btN8gCqh4OlJhcrVYqJsSmMMCuq/CZxDYI1A8svHKqJTdX9Usoc4l8RoGUDM1VVtzDxOYxbgLA1Pps2CIi43O4y78gWTY2j6icJPLa7AtoeUd/Xv3EpjFt/FpChp+AoKJ+BUeQ2+y67dnnx708wAbP8liTlvFk+8SmMD7iNVPUWp0iB+2nenzVMLeL2kCG/lIqBOqY973PAQBBxOYwwM5XE4I/gbX17z16c2mOJb9Xxu03yAKqHg6UmFytViomxKYwwK6r8JnENgjUDyy8cqolN1f1SyhziXxGgZQMzVVW3MPE5jFuAsDU+mzYIiLjc7jLwliFFY6pqJwk8trsC2h5R39e/cSmMW38WkKGn4Cgon4FR5Db7Lrt2efHvTzABs/yWJOW8WT7xKYwPuI1U9RanSIH7ad6fNUwt4vaQIb+UioE6pj3vc8BAEHE5jDAzlcTgj+BtfXvPXpzaY4lv1fG7TfIAqoeDpSYXK1WKibEpjDArqvwmcQ2CNQPLLxyqiU3V/VLKHOJfEaBlAzNVVbcw8TmMW4CwNT6bNgiIuNzuMvCWIUVjqmonCTy2uwLaHlHf179xKYxbfxaQoafgKCifgVHkNvsuu3Z58e9PMAGz/JYk5bxZPvEpjA+4jVT1FqdIgftp3p81TC3i9pAhv5SKgTqmPe9zwEAQcTmMMDOVxOCP4G19e89enNpjiW/V8btN8gCqh4OlJhcrVYqJsSmMMCuq/CZxDYI1A8svHKqJTdX9Usoc4l8RoGUDM1VVtzDxOYxbgLA1Pps2CIi43O4y8JYhRWOqaicJPLa7AtoeUd/Xv3EpjFt/FpChp+AoKJ+BUeQ2+y67dnnx708wAbP8liTlvFk+8SmMD7iNVPUWp0iB+2nenzVMLeL2kCG/lIqBOqY973PAQBBxOYwwM5XE4I/gbX17z16c2mOKEcERu03yAKqHg6UmFytViomxKYwwK6r8JnENgjUDyy8co/FTYf1ZDhziXxGgZQMzVVS3MPE5jFuAsDU+mzYIiLjc7jLvAWzwLSzqJwk8trsC2h5R39e/cSmMW38X/CEPtTWxtmM8AT4LdxO2Oc/ZjzABs/yWJOW/WT7xKYwPuJLEO4ObKlpFOfyHku59sx2TAG/lIqBOqY96p09AEHE5jDAzlcTgj+BtfXvPXpzaY36XQRO7TfIAqoeDpSYXK1WKibEpjDArqvwmb0juhledlSF5ZnL5/VBhw52S+I0DKBmfg/ZvMPE5jFuAsDU+mzYIiLjc7jLvAWzxmyzqJwk8trsC2h5R39e/cSmMW38X/CEPtTWxtmM8AT2N/2O2Wc/ZjzABs/yWJOW/WT7xKYwPuJLEO4ObKlpFOfyHlN0dcx2nAG/lIqBOqY96p09AEHE09nZ1MABDh4AQAAAAAASveuVwQAAABqMJAnAUXYyoueGq3W2VAxOzLIGt7junRZBvvAQ1OC/EbkY2Qxs58DrN3MYbM/bnbd0k+MvdOgARRvUpeyNhDfDPgV/FumL3D2/RI=",
+          "duree_s": 184,
+          "source": "import",
+          "texte": "C'était au bal du 14 juillet, en 1960. Il ne savait pas danser, il m'a marché sur les pieds toute la soirée. Mais il m'a raccompagnée jusqu'à la porte, et le lendemain il est revenu avec des fleurs du jardin de sa mère."
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/questions/{{q.questions.2.id}}/reponses",
+        "corps": {
+          "texte": "Le dimanche, c'était le far breton de ma mère, et des crêpes pour la Chandeleur. Le reste de la semaine, la soupe du jardin."
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/livres/{{l1.livre.id}}/photos",
+        "corps": {
+          "contenu": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAFoAeADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD2WiiivMO4KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAopQpPY0bG9KQCUUFSOoopgFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUqjccUACqWOBUqoB7mlACjApaQBRRRSAKY0YPTin0UAVyCDg0VMyhhUJGDimAUUUUwCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACpYxhc+tRVOBgAUgFooopAFFFFABRRRQAVHKOhqSmuMoaYENFFFMAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAopK5fxJ43stHR4LZhcXeDgKcqh9/wDChK+wm7HQXuoWmnxq91OkKswUFj1JqwrB1DKQQe4rwTUdUvNWujcXkzSueOeg+grZ8NeMbzQ5UilZp7LPzRnqM9wa0dPQjnPY6Kz9J1qy1m1Wa0mVsjLJn5l+orQrM0CiiigAooooAKKKKACiiigAooooAKKKKACpx0qCpkOVHtSAdRRRSAKKKKACiiigAprfcNOpkhwuPWmBFRRRTAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAqC8vLewtXubmVYokGSxrL1/xRYaDAfNcPcFcpEvU/X0ryjW/Eeoa7OWuZSI+MRKcKPwqoxbJcrHQ+J/H019utNMLQQhuZgcM49vQVxJJYkk5J70UVuklsZN3CiiimIs2OoXWm3IntJnicd1PX2NeoeG/Hdpq2y2vMW10SFGT8rnHY9q8moBKkEHBHepcUxqTR9DUteWeGfHtxYyR2upuZrYnHmnl1/xFel2d7b39qlxbSrLE4yCKwcWjVO5YooopFBRRRQAUUUUAFFFFABRRRQAU5G2nB6Gm0UgLFFRI+OD0qSgBaKKKQBRRSE460AFQu25vald93A6U2mAUUUUwCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiis/VtastFtGmu5lUgZVM/M3sBQBdllSGJpJXVEUZLMcACuC8T/EFYw1po7ZkDYafAI/4D61zXiLxlfa6WiB+z2hx+6U9fqe9c7WsYdzJz7D5ppJ5WkldndjksxyTTKKK1ICiiigAooooAKKKKACtLR9ev9DufNtJioONyHlWH0rNooA9o8P8Ai7T9djCK4hueAYnOCTjt61v189RSyQSrLE5R0OVYHBBr0Pwx8QjJJHZ6uRljgXHQe2R/WsZQtsaqV9z0KimRSxzRLJE6ujDIZTkEU+sywooooAKKKKACiiigAooooAKUMV6GkooAkEvqKPNHoajopAPMvoKaWJ6mkooAKKKKYBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABSEgDJ4FQXt7b6favcXMqxxoMkmvMfE3jyfVUe0sQYLVhgseHb1+gpqLZLdjpvE/jq30oNbWBS4uwcNn7qf415jfahdalcme7meWQ92PT2HpVYkk5PJordRSMnK4UUUVQgooooAKKKKACiiigAooooAKKKKACiiigDe8P8Ai3UNCkCq5mtuAYnPAGe3pXq+j69Ya5b+baTBiMbkPDKfpXhVT2d7cafdJcW0rRyIcgiolBMpSsfQFFcb4Z8ewao6Wl+BBdMcBh9xvT6GuxBBGRyKwaa3NU7i0UUUDCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoopksscETSyuERBlmJwAKAH1z3iPxfZaDEVBW4uicCJW5HufSua8T/EISRyWekEgMMG46H3wP61wEsrzStJI7O7HJZjkk1pGHczcuxf1jXr/XLjzbuYsBnag4VR9KzqKK2MwooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigABIORwa63w547u9J2W95m5tQAoyfmQZ7HvXJUUmk9wTse+2Go2upWwntJklQ91PT2NWq8H0nWr3RrtZrSZlwQWTPyt7EV6r4d8ZWOuhYifs92c/umPX6GsZQaNVK50dFFFQWFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUVBdxzy2kiW0wglYYVyu7b74oAo654gstBtfNunyzHCxryzV5Xr/i3UNdkKu5htugiQ8EZ7+tdZefDi4v7p7i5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oUfb7T/n5i/76Fc5qWKKr/b7T/n5i/76FH2+0/5+Yv8AvoUAWKKr/b7T/n5i/wC+hR9vtP8An5i/76FAFiiq/wBvtP8An5i/76FH2+0/5+Yv++hQBYrl/Ev/ACEU/wBwfzNdB9vtP+fmL/voVzniGaOa+RonVxsAypz3NVHcTMmiiirJCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAPM9V/wCQvdf9dW/nXQ+Cf+Xv/gP9a6J9NspHLvaQszHJJQc1JBawW2fIhSLd12rjNW5XViVHUloooqCgooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigD/9k=",
+          "legende": "La maison de Quimper, vers 1950",
+          "question_id": "{{q.questions.0.id}}"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/livres/{{l1.livre.id}}/photos",
+        "corps": {
+          "contenu": "/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAFoAeADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD2eiiivMO4KKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKUAswA6mgBKUKzdATV2K1VBlvmNTgAdBilcDN8qT+435UytamsiuMMoNK4GXRVie28sF1Py+npVemAUUUUwCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiikJCgknAHegBajknii++6jvjNZl3qLSEpCdqevc1RJLHJJJPrRYRt/wBo23/PT9DUsdzDLjZIpJ7Z5rnqOlOwHTUVi22oSQthyXQnnPUVsI6yIHQ5U96QDqKKKBhRRRQAUUUUAFWbJQWZj1FVqkhuUtmHmMFVjjmkwNKikByMilqRhRRRQAhAIwehrMcBZGA6A1euLiO2i3yMB2GaoFtxLHvzTQhKKKKoAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigArI1G7MkhhQ/IvX3Nac8nlQO+QCBxmueJLMSTkmhCEoooqgCiiigAq1Y3Zt5QrH923UVVooA6aiq9lKZbRGJBI4NWKkYUUUUAFFFFACMwRCzcADJrBurlrmYsT8o+6PStLU5THa7QcFzj8KxqaEaNjrM9oNrfvU9CeR9K1odftJOH3RnHORkVzFFFgudb/bVh/z2/wDHTVOfxHGFxDEzH1bjFc9RS5UFye6u5ruQvK5PoOwq7pl2SfIc5/u1l0+KQxSq6nBBpgdHRSKQygg5BpaQwooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigCrqP/Hi/4fzrDrobmPzbZ0xkkcVz3Q00IKKKKYBRRRQAUUUUAbGk/wDHq3+9V6qunx+XZrkYLcmrVSMKKKKACiiigDM1f/ll+NZlbGqx7rcOBkqevtWPTQgooopgFFFFABRRTkUu6qBkk4oA37b/AI9Yv90VLTUUIiqBgAYp1SMKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKxdQtjDOXGSj859DW1TXRZEKOMqe1AHN0Vau7F7diyjdH2NVaoQUUUUAFWLS2NxMByFHJNFtaSXDcDC55Y1tQwpBGEQYA/Wk2BIBgYooopDCiiigAooooAbIgkjZD0YYrn54WgmKMDx0PrXRVDc2yXMe1uCOh9KEI5+ipZ7aS3fa6/Q+tRVQBRRRQAVo6ZbEv57ZAHT3plnp7SsHlGI+uPWtcAKAAMAdqTYC0UUUhhRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRXmGrfGH+zNXu7H+yPM+zytHu87GcHGelVP+F3/APUF/wDI/wD9jV8kieZHrVV5bKCUksmCe44ry3/hd/8A1Bf/ACP/APY0f8Lv/wCoL/5H/wDsaPZyFzo9M/smD+8/51LHp9vHg7NxHc15d/wu/wD6gv8A5H/+xo/4Xf8A9QX/AMj/AP2NHJIOZHrQGOlFeS/8Lv8A+oL/AOR//saP+F3/APUF/wDI/wD9jR7OQc6PWqK8mj+Nu+RV/sXG44/1/wD9jXq8bb41bGNwzUuLjuUmnsOooopDCiinIu+RVzjJxQA2irv9n/8ATT9KP7P/AOmn6UrgUSoYYIBHvVWTTrd+ilTnPBrY/s//AKafpR/Z/wD00/Si4jE/smD+8/51YitIYTlEAPqea0/7P/6afpR/Z/8A00/Si4FKirv9n/8ATT9KP7P/AOmn6UXGUqKtS2flRF9+ce1VaACiiimAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFMmJEEhBwQpp9Z+vXb2Hh+/uowC8MDuobpkAmgD5gvJXmvZpJHLu7kszHJJzUNOdi7sx6k5ptdpzBRRRQAUUUUAFFFFACgkMCDgivp/wxK83hXTJJHLu9tGWZjkk7RXy/X0h8Pr2S+8C6bLIFDLH5fy+ikqP0FY1di4bnS0UUVgbBU1oAblc1DViyUGfPoM0mBo0UUVIgooooAKKKKACiiigBkwBgfPoaya2GG5Cp7jFY5600AUUUVQwooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAK53x7ff2f4H1OXZv3RGPGcfe+XP610VcZ8VbqG38B3UcjbWnZEQY6ncD/IGnHdCex8+0UUV2HOFFFFABRRRQAUUUUAFe+fCS++1+B44dm37NK0ec53fxZ/8erwOvbPgtdQv4cvLUNmWOfey46AgAfyNZ1fhKhuek0UUVzG4VbsF+dmz0GKqVesAdrnsTSYi3RRRUgFFFFABRRRQAUUUUAFZEi7ZGXrg1r1lXAK3D59c00BHRRRVDCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigArzj40SxjwvaxF1EjXAYLnkgKcn9RXo9eS/G//mEf9tP/AGWrh8SJlseSUUUV1GAUUUUAFFFFABRRRQAV6x8EZYxNqsRdRIwjYLnkgZyf1FeT16J8GP8Akbrn/r1b/wBCWon8LHHc9xooorlOgK0LEEQH3NZ9adp/x7JSYiaiiipAKKKKACiiigAooooAKzbwEXLe9aVUL/8A1y/SmgKtFFFUMKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACvEfjRLIfFFrEXYxrbhgueASxyf0Fe3V8+/FW6muPHl1HI25YFREGOg2g/zJrSl8RE9jjKKKK6TEKKKKACiiigAooooAK7D4WyyR+P7JUdlWQOrAH7w2k4P4gVx9bvgu6ltPGelyQttYzqhOM8McH9DSlsxrc+mKKKK4zoCtaEAQJj0FZI6ithQFUAdAKliFooopAFFFFABRRRQAUUUUAFUr8D5D35q7VW/A8pT3BpgUKKKKoYUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFfNnj2+/tDxxqcuzZtlMeM5+78uf0r6RdgiMx6AZr5c167S/wDEF/dRghJp3dQ3XBJNa0tzOoZ9FFFdBkFFFFABRRRQAUUUUAFXtGvP7P1uyu9m/wAiZX25xnBzVGnxMElRj0BBoA+sI23xq2MZGadVTSrtL/SLW6jBCTRK6huuCM1briOkdGu6RV6ZNa9ZVupa4QD1zWrUsQUUUUgCiiigAooooAKKKKACq94u63Jz0OasVFcqWt3A9M0wMuiiiqGFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAEN5KkNlNJI4REQlmY4AGK+VJiDPIQcgsa+mvFhA8Iark4/0WT/0E18xHrW9LqZVBKKKK2MwooooAKKKKACiiigApe9JRQB9N+D5Y5vB2lNG6uotkUlTnkDBH51tVyPwwIPw+sOem/wD9DNddXHLc6FsT2YJuV9q0qoWH+ub6VfqGAUUUUgCiiigAooooAKKKKACmSjMTgehp9B6UAY1FB6miqGFFFFMAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigDkvicSPh9qGDj7n/oYr53r3f4w3U1v4MWONtqzzqjjHUYJ/mBXhFdFLYxnuFFFFakBRRRQAUUUUAFFFFABRRRQB7l8GST4RuMnpct/wCgrXodeVfBK6mez1O1LZijZHVcdCcg/wAhXqtck/iZvHYu6f0f8KuVVsAPKY9yatVmxhRRRSAKKKKACiiigAooooAKKKKAMmb/AF7/AFNMqa6AW5bH1qGqGFFFFMAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigDy342Xsiadp1kAvlyyNIT3yoAH/oRrxyvUvjZexvqOnWQDeZFG0hPbDEAf+gmvLa6qfwmE9woooqyQooooAKKKKACiiigAooooA9M+Ct7Imu31kAvlywiQnvlTgf8AoRr2mvBvhDex2vjUROGLXMLRrjseG5/AV7zXNU+I2hsaVmoFsD681PUVspW3QH0zUtYFBRRRQAUUUUAFFFFABRRRQAUUUUAZ16oE+fUZqvVu/U+YrdiMVUqkMKKKKYBRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAHhHxhuobjxmscbbmggVHGOhyT/ACIrga634nEH4g6hg5+5/wCgCuSrrj8KOeW4UUUVQgooooAKKKKACiiigAooooA6j4c3UVp4906SZtqligOM8spA/U19G9a+YfCpA8XaUTwPtUf/AKEK+nl6iueruaw2NeMFYlB6gU6gdKK5ywooooAKKKKACiiigAooooAKKKKAKl+DtQ9gao1oX3+oH1rPqkAUUUUxhRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFB6UUyYkQSEHBCmgD5l8WEnxfquTn/SpP/QjWPU15K817NJI5d3clmY5JOahrtWxzBRRRQAUUUUAFFFFABRRRQAUUUUASW5IuYyODuH86+sbLpB9BXyWCQwIOCK+pvB0jz+HtKklYyO1sjMzHJJ2jmsK3Q0pnT0UUVzGgUUUUAFFFFABRRRQAUUUUAFFFFAEN3/x7PWZWtMAYHz6GsmqQBRRRTGFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAVn69dvYeH7+6jALwwO6humQCa0K53x7ff2f4H1OXZv3RGPGcfe+XP60LcT2Pm52LuzHqTmm0UV2nOFFFFABRRRQAUUUUAFFFFABRRRQAV9M/DC7fUPBmmzSgBkiKDb6Kdo/QV8zV9EfBW8+1+Cgmzb9lkaLOc7sndn9ayrfCXDc9GooorkNQooooAKKKKACiiigAooooAKKKKAEYbkKnuMVjnrWzWRIu2Rl64NNANoooqhhRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFcZ8VbqG38B3UcjbWnZEQY6ncD/IGuzrF8T+GLPxVpyWd7JLHGkgkBjIBzgjuPenHR6iex8yUV7j/wpjQP+fq9/wC+1/8AiaP+FMaB/wA/V7/32v8A8TXR7SJjyM8Oor3H/hTGgf8AP1e/99r/APE0f8KY0D/n6vf++1/+Jo9pEORnh1Fe4/8ACmNA/wCfq9/77X/4mj/hTGgf8/V7/wB9r/8AE0e0iHIzw6ivcf8AhTGgf8/V7/32v/xNH/CmNA/5+r3/AL7X/wCJo9pEORnh1Fe4/wDCmNA/5+r3/vtf/iaP+FMaB/z9Xv8A32v/AMTR7SIcjPDqK9x/4UxoH/P1e/8Afa//ABNH/CmNA/5+r3/vtf8A4mj2kQ5GeHV7/wDAkH/hDrs9jdH/ANBWqP8AwpjQP+fq9/77X/4mux8J6FbeD9LksLF5JI3kMpMpBOSAO2PSoqTUlZFRi0zrKKofb5P7q0fb5P7q1z2NC/RVD7fJ/dWj7fJ/dWiwF+iqH2+T+6tH2+T+6tFgL9FUPt8n91aPt8n91aLAX6Kofb5P7q0fb5P7q0WAv0VQ+3yf3Vo+3yf3VosBfrKuAVuHz65qb7fJ/dWq8khlkLnAJ9KaAbRRRTGFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAH//Z",
+          "legende": "Le mariage, en juin 1962",
+          "question_id": "{{q5.questions.0.id}}"
+        }
+      }
+    ],
+    "ecrans": [
+      {
+        "route": "#/livres",
+        "legende": "Les souvenirs de ceux que vous aimez"
+      },
+      {
+        "route": "#/question/{{q.questions.3.id}}",
+        "legende": "La question en grand, à poser en direct ou par message"
+      },
+      {
+        "route": "#/livre/{{l1.livre.id}}/banque",
+        "legende": "Près de 60 questions prêtes, par thème"
+      },
+      {
+        "route": "#/histoire/{{r3.reponse.id}}",
+        "legende": "Réécoutez sa voix, relisez son histoire"
+      },
+      {
+        "route": "#/livre/{{l1.livre.id}}/photos",
+        "legende": "Les photos de famille à côté des histoires"
+      },
+      {
+        "route": "#/livre/{{l1.livre.id}}/apercu",
+        "legende": "Un vrai livre, prêt à imprimer"
+      },
+      {
+        "route": "#/abonnement",
+        "legende": "Gratuit pour un livre, Premium sans limite",
+        "compte": "gratuit"
+      }
+    ]
+  }
+}

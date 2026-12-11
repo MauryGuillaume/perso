@@ -1,0 +1,123 @@
+{
+  "nom": "FlashEvent",
+  "description": "L’événement en un clin d’œil, toutes les photos en un lieu. L’organisateur imprime un QR code, les invités envoient leurs photos et vidéos en qualité originale, diaporama en direct, album en ZIP.",
+  "version": "1.0.0",
+  "kit": "app-complete",
+  "icone": "mdi-image-multiple",
+  "stack": "HTML, CSS, JavaScript + Node.js + PostgreSQL",
+  "web": "public",
+  "schema": [
+    "noyau/migrations",
+    "db/migrations"
+  ],
+  "admin": {
+    "api": "/api/admin",
+    "cle": "ADMIN_API_KEY"
+  },
+  "env": [
+    {
+      "cle": "DATABASE_URL",
+      "role": "Connexion à la base PostgreSQL",
+      "secret": true
+    },
+    {
+      "cle": "ADMIN_API_KEY",
+      "role": "Clé de gestion depuis l'Atelier (générée par l'Atelier)",
+      "secret": true
+    },
+    {
+      "cle": "APP_URL",
+      "role": "Adresse publique de l'app",
+      "secret": false
+    },
+    {
+      "cle": "APP_ENV",
+      "role": "production en ligne",
+      "secret": false
+    },
+    {
+      "cle": "INSCRIPTION_OUVERTE",
+      "role": "1 : les organisateurs créent leur compte eux-mêmes",
+      "secret": false
+    },
+    {
+      "cle": "CSP_MEDIAS",
+      "role": "Origine https du seau S3 (envoi et affichage des photos)",
+      "secret": false
+    },
+    {
+      "cle": "S3_ENDPOINT",
+      "role": "Adresse du stockage S3",
+      "secret": false
+    },
+    {
+      "cle": "S3_REGION",
+      "role": "Région du stockage",
+      "secret": false
+    },
+    {
+      "cle": "S3_BUCKET",
+      "role": "Seau des photos",
+      "secret": false
+    },
+    {
+      "cle": "S3_CLE",
+      "role": "Identifiant de clé S3",
+      "secret": true
+    },
+    {
+      "cle": "S3_SECRET",
+      "role": "Clé secrète S3",
+      "secret": true
+    },
+    {
+      "cle": "PUB_ACTIVE",
+      "role": "1 : bandeau de pub pour le palier Gratuit (0 par défaut)",
+      "secret": false
+    },
+    {
+      "cle": "PAIEMENT_ACTIF",
+      "role": "1 : abonnement Premium achetable (0 par défaut)",
+      "secret": false
+    }
+  ],
+  "fonctionnalites": [
+    [
+      "Comptes et rôles",
+      "app-complete"
+    ],
+    [
+      "Offre Gratuit / Premium (charte commune)",
+      "app-complete"
+    ],
+    [
+      "Événement, code et QR à imprimer",
+      ""
+    ],
+    [
+      "Envoi direct vers S3 en qualité originale, avec reprise",
+      ""
+    ],
+    [
+      "Galerie et livre d'or",
+      ""
+    ],
+    [
+      "Diaporama en direct",
+      ""
+    ],
+    [
+      "Modération et signalements",
+      ""
+    ],
+    [
+      "Album complet en ZIP",
+      ""
+    ],
+    [
+      "Expiration automatique des albums",
+      ""
+    ]
+  ],
+  "notes": "Liste complète des variables : .env.example. Kit App complète 1.6 (CSP_MEDIAS du socle). Invités sans compte (page /invite.html, code de l'événement). Rôles admin, vip et utilisateur du socle, aucun rôle métier. Offre : Gratuit (pub, 1 événement, 150 photos, 1 mois) / Premium 9,99 €/mois ou 74,99 €/an."
+}

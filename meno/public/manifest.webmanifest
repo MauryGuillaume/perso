@@ -1,0 +1,17 @@
+{
+  "name": "Meno",
+  "short_name": "Meno",
+  "description": "Le jeu de rôle où tout le monde participe : chacun reçoit son rôle et vote sur son téléphone, l'app fait le narrateur.",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF6EF",
+  "theme_color": "#A68018",
+  "icons": [
+    { "src": "/icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

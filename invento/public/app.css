@@ -1,0 +1,81 @@
+/* app.css — mise en page des écrans d'Invento. Uniquement les jetons d'univers.css (règle 24) : aucune couleur, police ni ombre en dur. */
+.iv-retour { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-decoration: none; }
+.iv-section { margin-top: var(--e5); }
+.centre-texte { text-align: center; }
+.iv-cache { position: absolute; width: 1px; height: 1px; opacity: 0; overflow: hidden; pointer-events: none; }
+.iv-danger { color: var(--danger); }
+.iv-actions-haut { margin: 0 0 var(--e4); }
+.iv-relance { display: flex; flex-direction: column; gap: var(--e1); }
+.iv-bienvenue p { margin: 0 0 var(--e4); }
+
+/* Photos mises en avant (accueil) : liens en tuiles */
+.iv-photos > a { display: block; }
+.iv-photos img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* Bandeau réseau : hors ligne, envoi en cours */
+.iv-reseau { position: fixed; left: var(--e3); right: var(--e3); top: calc(60px + env(safe-area-inset-top)); z-index: 6; max-width: 640px; margin: 0 auto;
+  display: flex; align-items: center; gap: var(--e2); padding: var(--e2) var(--e3); border-radius: var(--rayon-champ);
+  background: var(--accent); color: var(--sur-accent); box-shadow:var(--ombre-forte); font-size: var(--t-petit); line-height: 1.35; }
+.iv-reseau.iv-hors-ligne { background: var(--texte); color: var(--carte); }
+.iv-reseau svg { flex: none; width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+body.iv-avec-bandeau .vue { padding-top: calc(var(--e2) + 64px); }
+
+/* Sécurité (chiffrement) */
+.iv-securite { display: flex; gap: var(--e2); align-items: flex-start; font-size: var(--t-petit); padding: var(--e2) var(--e3); border-radius: var(--rayon-champ); margin: 0 0 var(--e3); }
+.iv-securite.iv-chiffre { background: var(--couleur-2); color: var(--texte); }
+.iv-securite.iv-non-chiffre { background: var(--couleur-3); color: var(--texte); }
+
+/* Formulaires */
+.iv-choix { border: 0; padding: 0; margin: 0 0 var(--e3); }
+.iv-choix legend { font-weight: 700; margin-bottom: var(--e1); padding: 0; }
+.champ-titre { margin: 0 0 var(--e1); font-weight: 500; }
+.iv-coches { display: flex; flex-wrap: wrap; gap: var(--e2); }
+.iv-coche { display: inline-flex; align-items: center; gap: var(--e2); min-height: 44px; padding: 0 var(--e3); border-radius: var(--rayon-pastille);
+  background: var(--champ-fond); cursor: pointer; font-weight: 500; }
+.iv-coche input { width: 20px; height: 20px; accent-color: var(--accent); margin: 0; }
+.iv-coche:has(input:checked) { background: var(--teinte); }
+.iv-deux { display: grid; grid-template-columns: 2fr 1fr; gap: var(--e3); }
+.iv-en-ligne { display: flex; gap: var(--e3); align-items: flex-end; flex-wrap: wrap; }
+.iv-en-ligne .champ { flex: 1; min-width: 180px; margin-bottom: 0; }
+.iv-estime { display: flex; justify-content: space-between; align-items: baseline; gap: var(--e3); padding: var(--e3); border-radius: var(--rayon-champ); background: var(--degrade-teinte); }
+.iv-estime strong { font-size: var(--t-titre); color: var(--primaire); white-space: nowrap; }
+.iv-details summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 600; }
+.iv-details[open] summary { margin-bottom: var(--e3); }
+.iv-details .btn { margin-top: var(--e3); }
+
+/* Pièces (écran logement) */
+.iv-piece { display: flex; align-items: center; gap: var(--e2); padding: var(--e3); }
+.iv-piece-lien { flex: 1; min-width: 0; display: flex; align-items: center; gap: var(--e3); color: inherit; text-decoration: none; }
+.iv-piece-photos { flex: none; display: flex; }
+.iv-piece-photos img, .iv-piece-photos .iv-sans-photo { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; outline: 3px solid var(--carte); }
+.iv-piece-photos img + img { margin-left: -18px; }
+.iv-ordre { display: flex; flex-direction: column; }
+.iv-ordre .btn { min-height: 36px; padding: 0 var(--e2); }
+.iv-sans-photo { display: grid; place-items: center; background: var(--degrade-teinte); color: var(--accent); font-weight: 800; }
+
+/* Grille de photos des objets (écran pièce) */
+.iv-prendre { margin-bottom: var(--e1); cursor: pointer; }
+.iv-grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--e3); margin: var(--e4) 0; }
+.iv-tuile { display: flex; flex-direction: column; background: var(--carte); border-radius: var(--rayon); overflow: hidden; box-shadow:var(--ombre); color: inherit; text-decoration: none;
+  transition: box-shadow var(--duree) var(--courbe), transform var(--duree) var(--courbe); }
+.iv-tuile:hover { box-shadow:var(--ombre-forte); transform: translateY(-2px); }
+.iv-tuile-photo { width: 100%; aspect-ratio: 1; object-fit: cover; display: grid; place-items: center; font-size: var(--t-grand-titre); }
+.iv-tuile-texte { padding: var(--e2) var(--e3) var(--e3); display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.iv-tuile-texte strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* Photos d'un objet */
+.iv-galerie { display: flex; gap: var(--e2); overflow-x: auto; padding: var(--e1) 0 var(--e2); scrollbar-width: thin; }
+.iv-photo { position: relative; flex: none; width: 132px; height: 132px; margin: 0; border-radius: calc(var(--rayon) - 6px); overflow: hidden; background: var(--teinte); box-shadow:var(--ombre); }
+.iv-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.iv-photo-suppr { position: absolute; top: 6px; right: 6px; width: 36px; height: 36px; border: 0; border-radius: 50%; background: var(--carte); color: var(--texte);
+  box-shadow:var(--ombre); cursor: pointer; font: inherit; font-weight: 700; }
+.iv-photo-ajout { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; cursor: pointer; background: transparent;
+  border: 2px dashed var(--bordure); box-shadow:none; color: var(--accent); font-size: var(--t-grand-titre); font-weight: 700; }
+.iv-photo-ajout .doux { font-size: var(--t-petit); }
+.iv-factures { margin-bottom: var(--e3); }
+.iv-empreinte { font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+
+@media (min-width: 720px) {
+  .iv-grille { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); }
+  .photos.iv-photos { grid-auto-rows: 110px; }
+}

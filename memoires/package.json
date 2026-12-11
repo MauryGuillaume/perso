@@ -1,0 +1,21 @@
+{
+  "name": "memoires",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mémoires — un proche pose des questions à un grand-parent, ses réponses deviennent un livre (kit « App complète »)",
+  "kitAppComplete": "1.6.0",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node serveur.js",
+    "db:migrer": "node noyau/base.js",
+    "env:exemple": "node noyau/env.js --exemple > .env.example",
+    "env:verifier": "node noyau/env.js --verifier",
+    "verifier": "node outils/verifier-app.js",
+    "recette": "node outils/recette-app.js"
+  },
+  "dependencies": {
+    "pg": "8.13.1"
+  }
+}

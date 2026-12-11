@@ -1,0 +1,17 @@
+{
+  "name": "FlashEvent",
+  "short_name": "FlashEvent",
+  "description": "L’événement en un clin d’œil, toutes les photos en un lieu. Les photos de vos invités en qualité originale, en un QR code.",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F3F7FE",
+  "theme_color": "#1E3B81",
+  "icons": [
+    { "src": "/icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
