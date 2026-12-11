@@ -54,7 +54,7 @@ const sizeClass = computed(() => `size-${props.size}`)
 .avatar-layer :deep(.asset-placeholder) { background: none !important; border: none !important; }
 .avatar-base :deep(.asset-placeholder) {
   background: radial-gradient(circle at 35% 30%, #fff, var(--color-surface-sunken)) !important;
-  border: 3px solid var(--color-ink) !important;
+  border: 3px solid var(--color-surface) !important;
 }
 
 .size-sm .avatar-stage { width: 40px; height: 40px; }

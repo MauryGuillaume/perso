@@ -1,0 +1,98 @@
+/* univers.css — couleurs et ambiance de Ressena : ambiance « Sport », couleurs #4338CA et #DB2777.
+   Généré par l'Atelier de Blocs (charte commune v2). PROPRE À L'APP : les valeurs se changent, les noms restent (verifier-app.js, règle 24).
+   Pour changer les couleurs : Atelier › l'app › Nom, logo et charte (2 couleurs), tout le reste est recalculé. Voir UNIVERS.md. */
+:root {
+  --univers: sport;
+  /* Couleurs, calculées depuis les 2 couleurs de l’app (contraste 4,5:1 contrôlé, règle 24) */
+  --primaire: #4338CA;
+  --sur-primaire: #FFFFFF;
+  --accent: #CD0E6B;
+  --sur-accent: #FFFFFF;
+  --fond: #F5F6FE;
+  --carte: #FDFDFF;
+  --texte: #181A24;
+  --doux: #656877;
+  --bordure: #DBDDEA;
+  --teinte: #FEE8ED;
+  --couleur-2: #E2E6FE;
+  --couleur-3: #FEE5DC;
+  --danger: #BD3933;
+  --succes: #187A3B;
+  --alerte: #985B0C;
+  --champ-fond: #EEF0F9;
+  /* Dégradés et fonds */
+  --degrade-primaire: linear-gradient(135deg, #4338CA 0%, #8635C8 100%);
+  --degrade-accent: linear-gradient(135deg, #CD0E6B 0%, #D41411 100%);
+  --degrade-teinte: linear-gradient(160deg, #FEE8ED 0%, #FDFDFF 85%);
+  --degrade-fond: radial-gradient(120% 60% at 100% 0%, #FEE8ED 0%, transparent 60%), radial-gradient(90% 50% at 0% 100%, #E2E6FE 0%, transparent 65%), #F5F6FE;
+  --barre-fond: linear-gradient(135deg, #4338CA 0%, #8635C8 100%);
+  --btn-fond: linear-gradient(135deg, #CD0E6B 0%, #D41411 100%);
+  --fond-page: #F5F6FE;
+  /* Relief (ombres diffuses communes) et illustration des écrans vides */
+  --ombre: 0 6px 20px -6px rgba(24, 26, 36, 0.12);
+  --ombre-forte: 0 14px 30px -8px rgba(24, 26, 36, 0.18);
+  --btn-ombre: 0 6px 14px -6px rgba(205, 14, 107, 0.9);
+  --motif: none;
+  --motif-taille: 32px;
+  --fond-motif: none;
+  --illustration: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20240%20180%27%3E%3Cellipse%20cx%3D%27120%27%20cy%3D%27158%27%20rx%3D%2760%27%20ry%3D%277%27%20fill%3D%27%23E2E6FE%27%2F%3E%3Cpath%20d%3D%27M88%2040%20H152%20V70%20A32%2032%200%200%201%2088%2070%20Z%27%20fill%3D%27%23CD0E6B%27%2F%3E%3Cpath%20d%3D%27M88%2050%20H70%20A18%2018%200%200%200%2092%2082%20M152%2050%20H170%20A18%2018%200%200%201%20148%2082%27%20fill%3D%27none%27%20stroke%3D%27%23CD0E6B%27%20stroke-width%3D%276%27%2F%3E%3Crect%20x%3D%27112%27%20y%3D%27100%27%20width%3D%2716%27%20height%3D%2726%27%20fill%3D%27%234338CA%27%2F%3E%3Crect%20x%3D%2792%27%20y%3D%27126%27%20width%3D%2756%27%20height%3D%2716%27%20rx%3D%274%27%20fill%3D%27%234338CA%27%2F%3E%3C%2Fsvg%3E");
+  /* Typographie (Inter, fichier public/polices/inter.woff2 ; jamais de CDN : la CSP les bloque) */
+  --police: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --police-titres: var(--police);
+  --graisse-titres: 800;
+  --casse-titres: uppercase;
+  --lettrage-titres: -0.03em;
+  --style-titres: italic;
+  --t-petit: 14px;
+  --t-normal: 16px;
+  --t-titre: 18px;
+  --t-grand-titre: 30px;
+  --t-chiffre: 26px;
+  /* Formes, mouvement et rythme (base commune, réglée par l’ambiance) */
+  --rayon: 20px;
+  --rayon-btn: 999px;
+  --rayon-champ: 12px;
+  --rayon-pastille: 999px;
+  --trait: 1px;
+  --duree: 170ms;
+  --courbe: cubic-bezier(.3, 1.4, .5, 1);
+  --e1: 4px;
+  --e2: 8px;
+  --e3: 12px;
+  --e4: 18px;
+  --e5: 24px;
+  --e6: 32px;
+}
+/* Mode sombre : suit le réglage de l'appareil */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primaire: #24275A;
+    --sur-primaire: #FFFFFF;
+    --accent: #FB6C9F;
+    --sur-accent: #0E0F16;
+    --fond: #0E0F16;
+    --carte: #171921;
+    --texte: #EDEEF4;
+    --doux: #A2A4AE;
+    --bordure: #2D303B;
+    --teinte: #431D2A;
+    --couleur-2: #252950;
+    --couleur-3: #4A2010;
+    --danger: #F47C70;
+    --succes: #6CC581;
+    --alerte: #EEB154;
+    --champ-fond: #1F212A;
+    --degrade-primaire: linear-gradient(135deg, #24275A 0%, #41275A 100%);
+    --degrade-accent: linear-gradient(135deg, #FB6C9F 0%, #FE8C7D 100%);
+    --degrade-teinte: linear-gradient(160deg, #431D2A 0%, #171921 85%);
+    --degrade-fond: radial-gradient(120% 60% at 100% 0%, #431D2A 0%, transparent 60%), radial-gradient(90% 50% at 0% 100%, #252950 0%, transparent 65%), #0E0F16;
+    --barre-fond: linear-gradient(135deg, #24275A 0%, #41275A 100%);
+    --btn-fond: linear-gradient(135deg, #FB6C9F 0%, #FE8C7D 100%);
+    --fond-page: #0E0F16;
+    --ombre: 0 6px 20px -6px rgba(0, 0, 0, 0.36);
+    --ombre-forte: 0 14px 30px -8px rgba(0, 0, 0, 0.54);
+    --btn-ombre: 0 6px 14px -6px rgba(251, 108, 159, 0.6);
+    --illustration: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20240%20180%27%3E%3Cellipse%20cx%3D%27120%27%20cy%3D%27158%27%20rx%3D%2760%27%20ry%3D%277%27%20fill%3D%27%23252950%27%2F%3E%3Cpath%20d%3D%27M88%2040%20H152%20V70%20A32%2032%200%200%201%2088%2070%20Z%27%20fill%3D%27%23FB6C9F%27%2F%3E%3Cpath%20d%3D%27M88%2050%20H70%20A18%2018%200%200%200%2092%2082%20M152%2050%20H170%20A18%2018%200%200%201%20148%2082%27%20fill%3D%27none%27%20stroke%3D%27%23FB6C9F%27%20stroke-width%3D%276%27%2F%3E%3Crect%20x%3D%27112%27%20y%3D%27100%27%20width%3D%2716%27%20height%3D%2726%27%20fill%3D%27%2324275A%27%2F%3E%3Crect%20x%3D%2792%27%20y%3D%27126%27%20width%3D%2756%27%20height%3D%2716%27%20rx%3D%274%27%20fill%3D%27%2324275A%27%2F%3E%3C%2Fsvg%3E");
+    color-scheme: dark;
+  }
+}

@@ -425,7 +425,7 @@ function finImpression() {
   .fiche-titre { font-size: 13pt; font-weight: 800; }
   .fiche table { width: 100%; border-collapse: collapse; }
   .fiche th, .fiche td { border: 0.2mm solid #999; padding: 1.2mm 2mm; text-align: left; vertical-align: top; }
-  .fiche th { background: #f1f5f9; font-weight: 700; }
+  .fiche th { background: var(--color-surface-alt); font-weight: 700; }
   .fiche-schemas { display: flex; justify-content: center; gap: 10mm; }
   .fiche-pied { display: flex; flex-direction: column; align-items: center; gap: 1mm; }
   .fiche-pied .semelle-svg { height: 105mm; width: auto; }

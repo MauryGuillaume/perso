@@ -1,6 +1,6 @@
 /* sw.js — service worker de Legumly. CHANGER LA VERSION À CHAQUE LIVRAISON, sinon les téléphones gardent l'ancienne app. */
-const VERSION = 'legumly-v1.0.0';
-const FICHIERS = ['./', 'index.html', 'style.css', 'app.js', 'db.js', 'donnees.js', 'meteo.js',
+const VERSION = 'legumly-v1.1.0';
+const FICHIERS = ['./', 'index.html', 'style.css', 'charte-commune.css', 'polices/inter.woff2', 'app.js', 'db.js', 'donnees.js', 'meteo.js',
   'ecran-mois.js', 'ecran-legumes.js', 'ecran-potager.js', 'ecran-rappels.js', 'ecran-journal.js', 'ecran-reglages.js',
   'legumes.json', 'manifest.webmanifest', 'icone.svg', 'icone-180.png', 'icone-192.png', 'icone-512.png'];
 

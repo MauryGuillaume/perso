@@ -165,7 +165,7 @@ function toggleCheckbox(id, opt, checked) {
 .custom-field.wide { grid-column: 1 / -1; }
 .custom-field { display: flex; flex-direction: column; gap: 8px; }
 
-.required-star { color: #ef4444; margin-left: 3px; }
+.required-star { color: var(--color-error); margin-left: 3px; }
 
 .pct-field { display: flex; align-items: center; gap: 12px; }
 .pct-range { flex: 1; accent-color: var(--color-primary); }

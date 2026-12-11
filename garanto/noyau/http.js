@@ -5,7 +5,9 @@
    - role : 'public' (sans compte), 'utilisateur' (connecté, défaut), 'admin', ou un rôle de app/app.js (liste possible).
    - Le gestionnaire reçoit ctx = { params, query, corps, utilisateur, ip, base, journal, env } et renvoie un objet (JSON),
      ou lève une erreur métier : throw ctx.erreur(400, 'Le nom est obligatoire.').
-   - Options : limite (taille maximale du corps en octets, 1 Mo par défaut), mdpProvisoire (route permise avec un mot de passe provisoire).
+   - Options : limite (taille maximale du corps en octets, 1 Mo par défaut), mdpProvisoire (route permise avec un mot de passe provisoire),
+     palier (offre commune : 'premium'… ; un compte d'un palier inférieur reçoit 402 avec { palier }).
+   - ctx.brut : le corps reçu tel quel (Buffer), pour vérifier la signature d'un webhook.
    - Écritures (POST, PUT, PATCH, DELETE) : en-tête X-Appli, jeton « Authorization: Bearer » ou corps JSON (Content-Type: application/json) obligatoire (protection CSRF).
    - Erreurs : { erreur, message } (les deux clés portent le même texte, pour les fronts qui lisent l'une ou l'autre). */
 'use strict';
@@ -19,6 +21,13 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; ch
   '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.ico': 'image/x-icon', '.woff2': 'font/woff2', '.txt': 'text/plain; charset=utf-8' };
 const CSP = "default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; " +
   "frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'";
+/** CSP_MEDIAS (kit 1.5) : origines https du stockage de fichiers ajoutées à connect-src, img-src et media-src ; rien d'autre ne s'ouvre. */
+function cspAvec(medias) {
+  const o = [...new Set((medias || []).map(m => { try { const u = new URL(m); return u.protocol === 'https:' ? u.origin : null; } catch (e) { return null; } }).filter(Boolean))];
+  if (!o.length) return CSP;
+  const l = ' ' + o.join(' ');
+  return CSP.replace("img-src 'self' data: blob:", "img-src 'self' data: blob:" + l).replace("connect-src 'self'", "connect-src 'self'" + l + "; media-src 'self' blob:" + l);
+}
 
 class ErreurHttp extends Error { constructor(statut, message) { super(message); this.statut = statut; } }
 const erreur = (statut, message) => new ErreurHttp(statut, message);
@@ -29,7 +38,7 @@ function routeur() {
     if (typeof options === 'function') { fn = options; options = {}; }
     const noms = [];
     const re = new RegExp('^' + chemin.replace(/\/:(\w+)/g, (_, n) => { noms.push(n); return '/([^/]+)'; }) + '/?$');
-    routes.push({ methode, chemin, re, noms, role: options.role || 'utilisateur', fn, limite: options.limite, mdpProvisoire: !!options.mdpProvisoire });
+    routes.push({ methode, chemin, re, noms, role: options.role || 'utilisateur', fn, limite: options.limite, mdpProvisoire: !!options.mdpProvisoire, palier: options.palier });
   };
   return { routes, get: ajouter('GET'), post: ajouter('POST'), put: ajouter('PUT'), patch: ajouter('PATCH'), delete: ajouter('DELETE') };
 }
@@ -39,8 +48,9 @@ function lireCorps(req, max = 1e6) {
     let taille = 0; const morceaux = [];
     req.on('data', m => { taille += m.length; if (taille > max) { reject(erreur(413, 'Envoi trop volumineux.')); req.destroy(); } else morceaux.push(m); });
     req.on('end', () => {
-      if (!morceaux.length) return resolve({});
-      try { resolve(JSON.parse(Buffer.concat(morceaux).toString('utf8'))); } catch (e) { reject(erreur(400, 'Données illisibles (JSON attendu).')); }
+      const brut = Buffer.concat(morceaux);
+      if (!morceaux.length) return resolve({ corps: {}, brut });
+      try { resolve({ corps: JSON.parse(brut.toString('utf8')), brut }); } catch (e) { reject(erreur(400, 'Données illisibles (JSON attendu).')); }
     });
     req.on('error', reject);
   });
@@ -48,9 +58,9 @@ function lireCorps(req, max = 1e6) {
 
 const cookies = req => Object.fromEntries(String(req.headers.cookie || '').split(';').map(c => c.trim().split('=')).filter(c => c[0]).map(([k, ...v]) => [k, decodeURIComponent(v.join('='))]));
 
-function entetes(res, enProd) {
+function entetes(res, enProd, csp) {
   if (enProd) res.setHeader('Strict-Transport-Security', 'max-age=31536000; includeSubDomains');
-  res.setHeader('Content-Security-Policy', CSP);
+  res.setHeader('Content-Security-Policy', csp || CSP);
   res.setHeader('X-Content-Type-Options', 'nosniff');
   res.setHeader('X-Frame-Options', 'DENY');
   res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
@@ -80,6 +90,7 @@ function fichier(res, racinePublic, chemin) {
 /** Crée le serveur. auth(req, route) → { utilisateur, parCle } ou lève 401/403. */
 function creerServeur({ routeur: r, auth, contexte, racinePublic }) {
   const enProd = env.get('APP_ENV') === 'production';
+  const csp = cspAvec(env.get('CSP_MEDIAS'));
   // ORIGINES : adresses https://…, « null » (page sans adresse : aperçu de l'Atelier, fichier ouvert) ou « * » (toutes, hors production)
   const listees = [env.get('APP_URL'), ...env.get('ORIGINES')].filter(Boolean);
   const toutes = listees.includes('*') && !enProd;
@@ -91,7 +102,7 @@ function creerServeur({ routeur: r, auth, contexte, racinePublic }) {
 
   return http.createServer(async (req, res) => {
     const debut = Date.now();
-    entetes(res, enProd);
+    entetes(res, enProd, csp);
     const ip = String(req.headers['x-forwarded-for'] || req.socket.remoteAddress || '?').split(',')[0].trim();
     const url = new URL(req.url, 'http://x');
     try {
@@ -125,9 +136,10 @@ function creerServeur({ routeur: r, auth, contexte, racinePublic }) {
       const m = route.re.exec(url.pathname);
       const params = Object.fromEntries(route.noms.map((n, i) => [n, decodeURIComponent(m[i + 1])]));
       const qui = await auth(req, route, ip);
-      const corps = ecriture ? await lireCorps(req, route.limite || 1e6) : {};
-      const ctx = Object.assign({}, contexte, { params, query: Object.fromEntries(url.searchParams), corps, ip, req, res, cookies: cookies(req),
+      const lu = ecriture ? await lireCorps(req, route.limite || 1e6) : { corps: {}, brut: null };
+      const ctx = Object.assign({}, contexte, { params, query: Object.fromEntries(url.searchParams), corps: lu.corps, brut: lu.brut, ip, req, res, cookies: cookies(req),
         utilisateur: qui.utilisateur, parCle: qui.parCle, erreur });
+      if (route.palier && contexte.offre) await contexte.offre.exiger(ctx, route.palier);
       const resultat = await route.fn(req, ctx);
       if (res.writableEnded || res.headersSent) return;
       json(res, ecriture && req.method === 'POST' ? 201 : 200, resultat);
@@ -138,7 +150,7 @@ function creerServeur({ routeur: r, auth, contexte, racinePublic }) {
         : e.code === '23502' ? `Champ obligatoire manquant${e.column ? ' : ' + e.column : ''}.`
         : e.code === '23514' ? `Valeur refusée par une règle de la base${e.constraint ? ' (' + e.constraint + ')' : ''}.` : 'Erreur serveur.';
       if (statut === 500) console.error(`[http] ${req.method} ${url.pathname} : ${e.stack || e.message}`);
-      if (!res.headersSent) json(res, statut, { erreur: message, message });
+      if (!res.headersSent) json(res, statut, e.palier !== undefined ? { erreur: message, message, palier: e.palier } : { erreur: message, message });
       else res.end();
     } finally {
       if (!enProd && url.pathname.startsWith('/api/')) console.log(`[http] ${req.method} ${url.pathname} ${res.statusCode} ${Date.now() - debut} ms`);
@@ -146,4 +158,4 @@ function creerServeur({ routeur: r, auth, contexte, racinePublic }) {
   });
 }
 
-module.exports = { routeur, creerServeur, erreur, ErreurHttp, json, cookies, CSP };
+module.exports = { routeur, creerServeur, erreur, ErreurHttp, json, cookies, CSP, cspAvec };

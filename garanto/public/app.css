@@ -15,4 +15,5 @@ fieldset.champ legend { font-size: var(--t-petit); color: var(--doux); margin-bo
 .vide .btn { margin-top: var(--e3); }
 h3 { font-size: var(--t-normal); margin: var(--e4) 0 var(--e2); }
 .nom-fichier { overflow-wrap: anywhere; }
+.liste a.btn { color: var(--sur-accent); display: inline-flex; }
 .liste a.btn-secondaire { color: var(--accent); display: inline-flex; }

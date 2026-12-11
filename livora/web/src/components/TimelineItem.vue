@@ -57,7 +57,7 @@ defineEmits(['open', 'status'])
 
 .item-rail { display: flex; flex-direction: column; align-items: center; align-self: stretch; }
 .item-dot {
-  width: 10px; height: 10px; background: var(--color-surface); border: 2px solid var(--color-ink); margin-top: 8px; flex-shrink: 0;
+  width: 10px; height: 10px; background: var(--color-surface); border: 1.5px solid var(--color-border); margin-top: 8px; flex-shrink: 0;
   transition: background var(--transition-bounce), transform var(--transition-bounce);
 }
 .item-dot.done { background: var(--color-accent); transform: scale(1.15); }

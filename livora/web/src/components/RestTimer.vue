@@ -69,13 +69,13 @@ onUnmounted(stop)
   position: absolute; inset: 0;
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px;
 }
-.timer-value { font-family: var(--font-display); font-weight: 400; font-size: 1.7rem; color: var(--color-ink); }
+.timer-value { font-family: var(--font-display); font-weight: 800; font-style: italic; font-size: 1.7rem; color: var(--color-ink); }
 .timer-btn {
-  border: 2px solid var(--color-ink); background: var(--color-surface); color: var(--color-ink);
+  border: 1.5px solid var(--color-border); background: var(--color-surface); color: var(--color-ink);
   padding: 6px 15px; border-radius: var(--radius-sm);
-  font-family: var(--font-display); font-weight: 400; letter-spacing: 0.02em; text-transform: uppercase;
+  font-family: var(--font-display); font-weight: 800; font-style: italic; letter-spacing: 0.02em; text-transform: uppercase;
   font-size: 0.68rem; cursor: pointer;
-  box-shadow: 2px 2px 0 rgba(0,0,0,0.3);
+  box-shadow: var(--shadow-sm);
 }
 .timer.active .timer-btn { background: var(--color-accent); color: #fff; }
 </style>

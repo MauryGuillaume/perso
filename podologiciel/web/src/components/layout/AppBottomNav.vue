@@ -69,9 +69,11 @@ const isPublicPage = computed(() => PUBLIC_ROUTES.includes(route.name))
   bottom: 0; left: 0; right: 0;
   z-index: 95;
   height: var(--bottom-nav-height, 60px);
-  background: var(--color-surface);
-  border-top: 1px solid var(--color-border);
-  box-shadow: 0 -2px 12px rgba(0,0,0,.08);
+  background: color-mix(in srgb, var(--color-surface) 86%, transparent);
+  -webkit-backdrop-filter: blur(16px) saturate(1.4);
+  backdrop-filter: blur(16px) saturate(1.4);
+  border-top: none;
+  box-shadow: 0 -10px 28px -14px rgba(20,27,36,.22);
   padding-bottom: env(safe-area-inset-bottom, 0px);
   padding-bottom: max(env(safe-area-inset-bottom), 0px);
 }
@@ -87,7 +89,7 @@ const isPublicPage = computed(() => PUBLIC_ROUTES.includes(route.name))
   gap: 3px; padding: 8px 4px;
   border: none; background: none; cursor: pointer;
   color: var(--color-text-muted);
-  font-size: 10px; font-weight: 500; text-decoration: none;
+  font-size: 11px; font-weight: 500; text-decoration: none;
   transition: color var(--transition-fast);
   min-height: 100%; position: relative;
   -webkit-tap-highlight-color: transparent;
@@ -95,14 +97,14 @@ const isPublicPage = computed(() => PUBLIC_ROUTES.includes(route.name))
 
 .bnav-item:active { transform: scale(.93); }
 
-.bnav-item--active { color: var(--color-primary); }
+.bnav-item--active { color: var(--color-primary); font-weight: 600; }
 .bnav-item--active .bnav-icon::before {
   content: '';
   position: absolute;
-  top: 6px; left: 50%; transform: translateX(-50%);
-  width: 32px; height: 32px;
+  left: 50%; transform: translateX(-50%);
+  width: 52px; height: 30px; top: 7px;
   background: var(--color-primary-light);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-full);
   z-index: -1;
 }
 
@@ -112,18 +114,18 @@ const isPublicPage = computed(() => PUBLIC_ROUTES.includes(route.name))
   width: 32px; height: 32px;
 }
 
-.bnav-label { font-size: 10px; font-weight: 500; line-height: 1; }
+.bnav-label { font-size: 11px; font-weight: inherit; line-height: 1; }
 
 /* Bouton FAB central */
 .bnav-item--fab { color: var(--color-primary); }
 .bnav-fab {
-  width: 46px; height: 46px;
-  background: var(--gradient-brand);
+  width: 52px; height: 52px;
+  background: var(--gradient-primary);
   border-radius: 50%;
   display: flex; align-items: center; justify-content: center;
   color: white;
-  box-shadow: 0 4px 14px rgba(43,108,176,.4);
-  margin-top: -14px;
+  box-shadow: var(--glow-primary);
+  margin-top: -18px;
   transition: transform var(--transition-fast), box-shadow var(--transition-fast);
 }
 .bnav-item--fab:active .bnav-fab { transform: scale(.92); box-shadow: 0 2px 8px rgba(43,108,176,.3); }

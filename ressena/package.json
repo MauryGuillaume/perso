@@ -1,9 +1,9 @@
 {
   "name": "ressena",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "Ressena : plan progressif marche / course avec guidage vocal (kit « App complète » de l’Atelier de Blocs)",
-  "kitAppComplete": "1.2.0",
+  "kitAppComplete": "1.6.0",
   "engines": {
     "node": ">=18"
   },

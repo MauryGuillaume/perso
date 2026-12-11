@@ -131,7 +131,7 @@ const weightSummary = computed(() => {
 .axis-text { font-size: 10px; fill: var(--color-ink-faint); }
 .weight-form { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: var(--space-md); }
 .weight-label { font-size: var(--text-sm); font-weight: 700; }
-.weight-input { width: 90px; padding: 8px 10px; border: 2px solid var(--color-border); border-radius: var(--radius-sm); background: var(--color-surface); color: var(--color-ink); }
+.weight-input { width: 90px; padding: 8px 10px; border: 1.5px solid transparent; border-radius: var(--radius-sm); background: var(--color-surface-sunken); color: var(--color-ink); }
 .btn-sm { padding: 8px 14px; font-size: var(--text-xs); }
 .weight-delta { margin-top: 6px; font-size: var(--text-sm); color: var(--color-ink-soft); font-weight: 600; }
 .weight-delta.down { color: var(--color-ok-ink); }

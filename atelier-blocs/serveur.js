@@ -27,9 +27,11 @@
      de test fournie par l'Atelier, et relaie /api de l'aperçu vers elle (serveur-lancer.js).
    Les clés ne sont jamais envoyées au navigateur.
 
-   Lancement :  ANTHROPIC_API_KEY=sk-ant-… node serveur.js
+   Lancement :  ANTHROPIC_API_KEY=sk-ant-… node serveur.js   (Claude, payant)
+          ou :  GEMINI_API_KEY=AIza… node serveur.js         (Google Gemini, offre gratuite)
    ou mettre la clé dans un fichier .env à côté de ce fichier.
-   Variables facultatives : PORT (8787), AB_IA_MODELE (claude-sonnet-5-5).
+   Variables facultatives : PORT (8787), AB_IA_FOURNISSEUR (anthropic | gemini, choisi d'après
+   la clé présente, Claude d'abord), AB_IA_MODELE (claude-sonnet-5-5 ou gemini-flash-latest).
    Images par IA (facultatif) : OPENAI_API_KEY ou GEMINI_API_KEY ; AB_IMAGE_FOURNISSEUR
    (openai | gemini, choisi d'après la clé présente) ; AB_IMAGE_MODELE.
    ========================================================================== */
@@ -42,21 +44,92 @@ const path = require('path');
 
 const DOSSIER = __dirname;
 
-/* ---------- Lecture du fichier .env (format CLE=valeur) ---------- */
-function chargerEnv() {
-  const fichier = path.join(DOSSIER, '.env');
-  if (!fs.existsSync(fichier)) return;
+/* ---------- Lecture des fichiers .env (format CLE=valeur) ----------
+   Les clés IA sont gardées hors du dossier de l'Atelier, dans ~/.atelier-blocs/cles-ia.env : elles restent
+   d'une version à l'autre. Ordre : variables du système > cles-ia.env > .env du dossier de l'Atelier. */
+const CLES_IA = ['ANTHROPIC_API_KEY', 'GEMINI_API_KEY', 'GOOGLE_API_KEY', 'OPENAI_API_KEY'];
+function lireEnv(fichier) {
+  const v = {};
+  if (!fs.existsSync(fichier)) return v;
   fs.readFileSync(fichier, 'utf8').split(/\r?\n/).forEach(ligne => {
     const m = ligne.match(/^\s*([A-Z0-9_]+)\s*=\s*(.*)\s*$/);
-    if (m && !process.env[m[1]]) process.env[m[1]] = m[2].replace(/^["']|["']$/g, '');
+    if (m) v[m[1]] = m[2].replace(/^["']|["']$/g, '');
   });
+  return v;
+}
+/** Remplace (ou ajoute, valeur null = retire) des variables dans un fichier .env, en gardant le reste. */
+function ecrireEnv(fichier, valeurs) {
+  const noms = Object.keys(valeurs);
+  const lignes = fs.existsSync(fichier) ? fs.readFileSync(fichier, 'utf8').split(/\r?\n/).filter(l => !noms.some(n => new RegExp('^\\s*' + n + '\\s*=').test(l))) : [];
+  while (lignes.length && !lignes[lignes.length - 1].trim()) lignes.pop();
+  noms.filter(n => valeurs[n] != null).forEach(n => lignes.push(`${n}=${valeurs[n]}`));
+  fs.writeFileSync(fichier, lignes.join('\n') + '\n', { mode: 0o600 });
+  try { fs.chmodSync(fichier, 0o600); } catch (e) { /* Windows */ }
+}
+const ENV_LOCAL = lireEnv(path.join(DOSSIER, '.env'));
+const DOSSIER_PERSO = process.env.AB_DOSSIER || ENV_LOCAL.AB_DOSSIER || path.join(os.homedir(), '.atelier-blocs');
+const FICHIER_CLES = path.join(DOSSIER_PERSO, 'cles-ia.env');
+function chargerEnv() {
+  let perso = lireEnv(FICHIER_CLES);
+  // Reprise : une clé IA trouvée dans le .env du dossier (versions d'avant) est recopiée dans cles-ia.env
+  const aReprendre = {};
+  CLES_IA.forEach(n => { if (ENV_LOCAL[n] && !perso[n]) aReprendre[n] = ENV_LOCAL[n]; });
+  if (Object.keys(aReprendre).length) {
+    try { fs.mkdirSync(DOSSIER_PERSO, { recursive: true, mode: 0o700 }); ecrireEnv(FICHIER_CLES, aReprendre); perso = lireEnv(FICHIER_CLES); console.log(`Clé(s) IA reprise(s) dans ${FICHIER_CLES} : ${Object.keys(aReprendre).join(', ')}.`); }
+    catch (e) { console.log('Impossible de garder la clé IA hors du dossier : ' + e.message); }
+  }
+  [perso, ENV_LOCAL].forEach(v => Object.entries(v).forEach(([n, val]) => { if (!process.env[n]) process.env[n] = val; }));
 }
 chargerEnv();
 
 const PORT = Number(process.env.PORT) || 8787;
-const VERSION = '1.29.1';   // même numéro que A.VERSION (ab-app.js) : l'Atelier signale un serveur d'une autre version
-const CLE_IA = process.env.ANTHROPIC_API_KEY || '';
-const MODELE = process.env.AB_IA_MODELE || 'claude-sonnet-5-5';
+const VERSION = '1.43';   // même numéro que A.VERSION (ab-app.js) : l'Atelier signale un serveur d'une autre version
+/* IA pour le texte : Claude (ANTHROPIC_API_KEY) ou Google Gemini (GEMINI_API_KEY, offre gratuite). */
+function choisirTexte() {
+  const anthropic = process.env.ANTHROPIC_API_KEY || '', gemini = process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY || '';
+  const choix = process.env.AB_IA_FOURNISSEUR || (anthropic ? 'anthropic' : gemini ? 'gemini' : '');
+  if (choix === 'anthropic' && anthropic) return { fournisseur: 'anthropic', cle: anthropic, modele: process.env.AB_IA_MODELE || 'claude-sonnet-5-5' };
+  if (choix === 'gemini' && gemini) return { fournisseur: 'gemini', cle: gemini, modele: process.env.AB_IA_MODELE || 'gemini-flash-latest' };
+  return null;
+}
+let TEXTE, CLE_IA, MODELE;
+function appliquerTexte() { TEXTE = choisirTexte(); CLE_IA = TEXTE ? TEXTE.cle : ''; MODELE = TEXTE ? TEXTE.modele : ''; }
+appliquerTexte();
+
+/* ---------- Enregistrer une clé IA depuis Réglages (écrite dans .env, prise en compte tout de suite) ---------- */
+const FORMATS_CLE = { gemini: { variable: 'GEMINI_API_KEY', motif: /^[0-9A-Za-z._-]{20,200}$/ }, anthropic: { variable: 'ANTHROPIC_API_KEY', motif: /^sk-ant-[0-9A-Za-z_-]{20,}$/ } };
+async function enregistrerCle(req, res) {
+  if (!memeOrigine(req)) return repondre(res, 403, { erreur: 'La clé ne s’enregistre que depuis l’Atelier ouvert sur http://localhost:' + PORT + ' (double-clic sur lancer-atelier).' });
+  let d; try { d = JSON.parse(await lireCorps(req, 10000)); } catch (e) { return repondre(res, 400, { erreur: 'Demande illisible.' }); }
+  const f = FORMATS_CLE[d.fournisseur], cle = String(d.cle || '').trim();
+  if (!f) return repondre(res, 400, { erreur: 'Fournisseur inconnu.' });
+  if (!f.motif.test(cle)) return repondre(res, 400, { erreur: d.fournisseur === 'gemini' ? 'Ce n’est pas une clé Gemini : colle la clé entière, sans espace (elle commence par « AQ. » ou « AIza »).' : 'Ce n’est pas une clé Claude (elle commence par « sk-ant- »).' });
+  if (d.fournisseur === 'gemini') {   // vérifier la clé auprès de Google avant de l'enregistrer
+    try {
+      const r = await fetch(GEMINI + encodeURIComponent(process.env.AB_IA_MODELE && process.env.AB_IA_FOURNISSEUR === 'gemini' ? process.env.AB_IA_MODELE : 'gemini-flash-latest'), { headers: { 'x-goog-api-key': cle } });
+      if (r.status === 400 || r.status === 401 || r.status === 403) return repondre(res, 400, { erreur: 'Google refuse cette clé : vérifie-la sur aistudio.google.com/apikey.' });
+    } catch (e) { return repondre(res, 502, { erreur: 'Google injoignable pour vérifier la clé : ' + e.message }); }
+  }
+  // Gardée hors du dossier de l'Atelier (reste pour les versions suivantes) ; retirée du .env local pour qu'il ne la masque pas
+  fs.mkdirSync(DOSSIER_PERSO, { recursive: true, mode: 0o700 });
+  ecrireEnv(FICHIER_CLES, { [f.variable]: cle });
+  const local = path.join(DOSSIER, '.env');
+  if (fs.existsSync(local) && lireEnv(local)[f.variable]) ecrireEnv(local, { [f.variable]: null });
+  process.env[f.variable] = cle;
+  appliquerTexte();
+  repondre(res, 200, { ok: true, fournisseur: TEXTE && TEXTE.fournisseur, modele: MODELE, fichier: FICHIER_CLES });
+}
+const SANS_CLE = 'Aucune clé IA sur le serveur local (ANTHROPIC_API_KEY ou GEMINI_API_KEY dans .env).';
+const GEMINI = 'https://generativelanguage.googleapis.com/v1beta/models/';
+/** Échange au format Gemini (assistant → model). */
+const versGemini = messages => messages.map(m => ({ role: m.role === 'assistant' ? 'model' : 'user', parts: [{ text: m.content }] }));
+const erreurGemini = (data, status) => {
+  const e = (data && data.error) || {};
+  if (status === 429) return 'Limite gratuite de Gemini atteinte pour le moment : réessaie dans une minute (ou demain si le quota du jour est épuisé).';
+  return e.message || `Erreur de Gemini (${status})`;
+};
+/** Texte d'une réponse Gemini. */
+const texteGemini = data => (((data.candidates || [])[0] || {}).content || {}).parts ? data.candidates[0].content.parts.map(p => p.text || '').join('') : '';
 
 /* ---------- Images par IA : fournisseur choisi d'après la clé présente ---------- */
 const IMAGES = (() => {
@@ -119,31 +192,66 @@ function lireCorps(req, max) {
   });
 }
 
-/* ---------- Assistant IA : relais vers l'API Anthropic ---------- */
+/* ---------- Assistant IA : relais vers l'API Anthropic ou Gemini ----------
+   demande.recherche = true (veille, v1.39) : l'IA peut chercher sur le web pour vérifier si des apps
+   semblables existent déjà (Gemini : « Grounding with Google Search » ; Claude : outil web_search).
+   Si la recherche est refusée (quota, modèle, offre), la demande repart sans recherche.
+   Réponse : { texte, recherche: true|false, sources: [{ titre, url }] }. */
+const sourcesGemini = data => ((((data.candidates || [])[0] || {}).groundingMetadata || {}).groundingChunks || [])
+  .map(c => c.web || {}).filter(w => w.uri).map(w => ({ titre: String(w.title || w.uri), url: String(w.uri) }));
+async function appelGemini(demande, recherche) {
+  const corps = { systemInstruction: { parts: [{ text: String(demande.systeme || '') }] },
+    contents: versGemini([{ role: 'user', content: String(demande.message) }]), generationConfig: { maxOutputTokens: 8000 } };
+  if (recherche) corps.tools = [{ google_search: {} }];
+  const r = await fetch(GEMINI + encodeURIComponent(MODELE) + ':generateContent', {
+    method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': CLE_IA }, body: JSON.stringify(corps)
+  });
+  const data = await r.json().catch(() => ({}));
+  return { ok: r.ok, status: r.status, data, texte: texteGemini(data), sources: recherche ? sourcesGemini(data) : [] };
+}
+async function appelClaude(demande, recherche) {
+  const messages = [{ role: 'user', content: String(demande.message) }];
+  const sources = [];
+  let texte = '';
+  for (let tour = 0; tour < 4; tour++) {   // pause_turn : la recherche web peut demander de relancer
+    const corps = { model: MODELE, max_tokens: recherche ? 12000 : 4000, system: String(demande.systeme || ''), messages };
+    if (recherche) corps.tools = [{ type: 'web_search_20260318', name: 'web_search', max_uses: 5 }];
+    const r = await fetch('https://api.anthropic.com/v1/messages', {
+      method: 'POST', headers: { 'x-api-key': CLE_IA, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' }, body: JSON.stringify(corps)
+    });
+    const data = await r.json().catch(() => ({}));
+    if (!r.ok) return { ok: false, status: r.status, data };
+    (data.content || []).forEach(b => {
+      if (b.type === 'text') texte += b.text;
+      if (b.type === 'web_search_tool_result' && Array.isArray(b.content)) b.content.forEach(x => { if (x.url) sources.push({ titre: String(x.title || x.url), url: String(x.url) }); });
+    });
+    if (data.stop_reason !== 'pause_turn') break;
+    messages.push({ role: 'assistant', content: data.content });
+  }
+  return { ok: true, status: 200, texte, sources };
+}
 async function assistant(req, res) {
-  if (!CLE_IA) return repondre(res, 503, { erreur: 'Aucune clé ANTHROPIC_API_KEY sur le serveur local.' });
+  if (!CLE_IA) return repondre(res, 503, { erreur: SANS_CLE });
   let demande;
   try { demande = JSON.parse(await lireCorps(req, 200000)); }
   catch (e) { return repondre(res, 400, { erreur: 'Demande illisible.' }); }
   if (!demande.message) return repondre(res, 400, { erreur: 'Description vide.' });
-
+  const gemini = TEXTE.fournisseur === 'gemini';
+  const appel = gemini ? appelGemini : appelClaude;
   try {
-    const r = await fetch('https://api.anthropic.com/v1/messages', {
-      method: 'POST',
-      headers: { 'x-api-key': CLE_IA, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
-      body: JSON.stringify({
-        model: MODELE, max_tokens: 4000,
-        system: String(demande.systeme || ''),
-        messages: [{ role: 'user', content: String(demande.message) }]
-      })
-    });
-    const data = await r.json();
-    if (!r.ok) return repondre(res, 502, { erreur: (data.error && data.error.message) || `Erreur de l’IA (${r.status})` });
-    const texte = (data.content || []).filter(b => b.type === 'text').map(b => b.text).join('\n');
-    repondre(res, 200, { texte });
-  } catch (e) {
-    repondre(res, 502, { erreur: 'IA injoignable : ' + e.message });
-  }
+    let recherche = demande.recherche === true;
+    let r = await appel(demande, recherche);
+    if (recherche && (!r.ok || !r.texte)) {   // recherche refusée (quota gratuit, modèle) : sans recherche
+      console.log(`  Recherche web indisponible (${r.status}) : réponse sans recherche.`);
+      recherche = false;
+      r = await appel(demande, false);
+    }
+    if (!r.ok) return repondre(res, 502, { erreur: gemini ? erreurGemini(r.data, r.status) : ((r.data.error && r.data.error.message) || `Erreur de l’IA (${r.status})`) });
+    if (!r.texte) return repondre(res, 502, { erreur: 'L’IA n’a pas renvoyé de texte (réponse bloquée ?). Réessaie.' });
+    const vues = new Set();
+    const sources = (r.sources || []).filter(x => /^https?:\/\//.test(x.url) && !vues.has(x.url) && vues.add(x.url)).slice(0, 12);
+    return repondre(res, 200, { texte: r.texte, recherche, sources });
+  } catch (e) { return repondre(res, 502, { erreur: 'IA injoignable : ' + e.message }); }
 }
 
 /* ---------- Discussion avec Claude (menu Discussion et onglet Discussion de chaque app) ----------
@@ -151,7 +259,7 @@ async function assistant(req, res) {
    la réponse revient au fil de l'eau (texte brut, morceau par morceau). Le contexte est mis en cache
    chez Anthropic : les questions suivantes d'une même discussion coûtent moins cher. */
 async function discussion(req, res) {
-  if (!CLE_IA) return repondre(res, 503, { erreur: 'Aucune clé ANTHROPIC_API_KEY sur le serveur local.' });
+  if (!CLE_IA) return repondre(res, 503, { erreur: SANS_CLE });
   let d;
   try { d = JSON.parse(await lireCorps(req, 3 * 1024 * 1024)); }
   catch (e) { return repondre(res, 400, { erreur: 'Demande illisible ou trop grosse (3 Mo au plus).' }); }
@@ -160,6 +268,7 @@ async function discussion(req, res) {
     .map(m => ({ role: m.role, content: String(m.content) }));
   if (!messages.length || messages[messages.length - 1].role !== 'user') return repondre(res, 400, { erreur: 'Question vide.' });
   while (messages[0].role !== 'user') messages.shift();
+  if (TEXTE.fournisseur === 'gemini') return discussionGemini(res, d, messages);
   let r;
   try {
     r = await fetch('https://api.anthropic.com/v1/messages', {
@@ -190,6 +299,43 @@ async function discussion(req, res) {
         else if (x.type === 'error') res.write('\n\n[Erreur de l’IA : ' + ((x.error && x.error.message) || 'inconnue') + ']');
       }
     }
+  } catch (e) { res.write('\n\n[Connexion à l’IA coupée : ' + e.message + ']'); }
+  res.end();
+}
+
+/** Discussion avec Gemini : même sortie (texte au fil de l'eau). */
+async function discussionGemini(res, d, messages) {
+  let r;
+  try {
+    r = await fetch(GEMINI + encodeURIComponent(MODELE) + ':streamGenerateContent?alt=sse', {
+      method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': CLE_IA },
+      body: JSON.stringify({ systemInstruction: { parts: [{ text: String(d.systeme || '') }] }, contents: versGemini(messages), generationConfig: { maxOutputTokens: 8000 } })
+    });
+  } catch (e) { return repondre(res, 502, { erreur: 'IA injoignable : ' + e.message }); }
+  if (!r.ok) {
+    const data = await r.json().catch(() => ({}));
+    return repondre(res, 502, { erreur: erreurGemini(data, r.status) });
+  }
+  res.writeHead(200, { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' });
+  const dec = new TextDecoder();
+  let tampon = '';
+  const traiter = evt => {
+    const ligne = evt.split(/\r?\n/).find(l => l.startsWith('data:'));
+    if (!ligne) return;
+    let x; try { x = JSON.parse(ligne.slice(5)); } catch (e) { return; }
+    if (x.error) return res.write('\n\n[Erreur de l’IA : ' + (x.error.message || 'inconnue') + ']');
+    const t = texteGemini(x); if (t) res.write(t);
+    const fin = ((x.candidates || [])[0] || {}).finishReason;
+    if (fin === 'MAX_TOKENS') res.write('\n\n_(Réponse coupée : trop longue. Demande « continue ».)_');
+  };
+  try {
+    for await (const morceau of r.body) {
+      tampon += dec.decode(morceau, { stream: true });
+      const evts = tampon.split(/\r?\n\r?\n/);
+      tampon = evts.pop();
+      evts.forEach(traiter);
+    }
+    if (tampon.trim()) traiter(tampon);
   } catch (e) { res.write('\n\n[Connexion à l’IA coupée : ' + e.message + ']'); }
   res.end();
 }
@@ -397,7 +543,7 @@ async function auditUrl(req, res) {
 }
 
 /* ---------- Bases de données : connexions et données ---------- */
-const DOSSIER_CONNEXIONS = process.env.AB_DOSSIER || path.join(os.homedir(), '.atelier-blocs');
+const DOSSIER_CONNEXIONS = DOSSIER_PERSO;
 const FICHIER_CONNEXIONS = path.join(DOSSIER_CONNEXIONS, 'connexions.json');
 
 function lireConnexions() {
@@ -958,10 +1104,11 @@ const serveur = http.createServer((req, res) => {
   if (la) return req.method === 'OPTIONS' ? repondre(res, 403, { erreur: 'Interdit' }) : routeLancer(req, res, la[1]).catch(e => repondre(res, 500, { erreur: e.message }));
   cors(req, res);
   if (req.method === 'OPTIONS') { res.writeHead(204); return res.end(); }
-  if (req.url === '/api/sante') return repondre(res, 200, { ok: true, ia: !!CLE_IA, modele: CLE_IA ? MODELE : null, images: IMAGES ? { fournisseur: IMAGES.fournisseur, modele: IMAGES.modele } : null, construire: true, discussion: true, lancer: true, version: VERSION });
+  if (req.url === '/api/sante') return repondre(res, 200, { ok: true, ia: !!CLE_IA, modele: CLE_IA ? MODELE : null, fournisseur: TEXTE ? TEXTE.fournisseur : null, images: IMAGES ? { fournisseur: IMAGES.fournisseur, modele: IMAGES.modele } : null, construire: true, discussion: true, lancer: true, version: VERSION });
   if (req.url === '/api/image' && req.method === 'POST') return genererImage(req, res);
   if (req.url === '/api/stats') return statsApp(req, res);
   if (req.url === '/api/ia' && req.method === 'POST') return assistant(req, res);
+  if (req.url === '/api/cle-ia' && req.method === 'POST') return enregistrerCle(req, res).catch(e => repondre(res, 500, { erreur: e.message }));
   if (req.url === '/api/discussion' && req.method === 'POST') return discussion(req, res).catch(e => { if (!res.headersSent) repondre(res, 500, { erreur: e.message }); else res.end(); });
   if (req.url === '/api/mobile/apercu' && req.method === 'POST') return recevoirApercu(req, res).catch(e => repondre(res, 500, { erreur: 'Émulateur : ' + e.message }));
   if (req.url === '/api/audit-url' && req.method === 'POST') return auditUrl(req, res).catch(e => repondre(res, 500, { erreur: e.message }));
@@ -983,7 +1130,7 @@ serveur.on('error', async e => {
 });
 serveur.listen(PORT, '127.0.0.1', () => {
   console.log(`Atelier de Blocs v${VERSION} : http://localhost:${PORT}`);
-  console.log(CLE_IA ? `Assistant IA prêt (modèle ${MODELE}).` : 'Pas de clé ANTHROPIC_API_KEY : l’assistant fonctionnera en copier-coller.');
+  console.log(CLE_IA ? `Assistant IA prêt (${TEXTE.fournisseur === 'gemini' ? 'Google Gemini' : 'Claude'}, modèle ${MODELE}).` : 'Pas de clé IA (ANTHROPIC_API_KEY ou GEMINI_API_KEY) : l’assistant fonctionnera en copier-coller.');
   console.log(IMAGES ? `Images par IA prêtes (${IMAGES.fournisseur}, ${IMAGES.modele}).` : 'Pas de clé OPENAI_API_KEY ni GEMINI_API_KEY : le Studio donnera les prompts à copier.');
   console.log(`Connexions aux bases : ${FICHIER_CONNEXIONS} (lisible par toi seul).`);
 });

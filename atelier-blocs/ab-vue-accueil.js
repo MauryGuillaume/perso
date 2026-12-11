@@ -17,7 +17,7 @@
     const audits = apps.map(a => ({ app: a, dernier: (a.audits || [])[0] }));
     const auditsKo = audits.filter(x => x.dernier && x.dernier.bloquants);
     const sansAudit = audits.filter(x => !x.dernier);
-    const ideeJour = AB.veille.ideeDu(await AB.veille.etat(), AB.veille.jour());
+    const ideesJour = await AB.veille.ideesDuJour(await AB.veille.etat(), AB.veille.jour());
 
     const carte = (icone, valeur, label) => `<div class="dash-card"><div class="dash-card-icon"><span class="mdi ${icone}"></span></div>
       <div class="dash-card-value">${valeur}</div><div class="dash-card-label">${esc(label)}</div></div>`;
@@ -33,7 +33,7 @@
         ${carte('mdi-puzzle-outline', blocs.length, 'Bloc(s) dans l’atelier')}
         ${carte('mdi-package-variant-closed', AB.kits.derniers().length, 'Kit(s) de règles communes')}
       </div>
-      <div class="bar info"><span class="mdi mdi-lightbulb-on-outline"></span><div><b>Idée d’app du jour</b> : ${esc(ideeJour.titre)}. ${esc(ideeJour.accroche)} <a href="#/veille">Voir la fiche complète</a></div></div>
+      <div class="bar info"><span class="mdi mdi-lightbulb-on-outline"></span><div><b>Idées d’app du jour</b> : ${AB.veille.NIVEAUX_ORDRE.filter(n => ideesJour[n]).map(n => `${esc(AB.veille.NIVEAUX[n].label)} : <a href="#/veille/idee/${esc(ideesJour[n].id)}">${esc(ideesJour[n].titre)}</a>`).join(' · ')}. <a href="#/veille">Voir les trois idées</a></div></div>
       ${alertes.map(a => `<div class="bar crit"><span class="mdi mdi-shield-alert-outline"></span><div><b>${esc(a.nom)}</b> : ${esc(a.alertes[0])} <a href="#/apps/${esc(a.id)}">Voir la fiche</a></div></div>`).join('')}
       ${aMettreAJour.map(x => `<div class="bar warn"><span class="mdi mdi-update"></span><div><b>${esc(x.app.nom)}</b> : ${x.maj.map(m => `${esc(m.dernier.nom)} v${esc(m.inst.version)} → v${esc(m.dernier.version)}`).concat(x.majK.map(m => `kit ${esc(m.dernier.nom)} v${esc(m.ref.version)} → v${esc(m.dernier.version)}`)).join(', ')}. <a href="#/apps/${esc(x.app.id)}">Ouvrir le composeur</a></div></div>`).join('')}
       ${auditsKo.map(x => `<div class="bar crit"><span class="mdi mdi-shield-search"></span><div><b>${esc(x.app.nom)}</b> : dernier audit de sécurité ${AB.audit.chipNote(x.dernier)}, ${x.dernier.bloquants} point(s) critique(s) ou élevé(s). <a href="#/audit/rapport/${esc(x.dernier.id)}">Voir le rapport</a></div></div>`).join('')}

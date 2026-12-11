@@ -1,4 +1,4 @@
-# Atelier de Blocs — v1.29.1
+# Atelier de Blocs — v1.43
 
 Plateforme HTML en **trois espaces** :
 
@@ -37,6 +37,225 @@ HTML/CSS/JS vanilla, sans build, sans dépendance npm.
 
 Tout est enregistré dans le navigateur (IndexedDB). Réglages › Exporter la sauvegarde pour garder une copie.
 
+
+## Nouveautés v1.43
+
+- **Mes apps › Gestion › « Offre et prix »** : pour chaque formule payante d'une app du kit « App complète », coche les
+  périodes proposées (semaine, mois, trimestre, semestre, an), saisis leur prix TTC et les jours d'essai gratuit, puis
+  « Appliquer dans l'app ». L'app en ligne les applique tout de suite, sans redéployer : écran Abonnement (dans les
+  15 secondes) et paiement par carte, où Stripe facture le nouveau prix aux nouveaux abonnés (prix créé à chaque achat,
+  rien à créer dans Stripe ; les abonnés en cours gardent le leur). « Revenir aux prix du code » remet ceux de
+  `app/app.js`. L'onglet liste aussi les produits à régler dans App Store Connect, la Play Console et RevenueCat (sur
+  mobile, le prix payé et affiché est celui des stores) et les derniers changements de prix (journal de l'app).
+- **Kit « App complète » 1.7.0** : abonnements **à la semaine**, au trimestre et au semestre en plus du mois et de l'an
+  (`prix: { semaine: 4 }` suffit) ; API `GET|PUT /api/admin/offre` ; migration `0005_periodes.sql` ; écran Abonnement avec
+  la bascule des périodes proposées ; `STRIPE_PRIX` devient facultatif ; paquets RevenueCat par période. Intègre aussi
+  les correctifs préparés pour Urbanio : libellés des limites (`app.offre.libellesLimites`, « 6 étapes par parcours au
+  maximum ») et captures des stores sans l'écran « question secrète ». Recette : 37 scénarios.
+- Une app sur un kit plus ancien affiche dans l'onglet comment passer au kit 1.7.0 (KIT.md § 19).
+
+## Nouveautés v1.42
+
+- **App mobile › Fonctions › « Lecture vocale »** : ajoute la voix native du téléphone (extension Capacitor
+  `@capacitor-community/text-to-speech` 8.0.2). La vue web Android n'a pas de synthèse vocale (`speechSynthesis`), et
+  celle du navigateur se coupe quand l'écran se verrouille : avec l'option, l'app lit par `Capacitor.Plugins.TextToSpeech`,
+  et sur iOS le mode audio en arrière-plan (`UIBackgroundModes` › `audio`) garde la voix écran verrouillé. Le diagnostic
+  signale une app qui lit à voix haute sans l'option. Utile aux contes de Doudouzzz.
+
+## Nouveautés v1.41
+
+- **Kit « App complète » 1.6.1.** Position, caméra et micro : la variable `APPAREIL_PERMIS` les ouvre à l'app seule
+  (ils restaient bloqués par le socle) ; utile au jeu de piste Urbanio (GPS), à Mémoires et Réplique (micro).
+- **Mot de passe oublié sans email** dans toutes les apps du kit : chaque compte choisit une question secrète, et
+  « Mot de passe oublié ? » sur l'écran de connexion permet d'en changer avec la bonne réponse (`QUESTION_SECRETE=1`).
+- **Écrans sans compte** : un écran de l'app en `role: 'public'` s'ouvre sans être connecté (jeu rejoint par un code).
+- Recette du kit : 36 scénarios (35 capteurs, 36 question secrète).
+
+## Nouveautés v1.40
+
+- **Veille : 159 idées entièrement neuves du 10 décembre 2026 au 31 janvier 2027.** Aucune ne reprend une idée
+  déjà présente dans l’Atelier (catalogue d’avant ni apps déjà créées) : 53 très simples, 53 intermédiaires,
+  53 complètes. Chaque jour de la période reçoit d’office ses trois idées neuves (une par niveau) : les jours
+  déjà tirés dans cette période sont remplacés une seule fois à l’ouverture de la veille, « Autre idée » reste
+  possible ensuite.
+- Chaque fiche a ses **concurrents** (ce qu’ils font, ce qui leur manque, prix) et sa **différence** (angle et
+  ajouts) ; ils viennent de la connaissance de l’IA au 10 décembre 2026 : « Vérifier à nouveau » les confirme
+  par une recherche web.
+- 232 fiches en tout.
+
+## Nouveautés v1.39
+
+- **Veille : « Ça existe déjà ? »** Chaque idée dit maintenant si des apps semblables existent, et comment s'en
+  différencier. En haut de chaque fiche, un encadré coloré (vert : peu de concurrence, orange : des concurrents existent,
+  rouge : marché très encombré) liste les concurrents (ce qu'ils font bien, ce qui leur manque, prix) et **notre
+  différence** : l'angle choisi et les fonctions utiles en plus. La différence apparaît aussi sur les cartes des idées du
+  jour, dans la fiche .md et dans le prompt de « Créer cette app » (Claude la construit dès la première version).
+- **Vérification par recherche web** : les idées écrites par l'IA vérifient l'existant sur le web (Gemini : recherche Google ;
+  Claude : outil de recherche web), avec les sources en bas de l'encadré. Si la recherche n'est pas disponible (quota
+  gratuit, modèle), l'IA répond de mémoire et l'encadré le dit. Bouton **« Vérifier à nouveau »** sur toute fiche (sans
+  clé IA : prompt à copier dans Claude).
+- **Les 58 fiches du catalogue** ont leurs concurrents et leur différenciation (veille de décembre 2026, à confirmer sur les
+  stores avec « Vérifier à nouveau »).
+- **15 idées neuves** (5 par niveau), choisies hors des archétypes déjà vus partout : journal des nuisances sonores, jeux
+  pour les trajets en voiture, premiers secours pas à pas, tourne-pages de partitions, « où est garée ma voiture »,
+  « puis-je me baigner ici ? », « mon loyer est-il légal ? », balades accessibles en poussette ou fauteuil, « ce soir,
+  peut-on voir les étoiles ? », courrier administratif expliqué, garde alternée, coopérative de baby-sitting, tournois
+  entre amis, tandems de langue près de chez soi, révisions en groupe. 73 fiches en tout.
+- **Fin des redites** : quand toutes les idées d'un niveau ont été proposées, l'Atelier ne remontre plus une ancienne idée
+  en silence. L'IA en écrit une neuve (aujourd'hui et jours à venir, dès que le serveur local a une clé IA) ; sans IA, la
+  colonne propose « Nouvelle idée par l'IA » ou, au choix, « Revoir une ancienne idée ».
+- **Idées de l'IA plus variées** : en plus d'un domaine, un public (ados, aidants, expatriés…) et un levier (donnée ouverte,
+  capteur, loi récente, hors ligne…) sont tirés au hasard ; les archétypes saturés (minuteur, budget, habitudes…) sont
+  évités sauf approche vraiment différente ; la ressemblance est contrôlée aussi sur le besoin (accroche et problème), plus
+  seulement sur le titre ; trois essais au lieu de deux.
+
+## Nouveautés v1.38.4
+
+- **L'accroche et le logo choisis ne se perdent plus à l'import de l'app livrée par Claude.** Quand on générait le prompt
+  sans « Enregistrer le projet », puis qu'on importait le ZIP comme une nouvelle app, la fiche repartait de zéro : le logo
+  et l'accroche choisis n'existaient que dans le prompt. Désormais, à l'import, l'Atelier reprend l'identité choisie dans
+  « Prompt et pack » ou « Nouvelle app » pour une app du même nom (logo, accroche, univers).
+- **Logo repris du code réparé.** Les logos importés (PNG ou WebP) sont livrés dans un `icone.svg` qui enveloppe l'image :
+  le nettoyage de sécurité retirait l'image (il ne restait que le fond de couleur, comme pour Escouade) ou refusait le
+  fichier au-delà de 20 000 caractères (« Pas encore de logo », comme pour Tournette et FlashEvent). L'Atelier reprend
+  maintenant l'image elle-même, et passe au PNG d'à côté si le SVG est inutilisable. Les apps déjà importées sont
+  corrigées automatiquement à la prochaine ouverture de Mes apps.
+- **La carte de l'app affiche la phrase d'accroche** (la description reste au survol et dans l'espace de l'app).
+  L'accroche vient de l'identité choisie, sinon de `accroche` dans `atelier-app.json` (champ ajouté à la fiche demandée
+  à Claude), sinon du début en gras ou entre guillemets du `README.md`.
+
+## Nouveautés v1.38.3
+
+- **Prompt « 10 noms et logos » réécrit** (Nom et logo › Prompt pour une IA) : pour **chaque** idée, l'IA donne directement
+  le **nom**, la **phrase d'accroche**, un **pavé explicatif** (origine du nom, public, sens du logo et des couleurs) et
+  **génère le logo juste en dessous**, sans attendre une deuxième demande. Plus d'étape « texte d'abord, images ensuite »,
+  que Gemini comprenait mal.
+- **Logo plein cadre** : fond de couleur qui remplit toute l'image jusqu'aux bords et aux coins, sujet centré sur environ
+  70 % de la largeur ; interdits explicites : icône aux coins arrondis posée sur un fond blanc ou gris (« cadre dans le
+  cadre »), bordure, marge, ombre sous l'icône. Le mot « icône d'application », qui poussait l'IA à dessiner une maquette
+  d'icône arrondie, n'est plus utilisé.
+- Si l'IA ne peut pas faire 10 images d'un coup, elle fait les 5 premières puis attend « continue ».
+
+## Nouveautés v1.38.2
+
+- **Coûts détaillés poste par poste** dans chaque fiche de la veille (et dans la fiche .md) : serveur, base, IA, stockage,
+  emails, notifications, cartes, paiement, stores, nom de domaine… avec pour chacun **l'offre gratuite à prendre au départ**
+  (Cloudflare Pages, Render gratuit, Neon gratuit, Gemini gratuit, Cloudflare R2 10 Go, Brevo 300 emails/jour, Firebase,
+  Google Play 25 $ une fois, app web sur iPhone avant le compte Apple…) et le **total au départ** (0 €/mois en général).
+- **Quand l'app rapporte, améliorer dans cet ordre** : tableau des passages aux offres payantes, avec le moment (« dès les
+  premiers utilisateurs réguliers », « au-delà de 300 emails/jour », « dès que l'app rapporte ≈ 10 €/mois »…) et le prix.
+- **« Créer cette app »** reprend ces coûts dans la consigne pour Claude : démarrer sur les offres gratuites, et un code qui
+  permet de passer aux offres payantes sans réécriture. Les étapes de mise en production partent aussi des offres gratuites.
+- Les idées écrites par l'IA donnent leur propre détail des coûts (champ `couts_detail`) avec la même règle : gratuit d'abord.
+- Détail calculé par `ab-veille-couts.js` d'après ce que l'idée utilise ; prix indicatifs, à vérifier sur le site de chaque service.
+
+## Nouveautés v1.38.1
+
+- **Veille : on circule toujours entre les jours** : « Jour précédent » et « Jour suivant » sont toujours là sur l'écran
+  des idées du jour, plus un champ date pour aller directement à un jour, et « Revenir à aujourd'hui ». Chaque jour
+  (passé ou à venir) reçoit ses trois idées à la première visite et les garde ensuite ; elles ne sont pas reproposées un
+  autre jour. « Autre idée » et « Pas pour moi » marchent aujourd'hui et pour les jours à venir.
+
+## Nouveautés v1.38
+
+- **Le prompt contient vraiment le logo et la charte graphique.** Jusqu'ici, il annonçait « je joins `identite/icone.svg`,
+  `univers.css`, `UNIVERS.md` » mais, en collant seulement le texte, Claude ne recevait ni le logo ni les couleurs et
+  gardait celles du modèle. Désormais le prompt se suffit à lui-même :
+  - la section **« Identité (nom, logo, couleurs) — à respecter »** donne le nom, l'accroche, les couleurs du logo,
+    l'ambiance, les 2 couleurs et la palette calculée, et dit clairement de ne pas garder l'icône ni les couleurs du modèle ;
+  - une **annexe « Identité de l'app »**, tout à la fin, recopie en entier `icone.svg` (logo dessiné), `public/univers.css`
+    et `UNIVERS.md`. Un **logo importé** (PNG, JPG…) y est recopié en image légère (WebP 512 px, en base64, 120 Ko au plus) ;
+    s'il reste trop lourd, le prompt demande de joindre les fichiers et dit à Claude de les réclamer plutôt que d'inventer.
+  - Valable dans **Créer une app › Nouvelle app** et dans **Prompt et pack** (avec ou sans pack).
+- **Kit de démarrage (.zip)** (Nouvelle app, bouton à côté de « Copier ») : un seul ZIP avec le **prompt rempli**
+  (`PROMPT.md`, le modèle à trous devient `PROMPT-MODELE.md`), tout le kit (`modele/`, `KIT.md`…) et `identite/` (les 4 icônes,
+  `univers.css`, `UNIVERS.md`). À joindre à la conversation : rien ne manque. Il remplace l'ancien lien « télécharger le kit ».
+- L'aperçu du prompt montre tout de suite la charte graphique déduite (avant, elle n'apparaissait qu'après une modification,
+  alors qu'elle était bien copiée).
+- Le « ⟦…⟧ » écrit dans le texte du kit App complète (« laisse en ⟦…⟧ ce que tu ne sais pas ») n'est plus pris pour un champ
+  obligatoire : la Nouvelle app n'affiche plus « 1 à renseigner » une fois tout rempli, et « Enregistrer comme projet » marche.
+- Vérifié : le logo choisi ou importé est gardé dans le brouillon, puis, avec « Enregistrer comme projet », dans la fiche de
+  l'app et ses fichiers (`identite/icone*.{svg,png}`, `univers.css`, `UNIVERS.md`, `prompt/PROMPT.md` avec l'annexe). L'import
+  du ZIP livré par Claude ne le remplace pas.
+
+## Nouveautés v1.37.3
+
+- Les nouvelles clés Gemini (format `AQ.…`) sont acceptées : la clé n'est plus contrôlée sur son début, seulement
+  vérifiée auprès de Google avant d'être enregistrée.
+
+## Nouveautés v1.37.2
+
+- **La clé IA reste d'une version à l'autre** : elle est gardée dans ton dossier personnel, `~/.atelier-blocs/cles-ia.env`
+  (sous Windows : `C:\Users\<toi>\.atelier-blocs\cles-ia.env`), à côté des connexions aux bases, et plus dans le dossier de
+  l'Atelier. Chaque nouvelle version la retrouve toute seule. Une clé déjà mise dans le `.env` du dossier (v1.37.1 et avant)
+  est recopiée automatiquement au premier lancement. Ordre de lecture : variables du système, puis `cles-ia.env`, puis `.env`.
+
+## Nouveautés v1.37.1
+
+- **IA gratuite avec Google Gemini** : le serveur local accepte maintenant une clé Gemini pour le texte (idées de la veille,
+  assistant, discussion, noms et logos), en plus de Claude. La clé se crée gratuitement sur
+  [aistudio.google.com/apikey](https://aistudio.google.com/apikey) (compte Google, sans carte bancaire).
+- **Réglages › Serveur local › Enregistrer une clé IA** : coller la clé, « Enregistrer » ; elle est vérifiée, écrite dans `.env`
+  à côté de `serveur.js` et sert tout de suite. Ou à la main : `GEMINI_API_KEY=AQ.…` (ou `AIza…`) dans `~/.atelier-blocs/cles-ia.env` (v1.37.2).
+- Avec les deux clés, Claude passe en priorité (`AB_IA_FOURNISSEUR=gemini` pour forcer Gemini). Modèle Gemini par défaut :
+  `gemini-flash-latest` (`AB_IA_MODELE` pour en choisir un autre). Offre gratuite : quelques requêtes par minute et un quota
+  par jour ; Google peut utiliser ces échanges pour améliorer ses produits.
+
+## Nouveautés v1.37
+
+- **Veille technologique : trois idées par jour, une par niveau**
+  - **Très simple** : sans back-end ni compte, tout tourne sur le téléphone (1 à 3 jours) ;
+  - **Intermédiaire** : un peu plus complexe : API ouvertes, capteurs, notifications, parfois un petit serveur pour une clé d'API ou l'IA (3 jours à 1 semaine) ;
+  - **Complète** : beaucoup plus complexe : comptes, base de données, partage entre utilisateurs, paiement, modération (1 à 3 semaines).
+- **Les idées ne se répètent plus** : l'Atelier mémorise chaque idée proposée et ne la repropose pas tant qu'il reste des
+  idées neuves du même niveau ; les sujets changent d'un jour à l'autre. Sur chaque idée du jour : **Autre idée** (une autre
+  jamais proposée) et **Pas pour moi** (écartée pour de bon, réversible dans Toutes les idées › Écartées). Les idées
+  « réalisées » ne reviennent pas non plus. Les 30 idées d'avant, déjà vues en boucle, passent après les nouvelles.
+- **28 nouvelles fiches** (58 au total : 22 très simples, 19 intermédiaires, 17 complètes) : Pomodoro, métronome et accordeur,
+  carnet de lecture, compteur de points, heure dorée, liste de valise, cartes de révision, brossage de dents ; randonnée IGN,
+  vélos en libre-service, prochains passages bus/tram, tri des déchets, scan d'aliments, conversation en langue étrangère
+  avec l'IA, qualité de l'eau du robinet, journal intime chiffré, échéances des papiers, ménage dans les photos ; prêt
+  d'objets entre voisins, listes de cadeaux, agenda et corvées de la famille, covoiturage des activités des enfants, clubs de
+  lecture, défis sportifs entre amis, livre de souvenirs des grands-parents, voyage entre amis, quiz multijoueur en direct,
+  troc de vêtements d'enfants. Les 30 anciennes fiches sont reclassées dans les trois niveaux.
+- **L'IA prend le relais quand un niveau n'a plus d'idée neuve** (serveur local avec clé) : elle écrit une fiche du niveau
+  voulu, différente de toutes les idées connues, des idées écartées et des apps déjà dans l'Atelier ; un domaine peu exploré
+  est tiré au hasard à chaque demande (voyage, musique, pêche, généalogie…) ; une proposition trop proche d'une idée
+  existante est refusée et redemandée. « Nouvelle idée par l'IA » a un choix de niveau.
+  Case **Idées du jour par l'IA** : les trois idées de chaque jour sont écrites par l'IA.
+- Onglet **Historique** : les idées de chaque jour passé ; « Tout reproposer » remet les idées à neuf.
+  Filtre « Jamais proposées / Déjà proposées / Écartées » dans Toutes les idées. Le tableau de bord affiche les trois idées du jour.
+
+## Nouveautés v1.36
+
+- **« Nom et logo » met à jour toute l'app** (case « Mettre à jour toute l'app », cochée par défaut quand l'app a du code) :
+  une nouvelle version du code est créée avec
+  - le **nouveau nom partout** (écrans, titre de la page, manifeste, README, atelier-app.json…) ;
+  - le **logo** redessiné dans chaque icône existante (icone.svg, icone-512/192/180.png, logo.png, apple-touch-icon…) ;
+  - les **couleurs de la charte reprises du logo** : univers.css et UNIVERS.md (kit « App complète ») ou charte-commune.css
+    (kit « Socle PWA ») recalculés avec l'ambiance de l'app, theme-color mis à jour ;
+  - la **version** augmentée (atelier-app.json, package.json, app/app.js, service worker).
+  Pour une app Vue ou autre sans univers.css ni charte-commune.css, le nom et les icônes changent ; les couleurs restent à reprendre.
+  Pages des stores (kit « App complète ») : relancer `node outils/store-app.js` après la mise à jour.
+
+## Nouveautés v1.35
+
+- **Logos qui parlent du métier** : le prompt « 10 noms et logos » pour une IA, et les propositions de Claude dans l'Atelier,
+  demandent un objet figuratif lié à l'app (empreinte de pied pour la podologie, haltère ou ballon pour le sport, feuille
+  pour le potager, patte pour les animaux…), jamais une forme abstraite ou générique, et 10 objets différents.
+- **Logos en vrai design PNG** : le prompt demande à l’IA de générer chaque logo en image PNG travaillée (ou un prompt d’image détaillé), plus de logo dessiné en SVG ; Claude dans l’Atelier ne dessine plus de SVG non plus. Le logo retenu s’importe avec « Importer mon logo ».
+- **Phrase d’accroche obligatoire** pour chaque nom : un slogan de 4 à 10 mots, percutant, prêt pour les stores et l’écran d’accueil.
+- **Phrase d’ccroche obligatoire** pour chaque nom : un slogan de 4 à 10 mots, percutant, prêt pour les stores et l’écran d’ccueil.
+- Le numéro de version s'affiche sous « Atelier de Blocs » (et l'Atelier signale un ancien serveur local encore lancé).
+
+## Nouveautés v1.34
+
+- **Logo de chaque app dans « Mes apps »** : le logo choisi dans l'Atelier, sinon celui trouvé dans le code importé
+  (icône SVG, puis icône ou logo PNG). Une app sans logo l'indique (« Pas encore de logo »).
+- **Bouton « Nom et logo »** sur chaque carte et dans l'espace de l'app : descriptif de l'app, noms et logos proposés,
+  « Proposer avec Claude », « Prompt pour une IA (10 idées) », ton propre nom et l'import de ton logo, comme à la création.
+  Le changement est noté dans le journal de l'app.
+
 ## Le parcours avec Claude (v1.14)
 
 1. **Créer une app › Prompt et pack** : décris l'app, coche les kits et les blocs à reprendre. Tu obtiens le prompt
@@ -68,6 +287,84 @@ Onglet « Base de données » dans l'espace de chaque app (composeur et fiche) :
 réglages, plusieurs bases par app. « Importer un schéma » lit un fichier SQL (CREATE TABLE, migrations) ou un
 `schema.prisma`. Les fiches PostLocal, RelancePro, Livora, Podology et Training arrivent avec leurs tables.
 
+### Prêt pour Google Play et l'App Store (v1.31)
+
+Chaque app du kit **App complète 1.4** arrive avec tout ce que les deux stores demandent, préparé par Claude en même
+temps que l'app à partir d'une seule fiche, `store/store.json`.
+
+- **Dans l'app** : « Supprimer mon compte » (écran Compte, exigé par Apple et Google), liens « Aide et contact ·
+  Confidentialité · Conditions d'utilisation » sous les écrans Compte et Abonnement, et quatre pages publiques servies
+  sans compte : `/confidentialite.html`, `/support.html`, `/suppression-compte.html`, `/conditions.html`. Le journal est
+  purgé après `JOURNAL_MOIS` mois, la durée annoncée dans la politique de confidentialité.
+- **`node outils/store-app.js`** : le dossier `store/` — `PUBLIER.md` (comptes, mise en ligne, app mobile, envois, dans
+  l'ordre), `GOOGLE-PLAY.md` et `APP-STORE.md` (chaque champ des deux consoles, dans leur ordre : textes prêts à copier
+  avec leur compteur, catégories, sécurité des données, confidentialité de l'app, classifications PEGI et Apple, public
+  cible, accès pour la revue et compte de démo, annonces, abonnements et droits RevenueCat, notes de revue).
+- **`node outils/store-visuels.js postgres://…`** : icône 512 et bannière 1024 × 500 (Play), icône 1024 (App Store),
+  captures iPhone 6,9", iPad 13", téléphone et tablette Android aux tailles exactes, avec une légende et les couleurs de
+  l'univers de l'app (sur une base jetable remplie de données d'exemple, comme la recette).
+- `verifier-app.js` : règles 27 à 30 (fiche complète et dans les limites des stores, déclarations cohérentes avec l'app
+  dont `rgpd`, dossier à jour, visuels aux bonnes tailles) ; `recette-app.js` : scénario 34 (suppression du compte).
+- **App mobile › Stores** : panneau « Fiches des stores » (résumé de la fiche, identifiant à aligner, documents à
+  ouvrir et copier, visuels) ; le dossier `store/` est joint au projet mobile téléchargé.
+- Mise à jour d'une app 1.3.x : `kits/app-complete/KIT.md` § 19.
+
+### Ton propre nom, ton propre logo, et un prompt pour une IA (v1.33)
+
+Dans le panneau « Nom, logo et charte » (Nouvelle app, Prompt et pack) :
+
+- **Ton nom** : le champ du nom se tape directement (en plus des noms proposés, un clic suffit toujours).
+- **Ton logo** : « Importer mon logo » (SVG, PNG, JPG ou WebP, 5 Mo au plus). Il est recadré en carré de 512 px, donne les
+  icônes de l'app (512, 192, 180) et ses **couleurs dominantes** deviennent les 2 couleurs de la charte (modifiables).
+- **Prompt pour une IA (10 idées)** : le descriptif de l'app, prêt à coller dans ChatGPT, Claude, Gemini… qui renvoie
+  10 propositions de noms et de logos, avec pour chaque logo ses couleurs et un prompt d'image prêt à copier
+  (copier ou télécharger en .md).
+
+### Une charte graphique commune à toutes les apps (v1.32)
+
+Toutes les apps ont désormais **la même charte**, et chacune ne choisit plus que **son ambiance et ses 2 couleurs**.
+Kit **App complète 1.6**.
+
+- **La charte commune** (`charte.css`, `socle.css`) : police **Inter** (fichier dans l'app, pas de CDN), **grand titre sans
+  barre** (une ligne discrète avec le logo, le nom de l'app et les initiales du compte, ou un bouton Réglages pour une app
+  sans compte), cartes sans bordure sur une **ombre diffuse**, champs sur fond grisé, **bouton principal qui flotte** sur
+  une lueur de sa couleur, **onglets avec icône** (`appli.ecran(motif, { onglet, icone })`).
+- **4 ambiances** selon le type d'app, déduites de la description : **gestion** (chiffre clé en grand, montants alignés,
+  arrondis nets), **sport** (titres en capitales italiques, série et semaine, gros bouton en dégradé, petit rebond),
+  **bien-être** (titres légers, grands arrondis, beaucoup d'air, animations lentes), **famille et souvenirs** (rangée de
+  cercles pour les proches et les animaux, photos en avant). Chacune règle quelques jetons et conseille le haut de
+  l'écran d'accueil (classes `chiffre-cle`, `segments`, `serie`, `semaine`, `progres`, `humeurs`, `bulle`, `cercles`, `photos`).
+- **2 couleurs, tout le reste calculé** : principale et accent (celles du logo, de l'ambiance ou les tiennes) ; l'Atelier
+  calcule en OKLCH le fond, les cartes, les textes, les bordures, les teintes, les champs, les **dégradés** et, si l'app le
+  suit, le **mode sombre** (`@media (prefers-color-scheme: dark)`), avec un contraste de 4,5:1 garanti.
+- Panneau « **Nom, logo et charte** » : ambiance, couleurs (sélecteurs), mode sombre, illustration des écrans vides,
+  aperçu réel de l'écran d'accueil de l'ambiance. Les choix des anciennes versions (13 univers) sont convertis
+  automatiquement vers les 4 ambiances.
+- `verifier-app.js` : règle 24 (nouveaux jetons, contrastes du mode sombre), règle 26 (ambiance connue).
+  Mise à jour d'une app 1.5.x : `kits/app-complete/KIT.md` § 19.
+
+### Un univers graphique propre à chaque app (v1.30)
+
+Les apps ne se ressemblent plus toutes : chacune reçoit **son univers**, adapté à son besoin, sur un socle commun qui la
+garde **fluide, lisible, colorée et accessible**. Kit **App complète 1.3**.
+
+- **Nouvelle app** et **Prompt et pack** : le panneau devient « Nom, logo et univers ». L'Atelier déduit l'univers de la
+  description parmi 13 ambiances (soin et sérénité, calme et bien-être, nature, gourmand, pro, finance, ludique, sport,
+  culture, voyage, tech, élégance, communauté) et en montre trois en cartes. L'univers choisi s'affiche en **aperçu réel**
+  (les vrais `charte.css` et `socle.css` du kit) et se règle : couleurs douces ou vives, teintes du logo ou de l'univers,
+  polices des titres et du texte, formes, ombres, barre, motif, illustration, densité, animations. Les contrôles
+  (contrastes 4,5:1, app colorée, couleurs douces, texte à 16 px, animations courtes) s'affichent en direct.
+- **Couleurs douces par défaut**, pas agressives ; vives seulement quand le concept s'y prête (enfants, jeu, sport, fête).
+  Les contrastes sont corrigés automatiquement, y compris avec les couleurs du logo.
+- « Proposer avec Claude » et la discussion proposent aussi des univers (cartes à adopter d'un clic). Dans l'onglet
+  Discussion d'une app existante : « Propose-moi 3 univers », l'univers adopté va dans ses fichiers (`identite/`).
+- Le prompt reçoit une section « Univers graphique » ; le ZIP du kit et le pack reçoivent `identite/univers.css` (à copier
+  dans `public/`) et `identite/UNIVERS.md` (palette, icônes, illustrations, ton des textes).
+- Kit : `public/univers.css` (palette complète, polices, formes, ombres, dégradés, motif, illustration des écrans vides,
+  rythme) ; `charte.css` devient les composants communs, plus fluides (entrée des écrans, retour au toucher, feuilles qui
+  glissent, onglet actif en pastille). `verifier-app.js` : règle 24 réécrite, 25 sur `univers.css`, 26 couleurs douces.
+  Mise à jour d'une app 1.2.x : `kits/app-complete/KIT.md` § 19.
+
 ### Kit « App complète » 1.2.1 : mot de passe et écrans d'accueil (v1.29.1)
 
 - Changement de mot de passe : premier champ « Mot de passe actuel » (même au premier changement imposé), et nouveau
@@ -75,7 +372,7 @@ réglages, plusieurs bases par app. « Importer un schéma » lit un fichier SQL
 - Connexion, inscription, installation et mot de passe imposé : bandeau aux couleurs de l'app avec son logo et son nom,
   carte en relief, bouton pleine largeur, bouton « Afficher » dans les champs mot de passe. Rien à faire dans les apps :
   le style vient de `socle.css` et des 4 couleurs de marque.
-- Pour une app déjà livrée en 1.2.0 (Ressena…) : remplacer les fichiers du socle listés dans `KIT.md` § 18.
+- Pour une app déjà livrée en 1.2.0 (Ressena…) : remplacer les fichiers du socle listés dans `KIT.md` § 19.
 
 ### Le Studio design prend les avatars dans le code de l'app (v1.29)
 
@@ -190,8 +487,9 @@ Onglet **Base de données › Données** d'une app (serveur local et connexion �
 
 Le nom choisi remplit le champ « Nom » (et le code technique s'il n'a pas été changé à la main). L'accroche et les couleurs
 se modifient dans le panneau. Le choix ajoute au prompt une section **« Identité »** (nom, accroche, couleurs, icônes à
-reprendre) et les icônes `icone.svg`, `icone-512.png`, `icone-192.png`, `icone-180.png` dans `identite/` du ZIP du kit
-(Nouvelle app) ou du pack (Prompt et pack) ; « Logo (.zip) » les télécharge seules. « Enregistrer comme projet » garde le
+reprendre) et, à la fin, l'annexe **« Identité de l'app »** qui recopie le logo, `univers.css` et `UNIVERS.md` (v1.38 : le
+texte seul suffit) ; les icônes `icone.svg`, `icone-512.png`, `icone-192.png`, `icone-180.png` vont aussi dans `identite/` du
+kit de démarrage (Nouvelle app) ou du pack (Prompt et pack) ; « Logo (.zip) » les télécharge seules. « Enregistrer comme projet » garde le
 logo dans la fiche (affiché dans Mes apps) et ses icônes dans les fichiers de l'app ; Apps mobiles le prend comme icône et
 couleur par défaut.
 
@@ -233,24 +531,32 @@ Il faut l'Atelier ouvert sur **http://localhost:8787** (double-clic sur `lancer-
 l'Atelier ouvert en fichier, l'aperçu explique quoi faire au lieu d'une page blanche. Les apps Next.js (code serveur)
 restent en mode « site en ligne ». L'API de l'app n'est pas lancée : l'aperçu appelle l'adresse d'API construite dans l'app.
 
-### Veille technologique : une idée d'app grand public par jour (v1.20, v1.21)
+### Veille technologique : trois idées d'app grand public par jour (v1.20, v1.21, v1.37)
 
-Menu **Veille technologique** (sous le tableau de bord, qui affiche aussi l'idée du jour). Chaque jour, une idée d'app
-**grand public** (comme une calculatrice ou une météo, jamais pour un type d'entreprise), simple ou plus complexe, avec tout son fonctionnement pour une mise en production rapide : pour qui, problème,
+Menu **Veille technologique** (sous le tableau de bord, qui affiche aussi les idées du jour). Chaque jour, **trois idées d'app
+grand public** (comme une calculatrice ou une météo, jamais pour un type d'entreprise), **une par niveau** : très simple
+(sans back-end), intermédiaire, complète. Chaque fiche donne tout le fonctionnement pour une mise en production rapide : pour qui, problème,
 solution, pourquoi maintenant, fonctionnalités, écrans, tables, routes d'API, rôles, stack, **kits de l'Atelier** à joindre,
 services externes et leurs coûts, **mise en production étape par étape** jusqu'à l'App Store et Google Play
 (Apps mobiles de l'Atelier, comptes développeur, fiches des stores), monétisation, risques et parades, version minimale, évolutions.
 
-- **30 fiches intégrées** (hors ligne) : une différente chaque jour pendant 30 jours, niveaux et sujets mélangés.
-  16 apps **sans serveur** (tout sur le téléphone, kit Socle PWA, hébergement gratuit) et 14 **avec serveur** (comptes,
-  partage, IA : kit App complète). Filtre « Avec ou sans serveur » dans Toutes les idées.
-  « Jour précédent » / « Jour suivant » pour parcourir, « Au hasard », onglet **Toutes les idées** (recherche, niveau, catégorie).
+| Niveau | Ce que c'est | Kit | Durée |
+| --- | --- | --- | --- |
+| Très simple | Sans back-end ni compte, tout sur le téléphone | Socle PWA | 1 à 3 jours |
+| Intermédiaire | API ouvertes, capteurs, notifications, parfois un petit serveur (clé d'API, IA) | Socle PWA ou App complète | 3 jours à 1 semaine |
+| Complète | Comptes, base de données, partage entre utilisateurs, paiement, modération | App complète | 1 à 3 semaines |
+
+- **232 fiches intégrées** (hors ligne) : 80 très simples, 77 intermédiaires, 75 complètes (`ab-veille.js`, `ab-veille-idees.js`, `ab-veille-idees-139.js`, `ab-veille-140-*.js`), chacune avec ses concurrents et sa différenciation (`ab-veille-existant.js`).
+- **Pas de répétition** : chaque idée proposée est mémorisée (réglage « veille » : `vues`, `jours`, `ecartees`) et ne revient
+  qu'une fois toutes les idées neuves du niveau proposées (la plus ancienne d'abord). **Autre idée**, **Pas pour moi**,
+  onglet **Historique**, « Tout reproposer ». Filtres niveau, déjà proposées, catégorie, avec ou sans serveur dans **Toutes les idées**.
 - **Créer cette app** : remplit Créer une app › Nouvelle app (kit Socle PWA ou App complète selon l'app : nom, consigne détaillée) ;
   il reste à copier le prompt dans Claude.
 - **Garder** (favoris), **Marquer réalisée**, **Copier la fiche** ou la télécharger en **.md**.
-- **Nouvelle idée par l'IA** : avec le serveur local et sa clé, l'IA écrit une fiche au même format, toujours grand public
-  (orientation facultative, sans reprendre une idée existante) ; sans serveur, le prompt se copie dans Claude et la réponse se colle.
-  Case **Idée du jour par l'IA** : à la première ouverture de chaque jour, l'IA génère l'idée du jour (le catalogue sert
+- **Nouvelle idée par l'IA** : avec le serveur local et sa clé, l'IA écrit une fiche au même format, du niveau choisi, toujours grand public,
+  différente de toutes les idées connues (domaine tiré au hasard, contrôle de ressemblance) ; sans serveur, le prompt se copie
+  dans Claude et la réponse se colle. Quand un niveau n'a plus d'idée neuve, l'IA en écrit une automatiquement.
+  Case **Idées du jour par l'IA** : à la première ouverture de chaque jour, l'IA écrit les trois idées du jour (le catalogue sert
   tant que l'IA n'est pas prête). Les idées générées sont dans l'onglet **Générées par l'IA** et dans la sauvegarde.
 
 ### Kit « App complète » 1.1 : fronts séparés et apps mobiles (v1.19)
@@ -340,7 +646,7 @@ des colonnes s'affichent.
 | --- | --- |
 | Créer une app | Les trois étapes avec Claude (prompt + pack, conversation, import du ZIP) et l'option « composer avec des blocs » |
 | Tableau de bord | Chiffres, alertes de sécurité, blocs à mettre à jour, **revenus de toutes les apps** (ce mois, mois dernier, 12 mois, graphique, tableau par app, import CSV multi-apps) |
-| Veille technologique | Une idée d'app par jour avec tout son fonctionnement (écrans, données, API, stack, kits, mise en production, revenus) ; « Créer cette app » remplit le prompt ; nouvelles idées par l'IA |
+| Veille technologique | Trois idées d'app par jour (très simple, intermédiaire, complète), sans répétition, avec tout leur fonctionnement (écrans, données, API, stack, kits, mise en production, revenus) ; « Créer cette app » remplit le prompt ; nouvelles idées par l'IA |
 | Apps | Catalogue : apps créées ici + fiches de postlocal, relancepro, livora, podology, training |
 | Espace d'une app | Un clic sur une app ouvre son espace : vue d'ensemble, **Contenu** (apps créées ici), **Revenus**, **Publicités**, back-office (ses bases), et un onglet par bloc spécial (ex. Studio design de Livora) |
 | Composeur | Glisser-déposer des blocs, réglages, aperçu téléphone, kits, conformité, thème, variables d'env, backend, versions, export ZIP |
@@ -523,9 +829,12 @@ Menu **Apps mobiles**, ou bouton **App mobile** du composeur et de la fiche d'un
   Dans l'app native il envoie les chemins de l'API (`/api/`…) vers l'adresse du serveur, remplace les adresses de développement
   oubliées (`http://localhost:4517` → `https://api…`), désactive le service worker, ouvre la feuille de partage pour les fichiers
   « téléchargés » et branche `window.print()` sur l'impression du téléphone (petit plugin natif fourni).
+  **Lecture vocale** (option, v1.42) : extension `@capacitor-community/text-to-speech` (voix native du téléphone,
+  `Capacitor.Plugins.TextToSpeech`), indispensable sur Android dont la vue web n'a pas `speechSynthesis` ; sur iOS le mode
+  audio en arrière-plan est ajouté pour que la lecture continue écran verrouillé. Marche aussi en mode « site en ligne ».
   **Réseau natif** (par défaut, CapacitorHttp) : pas de CORS, cookies de session gardés par l'app (même HttpOnly,
   SameSite=Strict, `__Host-`), aucun changement côté serveur. `SERVEUR.md` donne le CORS pour le mode « navigateur ».
-- **Diagnostic** : appels relatifs, adresses locales, http non chiffré, ressources en ligne, impression, téléchargements,
+- **Diagnostic** : appels relatifs, adresses locales, http non chiffré, ressources en ligne, impression, téléchargements, lecture vocale,
   autorisations iOS (photos, caméra, position), règles Apple (4.2 site seul, 3.1.1 achats intégrés, 5.1.1 suppression de compte),
   compte de démo pour la revue (double authentification), données de santé.
 - **Émulateur** : l'app tourne dans un iPhone, un Android ou une tablette (iPad mini, iPad 11", iPad Pro 13", tablettes Android)
@@ -579,7 +888,7 @@ AB.blocs.declarer({
 | `ab-utils.js` | Échappement, identifiants, dates, toasts, dialogues |
 | `ab-db.js` | Stockage IndexedDB, sauvegarde |
 | `ab-fichiers.js` | Fichiers joints (documents des kits, ZIP du code des apps), lecture de ZIP, panneau de fichiers |
-| `ab-vue-nouvelle.js` | Créer une app › Nouvelle app : prompt d'entrée d'un kit rempli champ par champ |
+| `ab-vue-nouvelle.js` | Créer une app › Nouvelle app : prompt d'entrée d'un kit rempli champ par champ, kit de démarrage (.zip) |
 | `ab-gestion.js` | Onglet Gestion d'une app « App complète » : clé, état, tableur des données, comptes, journal, RGPD, sauvegarde |
 | `ab-code.js` | Code d'une app : import du ZIP livré par Claude, analyse (atelier-app.json, package.json, SQL, Prisma), versions |
 | `ab-blocs.js` | Registre versionné commun, blocs : validation, gabarits |
@@ -594,11 +903,17 @@ AB.blocs.declarer({
 | `ab-zip.js` | Création du ZIP sans librairie |
 | `ab-ia.js` | Assistant « Décris ton app » |
 | `ab-catalogue.js` | Fiches de départ des apps existantes |
-| `ab-veille.js` | Veille technologique : catalogue des idées d'apps, idée du jour, fiche Markdown, génération par l'IA |
+| `ab-veille.js` | Veille technologique : niveaux, catalogue des idées d'apps, idées du jour sans répétition (mémoire), fiche Markdown, génération par l'IA |
+| `ab-veille-idees.js` | Veille technologique : les 28 idées ajoutées en v1.37 |
+| `ab-veille-idees-139.js` | Veille technologique : les 15 idées ajoutées en v1.39, avec leurs concurrents |
+| `ab-veille-140.js` | Veille : programme du 10 déc. 2026 au 31 janv. 2027 (une idée neuve par niveau et par jour) |
+| `ab-veille-140-simples.js`, `-intermediaires.js`, `-completes.js` | Les 159 idées neuves de la v1.40 (53 par niveau), avec concurrents et différence |
+| `ab-veille-existant.js` | Veille technologique : concurrents et différenciation des fiches du catalogue |
+| `ab-veille-couts.js` | Veille technologique : coûts détaillés (offres gratuites au départ, améliorations quand l'app rapporte) |
 | `ab-catalogue-bases.js` | Tables des apps existantes (relevées dans leur code), ajoutées une fois à leur fiche |
 | `ab-revenus.js` | Revenus et publicités par app (saisie, CSV, graphique) et total de toutes les apps |
 | `ab-mobile.js` | Apps mobiles : lecture de la source, diagnostic, pont mobile, icônes, projet Capacitor, émulateur |
-| `ab-identite.js` | Nom et logo à la création : propositions sans IA et par Claude, dessin des logos (SVG, PNG), section « Identité » du prompt |
+| `ab-identite.js` | Nom et logo à la création : propositions sans IA et par Claude, dessin des logos (SVG, PNG), section « Identité » et annexe « Identité de l'app » du prompt |
 | `ab-discussion.js` | Discussion avec Claude : menu Discussion et onglet Discussion de chaque app (contexte, réponses en direct ou à coller) |
 | `ab-construire.js` | Reconnaît le code source d'une app (Vite, React…) et le fait construire par le serveur local pour l'aperçu et l'app mobile |
 | `bloc-base.js`, `bloc-connexion.js`, `bloc-paiement.js`, `bloc-avatar.js`, `bloc-admin.js`, `bloc-stats.js`, `bloc-sante.js`, `bloc-sante-v1.js` (versions 1.0.0 gardées pour les apps existantes), `bloc-cabinet.js` | Blocs fournis |

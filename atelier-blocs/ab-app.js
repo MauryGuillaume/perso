@@ -19,7 +19,7 @@
      #/mobile/app/<id>        version mobile d'une app (réglages, diagnostic, projet Capacitor)
      #/audit                  audit de sécurité (nouvel audit, historique)
      #/audit/app/<id>         audit d'une app ; #/audit/rapport/<id> : rapport
-     #/veille                 veille technologique : une idée d'app par jour (+ /jour/<date>, /idee/<id>, /toutes, /favoris, /ia)
+     #/veille                 veille technologique : trois idées d'app par jour, une par niveau (+ /jour/<date>, /historique, /idee/<id>, /toutes, /favoris, /ia)
      #/discussion             discussion avec Claude (l'Atelier et toutes les apps) ; une app a aussi son onglet Discussion
      #/reglages               réglages de la plateforme
    Chaque vue : render(root, params) → { destroy? }
@@ -27,7 +27,7 @@
 (function () {
   const U = AB.u;
   const A = AB.app = {};
-  A.VERSION = '1.29.1';   // même numéro que VERSION dans serveur.js
+  A.VERSION = '1.43';   // même numéro que VERSION dans serveur.js
 
   /* Trois espaces : créer (prompt, pack, blocs), gérer ses apps, gérer ses kits ; et la veille (une idée d'app par jour). */
   const NAV = [
@@ -66,7 +66,7 @@
     [/^mobile\/(app)\/([\w-]+)$/, () => AB.vues.mobile],
     [/^audit$/, () => AB.vues.audit],
     [/^audit\/(app|rapport)\/([\w-]+)$/, () => AB.vues.audit],
-    [/^veille(?:\/(jour|idee|toutes|favoris|ia))?(?:\/([\w.-]+))?$/, () => AB.vues.veille],
+    [/^veille(?:\/(jour|idee|toutes|favoris|ia|historique))?(?:\/([\w.-]+))?$/, () => AB.vues.veille],
     [/^discussion$/, () => AB.vues.discussion],
     [/^reglages$/, () => AB.vues.reglages]
   ];

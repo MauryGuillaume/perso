@@ -106,30 +106,30 @@ watch(() => store.eventQueue.length, tryConsume)
 .event-card {
   position: relative;
   background: var(--color-surface);
-  border: 3px solid var(--color-ink);
+  border: 3px solid var(--color-surface);
   border-radius: var(--radius-md);
   padding: var(--space-xl) var(--space-lg);
   max-width: 340px;
   width: 100%;
   text-align: center;
-  box-shadow: 6px 6px 0 rgba(0,0,0,0.4);
+  box-shadow: var(--shadow-sm);
   overflow: hidden;
 }
 .event-card::before {
   content: '';
   position: absolute; inset: 0;
-  background: repeating-conic-gradient(from 0deg, rgba(225,56,45,0.08) 0deg 4deg, transparent 4deg 16deg);
+  background: radial-gradient(circle at 50% 30%, rgba(197,48,39,0.14) 0%, transparent 60%);
   pointer-events: none;
 }
 .sparkle {
   position: relative;
-  font-family: var(--font-display); font-weight: 400; letter-spacing: 0.04em; text-transform: uppercase;
+  font-family: var(--font-display); font-weight: 800; font-style: italic; letter-spacing: 0.04em; text-transform: uppercase;
   font-size: 0.75rem; color: #fff;
   background: var(--color-accent);
   display: inline-block;
   padding: 4px 14px;
   margin-bottom: 12px;
-  transform: skewX(-8deg);
+  border-radius: var(--radius-pill);
 }
 .achievement-icon { position: relative; font-size: 2.8rem; margin-bottom: 8px; }
 .event-title { position: relative; font-size: var(--text-xl); margin-bottom: 6px; }

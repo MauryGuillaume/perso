@@ -22,6 +22,7 @@ const base = require('./base');
 const env = require('./env');
 const journal = require('./journal');
 const { erreur } = require('./http');
+const offre = require('./offre');
 
 const COOKIE = 'sid';
 const scrypt = (mdp, sel) => new Promise((ok, ko) => crypto.scrypt(mdp, sel, 64, { N: 16384, r: 8, p: 1 }, (e, k) => e ? ko(e) : ok(k)));
@@ -212,7 +213,8 @@ async function verifierConnexion(ctx, emailBrut, mdp) {
 function routes(r, app) {
   r.get('/api/session', { role: 'public' }, async (req, ctx) => ({
     utilisateur: ctx.utilisateur, installation: await installationAFaire(), inscription: env.get('INSCRIPTION_OUVERTE'),
-    app: { nom: await nomApp(app), version: app.version || '1.0.0' }, mdpMin: env.get('MDP_MIN')
+    app: { nom: await nomApp(app), version: app.version || '1.0.0' }, mdpMin: env.get('MDP_MIN'),
+    roles: rolesDe(app), offre: await offre.etat(ctx.utilisateur)
   }));
 
   r.post('/api/installation', { role: 'public' }, async (req, ctx) => {
@@ -269,12 +271,14 @@ function routes(r, app) {
     return { ok: true };
   });
 
-  r.get('/api/moi', async (req, ctx) => ({ utilisateur: ctx.utilisateur }));
+  r.get('/api/moi', async (req, ctx) => ({ utilisateur: ctx.utilisateur, offre: await offre.etat(ctx.utilisateur) }));
 
   r.post('/api/moi/mdp', async (req, ctx) => {
     const u = await base.une('select mdp_hash from utilisateurs where id = $1', [ctx.utilisateur.id]);
     if (!(await verifier(String(ctx.corps.ancien || ''), u.mdp_hash))) throw erreur(400, 'Mot de passe actuel incorrect.');
     controlerMdp(ctx.corps.nouveau);
+    // confirmation facultative (fronts séparés, apps mobiles) ; quand elle est envoyée, elle doit être identique
+    if (ctx.corps.confirmation !== undefined && ctx.corps.confirmation !== ctx.corps.nouveau) throw erreur(400, 'Les deux nouveaux mots de passe ne correspondent pas.');
     if (ctx.corps.nouveau === ctx.corps.ancien) throw erreur(400, 'Le nouveau mot de passe doit être différent.');
     await base.requete('update utilisateurs set mdp_hash = $2, mdp_a_changer = false where id = $1', [ctx.utilisateur.id, await hacher(ctx.corps.nouveau)]);
     await base.requete('delete from sessions where utilisateur_id = $1', [ctx.utilisateur.id]);
@@ -283,6 +287,14 @@ function routes(r, app) {
     await journal(ctx, 'mdp_change', ctx.utilisateur.email);
     return { ok: true };
   });
+}
+
+/** Rôles de l'app : ceux du socle (admin, vip, utilisateur) puis ceux de app/app.js, avec leur libellé. */
+function rolesDe(app) {
+  return [{ id: 'admin', libelle: 'Administrateur', description: 'Gère les comptes et les réglages ; tous les avantages de l’offre la plus haute' },
+    { id: 'vip', libelle: 'VIP', description: 'Tous les avantages de l’offre payante la plus haute, sans payer ; aucun droit d’administration' },
+    { id: 'utilisateur', libelle: 'Utilisateur', description: 'Compte standard ; ses avantages dépendent de son abonnement' }]
+    .concat((app.roles || []).map(x => typeof x === 'string' ? { id: x, libelle: x } : { id: x.id, libelle: x.libelle || x.id, description: x.description || '' }));
 }
 
 /** Le compte admin par défaut a-t-il encore son mot de passe d'origine ? (alerte de l'Atelier) */
@@ -302,5 +314,5 @@ async function nomApp(app) {
 }
 
 module.exports = { auth, routes, hacher, verifier, controlerMdp, controlerEmail, mdpProvisoire, annoncerInstallation, installationAFaire,
-  enregistrerReglage, nomApp, adminDefautActif, PUBLIC_UTILISATEUR, egal,
-  signerJeton, lireJeton, ouvrirJetons, renouvelerJetons, fermerJetons, verifierConnexion, bloque, noterEchec, ADMIN_DEFAUT };
+  enregistrerReglage, nomApp, adminDefautActif, rolesDe, PUBLIC_UTILISATEUR, egal,
+  signerJeton, lireJeton, ouvrirJetons, renouvelerJetons, fermerJetons, verifierConnexion, bloque, noterEchec, cookieSession, ADMIN_DEFAUT };

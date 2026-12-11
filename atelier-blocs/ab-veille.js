@@ -1,36 +1,53 @@
 /* ==========================================================================
-   ab-veille.js — veille technologique : une idée d'app par jour
-   - un catalogue de fiches complètes (fonctionne hors ligne) : problème, écrans,
-     données, API, stack, kits de l'Atelier, services, mise en production,
-     monétisation, risques, version minimale ;
-   - l'idée du jour est tirée du catalogue selon la date (même idée toute la
-     journée, ordre mélangé une fois pour toutes) ; une idée générée par l'IA
-     pour ce jour-là passe devant ;
-   - génération par l'IA via le serveur local (ou prompt à copier dans Claude) ;
-   - état gardé dans le réglage « veille » : favoris, idées réalisées, idées IA,
-     génération automatique.
+   ab-veille.js — veille technologique : trois idées d'app par jour (v1.37)
+   - trois niveaux : très simple (sans back-end ni compte), intermédiaire (un peu
+     plus complexe : API, capteurs, petit serveur), complète (comptes, partage,
+     paiement, modération) ; chaque jour, une idée de chaque niveau ;
+   - un catalogue de fiches complètes (fonctionne hors ligne, 30 ici + 28 dans
+     ab-veille-idees.js) : problème, écrans, données, API, stack, kits, services,
+     mise en production, monétisation, risques, version minimale ;
+   - mémoire : une idée déjà proposée ne revient plus tant qu'il reste des idées
+     neuves du même niveau ; « Pas pour moi » l'écarte pour de bon ; les idées
+     réalisées ne reviennent pas ; sujets variés d'un jour à l'autre ;
+   - quand un niveau n'a plus d'idée neuve, l'IA (serveur local) en écrit une
+     nouvelle, différente de toutes les idées connues (domaine tiré au hasard,
+     contrôle de ressemblance) ;
+   - état gardé dans le réglage « veille » : favoris, réalisées, écartées, vues,
+     idées de chaque jour, idées IA, génération automatique.
    Uniquement des apps grand public (comme une calculatrice ou une météo), jamais pour un type d'entreprise.
    Une fiche (catalogue ou IA) :
    { id, titre, accroche, niveau: simple|intermediaire|avance, serveur: bool, categorie, icone,
      duree, cible, probleme, solution, pourquoi, fonctionnalites[], ecrans[],
      donnees[], api[], roles, stack[], kits[], services[], etapes[],
-     monetisation: { modele, prix, objectif }, couts, risques[], mvp, evolutions[] }
+     monetisation: { modele, prix, objectif }, couts (total avec les offres payantes),
+     couts_detail? { depart[], evolution[] } (sinon déduit par ab-veille-couts.js), risques[], mvp, evolutions[],
+     existant? (v1.39) { verdict: rare|existe|sature, resume, concurrents[{ nom, quoi, limite, prix?, url? }],
+                         angle, ajouts[], verifie, methode: catalogue|ia|recherche, sources[{ titre, url }] } }
+   v1.39 : chaque idée dit si des apps semblables existent déjà et comment s'en différencier
+   (fiches du catalogue : ab-veille-existant.js ; idées de l'IA : vérifiées par recherche web) ;
+   une idée déjà proposée n'est plus reproposée en silence quand le catalogue est épuisé : l'IA en écrit une neuve.
    ========================================================================== */
 (function () {
   const U = AB.u;
   const V = AB.veille = {};
 
+  /* Trois niveaux (les clés restent les mêmes pour les idées déjà enregistrées). */
   V.NIVEAUX = {
-    simple: { label: 'Simple', chip: 'chip-success', icone: 'mdi-signal-cellular-1' },
-    intermediaire: { label: 'Intermédiaire', chip: 'chip-warning', icone: 'mdi-signal-cellular-2' },
-    avance: { label: 'Plus complexe', chip: 'chip-danger', icone: 'mdi-signal-cellular-3' }
+    simple: { label: 'Très simple', chip: 'chip-success', icone: 'mdi-signal-cellular-1',
+      resume: 'Sans back-end ni compte : tout tourne sur le téléphone. 1 à 3 jours.' },
+    intermediaire: { label: 'Intermédiaire', chip: 'chip-warning', icone: 'mdi-signal-cellular-2',
+      resume: 'Un peu plus complexe : API ouvertes, capteurs, notifications, parfois un petit serveur (clé d’API, IA). 3 jours à 1 semaine.' },
+    avance: { label: 'Complète', chip: 'chip-danger', icone: 'mdi-signal-cellular-3',
+      resume: 'App complète, beaucoup plus complexe : comptes, base de données, partage entre utilisateurs, paiement, modération. 1 à 3 semaines.' }
   };
+  V.NIVEAUX_ORDRE = ['simple', 'intermediaire', 'avance'];
 
-  const STACK = ['Node.js 20 + PostgreSQL 16 (kit App complète)', 'Front : HTML/CSS/JS servi par l’app, installable (PWA)', 'Hébergement : Render, Railway, Scalingo ou Clever Cloud (France) + PostgreSQL managé'];
+  const STACK = ['Node.js 20 + PostgreSQL 16 (kit App complète)', 'Front : HTML/CSS/JS servi par l’app, installable (PWA)', 'Hébergement au départ gratuit : Render (offre gratuite) + PostgreSQL Neon (offre gratuite) ; ensuite Render, Scalingo ou Clever Cloud payants quand l’app rapporte'];
   const KITS_BASE = ['app-complete', 'securite-renforcee', 'base-projet', 'affichage-fr'];
   /* Apps sans serveur : tout tourne sur l'appareil, publiées sur le web et sur les stores. */
   const STACK_PWA = ['HTML/CSS/JS sans framework (kit Socle PWA), installable et hors ligne', 'Données sur l’appareil : IndexedDB / localStorage', 'Hébergement statique gratuit : Netlify, Cloudflare Pages ou GitHub Pages', 'App iOS et Android : Capacitor, préparé dans Atelier › Apps mobiles'];
   const KITS_PWA = ['socle-pwa', 'charte-base', 'affichage-fr', 'securite-base'];
+  Object.assign(V, { STACK, KITS_BASE, STACK_PWA, KITS_PWA });   // pour ab-veille-idees.js
 
   /* ---------------------------------------------------------------- catalogue */
   V.CATALOGUE = [
@@ -350,7 +367,7 @@
       evolutions: ['Alerte le matin (serveur de notifications)', 'Carte des capteurs']
     },
     {
-      id: 'traducteur-photo', titre: 'Traduire un menu ou une étiquette en photo', icone: 'mdi-translate', niveau: 'avance', categorie: 'Voyage', duree: '1 semaine', serveur: true,
+      id: 'traducteur-photo', titre: 'Traduire un menu ou une étiquette en photo', icone: 'mdi-translate', niveau: 'intermediaire', categorie: 'Voyage', duree: '1 semaine', serveur: true,
       accroche: 'Photographier un menu au Japon ou une étiquette en Pologne et comprendre ce qu’on va manger.',
       cible: 'Voyageurs, expatriés, personnes allergiques en voyage.',
       probleme: 'Les traducteurs donnent le mot à mot (« viande de printemps ») sans expliquer le plat ni les allergènes.',
@@ -392,7 +409,7 @@
       evolutions: ['Défis entre amis', 'Lien avec Apple Santé / Health Connect']
     },
     {
-      id: 'plantes-arrosage', titre: 'Reconnaître ses plantes et ne plus oublier l’arrosage', icone: 'mdi-flower-tulip-outline', niveau: 'avance', categorie: 'Maison', duree: '1 semaine', serveur: true,
+      id: 'plantes-arrosage', titre: 'Reconnaître ses plantes et ne plus oublier l’arrosage', icone: 'mdi-flower-tulip-outline', niveau: 'avance', categorie: 'Maison', duree: '1 à 2 semaines', serveur: true,
       accroche: 'Photographier une plante, connaître son nom et recevoir le bon rappel d’arrosage.',
       cible: 'Amateurs de plantes d’intérieur, débutants qui « tuent tout ».',
       probleme: 'On ne connaît pas le nom de ses plantes ni leurs besoins, et on arrose trop ou pas assez.',
@@ -434,7 +451,7 @@
       evolutions: ['Synchronisation chiffrée de bout en bout entre conjoints (serveur)', 'Objectifs d’épargne']
     },
     {
-      id: 'carnet-entretien-auto', titre: 'Carnet d’entretien auto', icone: 'mdi-car-wrench', serveur: true, niveau: 'simple', categorie: 'Auto', duree: '2 à 3 jours',
+      id: 'carnet-entretien-auto', titre: 'Carnet d’entretien auto', icone: 'mdi-car-wrench', serveur: true, niveau: 'intermediaire', categorie: 'Auto', duree: '3 à 4 jours',
       accroche: 'Tous les entretiens de la voiture au même endroit, avec un rappel avant chaque échéance.',
       cible: 'Tous les conducteurs : voiture, moto, scooter, camping-car.',
       probleme: 'On oublie la date du contrôle technique, la vidange ou les pneus hiver ; les factures sont dans la boîte à gants et se perdent à la revente.',
@@ -455,7 +472,7 @@
       evolutions: ['Lecture de la facture par l’IA (montant, date, garage)', 'Lecture du kilométrage sur photo du compteur']
     },
     {
-      id: 'inventaire-assurance', titre: 'Inventaire du logement pour l’assurance', icone: 'mdi-sofa-outline', serveur: true, niveau: 'simple', categorie: 'Maison', duree: '2 à 3 jours',
+      id: 'inventaire-assurance', titre: 'Inventaire du logement pour l’assurance', icone: 'mdi-sofa-outline', serveur: true, niveau: 'intermediaire', categorie: 'Maison', duree: '3 à 4 jours',
       accroche: 'Photographier ses biens pièce par pièce et sortir un inventaire chiffré en cas de sinistre.',
       cible: 'Locataires, propriétaires, personnes qui déménagent.',
       probleme: 'Après un cambriolage ou un dégât des eaux, l’assureur demande des preuves d’achat et de valeur que personne n’a rassemblées.',
@@ -476,7 +493,7 @@
       evolutions: ['Reconnaissance de l’objet sur la photo par l’IA (nom, catégorie, prix estimé)', 'Rappel des fins de garantie']
     },
     {
-      id: 'garanties-factures', titre: 'Coffre à garanties et factures', icone: 'mdi-shield-check-outline', serveur: true, niveau: 'simple', categorie: 'Argent', duree: '2 à 4 jours',
+      id: 'garanties-factures', titre: 'Coffre à garanties et factures', icone: 'mdi-shield-check-outline', serveur: true, niveau: 'intermediaire', categorie: 'Argent', duree: '2 à 4 jours',
       accroche: 'Envoyer une facture par photo ou par e-mail, et être prévenu avant la fin de la garantie.',
       cible: 'Ménages, étudiants, tous ceux qui achètent de l’électroménager ou du high-tech.',
       probleme: 'La garantie légale de 2 ans s’applique, mais la facture est introuvable le jour où l’appareil tombe en panne.',
@@ -497,7 +514,7 @@
       evolutions: ['Lecture automatique de la facture par l’IA', 'Extension navigateur qui capte les confirmations de commande']
     },
     {
-      id: 'frais-colocation', titre: 'Comptes de colocation', icone: 'mdi-account-group-outline', serveur: true, niveau: 'simple', categorie: 'Argent', duree: '2 à 3 jours',
+      id: 'frais-colocation', titre: 'Comptes de colocation', icone: 'mdi-account-group-outline', serveur: true, niveau: 'avance', categorie: 'Argent', duree: '1 à 2 semaines',
       accroche: 'Qui doit combien à qui : les dépenses communes partagées et soldées en un minimum de virements.',
       cible: 'Colocations, couples, groupes d’amis en voyage ou en week-end.',
       probleme: 'Les tableurs partagés se perdent, on ne sait plus qui a payé les courses et les remboursements créent des tensions.',
@@ -518,7 +535,7 @@
       evolutions: ['Lecture du ticket par l’IA', 'Inventaire des courses communes']
     },
     {
-      id: 'chasse-abonnements', titre: 'Chasseur d’abonnements', icone: 'mdi-cash-remove', serveur: true, niveau: 'simple', categorie: 'Argent', duree: '3 jours',
+      id: 'chasse-abonnements', titre: 'Chasseur d’abonnements', icone: 'mdi-cash-remove', serveur: true, niveau: 'intermediaire', categorie: 'Argent', duree: '3 jours',
       accroche: 'Lister ses abonnements, voir le total annuel et être prévenu avant chaque renouvellement.',
       cible: 'Tout le monde : streaming, musique, box, téléphone, salle de sport.',
       probleme: 'Streaming, applis, salles de sport : les abonnements s’accumulent et se renouvellent sans qu’on y pense.',
@@ -539,7 +556,7 @@
       evolutions: ['Connexion bancaire via un agrégateur agréé', 'Comparateur box/mobile']
     },
     {
-      id: 'carnet-animaux', titre: 'Carnet de santé des animaux', icone: 'mdi-paw', serveur: true, niveau: 'simple', categorie: 'Animaux', duree: '2 à 3 jours',
+      id: 'carnet-animaux', titre: 'Carnet de santé des animaux', icone: 'mdi-paw', serveur: true, niveau: 'avance', categorie: 'Animaux', duree: '1 à 2 semaines',
       accroche: 'Vaccins, vermifuges, poids et rendez-vous vétérinaires de chaque animal, avec rappels.',
       cible: 'Propriétaires de chiens, chats et NAC (plus d’un foyer sur deux a un animal en France).',
       probleme: 'Le carnet papier est chez le vétérinaire ou perdu, on oublie le rappel de vaccin et le vermifuge.',
@@ -560,7 +577,7 @@
       evolutions: ['Partage du carnet entre membres de la famille', 'Chatières connectées']
     },
     {
-      id: 'repas-courses', titre: 'Menus de la semaine et liste de courses', icone: 'mdi-food-variant', serveur: true, niveau: 'intermediaire', categorie: 'Cuisine', duree: '1 semaine',
+      id: 'repas-courses', titre: 'Menus de la semaine et liste de courses', icone: 'mdi-food-variant', serveur: true, niveau: 'avance', categorie: 'Cuisine', duree: '2 semaines',
       accroche: 'Choisir ses menus en 5 minutes le dimanche et obtenir la liste de courses rangée par rayon.',
       cible: 'Familles, couples actifs, étudiants.',
       probleme: 'La question « on mange quoi ? » chaque soir, le gaspillage et les courses en plusieurs fois.',
@@ -602,7 +619,7 @@
       evolutions: ['Bornes de recharge électrique (données ouvertes IRVE)', 'Carnet de pleins et consommation réelle du véhicule']
     },
     {
-      id: 'suivi-candidatures', titre: 'Suivi des candidatures', icone: 'mdi-briefcase-search-outline', serveur: true, niveau: 'simple', categorie: 'Emploi', duree: '2 à 3 jours',
+      id: 'suivi-candidatures', titre: 'Suivi des candidatures', icone: 'mdi-briefcase-search-outline', serveur: true, niveau: 'intermediaire', categorie: 'Emploi', duree: '3 à 4 jours',
       accroche: 'Un tableau Kanban de ses candidatures, avec relances et lettres adaptées par l’IA.',
       cible: 'Demandeurs d’emploi, étudiants en recherche de stage ou d’alternance, freelances.',
       probleme: 'On postule à 30 offres, on ne sait plus qui relancer, et chaque lettre prend une heure.',
@@ -623,7 +640,7 @@
       evolutions: ['Import d’offres France Travail (API)', 'Préparation d’entretien par l’IA']
     },
     {
-      id: 'album-evenement', titre: 'Album photo partagé par QR code', icone: 'mdi-image-multiple-outline', serveur: true, niveau: 'intermediaire', categorie: 'Événements', duree: '4 à 6 jours',
+      id: 'album-evenement', titre: 'Album photo partagé par QR code', icone: 'mdi-image-multiple-outline', serveur: true, niveau: 'avance', categorie: 'Événements', duree: '1 à 2 semaines',
       accroche: 'Les invités d’un mariage scannent un QR code et déposent leurs photos dans un album commun, sans appli à installer.',
       cible: 'Mariés, familles (anniversaires, baptêmes), groupes d’amis, voyages.',
       probleme: 'Les photos des invités restent dans leurs téléphones ou se perdent dans des groupes de messagerie compressés.',
@@ -644,7 +661,7 @@
       evolutions: ['Sélection des meilleures photos par l’IA', 'Livre photo imprimé']
     },
     {
-      id: 'tableau-energie', titre: 'Tableau de bord énergie de la maison', icone: 'mdi-flash-outline', serveur: true, niveau: 'intermediaire', categorie: 'Maison', duree: '1 semaine',
+      id: 'tableau-energie', titre: 'Tableau de bord énergie de la maison', icone: 'mdi-flash-outline', serveur: true, niveau: 'avance', categorie: 'Maison', duree: '2 semaines',
       accroche: 'Suivre sa consommation d’électricité, d’eau et de gaz, et savoir quel tarif ou quel geste fait vraiment économiser.',
       cible: 'Tous les foyers, en particulier avec pompe à chaleur, voiture électrique ou panneaux solaires.',
       probleme: 'Les factures arrivent trop tard pour corriger les habitudes ; on ne sait pas si l’option heures creuses ou Tempo est rentable.',
@@ -666,9 +683,34 @@
     }
   ];
 
+  /** Idées du catalogue d'avant la v1.37 (ab-veille-idees.js ajoute les nouvelles ensuite). */
+  const ANCIENNES = V.CATALOGUE.map(i => i.id);
+
   /* ------------------------------------------------------------------ état */
-  const ETAT_DEFAUT = () => ({ favoris: [], faites: [], ia: [], auto: false, derniereAuto: '' });
-  V.etat = async () => Object.assign(ETAT_DEFAUT(), await AB.db.getMeta('veille', null) || {});
+  /* vues    : { id: 'AAAA-MM-JJ' } jour où l'idée a été proposée (elle ne revient plus tant qu'il reste des idées neuves)
+     ecartees: idées « Pas pour moi » (plus jamais proposées)
+     jours   : { 'AAAA-MM-JJ': { simple: id, intermediaire: id, avance: id } } les trois idées de chaque jour */
+  const ETAT_DEFAUT = () => ({ favoris: [], faites: [], ia: [], auto: false, derniereAuto: '', vues: {}, ecartees: [], jours: {}, existant: {} });
+  V.AVANT_137 = '2000-01-01';   // « déjà proposée avant la v1.37 »
+  V.etat = async () => {
+    const brut = await AB.db.getMeta('veille', null);
+    const e = Object.assign(ETAT_DEFAUT(), brut || {});
+    ['favoris', 'faites', 'ia', 'ecartees'].forEach(c => { if (!Array.isArray(e[c])) e[c] = []; });
+    ['vues', 'jours', 'existant'].forEach(c => { if (!e[c] || typeof e[c] !== 'object') e[c] = {}; });
+    // Passage à la v1.37 : les 30 idées d'avant (proposées en boucle) passent après les nouvelles
+    if (brut && !brut.vues) ANCIENNES.forEach(id => { e.vues[id] = V.AVANT_137; });
+    // Passage à la v1.40 : du 10 décembre au 31 janvier, chaque jour reçoit ses trois idées neuves
+    // (elles remplacent les jours déjà tirés dans cette période ; « Autre idée » reste possible ensuite)
+    if (!e.programme140 && typeof V.programme140 === 'function') {
+      const p = V.programme140();
+      Object.keys(p).forEach(jour => {
+        e.jours[jour] = Object.assign({}, p[jour]);
+        Object.values(p[jour]).forEach(id => { if (!e.vues[id] || e.vues[id] > jour) e.vues[id] = jour; });
+      });
+      e.programme140 = true;
+    }
+    return e;
+  };
   V.garder = etat => AB.db.setMeta('veille', etat);
 
   /** Date du jour au format AAAA-MM-JJ (heure locale). */
@@ -676,35 +718,204 @@
     d = d || new Date();
     return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
   };
-  const numeroJour = jour => Math.floor(Date.UTC(+jour.slice(0, 4), +jour.slice(5, 7) - 1, +jour.slice(8, 10)) / 86400000);
-
-  /** Ordre du catalogue mélangé une fois pour toutes (graine fixe), pour alterner les niveaux et les sujets. */
-  const ORDRE = (function () {
-    const ids = V.CATALOGUE.map(i => i.id);
-    let graine = 20261023;
-    const alea = () => { graine = (graine * 1103515245 + 12345) % 2147483648; return graine / 2147483648; };
-    for (let i = ids.length - 1; i > 0; i--) { const j = Math.floor(alea() * (i + 1)); [ids[i], ids[j]] = [ids[j], ids[i]]; }
-    return ids;
-  })();
 
   /** Toutes les idées : catalogue puis idées de l'IA. */
   V.toutes = etat => V.CATALOGUE.map(i => Object.assign({ source: 'catalogue' }, i)).concat((etat.ia || []).map(i => Object.assign({ source: 'ia' }, i)));
   V.trouver = (etat, id) => V.toutes(etat).find(i => i.id === id);
 
-  /** Idée d'un jour : celle générée par l'IA ce jour-là, sinon celle du catalogue. */
-  V.ideeDu = function (etat, jour) {
-    const ia = (etat.ia || []).filter(i => i.jour === jour).pop();
-    if (ia) return Object.assign({ source: 'ia' }, ia);
-    const id = ORDRE[((numeroJour(jour) % ORDRE.length) + ORDRE.length) % ORDRE.length];
-    return Object.assign({ source: 'catalogue' }, V.CATALOGUE.find(i => i.id === id));
+  /** Générateur pseudo-aléatoire reproductible à partir d'un texte. */
+  function alea(texte) {
+    let h = 2166136261;
+    for (let i = 0; i < texte.length; i++) { h ^= texte.charCodeAt(i); h = Math.imul(h, 16777619); }
+    return () => { h = Math.imul(h ^ (h >>> 15), 2246822507) ^ Math.imul(h ^ (h >>> 13), 3266489909); return ((h >>> 0) % 1000000) / 1000000; };
+  }
+
+  /** Catégories des dernières idées proposées (pour ne pas enchaîner deux fois le même sujet). */
+  function categoriesRecentes(etat, n) {
+    const toutes = V.toutes(etat);
+    return Object.entries(etat.vues || {}).sort((a, b) => b[1].localeCompare(a[1])).slice(0, n)
+      .map(([id]) => (toutes.find(i => i.id === id) || {}).categorie).filter(Boolean);
+  }
+
+  /** Idées encore proposables pour un niveau : ni réalisées, ni écartées. */
+  V.candidates = (etat, niveau, exclure) => V.toutes(etat).filter(i => i.niveau === niveau && !etat.faites.includes(i.id)
+    && !etat.ecartees.includes(i.id) && !(exclure || []).includes(i.id));
+
+  /** Nombre d'idées jamais proposées pour un niveau. */
+  V.neuves = (etat, niveau) => V.candidates(etat, niveau).filter(i => !etat.vues[i.id]).length;
+
+  /**
+   * Tire une idée d'un niveau : une idée jamais proposée (sujet différent des derniers jours si possible).
+   * Plus d'idée neuve : rien (v1.39 : l'IA écrit alors une idée neuve ; avant, une ancienne idée revenait
+   * en silence, d'où l'impression de redite). recycler = reprendre l'idée proposée il y a le plus longtemps.
+   * epuise = plus aucune idée neuve après celle-ci.
+   */
+  V.tirer = function (etat, niveau, jour, exclure, recycler) {
+    const cands = V.candidates(etat, niveau, exclure);
+    if (!cands.length) return { idee: null, epuise: true };
+    const neuves = cands.filter(i => !etat.vues[i.id]);
+    if (!neuves.length && !recycler) return { idee: null, epuise: true };
+    if (neuves.length) {
+      const recentes = categoriesRecentes(etat, 6);
+      const variees = neuves.filter(i => !recentes.includes(i.categorie));
+      const l = variees.length ? variees : neuves;
+      const r = alea(`${jour}|${niveau}|${Object.keys(etat.vues).length}`);
+      return { idee: l[Math.floor(r() * l.length)], epuise: neuves.length === 1 };
+    }
+    const plusAncienne = cands.slice().sort((a, b) => etat.vues[a.id].localeCompare(etat.vues[b.id]))[0];
+    return { idee: plusAncienne, epuise: true };
   };
+
+  function noter(etat, jour, niveau, idee) {
+    etat.jours[jour] = Object.assign({}, etat.jours[jour], { [niveau]: idee ? idee.id : null });
+    if (idee) etat.vues[idee.id] = jour;
+  }
+
+  /**
+   * Les trois idées d'un jour, une par niveau : { simple, intermediaire, avance, epuise: [niveaux] }.
+   * Pour n'importe quel jour (passé, aujourd'hui, à venir), les idées sont tirées à la première visite puis
+   * mémorisées : le jour garde ses idées quand on y revient, et elles ne seront plus proposées un autre jour.
+   */
+  V.ideesDuJour = async function (etat, jour) {
+    const aujourdhui = jour === V.jour();
+    const deja = etat.jours[jour];
+    const res = { epuise: [] };
+    let change = false;
+    V.NIVEAUX_ORDRE.forEach(n => {
+      let idee = deja && deja[n] ? V.trouver(etat, deja[n]) : null;
+      if (!idee) {
+        const t = V.tirer(etat, n, jour, Object.values(etat.jours[jour] || {}));
+        idee = t.idee;
+        if (idee || !deja || deja[n] !== null) { noter(etat, jour, n, idee); change = true; }
+      }
+      res[n] = idee;
+      if ((aujourdhui || !idee) && !V.neuves(etat, n)) res.epuise.push(n);
+    });
+    if (change) await V.garder(etat);
+    return res;
+  };
+
+  /** Remplace l'idée d'un niveau du jour par une autre jamais proposée. */
+  V.autre = async function (etat, jour, niveau) {
+    const t = V.tirer(etat, niveau, jour, Object.values(etat.jours[jour] || {}));
+    if (!t.idee) return null;
+    noter(etat, jour, niveau, t.idee);
+    await V.garder(etat);
+    return t.idee;
+  };
+
+  /** Place une idée de l'IA dans les idées du jour ; l'idée du catalogue qu'elle remplace redevient neuve. */
+  V.placer = async function (etat, jour, niveau, idee) {
+    const avant = (etat.jours[jour] || {})[niveau];
+    if (avant && avant !== idee.id && etat.vues[avant] === jour && !String(avant).startsWith('ia-')) delete etat.vues[avant];
+    noter(etat, jour, niveau, idee);
+    await V.garder(etat);
+  };
+
+  /** « Pas pour moi » : l'idée n'est plus jamais proposée (ou l'est de nouveau). */
+  V.basculerEcartee = async function (etat, id) {
+    etat.ecartees = etat.ecartees.includes(id) ? etat.ecartees.filter(x => x !== id) : etat.ecartees.concat(id);
+    await V.garder(etat);
+    return etat.ecartees.includes(id);
+  };
+
+  /** Repartir de zéro : toutes les idées redeviennent neuves (l'historique des jours est gardé). */
+  V.oublierVues = async function (etat) { etat.vues = {}; await V.garder(etat); };
+
+  /** Jours passés avec leurs idées, du plus récent au plus ancien. */
+  V.historique = etat => Object.keys(etat.jours).sort().reverse();
+
+  /** Compatibilité (ancien appel) : idée « très simple » du jour si elle est déjà tirée, sinon la première du catalogue. */
+  V.ideeDu = function (etat, jour) {
+    const j = etat.jours[jour] || {};
+    const id = j.simple || j.intermediaire || j.avance;
+    return Object.assign({ source: 'catalogue' }, (id && V.trouver(etat, id)) || V.CATALOGUE[0]);
+  };
+
+  /* ------------------------------------------------- existant et différenciation (v1.39) */
+  V.VERDICTS = {
+    rare: { label: 'Peu de concurrence', chip: 'chip-success', icone: 'mdi-star-shooting-outline', phrase: 'Peu ou pas d’app équivalente trouvée : l’idée est neuve, il faut surtout la faire connaître.' },
+    existe: { label: 'Des concurrents existent', chip: 'chip-warning', icone: 'mdi-account-multiple-outline', phrase: 'Des apps proches existent : se lancer seulement avec la différence ci-dessous.' },
+    sature: { label: 'Marché très encombré', chip: 'chip-danger', icone: 'mdi-account-group', phrase: 'Beaucoup d’apps font déjà ça : la différence ci-dessous est indispensable, sinon personne ne changera d’app.' }
+  };
+  /** Concurrents et différenciation d'une idée : vérification la plus récente (enregistrée), sinon ceux de la fiche. */
+  V.existant = (etat, i) => (etat && etat.existant && etat.existant[i.id]) || i.existant || null;
+
+  /** Nettoie un bloc « existant » (réponse de l'IA ou fiche). */
+  V.normaliserExistant = function (x, methode, sources) {
+    if (!x || typeof x !== 'object') return null;
+    const t = v => String(v == null ? '' : v).trim();
+    const concurrents = (Array.isArray(x.concurrents) ? x.concurrents : []).map(c => typeof c === 'string' ? { nom: c } : c)
+      .filter(c => c && t(c.nom)).slice(0, 8)
+      .map(c => ({ nom: t(c.nom), quoi: t(c.quoi), limite: t(c.limite), prix: t(c.prix), url: /^https?:\/\//.test(t(c.url)) ? t(c.url) : '' }));
+    let verdict = t(x.verdict).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    if (!V.VERDICTS[verdict]) verdict = /satur|encombr/.test(verdict) ? 'sature' : concurrents.length >= 4 ? 'sature' : concurrents.length ? 'existe' : 'rare';
+    const ajouts = (Array.isArray(x.ajouts) ? x.ajouts : x.ajouts ? [x.ajouts] : []).map(t).filter(Boolean).slice(0, 8);
+    return { verdict, resume: t(x.resume), concurrents, angle: t(x.angle), ajouts, verifie: t(x.verifie) || V.jour(), methode: methode || t(x.methode) || 'ia',
+      sources: (Array.isArray(sources) ? sources : Array.isArray(x.sources) ? x.sources : []).filter(s => s && /^https?:\/\//.test(s.url || '')).slice(0, 12).map(s => ({ titre: t(s.titre || s.url), url: t(s.url) })) };
+  };
+
+  const FORMAT_EXISTANT = `"existant": {
+    "verdict": "rare" (peu ou pas d'app équivalente) | "existe" (quelques concurrents) | "sature" (beaucoup d'apps font déjà ça),
+    "resume": "une phrase sur ce qui existe déjà",
+    "concurrents": [{ "nom": "nom exact de l'app ou du site", "quoi": "ce qu'il fait bien", "limite": "ce qui lui manque ou agace ses utilisateurs (avis des stores)", "prix": "gratuit, 4,99 €/mois…", "url": "adresse officielle si connue" }],
+    "angle": "en une phrase : en quoi notre app est différente (nouvelle façon d'aborder le besoin)",
+    "ajouts": ["fonction utile que les concurrents n'ont pas", "…"]
+  }`;
+  const REGLES_EXISTANT = `VÉRIFIER L'EXISTANT : cherche (recherche web si tu en as une) les apps (App Store, Google Play) et sites qui répondent déjà à ce besoin, en France et ailleurs. Cite 2 à 5 concurrents RÉELS avec leur vrai nom (jamais inventés ; si tu n'es pas sûr qu'une app existe, ne la cite pas). Si des apps semblables existent, l'idée doit TOUJOURS se différencier : soit des fonctions utiles qu'elles n'ont pas, soit une autre façon d'aborder le besoin (public, moment, format, modèle économique, respect de la vie privée…). La différence doit apparaître dans la solution, les fonctionnalités et la version minimale, pas seulement dans "existant".`;
+
+  /** Prompt pour vérifier l'existant d'une idée (serveur local ou copier-coller dans Claude). */
+  V.promptVerifier = function (i) {
+    return `Tu fais une étude de concurrence rapide pour un créateur d'apps français.
+Idée d'app : « ${i.titre} » — ${i.accroche || ''}
+Pour qui : ${i.cible || ''}
+Problème : ${i.probleme || ''}
+Solution prévue : ${i.solution || ''}
+Fonctionnalités prévues : ${(i.fonctionnalites || []).join(' ; ')}
+
+${REGLES_EXISTANT}
+Propose une différenciation concrète et réaliste pour un petit créateur (pas une fonction qui demande des mois de travail).
+Réponds UNIQUEMENT avec un objet JSON, sans texte autour :
+{ ${FORMAT_EXISTANT} }
+Textes en français.`;
+  };
+
+  /** Lit la réponse d'une vérification : { existant: {…} } ou directement {…}. */
+  V.lireVerification = function (texte, methode, sources) {
+    const o = AB.ia.lireReponse(texte);
+    const e = V.normaliserExistant(o.existant || o, methode, sources);
+    if (!e || (!e.concurrents.length && !e.angle)) throw new Error('La réponse ne contient ni concurrents ni différenciation.');
+    return e;
+  };
+
+  /** Vérifie l'existant d'une idée avec l'IA du serveur local (recherche web si possible) et l'enregistre. */
+  V.verifier = async function (etat, i) {
+    const base = await AB.ia.adresse();
+    const r = await fetch(base + '/api/ia', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ systeme: V.promptVerifier(i), message: `Quelles apps existent déjà pour « ${i.titre} », et comment s'en différencier ?`, recherche: true })
+    });
+    const data = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(data.erreur || `Le serveur local a répondu ${r.status}.`);
+    const e = V.lireVerification(data.texte, data.recherche ? 'recherche' : 'ia', data.sources);
+    await V.enregistrerExistant(etat, i, e);
+    return e;
+  };
+  V.enregistrerExistant = async function (etat, i, e) {
+    const ia = (etat.ia || []).find(x => x.id === i.id);
+    if (ia) ia.existant = e; else etat.existant[i.id] = e;
+    await V.garder(etat);
+  };
+
+  const METHODES = { catalogue: 'd’après la veille du catalogue (connaissances, à confirmer sur les stores)', ia: 'par l’IA, sans recherche web (à confirmer sur les stores)', recherche: 'par l’IA avec une recherche web' };
+  V.methodeTexte = e => METHODES[e.methode] || METHODES.ia;
 
   /* ------------------------------------------------- étapes de mise en production */
   /** Étapes communes à toute app construite sur le kit App complète, avec les étapes propres à l'idée au bon endroit. */
   V.etapesProduction = function (idee) {
     const stores = [
       'Atelier › Apps mobiles : choisir le ZIP construit, diagnostic des règles des stores, icônes et écran de démarrage, projet Capacitor ; tester dans l’émulateur',
-      'Comptes développeur : Apple (99 $/an) et Google Play (25 $ une fois) ; publicité (AdMob) ou achats intégrés si l’app en a',
+      'Comptes développeur : Google Play d’abord (25 $ une fois) ; sur iPhone, l’app web installable suffit au départ, Apple (99 $/an) quand l’app rapporte ; publicité (AdMob) ou achats intégrés si l’app en a',
       'Fiches des stores : nom, description, 5 captures, politique de confidentialité en ligne, questionnaire sur les données collectées',
       'Envoi en test (TestFlight, test interne Google Play) à 5 à 10 proches, corrections, puis publication'
     ];
@@ -722,7 +933,7 @@
       'Dans Claude : coller le prompt, joindre le pack ; demander d’abord la version minimale (voir « Version minimale »)',
       'Atelier › Mes apps › Importer le ZIP livré ; vérifier la base (onglet Base de données) et lancer l’audit de sécurité',
       'En local : npm install, copier .env.example en .env, node outils/verifier-app.js puis node outils/recette-app.js (doit afficher « Conforme »)',
-      'Créer la base PostgreSQL managée et le service web chez l’hébergeur (Render, Railway, Scalingo ou Clever Cloud, région UE), relier le dépôt Git',
+      'Au départ gratuit : base PostgreSQL Neon (offre gratuite, région Europe) et service web Render (offre gratuite, région Francfort), relier le dépôt Git ; passer aux offres payantes quand l’app rapporte (voir Coûts détaillés)',
       'Renseigner les variables d’environnement (DATABASE_URL, SESSION_SECRET, ORIGINES avec capacitor://localhost, ADMIN_API_KEY, clés des services) ; les migrations s’appliquent au démarrage'
     ].concat(idee.etapes || []).concat([
       'Nom de domaine + HTTPS (certificat automatique de l’hébergeur), puis audit de sécurité sur l’adresse en ligne',
@@ -737,7 +948,7 @@
   const nomKit = id => { const k = AB.kits && AB.kits.derniers().find(x => x.id === id); return k ? `${k.nom} (${id})` : id; };
 
   /** Fiche complète en Markdown. */
-  V.versMarkdown = function (i) {
+  V.versMarkdown = function (i, etat) {
     const m = i.monetisation || {};
     return `# ${i.titre}
 
@@ -745,7 +956,18 @@
 
 Niveau : ${(V.NIVEAUX[i.niveau] || {}).label || i.niveau} · ${i.serveur ? 'Avec serveur' : 'Sans serveur (tout sur l’appareil)'} · Catégorie : ${i.categorie || '—'} · Durée estimée : ${i.duree || '—'}${i.source === 'ia' ? ' · Générée par l’IA' : ''}
 
-## Pour qui
+${(e => !e ? '' : `## Ça existe déjà ? Concurrents et différenciation
+**${V.VERDICTS[e.verdict].label}.** ${e.resume || V.VERDICTS[e.verdict].phrase}
+
+${e.concurrents.length ? `| Concurrent | Ce qu’il fait bien | Ce qui lui manque | Prix |
+| --- | --- | --- | --- |
+${e.concurrents.map(c => `| ${c.url ? `[${c.nom}](${c.url})` : c.nom} | ${c.quoi || ''} | ${c.limite || ''} | ${c.prix || ''} |`).join('\n')}
+` : ''}
+**Notre différence :** ${e.angle || '—'}
+${e.ajouts.length ? '\nCe que nous ajoutons :\n' + liste(e.ajouts) + '\n' : ''}
+_Vérifié le ${e.verifie} ${V.methodeTexte(e)}._${e.sources.length ? '\nSources : ' + e.sources.map(x => `[${x.titre}](${x.url})`).join(', ') : ''}
+
+`)(V.existant(etat, i))}## Pour qui
 ${i.cible || ''}
 
 ## Le problème
@@ -788,7 +1010,21 @@ ${V.etapesProduction(i).map((e, n) => `${n + 1}. ${e}`).join('\n')}
 - Modèle : ${m.modele || '—'}
 - Prix : ${m.prix || '—'}
 - Objectif : ${m.objectif || '—'}
-- Coûts de fonctionnement : ${i.couts || '—'}
+
+## Coûts détaillés
+${(c => `Au départ : **${c.totalDepart}**${c.unique ? ` + ${c.unique}` : ''} (offres gratuites)
+
+| Poste | Offre de départ | Prix |
+| --- | --- | --- |
+${c.depart.map(x => `| ${x.poste} | ${x.offre} | ${x.prix} |`).join('\n')}
+
+Quand l’app rapporte, améliorer dans cet ordre :
+
+| Quand | Amélioration | Prix |
+| --- | --- | --- |
+${c.evolution.map(x => `| ${x.quand} | ${x.action} | ${x.prix} |`).join('\n')}
+${c.totalEnsuite ? `\nAvec toutes les offres payantes : ${c.totalEnsuite}` : ''}
+_Prix indicatifs, à vérifier sur le site de chaque service._`)(V.couts(i))}
 
 ## Risques et parades
 ${liste(i.risques)}
@@ -802,20 +1038,23 @@ ${liste(i.evolutions)}
   };
 
   /** Consigne métier pour le prompt « Nouvelle app » du kit App complète. */
-  V.consigne = function (i) {
+  V.consigne = function (i, etat) {
     const j = l => (l || []).join(' ; ');
-    return [i.solution || i.accroche, ['Utilisateurs', i.cible], ['Fonctionnalités de la première version', i.mvp], ['Fonctionnalités prévues', j(i.fonctionnalites)],
-      ['Écrans', j(i.ecrans)], ['Données', j(i.donnees)], ['API', j(i.api)], ['Services externes', j(i.services)], ['Points d’attention', j(i.risques)]]
+    const e = V.existant(etat, i);
+    const conc = e ? [['Concurrents existants', e.concurrents.map(c => c.nom + (c.limite ? ` (${c.limite})` : '')).join(' ; ')],
+      ['Notre différence (à rendre visible dès la première version)', [e.angle].concat(e.ajouts).filter(Boolean).join(' ; ')]] : [];
+    return [i.solution || i.accroche, ['Utilisateurs', i.cible]].concat(conc).concat([ ['Fonctionnalités de la première version', i.mvp], ['Fonctionnalités prévues', j(i.fonctionnalites)],
+      ['Écrans', j(i.ecrans)], ['Données', j(i.donnees)], ['API', j(i.api)], ['Services externes', j(i.services)], ['Points d’attention', j(i.risques)], ['Coûts', V.coutsPourPrompt ? V.coutsPourPrompt(i) : '']])
       .map(x => Array.isArray(x) ? (x[1] ? `${x[0]} : ${x[1]}` : '') : x || '').filter(Boolean).join('\n');
   };
 
   /** Pré-remplit « Créer une app › Nouvelle app » avec l'idée, puis y va. */
-  V.creerApp = async function (i) {
+  V.creerApp = async function (i, etat) {
     const id = i.serveur ? 'app-complete' : 'socle-pwa';
     const kit = AB.kits.derniers().find(k => k.id === id);
     const valeurs = i.serveur
-      ? { 'nom de l\'application': i.titre, code: U.slug(i.titre), consigne: V.consigne(i), 'rôles': i.roles || '' }
-      : { 'nom de l\'app': i.titre, 'décris en 3 à 6 lignes le besoin.': V.consigne(i) };
+      ? { 'nom de l\'application': i.titre, code: U.slug(i.titre), consigne: V.consigne(i, etat), 'rôles': i.roles || '' }
+      : { 'nom de l\'app': i.titre, 'décris en 3 à 6 lignes le besoin.': V.consigne(i, etat) };
     const brouillon = await AB.db.getMeta('brouillonNouvelleApp', null) || {};
     // identite.auto : la page propose tout de suite des noms et des logos (avec Claude s'il est joignable)
     await AB.db.setMeta('brouillonNouvelleApp', { kit: kit ? kit.id : brouillon.kit, version: kit ? kit.version : brouillon.version, valeurs, identite: { auto: true } });
@@ -823,16 +1062,104 @@ ${liste(i.evolutions)}
   };
 
   /* -------------------------------------------------------------- génération IA */
-  const CLES = ['titre', 'accroche', 'niveau', 'serveur', 'categorie', 'icone', 'duree', 'cible', 'probleme', 'solution', 'pourquoi', 'fonctionnalites', 'ecrans', 'donnees', 'api', 'roles', 'stack', 'kits', 'services', 'etapes', 'monetisation', 'couts', 'risques', 'mvp', 'evolutions'];
+  const CLES = ['titre', 'accroche', 'niveau', 'serveur', 'categorie', 'icone', 'duree', 'cible', 'probleme', 'solution', 'pourquoi', 'fonctionnalites', 'ecrans', 'donnees', 'api', 'roles', 'stack', 'kits', 'services', 'etapes', 'monetisation', 'couts', 'couts_detail', 'risques', 'mvp', 'evolutions', 'existant'];
 
-  V.systeme = function (etat, consigne) {
+  /* Domaines tirés au hasard pour que l'IA ne revienne pas toujours aux mêmes sujets. */
+  V.DOMAINES = ['voyage et vacances', 'musique', 'photo et vidéo', 'lecture et écriture', 'apprentissage des langues', 'enfants et parents',
+    'grands-parents et seniors', 'animaux de compagnie', 'jardin et plantes', 'cuisine et boissons', 'sport à la maison ou en salle',
+    'sports de plein air', 'vélo et mobilité douce', 'transports en commun', 'voiture et moto', 'logement et déménagement', 'bricolage et déco',
+    'argent et épargne', 'démarches administratives', 'santé du quotidien (sans diagnostic)', 'sommeil', 'bien-être mental',
+    'écologie et consommation responsable', 'seconde main et réparation', 'jeux et soirées entre amis', 'jeux de société', 'cinéma et séries',
+    'astronomie et nature', 'randonnée et montagne', 'mer, plage et nautisme', 'pêche', 'mode et garde-robe', 'beauté et soins',
+    'mariage et fêtes', 'études et examens', 'emploi et reconversion (côté particulier)', 'entraide entre voisins', 'sécurité personnelle',
+    'culture, musées et patrimoine', 'collections (vinyles, cartes, timbres)', 'météo et saisons', 'productivité personnelle', 'vie de couple',
+    'festivals et concerts', 'loisirs créatifs (tricot, dessin, couture)', 'jeux de mots et casse-têtes', 'histoire familiale et généalogie'];
+
+  /* v1.39 : en plus du domaine, un public et un levier tirés au hasard : des combinaisons qui changent chaque fois. */
+  V.PUBLICS = ['ados (13-17 ans)', 'étudiants', 'jeunes actifs', 'jeunes parents', 'parents d’ados', 'grands-parents', 'personnes âgées vivant seules',
+    'personnes en situation de handicap', 'expatriés et nouveaux arrivants en France', 'habitants de petites villes et de la campagne', 'citadins sans voiture',
+    'colocataires', 'couples', 'familles recomposées', 'voyageurs en solo', 'propriétaires d’animaux', 'passionnés d’un loisir précis', 'personnes qui déménagent',
+    'personnes qui travaillent de nuit ou en horaires décalés', 'aidants d’un proche', 'sportifs du dimanche', 'collectionneurs'];
+  V.LEVIERS = ['une donnée ouverte française (data.gouv.fr, Météo-France, SNCF, IGN, ADEME, ministère de la Santé…)', 'un capteur du téléphone (caméra, micro, accéléromètre, boussole, baromètre, NFC)',
+    'l’IA sur une photo ou la voix', 'la position et la carte', 'un moment précis de la vie (déménagement, naissance, départ à la retraite, rentrée…)',
+    'une saison ou un événement annuel', 'une nouvelle loi ou règle en France', 'le jeu et la gamification', 'le partage avec un petit groupe de proches',
+    'le hors ligne total (zones blanches, avion, montagne)', 'l’accessibilité (gros caractères, voix, daltonisme)', 'le respect de la vie privée (rien ne quitte le téléphone)',
+    'un objet du quotidien détourné (QR, étiquette, ticket, facture)', 'la seconde main et l’anti-gaspillage'];
+  /* Archétypes déjà présents par milliers sur les stores : seulement avec une approche réellement différente. */
+  V.CLICHES = ['liste de tâches', 'minuteur ou Pomodoro', 'calculatrice', 'suivi d’habitudes', 'budget et dépenses', 'météo générique', 'convertisseur', 'journal intime',
+    'liste de courses', 'recettes de cuisine', 'méditation', 'suivi de sport ou de pas', 'prise de notes', 'réveil', 'lecteur de QR code', 'lampe torche', 'suivi d’hydratation', 'flashcards'];
+
+  V.REGLES_NIVEAU = {
+    simple: 'Niveau "simple" (TRÈS SIMPLE) : AUCUN back-end, aucun compte, aucune base de données distante. Tout tourne sur le téléphone (kit Socle PWA, données IndexedDB/localStorage). Au plus une API publique gratuite sans clé secrète. 1 à 3 jours de travail. "serveur": false obligatoirement.',
+    intermediaire: 'Niveau "intermediaire" (UN PEU PLUS COMPLEXE) : plusieurs écrans, API ouvertes ou capteurs du téléphone, notifications, traitement sur l’appareil, ou un PETIT serveur relais (garder une clé d’API, appeler l’IA, synchroniser). Pas de partage entre utilisateurs ni de paiement entre utilisateurs. 3 jours à 1 semaine.',
+    avance: 'Niveau "avance" (APP COMPLÈTE, BEAUCOUP PLUS COMPLEXE) : comptes, base PostgreSQL, partage ou interactions entre utilisateurs (groupes, messagerie, temps réel, invitations), paiement ou abonnement, modération et back-office. 1 à 3 semaines. "serveur": true obligatoirement.'
+  };
+
+  /** Mots significatifs d'un titre (sans accents, sans petits mots). */
+  const mots = t => new Set(String(t || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').split(/[^a-z0-9]+/)
+    .filter(m => m.length > 3 && !['pour', 'avec', 'sans', 'dans', 'entre', 'votre', 'notre', 'leurs', 'tout', 'tous', 'plus'].includes(m)));
+  /** Racine grossière d'un mot (pluriels, -tion, -eur…) pour comparer « randonnées » et « randonneur ». */
+  const racine = m => m.replace(/(ements|ement|ations|ation|tions|tion|euses|euse|eurs|eur|ees|ee|es|s|e)$/, '').slice(0, 7);
+  const racines = t => new Set([...mots(t)].map(racine).filter(m => m.length > 2));
+  const part = (a, b) => { if (!a.size || !b.size) return 0; return [...a].filter(m => b.has(m)).length / Math.min(a.size, b.size); };
+  /**
+   * Titre d'une idée existante trop proche, sinon null. idee = titre (texte) ou fiche : avec une fiche,
+   * le besoin (accroche + problème) est aussi comparé, pour repérer le même besoin sous un autre titre.
+   */
+  V.procheDe = function (etat, idee, noms) {
+    const i = typeof idee === 'string' ? { titre: idee } : idee || {};
+    const a = racines(i.titre);
+    if (!a.size) return null;
+    const besoin = racines(`${i.accroche || ''} ${i.probleme || ''}`);
+    const autres = V.toutes(etat).filter(x => x.id !== i.id);
+    const parTitre = autres.map(x => x.titre).concat(noms || []).find(t => part(a, racines(t)) >= 0.6);
+    if (parTitre) return parTitre;
+    if (besoin.size < 6) return null;
+    const parBesoin = autres.find(x => {
+      const b = racines(`${x.accroche || ''} ${x.probleme || ''}`);
+      return b.size >= 6 && part(besoin, b) >= 0.5 && part(a, racines(x.titre)) >= 0.34;
+    });
+    return parBesoin ? parBesoin.titre : null;
+  };
+
+  /** Noms des apps déjà présentes dans l'Atelier (à ne pas reproposer). */
+  V.nomsApps = async function () {
+    try { return (await AB.apps.lister()).map(a => a.nom).filter(Boolean); } catch (e) { return []; }
+  };
+
+  /**
+   * Consigne système pour l'IA. options : { niveau, domaine, interdits[], apps[] }.
+   * Sans domaine imposé, un domaine peu exploité est tiré au hasard pour varier.
+   */
+  V.systeme = function (etat, consigne, options) {
+    options = options || {};
     const kits = (AB.kits ? AB.kits.derniers() : []).map(k => `${k.id} : ${k.nom}`).join('\n');
-    const deja = V.toutes(etat).map(i => i.titre).join(' ; ');
+    const deja = V.toutes(etat).map(i => i.titre);
+    const ecartees = V.toutes(etat).filter(i => etat.ecartees.includes(i.id)).map(i => i.titre);
+    const niveau = V.REGLES_NIVEAU[options.niveau] ? options.niveau : '';
+    let domaine = options.domaine, public_ = options.public, levier = options.levier;
+    const hasard = l => l[Math.floor(Math.random() * l.length)];
+    if (!domaine && !consigne) {
+      const pris = V.toutes(etat).map(i => (i.categorie || '').toLowerCase());
+      const libres = V.DOMAINES.filter(d => !pris.some(c => c && d.includes(c)));
+      // les domaines déjà pris restent possibles, mais deux fois moins souvent
+      domaine = hasard(libres.length && Math.random() < 0.67 ? libres : V.DOMAINES);
+    }
+    if (!consigne) { public_ = public_ || hasard(V.PUBLICS); levier = levier || hasard(V.LEVIERS); }
     return `Tu fais de la veille technologique pour un créateur d'apps français qui met en production vite.
-Propose UNE idée d'app GRAND PUBLIC (pour tout le monde, comme une calculatrice, une météo, un suivi d'habitudes), réalisable et rentable, différente de celles-ci : ${deja}.
+Propose UNE idée d'app GRAND PUBLIC (pour tout le monde, comme une calculatrice, une météo, un suivi d'habitudes), réalisable et rentable.
 Ne cible jamais un type d'entreprise ou de profession (pas de B2B, pas d'app pour commerçants, artisans, associations, PME).
-${consigne ? `Contrainte de l'utilisateur : ${consigne}\n` : ''}Elle doit s'appuyer sur un besoin réel du quotidien en France aujourd'hui (tendance, capteurs du téléphone, données ouvertes, IA…), être publiable sur l'App Store et Google Play, et se construire avec les kits de l'Atelier :
-- sans serveur ("serveur": false, préféré quand c'est possible) : kit Socle PWA, données sur l'appareil, API publiques appelées directement ;
+
+L'idée doit être VRAIMENT NOUVELLE : ni la même, ni une variante, ni le même besoin qu'une de celles-ci (déjà proposées) :
+${deja.map(t => `- ${t}`).join('\n')}
+${(options.apps || []).length ? `Apps déjà créées par l'utilisateur (à ne pas reproposer) : ${options.apps.join(' ; ')}.\n` : ''}${ecartees.length ? `Idées refusées par l'utilisateur (ne rien proposer d'approchant) : ${ecartees.join(' ; ')}.\n` : ''}${(options.interdits || []).length ? `Ta proposition précédente était trop proche d'une idée existante (${options.interdits.join(' ; ')}) : choisis un tout autre besoin.\n` : ''}
+${niveau ? `NIVEAU IMPOSÉ. ${V.REGLES_NIVEAU[niveau]}` : `Choisis le niveau parmi :\n- ${V.NIVEAUX_ORDRE.map(n => V.REGLES_NIVEAU[n]).join('\n- ')}`}
+${domaine ? `Domaine imposé pour varier les sujets : ${domaine}.\n` : ''}${public_ ? `Public à viser en priorité : ${public_}.\n` : ''}${levier ? `Levier à exploiter : ${levier}.\n` : ''}${consigne ? `Contrainte de l'utilisateur : ${consigne}\n` : ''}
+Évite les archétypes déjà présents par milliers sur les stores (${V.CLICHES.join(', ')}), sauf si ton approche est vraiment différente de tout ce qui existe.
+Préfère un besoin précis et concret (un moment, un public, un geste) à une app « tout-en-un ».
+${REGLES_EXISTANT}
+Elle doit s'appuyer sur un besoin réel du quotidien en France aujourd'hui (tendance, capteurs du téléphone, données ouvertes, IA…), être publiable sur l'App Store et Google Play, et se construire avec les kits de l'Atelier :
+- sans serveur ("serveur": false) : kit Socle PWA, données sur l'appareil, API publiques appelées directement ;
 - avec serveur ("serveur": true, si comptes, partage, clé d'API secrète ou IA) : kit App complète (Node.js + PostgreSQL).
 Kits disponibles (id : nom) :
 ${kits}
@@ -848,40 +1175,74 @@ Réponds UNIQUEMENT avec un objet JSON, sans texte autour, avec exactement ces c
   "roles": "…", "stack": ["…"], "kits": ["id de kit"], "services": ["service : usage et coût"],
   "etapes": ["étapes de mise en production propres à cette app"],
   "monetisation": { "modele": "publicité, achat unique, abonnement…", "prix": "…", "objectif": "…" },
-  "couts": "coût mensuel estimé", "risques": ["risque : parade"],
-  "mvp": "la version minimale à sortir d'abord", "evolutions": ["…"]
+  "couts": "coût mensuel avec toutes les offres payantes",
+  "couts_detail": {
+    "depart": [{ "poste": "Serveur, base, IA, stockage, emails, stores…", "offre": "offre GRATUITE du service (ou la moins chère)", "prix": "0 €" }],
+    "totalDepart": "0 €/mois (ou le minimum)", "unique": "frais uniques (ex. Google Play 25 $)",
+    "evolution": [{ "quand": "seuil (ex. dès 100 utilisateurs actifs, dès 50 €/mois de revenus)", "action": "offre payante à prendre", "prix": "…" }]
+  },
+  "risques": ["risque : parade"],
+  "mvp": "la version minimale à sortir d'abord (avec déjà notre différence)", "evolutions": ["…"],
+  ${FORMAT_EXISTANT}
 }
+COÛTS : l'app doit pouvoir démarrer GRATUITEMENT ou au plus bas. Détaille chaque poste (hébergement, base, IA, API, stockage, emails, notifications, stores, domaine…) avec l'offre gratuite à utiliser au départ (ex. Render gratuit, Neon gratuit, Cloudflare Pages, Gemini gratuit, Cloudflare R2 10 Go, Brevo 300 emails/jour, Google Play 25 $ une fois, app web sur iPhone avant le compte Apple), puis le chemin d'amélioration une fois que l'app rapporte (quoi payer, à partir de quand, combien).
 Sois concret et exact (noms de services, prix approximatifs, obligations légales réelles). Textes en français.`;
   };
 
-  /** Nettoie une proposition de l'IA en fiche. */
-  V.normaliser = function (prop, jour) {
+  /** Nettoie une proposition de l'IA en fiche ; niveau impose le niveau (et donc avec ou sans serveur). */
+  V.normaliser = function (prop, jour, niveau) {
     const i = {};
     CLES.forEach(c => { i[c] = prop[c] == null ? '' : prop[c]; });
     ['fonctionnalites', 'ecrans', 'donnees', 'api', 'stack', 'kits', 'services', 'etapes', 'risques', 'evolutions'].forEach(c => {
       i[c] = (Array.isArray(i[c]) ? i[c] : i[c] ? [i[c]] : []).map(x => typeof x === 'string' ? x : JSON.stringify(x));
     });
     if (!i.titre) throw new Error('La réponse n’a pas de titre.');
+    if (V.NIVEAUX[niveau]) i.niveau = niveau;
     if (!V.NIVEAUX[i.niveau]) i.niveau = 'intermediaire';
     i.serveur = i.serveur === true || i.serveur === 'true';
+    if (i.niveau === 'simple') i.serveur = false;
+    if (i.niveau === 'avance') i.serveur = true;
     if (!/^mdi-[\w-]+$/.test(i.icone || '')) i.icone = 'mdi-lightbulb-on-outline';
     i.monetisation = Object.assign({ modele: '', prix: '', objectif: '' }, typeof i.monetisation === 'object' && i.monetisation ? i.monetisation : {});
     i.kits = i.kits.filter(k => /^[\w-]+$/.test(k));
+    const cd = prop.couts_detail;
+    const ligne = (x, cles) => x && typeof x === 'object' ? Object.fromEntries(cles.map(k => [k, String(x[k] == null ? '' : x[k])])) : null;
+    i.couts_detail = cd && typeof cd === 'object' && Array.isArray(cd.depart) ? {
+      depart: cd.depart.map(x => ligne(x, ['poste', 'offre', 'prix'])).filter(Boolean),
+      evolution: (Array.isArray(cd.evolution) ? cd.evolution : []).map(x => ligne(x, ['quand', 'action', 'prix'])).filter(Boolean),
+      totalDepart: String(cd.totalDepart || ''), unique: String(cd.unique || '')
+    } : null;
+    if (typeof i.couts !== 'string') i.couts = JSON.stringify(i.couts);
+    i.existant = V.normaliserExistant(prop.existant, 'ia');
     i.id = 'ia-' + U.slug(i.titre).slice(0, 40) + '-' + U.uuid().slice(0, 4);
     i.jour = jour || V.jour();
     i.cree = U.now();
     return i;
   };
 
-  /** Demande une idée au serveur local. */
-  V.generer = async function (etat, consigne) {
+  /**
+   * Demande une idée au serveur local. options : { niveau }.
+   * Si l'IA propose une idée trop proche d'une existante, elle est relancée une fois en le lui disant.
+   */
+  V.generer = async function (etat, consigne, options) {
+    options = options || {};
     const base = await AB.ia.adresse();
-    const r = await fetch(base + '/api/ia', {
-      method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ systeme: V.systeme(etat, consigne), message: 'Propose l’idée d’app du ' + V.jour() + '.' })
-    });
-    const data = await r.json().catch(() => ({}));
-    if (!r.ok) throw new Error(data.erreur || `Le serveur local a répondu ${r.status}.`);
-    return V.normaliser(AB.ia.lireReponse(data.texte));
+    const apps = await V.nomsApps();
+    const interdits = [];
+    for (let essai = 0; essai < 3; essai++) {
+      const r = await fetch(base + '/api/ia', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        // recherche : l'IA vérifie sur le web les apps qui existent déjà (repli sans recherche côté serveur)
+        body: JSON.stringify({ systeme: V.systeme(etat, consigne, { niveau: options.niveau, apps, interdits }), message: 'Propose l’idée d’app du ' + V.jour() + '.', recherche: true })
+      });
+      const data = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(data.erreur || `Le serveur local a répondu ${r.status}.`);
+      const idee = V.normaliser(AB.ia.lireReponse(data.texte), null, options.niveau);
+      if (idee.existant) { idee.existant.methode = data.recherche ? 'recherche' : 'ia'; idee.existant.sources = V.normaliserExistant({ concurrents: [], sources: data.sources || [] }).sources; }
+      const proche = V.procheDe(etat, idee, apps);
+      if (!proche) return idee;
+      interdits.push(`« ${idee.titre} » ressemble à « ${proche} »`);
+    }
+    throw new Error('L’IA a proposé trois fois une idée trop proche d’une idée existante. Réessaie avec une orientation.');
   };
 })();

@@ -135,7 +135,7 @@ function restart() {
 .intro h1 { font-family: var(--font-display); font-size: var(--text-3xl); }
 .intro-logo {
   width: 56px; height: 56px; display: flex; align-items: center; justify-content: center;
-  background: var(--color-accent); color: #fff; font-family: var(--font-display); font-size: 1.5rem;
+  background: var(--gradient-accent); color: var(--color-on-accent); font-family: var(--font-display); font-weight: 800; font-style: italic; font-size: 1.5rem;
   border-radius: var(--radius-sm); box-shadow: var(--shadow-sm);
 }
 .intro-points { display: flex; flex-direction: column; gap: 8px; font-size: var(--text-base); font-weight: 600; }
@@ -157,7 +157,7 @@ function restart() {
 
 .summary-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin: var(--space-lg) 0; }
 .summary-card { padding: var(--space-md); display: flex; flex-direction: column; gap: 2px; }
-.summary-value { font-family: var(--font-display); font-size: var(--text-xl); font-weight: 600; }
+.summary-value { font-family: var(--font-display); font-size: var(--text-xl); font-weight: 800; font-style: italic; }
 .summary-label { font-size: var(--text-xs); color: var(--color-ink-faint); }
 
 .actions { display: flex; flex-direction: column; gap: var(--space-sm); align-items: stretch; margin-top: var(--space-lg); }

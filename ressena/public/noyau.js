@@ -4,6 +4,9 @@
    API pour app-ecrans.js (KIT.md § 8) :
      appli.ecran('#/clients/:id', { titre, onglet, role }, async (vue, params) => {...})   déclare un écran
      appli.ecran('#/compte', { onglet: 'Compte' }, null)   ajoute un onglet vers un écran existant
+     { onglet: 'Clients', icone: 'liste' }  icône de l'onglet (charte commune) : accueil, liste, agenda, stats, recherche,
+                                       ajouter, document, coeur, photo, sport, reglages, compte, message, carte, panier,
+                                       etoile ; sans icone, elle est devinée d'après le libellé
      appli.api('GET', '/api/clients')  → objet JSON ; lève une Error avec le message français du serveur
      appli.esc(texte)                  échappe pour innerHTML (TOUJOURS pour une donnée venue de la base)
      appli.toast(message, erreur?)     message bref
@@ -23,6 +26,32 @@
   const $ = s => document.querySelector(s);
   const esc = v => String(v == null ? '' : v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const ecrans = [];
+  /* Icônes des onglets (charte commune : traits de 1,75 px, bouts arrondis, couleur du texte) */
+  const ICONES = {
+    accueil: '<path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
+    liste: '<path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/>',
+    agenda: '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>',
+    stats: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+    recherche: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
+    ajouter: '<circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/>',
+    document: '<path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h6M9 17h4"/>',
+    coeur: '<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
+    photo: '<rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/>',
+    sport: '<path d="M6 8v8M18 8v8M3 10v4M21 10v4M6 12h12"/>',
+    reglages: '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/>',
+    compte: '<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>',
+    message: '<path d="M4 5h16v11H9l-5 4z"/>',
+    carte: '<path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14"/>',
+    panier: '<path d="M3 4h2l2.4 11h11L21 8H6.2"/><circle cx="9" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/>',
+    etoile: '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>'
+  };
+  const DEVINER = [[/accueil|maison|tableau|aujourd/i, 'accueil'], [/compte|profil|moi\b/i, 'compte'], [/r[ée]glage|param/i, 'reglages'], [/agenda|calendrier|planning|rendez|semaine/i, 'agenda'],
+    [/stat|bilan|suivi|progr|graph/i, 'stats'], [/cherch/i, 'recherche'], [/ajout|nouve|cr[ée]er/i, 'ajouter'], [/factur|document|fiche|dossier|devis|contrat/i, 'document'],
+    [/photo|album|galerie|souvenir/i, 'photo'], [/s[ée]ance|sport|entra[iî]n|exercice/i, 'sport'], [/message|discussion|chat\b/i, 'message'], [/carte|plan\b|lieu/i, 'carte'],
+    [/course|panier|achat|boutique/i, 'panier'], [/favori|coeur|cœur|sant[ée]|soin/i, 'coeur'], [/abonnement|offre|premium/i, 'etoile']];
+  const icone = e => { const n = ICONES[e.icone] ? e.icone : ((DEVINER.find(([re]) => re.test(e.onglet || '')) || [])[1] || 'liste');
+    return `<svg viewBox="0 0 24 24" aria-hidden="true">${ICONES[n]}</svg>`; };
+  const initiales = u => { const n = String(u.nom || u.email.split('@')[0]).trim().split(/[\s._-]+/).filter(Boolean); return ((n[0] || '?')[0] + (n.length > 1 ? n[n.length - 1][0] : (n[0] || '')[1] || '')).toUpperCase(); };
   let session = { utilisateur: null, installation: false, inscription: false, app: { nom: 'Mon app' }, mdpMin: 12, offre: null };
 
   async function api(methode, chemin, corps) {
@@ -137,12 +166,12 @@
     document.title = titre ? `${titre} · ${session.app.nom}` : session.app.nom;
     $('#titre-app').textContent = session.app.nom;
     $('#bouton-compte').hidden = !session.utilisateur;
-    if (session.utilisateur) $('#bouton-compte').textContent = session.utilisateur.nom || session.utilisateur.email.split('@')[0];
+    if (session.utilisateur) { const b = $('#bouton-compte'); b.textContent = initiales(session.utilisateur); b.setAttribute('aria-label', 'Mon compte : ' + (session.utilisateur.nom || session.utilisateur.email)); b.title = session.utilisateur.nom || session.utilisateur.email; }
     const nav = $('#onglets');
     const liste = onglets ? ecrans.filter(e => e.onglet && aLeRole(e)) : [];
     nav.hidden = !liste.length;
     $('#vue').classList.toggle('sans-onglets', !liste.length);
-    nav.innerHTML = liste.map(e => `<a href="${esc(e.motif)}"${location.hash.startsWith(e.motif) ? ' aria-current="page"' : ''}>${esc(e.onglet)}</a>`).join('');
+    nav.innerHTML = liste.map(e => `<a href="${esc(e.motif)}"${location.hash.startsWith(e.motif) ? ' aria-current="page"' : ''}>${icone(e)}<span>${esc(e.onglet)}</span></a>`).join('');
   }
 
   async function afficher() {
@@ -157,6 +186,7 @@
       route = premier ? premier.motif : '#/compte';
     }
     if (route !== h) { history.replaceState(null, '', route); }
+    document.body.classList.toggle('ecran-accueil', ECRANS_ACCUEIL.test(route) || (route === '#/mot-de-passe' && !!(session.utilisateur && session.utilisateur.mdp_a_changer)));
     const e = ecrans.find(x => x.fn && x.re.test(route));
     if (!e) { cadre('Introuvable', true); vue.innerHTML = '<p class="vide">Cette page n’existe pas.</p><p class="centre"><a class="btn" href="#/">Accueil</a></p>'; return; }
     if (session.utilisateur && !aLeRole(e)) { cadre('Accès réservé', true); vue.innerHTML = '<p class="vide">Accès réservé.</p>'; return; }
@@ -181,21 +211,49 @@
 
   /* ---------- Écrans du socle ---------- */
   const champ = (nom, libelle, type = 'text', extra = '') => `<label class="champ"><span>${esc(libelle)}</span><input name="${nom}" type="${type}" ${extra}></label>`;
-  const mdpAide = () => `<p class="doux">Au moins ${session.mdpMin} caractères, avec des lettres et des chiffres ou symboles.</p>`;
+  /** Champ mot de passe avec le bouton « Afficher » (branché une fois pour toutes, plus bas). */
+  const champMdp = (nom, libelle, autocomplete) => `<label class="champ"><span>${esc(libelle)}</span><span class="champ-mdp">
+    <input name="${nom}" type="password" required autocomplete="${autocomplete}" autocapitalize="off" spellcheck="false">
+    <button type="button" class="voir-mdp" aria-pressed="false" aria-label="Afficher le mot de passe">Afficher</button></span></label>`;
+  const mdpAide = () => `<p class="doux aide-mdp">Au moins ${session.mdpMin} caractères, avec des lettres et des chiffres ou symboles.</p>`;
+  /** Écrans d'accueil (connexion, inscription, installation, mot de passe imposé) : bandeau à la couleur de l'app,
+      logo et nom, puis le formulaire dans une carte en relief. */
+  const ECRANS_ACCUEIL = /^#\/(connexion|inscription|installation)$/;
+  const accueil = (contenu, pied = '') => `<div class="accueil"><div class="accueil-entete">
+      <img class="accueil-logo" src="/icone.svg" alt="" width="72" height="72"><p class="accueil-nom">${esc(session.app.nom)}</p></div>
+    ${contenu}${pied ? `<div class="accueil-pied">${pied}</div>` : ''}</div>`;
+  /** Le nouveau mot de passe et sa confirmation doivent être identiques : signalé pendant la saisie et à l'envoi. */
+  function brancherConfirmation(form) {
+    const nouveau = form.elements.nouveau || form.elements.mdp, confirmation = form.elements.confirmation;
+    const verifier = () => { const ko = !!confirmation.value && confirmation.value !== nouveau.value; confirmation.setAttribute('aria-invalid', ko); return !ko; };
+    confirmation.addEventListener('input', verifier); nouveau.addEventListener('input', () => { if (confirmation.value) verifier(); });
+    return () => { if (!verifier() || !confirmation.value) { confirmation.setAttribute('aria-invalid', 'true'); confirmation.focus(); throw new Error('Les deux nouveaux mots de passe ne correspondent pas.'); } };
+  }
+  document.addEventListener('click', ev => {
+    const b = ev.target.closest && ev.target.closest('.voir-mdp');
+    if (!b) return;
+    ev.preventDefault();
+    const input = b.parentNode.querySelector('input'), voir = input.type === 'password';
+    input.type = voir ? 'text' : 'password';
+    b.textContent = voir ? 'Masquer' : 'Afficher';
+    b.setAttribute('aria-pressed', voir); b.setAttribute('aria-label', voir ? 'Masquer le mot de passe' : 'Afficher le mot de passe');
+    input.focus();
+  });
 
   ecran('#/installation', { titre: 'Installation', role: 'public' }, async vue => {
     let etape = 1; const donnees = {};
     const dessiner = () => {
       const pas = [1, 2, 3].map(n => `<span${n <= etape ? ' class="faite"' : ''}></span>`).join('');
       const corps = etape === 1
-        ? `<h1>Bienvenue</h1><p>Première ouverture : crée le compte administrateur.</p><p class="doux">Le code d’installation est la variable INSTALL_CODE, ou le code affiché dans les journaux du serveur au démarrage.</p>
+        ? `<h1>Bienvenue</h1><p class="accueil-intro">Première ouverture : crée le compte administrateur.</p><p class="doux">Le code d’installation est la variable INSTALL_CODE, ou le code affiché dans les journaux du serveur au démarrage.</p>
            ${champ('code', 'Code d’installation', 'text', 'required autocomplete="off" autocapitalize="off"')}`
         : etape === 2
           ? `<h1>Ton compte admin</h1>${champ('nom', 'Ton nom', 'text', 'autocomplete="name"')}${champ('email', 'Email', 'email', 'required autocomplete="email"')}
-             ${champ('mdp', 'Mot de passe', 'password', 'required autocomplete="new-password"')}${mdpAide()}`
+             ${champMdp('mdp', 'Mot de passe', 'new-password')}${mdpAide()}`
           : `<h1>Nom de l’app</h1>${champ('appNom', 'Nom affiché', 'text', `value="${esc(donnees.appNom || session.app.nom)}" maxlength="80"`)}`;
-      vue.innerHTML = `<div class="centre"><div class="etapes">${pas}</div><form class="carte" novalidate>${corps}
-        <div class="actions">${etape > 1 ? '<button type="button" class="btn btn-secondaire" id="retour">Retour</button>' : ''}<button class="btn" type="submit">${etape < 3 ? 'Continuer' : 'Terminer'}</button></div></form></div>`;
+      vue.innerHTML = accueil(`<form class="carte carte-relief accueil-carte" novalidate><div class="etapes">${pas}</div>${corps}
+        <div class="actions actions-pleines">${etape > 1 ? '<button type="button" class="btn btn-secondaire" id="retour">Retour</button>' : ''}<button class="btn" type="submit">${etape < 3 ? 'Continuer' : 'Terminer'}</button></div></form>`,
+        `Étape ${etape} sur 3`);
       const form = vue.querySelector('form');
       if (etape > 1) $('#retour').onclick = () => { etape--; dessiner(); };
       formulaire(form, async d => {
@@ -213,31 +271,37 @@
   });
 
   ecran('#/connexion', { titre: 'Connexion', role: 'public' }, async vue => {
-    vue.innerHTML = `<div class="centre"><form class="carte" novalidate><h1>Connexion</h1>
-      ${champ('email', 'Email ou identifiant', 'text', 'required autocomplete="username" autocapitalize="off" spellcheck="false"')}${champ('mdp', 'Mot de passe', 'password', 'required autocomplete="current-password"')}
-      <div class="actions"><button class="btn" type="submit">Se connecter</button></div>
-      <p class="doux">Mot de passe oublié : demande à l’administrateur de le réinitialiser.</p>
-      ${session.inscription ? '<p><a href="#/inscription">Créer un compte</a></p>' : ''}</form></div>`;
+    vue.innerHTML = accueil(`<form class="carte carte-relief accueil-carte" novalidate><h1>Connexion</h1>
+      <p class="accueil-intro">Content de te revoir ! Connecte-toi pour continuer.</p>
+      ${champ('email', 'Email ou identifiant', 'text', 'required autocomplete="username" autocapitalize="off" spellcheck="false"')}${champMdp('mdp', 'Mot de passe', 'current-password')}
+      <div class="actions actions-pleines"><button class="btn" type="submit">Se connecter</button></div>
+      <p class="doux accueil-note">Mot de passe oublié : demande à l’administrateur de le réinitialiser.</p></form>`,
+      session.inscription ? 'Pas encore de compte ? <a href="#/inscription">Créer un compte</a>' : '');
     formulaire(vue.querySelector('form'), async d => { await api('POST', '/api/connexion', d); await chargerSession(); aller('#/'); });
   });
 
   ecran('#/inscription', { titre: 'Créer un compte', role: 'public' }, async vue => {
     if (!session.inscription) return aller('#/connexion');
-    vue.innerHTML = `<div class="centre"><form class="carte" novalidate><h1>Créer un compte</h1>
+    vue.innerHTML = accueil(`<form class="carte carte-relief accueil-carte" novalidate><h1>Créer un compte</h1>
+      <p class="accueil-intro">Quelques secondes suffisent, et c’est gratuit.</p>
       ${champ('nom', 'Nom', 'text', 'autocomplete="name"')}${champ('email', 'Email', 'email', 'required autocomplete="email"')}
-      ${champ('mdp', 'Mot de passe', 'password', 'required autocomplete="new-password"')}${mdpAide()}
-      <div class="actions"><button class="btn" type="submit">Créer</button></div><p><a href="#/connexion">J’ai déjà un compte</a></p></form></div>`;
+      ${champMdp('mdp', 'Mot de passe', 'new-password')}${mdpAide()}
+      <div class="actions actions-pleines"><button class="btn" type="submit">Créer mon compte</button></div></form>`,
+      'Déjà un compte ? <a href="#/connexion">Se connecter</a>');
     formulaire(vue.querySelector('form'), async d => { await api('POST', '/api/inscription', d); await chargerSession(); aller('#/'); });
   });
 
   ecran('#/mot-de-passe', { titre: 'Mot de passe' }, async vue => {
     const force = session.utilisateur.mdp_a_changer;
-    vue.innerHTML = `<div class="centre"><form class="carte" novalidate><h1>${force ? 'Choisis ton mot de passe' : 'Changer de mot de passe'}</h1>
-      ${force ? '<p>Ton mot de passe est provisoire : choisis le tien pour continuer.</p>' : ''}
-      ${champ('ancien', force ? 'Mot de passe provisoire' : 'Mot de passe actuel', 'password', 'required autocomplete="current-password"')}
-      ${champ('nouveau', 'Nouveau mot de passe', 'password', 'required autocomplete="new-password"')}${mdpAide()}
-      <div class="actions"><button class="btn" type="submit">Enregistrer</button>${force ? '' : '<a class="btn btn-secondaire" href="#/compte">Annuler</a>'}</div></form></div>`;
-    formulaire(vue.querySelector('form'), async d => { await api('POST', '/api/moi/mdp', d); await chargerSession(); toast('Mot de passe enregistré.'); aller(force ? '#/' : '#/compte'); });
+    const form = `<form class="carte carte-relief${force ? ' accueil-carte' : ''}" novalidate><h1>${force ? 'Choisis ton mot de passe' : 'Changer de mot de passe'}</h1>
+      ${force ? '<p class="accueil-intro">Ton mot de passe actuel est provisoire : choisis le tien pour continuer.</p>' : ''}
+      ${champMdp('ancien', 'Mot de passe actuel', 'current-password')}
+      ${champMdp('nouveau', 'Nouveau mot de passe', 'new-password')}${mdpAide()}
+      ${champMdp('confirmation', 'Confirmer le nouveau mot de passe', 'new-password')}
+      <div class="actions${force ? ' actions-pleines' : ''}"><button class="btn" type="submit">Enregistrer</button>${force ? '' : '<a class="btn btn-secondaire" href="#/compte">Annuler</a>'}</div></form>`;
+    vue.innerHTML = force ? accueil(form) : `<div class="centre">${form}</div>`;
+    const f = vue.querySelector('form'), concordance = brancherConfirmation(f);
+    formulaire(f, async d => { concordance(); await api('POST', '/api/moi/mdp', d); await chargerSession(); toast('Mot de passe enregistré.'); aller(force ? '#/' : '#/compte'); });
   });
 
   ecran('#/compte', { titre: 'Mon compte' }, async vue => {
@@ -248,8 +312,31 @@
       <div class="actions"><a class="btn btn-secondaire" href="#/mot-de-passe">Changer de mot de passe</a>
       ${u.role === 'admin' ? '<a class="btn btn-secondaire" href="#/admin">Dépannage admin</a>' : ''}
       <button class="btn btn-secondaire" id="deconnexion">Se déconnecter</button></div></div>
-      <p class="doux">${esc(session.app.nom)} · version ${esc(session.app.version)}</p>`;
+      <p class="ligne"><span class="doux pousse">${esc(session.app.nom)} · version ${esc(session.app.version)}</span><a href="#/compte/supprimer">Supprimer mon compte</a></p>
+      ${liensLegaux()}`;
     $('#deconnexion').onclick = async () => { await api('POST', '/api/deconnexion'); session.utilisateur = null; appli.utilisateur = null; aller('#/connexion'); };
+  });
+
+  /* Pages publiques générées par outils/store-app.js (KIT.md § 18) : à portée de main dans l'app, comme l'exigent
+     l'App Store (5.1.1, 3.1.2) et Google Play. Sur iPhone, les conditions d'un abonnement acheté dans l'app sont celles d'Apple. */
+  const EULA_APPLE = 'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/';
+  const liensLegaux = () => `<p class="doux liens-legaux"><a href="/support.html">Aide et contact</a> · <a href="/confidentialite.html">Confidentialité</a> ·
+    <a href="${natif() && plateforme() === 'ios' ? EULA_APPLE : '/conditions.html'}"${natif() && plateforme() === 'ios' ? ' target="_blank" rel="noopener"' : ''}>Conditions d’utilisation</a></p>`;
+
+  // Suppression du compte par la personne elle-même (exigée par l'App Store et Google Play) : POST /api/moi/supprimer
+  ecran('#/compte/supprimer', { titre: 'Supprimer mon compte' }, async vue => {
+    const o = offre(), store = o.palier !== 'gratuit' && (o.source === 'apple' || o.source === 'google');
+    vue.innerHTML = `<div class="centre"><form class="carte carte-relief" novalidate><h1>Supprimer mon compte</h1>
+      <p>Ton compte et toutes tes données dans ${esc(session.app.nom)} seront <strong>effacés définitivement</strong>. Cette action ne peut pas être annulée.</p>
+      ${o.gere && o.statut !== 'annule' ? '<p class="erreur">Ton abonnement est encore actif : résilie-le d’abord depuis l’écran <a href="#/abonnement">Abonnement</a>.</p>' : ''}
+      ${store ? `<p class="erreur">Ton abonnement a été pris sur ${o.source === 'apple' ? 'l’App Store' : 'Google Play'} : supprimer le compte ne l’arrête pas. Résilie-le dans les réglages du téléphone.</p>` : ''}
+      ${champMdp('mdp', 'Mot de passe, pour confirmer', 'current-password')}
+      <div class="actions"><button class="btn btn-danger" type="submit">Supprimer définitivement</button><a class="btn btn-secondaire" href="#/compte">Annuler</a></div></form></div>`;
+    formulaire(vue.querySelector('form'), async d => {
+      await api('POST', '/api/moi/supprimer', d);
+      session.utilisateur = null; appli.utilisateur = null;
+      toast('Ton compte a été supprimé.'); aller('#/connexion');
+    });
   });
 
   /* ---------- Abonnement : le même écran dans toutes les apps ---------- */
@@ -293,7 +380,8 @@
         }).join('')}</div>
         <p class="doux">Prix TTC. L’abonnement se renouvelle automatiquement à la fin de chaque période ; il se résilie à tout moment, en quelques clics, et reste actif jusqu’à la fin de la période payée.
           ${natif() ? '' : 'Paiement sécurisé par Stripe.'}</p>
-        ${natif() && o.paiement ? '<p><button class="btn btn-secondaire" id="restaurer">Restaurer mes achats</button></p>' : ''}`;
+        ${natif() && o.paiement ? '<p><button class="btn btn-secondaire" id="restaurer">Restaurer mes achats</button></p>' : ''}
+        ${liensLegaux()}`;
       vue.querySelectorAll('[data-periode]').forEach(b => b.onclick = () => { periode = b.dataset.periode; dessiner(); });
       vue.querySelectorAll('[data-acheter]').forEach(b => b.onclick = () => acheter(b, b.dataset.acheter, periode));
       const portail = $('#portail');

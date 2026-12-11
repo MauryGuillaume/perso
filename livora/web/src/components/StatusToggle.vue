@@ -24,7 +24,7 @@ defineEmits(['update'])
   width: 30px; height: 30px;
   display: flex; align-items: center; justify-content: center;
   border-radius: var(--radius-sm);
-  border: 2px solid var(--color-ink);
+  border: 1.5px solid var(--color-border);
   background: var(--color-surface);
   color: transparent;
   cursor: pointer;
@@ -32,13 +32,13 @@ defineEmits(['update'])
   flex-shrink: 0;
 }
 .status-btn svg { width: 16px; height: 16px; }
-.status-btn:hover { box-shadow: 2px 2px 0 var(--color-ink); }
+.status-btn:hover { box-shadow: var(--shadow-sm); }
 .status-btn:active { transform: translate(1px, 1px); box-shadow: none; }
 .status-btn.done {
   background: var(--color-accent);
   border-color: var(--color-ink);
   color: #fff;
-  box-shadow: 2px 2px 0 var(--color-ink);
+  box-shadow: var(--shadow-sm);
 }
 
 @media (prefers-reduced-motion: reduce) {

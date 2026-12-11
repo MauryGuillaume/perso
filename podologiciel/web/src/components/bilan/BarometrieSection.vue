@@ -168,8 +168,8 @@ const removeImage = () => emit('update', { barometrieImage: null })
 
 .baro-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-lg); }
 .foot-label { font-size: var(--text-sm); font-weight: 700; margin-bottom: var(--space-md); text-align: center; padding: 4px; border-radius: var(--radius-md); }
-.foot-label--left { background: #dbeafe; color: #1d4ed8; }
-.foot-label--right { background: #dcfce7; color: #15803d; }
+.foot-label--left { background: var(--color-primary-light); color: var(--color-primary); }
+.foot-label--right { background: var(--color-success-light); color: var(--color-success); }
 .pressure-zones { display: flex; flex-direction: column; gap: var(--space-sm); }
 .pressure-zone { }
 .zone-label { font-size: var(--text-xs); color: var(--color-text-muted); font-weight: 600; margin-bottom: 4px; display: block; }

@@ -86,7 +86,7 @@ async function submit() {
 <style scoped>
 .login-page {
   min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center;
-  background: linear-gradient(135deg, var(--color-primary-light) 0%, #f0fdf4 100%);
+  background: linear-gradient(135deg, var(--color-primary-light) 0%, var(--color-success-light) 100%);
   padding: var(--space-xl) var(--space-md);
 }
 .login-back {
@@ -98,7 +98,7 @@ async function submit() {
 .login-back:hover { color: var(--color-primary); }
 
 .login-card {
-  background: var(--color-surface); border: 1px solid var(--color-border);
+  background: var(--color-surface); border: none; box-shadow: var(--shadow-sm);
   border-radius: var(--radius-xl); padding: 40px;
   width: 100%; max-width: 460px;
   box-shadow: var(--shadow-xl);
@@ -108,7 +108,7 @@ async function submit() {
 .login-info { font-size: var(--text-sm); color: var(--color-text-muted); margin: 0 0 16px; line-height: 1.5; }
 
 .login-error {
-  background: #fef2f2; border: 1px solid #fca5a5; color: #dc2626;
+  background: var(--color-error-light); border: 1px solid var(--color-error-border); color: var(--color-error);
   border-radius: var(--radius-md); padding: 10px 14px; font-size: var(--text-sm);
   margin-bottom: 16px;
 }

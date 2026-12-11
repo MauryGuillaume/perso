@@ -99,15 +99,15 @@ function isAchievementUnlocked(key) { return gamification.unlockedAchievements.s
 .tab-btn {
   flex-shrink: 0;
   padding: 8px 14px; border-radius: var(--radius-sm);
-  border: 2px solid var(--color-ink); background: var(--color-surface);
-  color: var(--color-ink-soft); font-family: var(--font-display); font-weight: 400; letter-spacing: 0.02em; text-transform: uppercase; font-size: 0.72rem;
+  border: 1.5px solid var(--color-border); background: var(--color-surface);
+  color: var(--color-ink-soft); font-family: var(--font-display); font-weight: 800; font-style: italic; letter-spacing: 0.02em; text-transform: uppercase; font-size: 0.72rem;
   cursor: pointer; white-space: nowrap;
   -webkit-tap-highlight-color: transparent;
   touch-action: manipulation;
   transition: background var(--transition-fast), color var(--transition-fast), transform var(--transition-bounce);
 }
 .tab-btn:active { transform: translate(1px, 1px); }
-.tab-btn.active { background: var(--color-accent); color: #fff; box-shadow: 2px 2px 0 rgba(0,0,0,0.35); }
+.tab-btn.active { background: var(--color-accent); color: #fff; box-shadow: var(--shadow-sm); }
 
 .item-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; }
 .item-tile {

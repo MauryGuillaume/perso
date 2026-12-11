@@ -1,3 +1,15 @@
+# Livora — nouvelle charte graphique, ambiance Sport (12 novembre 2026)
+
+À copier à la place de `apps/livora/` comme d'habitude, puis `npm install` dans `web/`.
+
+- **Charte commune des apps**, ambiance sport : police Inter intégrée (plus d'appel à Google Fonts, Anton retirée),
+  titres en 800 italique majuscules, cartes sans bordure avec ombres diffuses, boutons en pastille avec fondu vermillon → orange et halo.
+- **Couleurs de la marque conservées** : nuit #1C1B26 et vermillon #C9342A (légèrement ajusté en #C53027 pour le contraste).
+  Fond de page clair avec un léger halo vermillon ; mode sombre recalculé (texte sombre sur les boutons vermillon clairs).
+- **Navigation** : barre du bas translucide (flou) avec l'onglet actif en pastille vermillon ; sur ordinateur, menu latéral sans panneau noir.
+- **Accueil** : le héros devient une carte sombre arrondie, halo vermillon qui « respire » derrière le personnage (plus de rayons ni de coupe en biais).
+- Toutes les couleurs sont dans `web/src/styles/tokens.css` : changer de couleurs = changer ces blocs.
+
 # Livora — skins Gemini et tenues portées (23 octobre 2026)
 
 À copier à la place de `apps/livora/` comme la version précédente, puis `npm install` dans `web/`.

@@ -59,7 +59,7 @@ async function toggle(categoryKey, item) {
 .item-row:active { background: var(--color-surface-sunken); }
 .checkbox {
   width: 20px; height: 20px; flex-shrink: 0;
-  border-radius: var(--radius-sm); border: 2px solid var(--color-ink);
+  border-radius: var(--radius-sm); border: 1.5px solid var(--color-border);
   display: flex; align-items: center; justify-content: center;
   color: #fff;
   transition: background var(--transition-bounce), transform var(--transition-bounce);

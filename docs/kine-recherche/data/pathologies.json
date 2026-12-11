@@ -1,0 +1,2656 @@
+{
+  "version": "1.0.0",
+  "date": "2026-12-11",
+  "langue": "fr",
+  "avertissement": "Contenu informatif, ne remplace pas un avis médical ou kinésithérapique. Voir 01-securite.md.",
+  "pathologies": [
+    {
+      "id": "lombalgie-aigue",
+      "nom": "Lombalgie commune aiguë (« mal de dos », lumbago)",
+      "alias": [
+        "Lumbago",
+        "Tour de reins"
+      ],
+      "zone": "rachis-lombaire",
+      "description": "Douleur du bas du dos sans cause grave identifiée, la plus fréquente des douleurs musculo-squelettiques.",
+      "signes_typiques": [
+        "Douleur lombaire mécanique (augmente avec certains mouvements, diminue au repos)",
+        "Raideur",
+        "Parfois irradiation dans la fesse ou la cuisse sans dépasser le genou"
+      ],
+      "evolution_habituelle": "90 % d'amélioration en moins de 4 à 6 semaines (HAS 2019). Récidives fréquentes.",
+      "drapeaux_rouges": [
+        "rf-queue-cheval",
+        "rf-deficit-neuro-progressif",
+        "rf-cancer",
+        "rf-infection-fievre",
+        "rf-traumatisme-fracture",
+        "rf-douleur-nocturne-non-mecanique",
+        "rf-perte-poids",
+        "rf-rhumatisme-inflammatoire",
+        "rf-anevrisme-aorte",
+        "rf-osteoporose-fracture"
+      ],
+      "auto_gestion_possible": "oui",
+      "orientation_professionnel": null,
+      "phases": [
+        {
+          "nom": "Phase aiguë",
+          "duree_indicative": "0 à 2 semaines",
+          "objectifs": [
+            "Rester actif",
+            "Rassurer",
+            "Soulager"
+          ],
+          "exercices": [
+            "respiration-diaphragmatique",
+            "bascule-bassin",
+            "genoux-poitrine",
+            "rotation-lombaire-allonge",
+            "chat-vache",
+            "extension-allonge-ventre",
+            "marche-progressive"
+          ],
+          "criteres_passage": "Douleur en baisse et activités quotidiennes possibles"
+        },
+        {
+          "nom": "Reprise",
+          "duree_indicative": "2 à 6 semaines",
+          "objectifs": [
+            "Renforcer le tronc",
+            "Reprendre toutes les activités"
+          ],
+          "exercices": [
+            "bird-dog",
+            "dead-bug",
+            "pont-fessier",
+            "mcgill-curl-up",
+            "gainage-lateral-genoux",
+            "charniere-hanche-baton",
+            "marche-progressive"
+          ],
+          "criteres_passage": "Douleur ≤ 3/10 dans les activités habituelles"
+        },
+        {
+          "nom": "Prévention des récidives",
+          "duree_indicative": "Au long cours",
+          "objectifs": [
+            "Activité physique régulière",
+            "Port de charges"
+          ],
+          "exercices": [
+            "gainage-ventral",
+            "gainage-lateral",
+            "souleve-de-terre-roumain",
+            "pont-fessier-unipodal",
+            "velo-leger"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Le repos au lit est déconseillé : continuer les activités autant que possible.",
+        "Pas d'imagerie sans drapeau rouge (HAS).",
+        "La douleur ne signifie pas une lésion grave : le dos est solide.",
+        "La chaleur peut soulager à court terme."
+      ],
+      "a_eviter": [
+        "Repos au lit prolongé",
+        "Traitements passifs seuls (massages, appareils) sans exercice",
+        "Ceinture lombaire prolongée"
+      ],
+      "niveau_preuve": "fort",
+      "sources": [
+        "has-lombalgie-2019",
+        "nice-ng59"
+      ]
+    },
+    {
+      "id": "lombalgie-chronique",
+      "nom": "Lombalgie commune chronique (plus de 3 mois)",
+      "alias": [],
+      "zone": "rachis-lombaire",
+      "description": "Douleur lombaire persistante au-delà de 3 mois, souvent entretenue par le déconditionnement et les facteurs psychosociaux.",
+      "signes_typiques": [
+        "Douleur fluctuante",
+        "Peur du mouvement",
+        "Baisse d'activité",
+        "Fatigue, sommeil perturbé"
+      ],
+      "evolution_habituelle": "Amélioration lente, l'objectif principal est la fonction plus que la disparition totale de la douleur.",
+      "drapeaux_rouges": [
+        "rf-queue-cheval",
+        "rf-deficit-neuro-progressif",
+        "rf-cancer",
+        "rf-infection-fievre",
+        "rf-traumatisme-fracture",
+        "rf-douleur-nocturne-non-mecanique",
+        "rf-perte-poids",
+        "rf-rhumatisme-inflammatoire",
+        "rf-anevrisme-aorte",
+        "rf-osteoporose-fracture"
+      ],
+      "auto_gestion_possible": "apres-avis",
+      "orientation_professionnel": null,
+      "phases": [
+        {
+          "nom": "Reconditionnement",
+          "duree_indicative": "0 à 6 semaines",
+          "objectifs": [
+            "Reprendre confiance",
+            "Augmenter l'activité de façon graduée"
+          ],
+          "exercices": [
+            "respiration-diaphragmatique",
+            "chat-vache",
+            "bird-dog",
+            "dead-bug",
+            "pont-fessier",
+            "marche-progressive",
+            "velo-leger"
+          ],
+          "criteres_passage": "Programme réalisé 3 fois/semaine sans aggravation durable"
+        },
+        {
+          "nom": "Renforcement",
+          "duree_indicative": "6 à 12 semaines",
+          "objectifs": [
+            "Force et endurance",
+            "Gestes de la vie quotidienne et du travail"
+          ],
+          "exercices": [
+            "gainage-ventral",
+            "gainage-lateral",
+            "charniere-hanche-baton",
+            "souleve-de-terre-roumain",
+            "squat",
+            "fente-avant",
+            "pont-fessier-unipodal"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Le type d'exercice compte moins que la régularité : choisir ce qu'on aime (HAS, NICE).",
+        "Augmenter par paliers fixés à l'avance (activité graduée), pas selon la douleur du jour.",
+        "Les approches combinant exercice et éducation (comprendre la douleur) donnent les meilleurs résultats.",
+        "Prise en charge pluridisciplinaire si échec."
+      ],
+      "a_eviter": [
+        "Attendre de ne plus avoir mal pour bouger",
+        "Multiplier les examens d'imagerie"
+      ],
+      "niveau_preuve": "fort",
+      "sources": [
+        "has-lombalgie-2019",
+        "has-aps-lombalgie-2024",
+        "nice-ng59"
+      ]
+    },
+    {
+      "id": "sciatique",
+      "nom": "Sciatique / radiculopathie lombaire (souvent hernie discale)",
+      "alias": [
+        "Lombosciatique",
+        "Cruralgie (variante, face avant de la cuisse)"
+      ],
+      "zone": "rachis-lombaire",
+      "description": "Douleur qui descend dans la jambe, souvent sous le genou, par irritation d'une racine nerveuse.",
+      "signes_typiques": [
+        "Douleur de jambe souvent plus forte que celle du dos",
+        "Fourmillements, engourdissement",
+        "Douleur augmentée par la toux ou l'éternuement"
+      ],
+      "evolution_habituelle": "Évolution favorable en 6 à 12 semaines dans la majorité des cas, y compris pour les hernies.",
+      "drapeaux_rouges": [
+        "rf-queue-cheval",
+        "rf-deficit-neuro-progressif",
+        "rf-cancer",
+        "rf-infection-fievre",
+        "rf-traumatisme-fracture",
+        "rf-douleur-nocturne-non-mecanique",
+        "rf-perte-poids",
+        "rf-rhumatisme-inflammatoire",
+        "rf-anevrisme-aorte",
+        "rf-osteoporose-fracture"
+      ],
+      "auto_gestion_possible": "apres-avis",
+      "orientation_professionnel": "Consulter un médecin si douleur de jambe intense, faiblesse, engourdissement étendu ou troubles urinaires (urgence).",
+      "phases": [
+        {
+          "nom": "Phase aiguë",
+          "duree_indicative": "0 à 3 semaines",
+          "objectifs": [
+            "Trouver les positions qui soulagent",
+            "Rester actif dans la tolérance"
+          ],
+          "exercices": [
+            "extension-allonge-ventre",
+            "glissement-nerf-sciatique",
+            "respiration-diaphragmatique",
+            "marche-progressive"
+          ],
+          "criteres_passage": "Douleur de jambe qui diminue ou remonte vers le dos (centralisation)"
+        },
+        {
+          "nom": "Reprise",
+          "duree_indicative": "3 à 12 semaines",
+          "objectifs": [
+            "Renforcement progressif"
+          ],
+          "exercices": [
+            "bird-dog",
+            "dead-bug",
+            "pont-fessier",
+            "gainage-lateral-genoux",
+            "charniere-hanche-baton"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Surveiller la force (marcher sur les talons, sur les pointes) : une faiblesse qui s'aggrave impose un avis rapide.",
+        "La centralisation de la douleur est un signe de bon pronostic.",
+        "Une chirurgie se discute surtout en cas de déficit ou d'échec après 6 à 12 semaines."
+      ],
+      "a_eviter": [
+        "Étirements forcés en tension nerveuse",
+        "Rester alité"
+      ],
+      "niveau_preuve": "modere",
+      "sources": [
+        "has-lombalgie-2019",
+        "nice-ng59",
+        "mckenzie-centralisation"
+      ]
+    },
+    {
+      "id": "canal-lombaire-etroit",
+      "nom": "Canal lombaire étroit",
+      "alias": [],
+      "zone": "rachis-lombaire",
+      "description": "Rétrécissement du canal lombaire lié à l'âge, gênant les nerfs à la marche.",
+      "signes_typiques": [
+        "Douleur ou lourdeur des jambes à la marche, soulagée en se penchant en avant ou en s'asseyant",
+        "Après 60 ans le plus souvent"
+      ],
+      "evolution_habituelle": "Chronique, fluctuante. Les exercices en flexion et le vélo sont souvent mieux tolérés.",
+      "drapeaux_rouges": [
+        "rf-queue-cheval",
+        "rf-deficit-neuro-progressif",
+        "rf-cancer",
+        "rf-infection-fievre",
+        "rf-traumatisme-fracture",
+        "rf-douleur-nocturne-non-mecanique",
+        "rf-perte-poids",
+        "rf-rhumatisme-inflammatoire",
+        "rf-anevrisme-aorte",
+        "rf-osteoporose-fracture"
+      ],
+      "auto_gestion_possible": "apres-avis",
+      "orientation_professionnel": "Diagnostic médical nécessaire (diagnostic différentiel avec l'artériopathie).",
+      "phases": [
+        {
+          "nom": "Programme",
+          "duree_indicative": "6 à 12 semaines puis entretien",
+          "objectifs": [
+            "Marcher plus longtemps",
+            "Force des jambes et du tronc"
+          ],
+          "exercices": [
+            "genoux-poitrine",
+            "bascule-bassin",
+            "velo-leger",
+            "pont-fessier",
+            "assis-debout",
+            "dead-bug",
+            "marche-progressive"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Le vélo et la marche en légère flexion (déambulateur, caddie) sont souvent mieux tolérés.",
+        "Distinguer de l'artérite des jambes (douleur du mollet à la marche soulagée à l'arrêt debout) : avis médical."
+      ],
+      "a_eviter": [
+        "Extensions répétées du dos si elles déclenchent les symptômes de jambe"
+      ],
+      "niveau_preuve": "modere",
+      "sources": [
+        "nice-ng59"
+      ]
+    },
+    {
+      "id": "cervicalgie-commune",
+      "nom": "Cervicalgie commune (douleur de nuque)",
+      "alias": [
+        "Torticolis (forme aiguë bloquée)"
+      ],
+      "zone": "rachis-cervical",
+      "description": "Douleur du cou sans cause grave, souvent liée à la posture prolongée, au stress, au sommeil.",
+      "signes_typiques": [
+        "Douleur et raideur de nuque",
+        "Tension des trapèzes",
+        "Parfois maux de tête"
+      ],
+      "evolution_habituelle": "Amélioration en quelques semaines ; tendance aux récidives.",
+      "drapeaux_rouges": [
+        "rf-myelopathie-cervicale",
+        "rf-arteres-cervicales",
+        "rf-traumatisme-cervical",
+        "rf-cancer",
+        "rf-infection-fievre",
+        "rf-deficit-neuro-progressif",
+        "rf-thoracique-cardiaque"
+      ],
+      "auto_gestion_possible": "oui",
+      "orientation_professionnel": null,
+      "phases": [
+        {
+          "nom": "Phase aiguë",
+          "duree_indicative": "0 à 2 semaines",
+          "objectifs": [
+            "Garder le mouvement"
+          ],
+          "exercices": [
+            "rotation-cervicale-active",
+            "inclinaison-cervicale-active",
+            "retraction-menton",
+            "roulement-epaules",
+            "respiration-diaphragmatique"
+          ],
+          "criteres_passage": null
+        },
+        {
+          "nom": "Renforcement",
+          "duree_indicative": "2 à 12 semaines",
+          "objectifs": [
+            "Endurance des muscles profonds",
+            "Haut du dos et omoplates"
+          ],
+          "exercices": [
+            "flexion-cranio-cervicale",
+            "isometrie-cervicale",
+            "rowing-elastique",
+            "retraction-scapulaire",
+            "extension-thoracique-chaise",
+            "ouverture-livre",
+            "ytw-ventre"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Bouger le cou normalement, éviter la minerve.",
+        "Le renforcement cervico-scapulaire est le traitement le mieux démontré (JOSPT 2017).",
+        "Varier les positions au travail : la « bonne posture » est celle qu'on change souvent."
+      ],
+      "a_eviter": [
+        "Minerve",
+        "Manipulations par une personne non formée"
+      ],
+      "niveau_preuve": "fort",
+      "sources": [
+        "jospt-neck-2017"
+      ]
+    },
+    {
+      "id": "cephalee-cervicogenique",
+      "nom": "Céphalée d'origine cervicale",
+      "alias": [],
+      "zone": "rachis-cervical",
+      "description": "Mal de tête d'un seul côté, provenant de la nuque.",
+      "signes_typiques": [
+        "Douleur partant de la nuque vers le front d'un côté",
+        "Déclenchée par les positions du cou"
+      ],
+      "evolution_habituelle": "Bonne réponse à l'association renforcement + thérapie manuelle (Jull 2002).",
+      "drapeaux_rouges": [
+        "rf-myelopathie-cervicale",
+        "rf-arteres-cervicales",
+        "rf-traumatisme-cervical",
+        "rf-cancer",
+        "rf-infection-fievre",
+        "rf-deficit-neuro-progressif",
+        "rf-thoracique-cardiaque",
+        "rf-cephalee-alarme"
+      ],
+      "auto_gestion_possible": "apres-avis",
+      "orientation_professionnel": "Tout mal de tête brutal, nouveau après 50 ans, ou avec signes neurologiques = urgence médicale.",
+      "phases": [
+        {
+          "nom": "Programme",
+          "duree_indicative": "6 semaines puis entretien",
+          "objectifs": [
+            "Endurance des fléchisseurs profonds",
+            "Contrôle des omoplates"
+          ],
+          "exercices": [
+            "flexion-cranio-cervicale",
+            "retraction-menton",
+            "rowing-elastique",
+            "retraction-scapulaire",
+            "etirement-trapeze-superieur",
+            "etirement-elevateur-scapula"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Diagnostic à confirmer par un médecin : un mal de tête inhabituel n'est pas à auto-traiter."
+      ],
+      "a_eviter": [],
+      "niveau_preuve": "modere",
+      "sources": [
+        "jull-2002",
+        "jospt-neck-2017"
+      ]
+    },
+    {
+      "id": "cervicalgie-radiculaire",
+      "nom": "Névralgie cervico-brachiale (douleur cou + bras)",
+      "alias": [],
+      "zone": "rachis-cervical",
+      "description": "Irritation d'une racine nerveuse cervicale, douleur descendant dans le bras.",
+      "signes_typiques": [
+        "Douleur dans le bras, parfois jusqu'aux doigts",
+        "Fourmillements",
+        "Douleur augmentée en penchant la tête du côté douloureux"
+      ],
+      "evolution_habituelle": "Amélioration en 4 à 12 semaines dans la majorité des cas.",
+      "drapeaux_rouges": [
+        "rf-myelopathie-cervicale",
+        "rf-arteres-cervicales",
+        "rf-traumatisme-cervical",
+        "rf-cancer",
+        "rf-infection-fievre",
+        "rf-deficit-neuro-progressif",
+        "rf-thoracique-cardiaque"
+      ],
+      "auto_gestion_possible": "apres-avis",
+      "orientation_professionnel": "Avis médical initial recommandé.",
+      "phases": [
+        {
+          "nom": "Programme",
+          "duree_indicative": "0 à 12 semaines",
+          "objectifs": [
+            "Soulager",
+            "Mobiliser",
+            "Renforcer"
+          ],
+          "exercices": [
+            "retraction-menton",
+            "glissement-nerf-median",
+            "flexion-cranio-cervicale",
+            "retraction-scapulaire",
+            "rowing-elastique"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Surveiller force et sensibilité de la main."
+      ],
+      "a_eviter": [
+        "Étirements cervicaux forcés du côté douloureux"
+      ],
+      "niveau_preuve": "modere",
+      "sources": [
+        "jospt-neck-2017"
+      ]
+    },
+    {
+      "id": "douleur-posturale-bureau",
+      "nom": "Douleurs liées au travail sur écran (nuque, haut du dos)",
+      "alias": [],
+      "zone": "rachis-thoracique",
+      "description": "Inconfort lié aux positions assises prolongées.",
+      "signes_typiques": [
+        "Raideur du haut du dos et de la nuque en fin de journée"
+      ],
+      "evolution_habituelle": "Bonne réponse aux pauses actives et au renforcement.",
+      "drapeaux_rouges": [
+        "rf-myelopathie-cervicale",
+        "rf-arteres-cervicales",
+        "rf-traumatisme-cervical",
+        "rf-cancer",
+        "rf-infection-fievre",
+        "rf-deficit-neuro-progressif",
+        "rf-thoracique-cardiaque"
+      ],
+      "auto_gestion_possible": "oui",
+      "orientation_professionnel": null,
+      "phases": [
+        {
+          "nom": "Pauses actives",
+          "duree_indicative": "Tous les jours",
+          "objectifs": [
+            "Varier les positions"
+          ],
+          "exercices": [
+            "roulement-epaules",
+            "retraction-menton",
+            "extension-thoracique-chaise",
+            "retraction-scapulaire",
+            "etirement-trapeze-superieur",
+            "etirement-flechisseurs-hanche"
+          ],
+          "criteres_passage": null
+        },
+        {
+          "nom": "Renforcement",
+          "duree_indicative": "2 à 3 fois/semaine",
+          "objectifs": [
+            "Endurance du haut du dos"
+          ],
+          "exercices": [
+            "rowing-elastique",
+            "face-pull",
+            "ytw-ventre",
+            "ouverture-livre",
+            "rouleau-thoracique",
+            "gainage-ventral"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Une pause toutes les 30 à 60 minutes est plus utile qu'une posture « parfaite » tenue longtemps.",
+        "Écran à hauteur des yeux, avant-bras soutenus."
+      ],
+      "a_eviter": [],
+      "niveau_preuve": "faible",
+      "sources": [
+        "jospt-neck-2017",
+        "oms-activite-2020"
+      ]
+    },
+    {
+      "id": "tendinopathie-coiffe",
+      "nom": "Tendinopathie de la coiffe des rotateurs (douleur d'épaule liée à la coiffe)",
+      "alias": [
+        "Conflit sous-acromial",
+        "Bursite sous-acromiale",
+        "Tendinite de l'épaule"
+      ],
+      "zone": "epaule",
+      "description": "Douleur d'épaule à l'élévation du bras, liée à la surcharge des tendons de la coiffe. Remplace la notion de « conflit sous-acromial ».",
+      "signes_typiques": [
+        "Douleur sur le côté du bras en levant le bras (arc douloureux)",
+        "Douleur la nuit couché sur l'épaule",
+        "Force conservée ou un peu diminuée"
+      ],
+      "evolution_habituelle": "Les exercices donnent des résultats équivalents à la chirurgie de décompression (Beard 2018, CSAW).",
+      "drapeaux_rouges": [
+        "rf-traumatisme-fracture",
+        "rf-rupture-tendon",
+        "rf-arthrite-septique",
+        "rf-phlebite",
+        "rf-syndrome-loges",
+        "rf-articulation-chaude",
+        "rf-thoracique-cardiaque",
+        "rf-cancer"
+      ],
+      "auto_gestion_possible": "oui",
+      "orientation_professionnel": null,
+      "phases": [
+        {
+          "nom": "Calmer",
+          "duree_indicative": "0 à 2 semaines",
+          "objectifs": [
+            "Réduire la charge irritante sans immobiliser"
+          ],
+          "exercices": [
+            "pendule-codman",
+            "isometrie-rotation-externe",
+            "retraction-scapulaire",
+            "glissement-mur"
+          ],
+          "criteres_passage": "Douleur nocturne en baisse"
+        },
+        {
+          "nom": "Renforcer",
+          "duree_indicative": "2 à 12 semaines",
+          "objectifs": [
+            "Charge progressive de la coiffe et des omoplates"
+          ],
+          "exercices": [
+            "rotation-externe-elastique",
+            "rotation-interne-elastique",
+            "rotation-externe-allonge-cote",
+            "elevation-plan-scapula",
+            "rowing-elastique",
+            "pompe-mur-plus",
+            "ytw-ventre"
+          ],
+          "criteres_passage": "Élévation complète peu douloureuse, force symétrique"
+        },
+        {
+          "nom": "Retour aux activités",
+          "duree_indicative": "12 semaines et plus",
+          "objectifs": [
+            "Gestes au-dessus de la tête, sport"
+          ],
+          "exercices": [
+            "developpe-epaules",
+            "face-pull",
+            "rotation-externe-90-abduction"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Douleur pendant l'exercice acceptable jusqu'à 3 à 5/10 si elle ne dure pas au-delà du lendemain.",
+        "Durée minimale : 12 semaines.",
+        "Une infiltration peut soulager à court terme mais ne remplace pas l'exercice."
+      ],
+      "a_eviter": [
+        "Immobilisation prolongée",
+        "Répéter des gestes au-dessus de la tête très douloureux"
+      ],
+      "niveau_preuve": "fort",
+      "sources": [
+        "lewis-2016-rcrsp",
+        "littlewood-2016",
+        "beard-2018-csaw"
+      ]
+    },
+    {
+      "id": "rupture-coiffe-degenerative",
+      "nom": "Rupture dégénérative de la coiffe (après 60 ans)",
+      "alias": [],
+      "zone": "epaule",
+      "description": "Rupture progressive d'un tendon de la coiffe liée à l'âge, souvent bien tolérée.",
+      "signes_typiques": [
+        "Faiblesse pour lever le bras",
+        "Douleur variable"
+      ],
+      "evolution_habituelle": "Beaucoup de ruptures dégénératives répondent bien au renforcement ; la chirurgie se discute surtout chez les actifs ou en cas de rupture traumatique.",
+      "drapeaux_rouges": [
+        "rf-traumatisme-fracture",
+        "rf-rupture-tendon",
+        "rf-arthrite-septique",
+        "rf-phlebite",
+        "rf-syndrome-loges",
+        "rf-articulation-chaude"
+      ],
+      "auto_gestion_possible": "apres-avis",
+      "orientation_professionnel": "Diagnostic par médecin (échographie ou IRM).",
+      "phases": [
+        {
+          "nom": "Renforcement",
+          "duree_indicative": "12 semaines",
+          "objectifs": [
+            "Compenser par le deltoïde et les autres muscles de la coiffe"
+          ],
+          "exercices": [
+            "flexion-baton-allonge",
+            "glissement-mur",
+            "rotation-externe-elastique",
+            "elevation-plan-scapula",
+            "pompe-mur-plus",
+            "rowing-elastique"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Une perte brutale de force après un traumatisme (chute) impose un avis rapide (réparation chirurgicale plus efficace tôt)."
+      ],
+      "a_eviter": [],
+      "niveau_preuve": "modere",
+      "sources": [
+        "lewis-2016-rcrsp"
+      ]
+    },
+    {
+      "id": "capsulite-retractile",
+      "nom": "Capsulite rétractile (épaule gelée)",
+      "alias": [
+        "Épaule gelée",
+        "Frozen shoulder"
+      ],
+      "zone": "epaule",
+      "description": "Inflammation puis rétraction de la capsule de l'épaule, avec perte importante de mobilité, surtout en rotation externe.",
+      "signes_typiques": [
+        "Douleur intense surtout la nuit (phase 1)",
+        "Raideur majeure (phase 2)",
+        "Fréquente entre 40 et 60 ans, chez les diabétiques"
+      ],
+      "evolution_habituelle": "Guérison spontanée lente, souvent 1 à 3 ans. Phases : douloureuse, raide, récupération.",
+      "drapeaux_rouges": [
+        "rf-traumatisme-fracture",
+        "rf-rupture-tendon",
+        "rf-arthrite-septique",
+        "rf-phlebite",
+        "rf-syndrome-loges",
+        "rf-articulation-chaude"
+      ],
+      "auto_gestion_possible": "apres-avis",
+      "orientation_professionnel": "Diagnostic médical nécessaire.",
+      "phases": [
+        {
+          "nom": "Phase douloureuse",
+          "duree_indicative": "Variable (2 à 9 mois)",
+          "objectifs": [
+            "Soulager",
+            "Mobiliser sans forcer"
+          ],
+          "exercices": [
+            "pendule-codman",
+            "flexion-baton-allonge",
+            "rotation-externe-baton",
+            "retraction-scapulaire"
+          ],
+          "criteres_passage": null
+        },
+        {
+          "nom": "Phase raide puis récupération",
+          "duree_indicative": "Plusieurs mois",
+          "objectifs": [
+            "Regagner l'amplitude",
+            "Renforcer"
+          ],
+          "exercices": [
+            "glissement-mur",
+            "rotation-externe-baton",
+            "etirement-transversal-epaule",
+            "rotation-externe-elastique",
+            "elevation-plan-scapula"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "En phase douloureuse, forcer aggrave : rester sous le seuil de douleur forte.",
+        "Une infiltration par le médecin peut aider en phase douloureuse."
+      ],
+      "a_eviter": [
+        "Étirements violents en phase inflammatoire"
+      ],
+      "niveau_preuve": "modere",
+      "sources": [
+        "kelley-2013-capsulite"
+      ]
+    },
+    {
+      "id": "instabilite-epaule",
+      "nom": "Instabilité d'épaule / suites de luxation",
+      "alias": [],
+      "zone": "epaule",
+      "description": "Épaule qui se déboîte ou donne l'impression de sortir, souvent après une luxation.",
+      "signes_typiques": [
+        "Appréhension bras levé et tourné en arrière",
+        "Sensation d'épaule qui glisse"
+      ],
+      "evolution_habituelle": "Risque de récidive élevé chez le jeune sportif ; chirurgie parfois proposée.",
+      "drapeaux_rouges": [
+        "rf-traumatisme-fracture",
+        "rf-rupture-tendon",
+        "rf-arthrite-septique",
+        "rf-phlebite",
+        "rf-syndrome-loges",
+        "rf-articulation-chaude",
+        "rf-luxation-deformation"
+      ],
+      "auto_gestion_possible": "non",
+      "orientation_professionnel": "Rééducation encadrée par un kinésithérapeute.",
+      "phases": [
+        {
+          "nom": "Contrôle",
+          "duree_indicative": "0 à 6 semaines",
+          "objectifs": [
+            "Stabilité active"
+          ],
+          "exercices": [
+            "retraction-scapulaire",
+            "isometrie-rotation-externe",
+            "rotation-interne-elastique",
+            "pompe-mur-plus"
+          ],
+          "criteres_passage": null
+        },
+        {
+          "nom": "Renforcement",
+          "duree_indicative": "6 à 12 semaines",
+          "objectifs": [
+            "Force dans des positions progressivement plus exposées"
+          ],
+          "exercices": [
+            "rotation-externe-elastique",
+            "rotation-externe-allonge-cote",
+            "rowing-elastique",
+            "elevation-plan-scapula",
+            "rotation-externe-90-abduction"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Une luxation se fait réduire aux urgences (ne pas la remettre soi-même)."
+      ],
+      "a_eviter": [
+        "Position armée du lancer avant stabilisation"
+      ],
+      "niveau_preuve": "modere",
+      "sources": [
+        "lewis-2016-rcrsp"
+      ]
+    },
+    {
+      "id": "post-op-epaule",
+      "nom": "Après chirurgie de l'épaule (coiffe, butée, prothèse)",
+      "alias": [],
+      "zone": "epaule",
+      "description": "Rééducation qui dépend strictement du protocole du chirurgien (délais de cicatrisation du tendon).",
+      "signes_typiques": [
+        "Attelle souvent 3 à 6 semaines"
+      ],
+      "evolution_habituelle": "Récupération sur 6 à 12 mois.",
+      "drapeaux_rouges": [
+        "rf-post-op-infection",
+        "rf-phlebite"
+      ],
+      "auto_gestion_possible": "non",
+      "orientation_professionnel": "Protocole du chirurgien obligatoire.",
+      "phases": [
+        {
+          "nom": "Protection",
+          "duree_indicative": "0 à 6 semaines",
+          "objectifs": [
+            "Respecter la cicatrisation"
+          ],
+          "exercices": [
+            "pendule-codman"
+          ],
+          "criteres_passage": "Selon chirurgien"
+        },
+        {
+          "nom": "Mobilité",
+          "duree_indicative": "6 à 12 semaines",
+          "objectifs": [
+            "Amplitude"
+          ],
+          "exercices": [
+            "flexion-baton-allonge",
+            "glissement-mur",
+            "rotation-externe-baton"
+          ],
+          "criteres_passage": "Selon chirurgien"
+        },
+        {
+          "nom": "Renforcement",
+          "duree_indicative": "12 semaines et plus",
+          "objectifs": [
+            "Force"
+          ],
+          "exercices": [
+            "rotation-externe-elastique",
+            "rotation-interne-elastique",
+            "elevation-plan-scapula",
+            "rowing-elastique"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "L'application ne doit proposer que le contenu validé pour la phase indiquée par l'équipe soignante."
+      ],
+      "a_eviter": [
+        "Charger le bras opéré avant autorisation"
+      ],
+      "niveau_preuve": "consensus",
+      "sources": []
+    },
+    {
+      "id": "epicondylalgie-laterale",
+      "nom": "Épicondylalgie latérale (« tennis elbow »)",
+      "alias": [
+        "Tennis elbow",
+        "Épicondylite"
+      ],
+      "zone": "coude",
+      "description": "Tendinopathie des extenseurs du poignet à leur insertion sur le coude (côté extérieur).",
+      "signes_typiques": [
+        "Douleur à l'extérieur du coude en saisissant, portant un sac, serrant la main",
+        "Fréquente entre 35 et 55 ans, pas seulement chez les joueurs de tennis"
+      ],
+      "evolution_habituelle": "Souvent 6 à 12 mois sans traitement ; l'exercice accélère la récupération. Les infiltrations de corticoïdes aggravent le résultat à long terme.",
+      "drapeaux_rouges": [
+        "rf-traumatisme-fracture",
+        "rf-rupture-tendon",
+        "rf-arthrite-septique",
+        "rf-phlebite",
+        "rf-syndrome-loges",
+        "rf-articulation-chaude"
+      ],
+      "auto_gestion_possible": "oui",
+      "orientation_professionnel": null,
+      "phases": [
+        {
+          "nom": "Calmer",
+          "duree_indicative": "0 à 2 semaines",
+          "objectifs": [
+            "Adapter les gestes (prise paume vers le haut)"
+          ],
+          "exercices": [
+            "isometrie-extenseurs-poignet",
+            "etirement-extenseurs-poignet"
+          ],
+          "criteres_passage": null
+        },
+        {
+          "nom": "Renforcer",
+          "duree_indicative": "2 à 12 semaines",
+          "objectifs": [
+            "Charge progressive"
+          ],
+          "exercices": [
+            "extension-poignet-excentrique",
+            "torsion-barre-flexible",
+            "prono-supination",
+            "serrage-balle",
+            "rowing-elastique"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Douleur jusqu'à 4/10 acceptée pendant l'exercice.",
+        "Un bracelet (orthèse) peut aider à court terme.",
+        "Durée minimale : 3 mois."
+      ],
+      "a_eviter": [
+        "Infiltrations de corticoïdes répétées",
+        "Repos complet prolongé"
+      ],
+      "niveau_preuve": "modere",
+      "sources": [
+        "coombes-2015",
+        "cullinane-2014",
+        "tyler-2010"
+      ]
+    },
+    {
+      "id": "epicondylalgie-mediale",
+      "nom": "Épicondylalgie médiale (« golfer's elbow »)",
+      "alias": [
+        "Épitrochléite"
+      ],
+      "zone": "coude",
+      "description": "Tendinopathie des fléchisseurs à l'intérieur du coude.",
+      "signes_typiques": [
+        "Douleur à l'intérieur du coude en serrant, en fléchissant le poignet"
+      ],
+      "evolution_habituelle": "Comparable à l'épicondylalgie latérale.",
+      "drapeaux_rouges": [
+        "rf-traumatisme-fracture",
+        "rf-rupture-tendon",
+        "rf-arthrite-septique",
+        "rf-phlebite",
+        "rf-syndrome-loges",
+        "rf-articulation-chaude"
+      ],
+      "auto_gestion_possible": "oui",
+      "orientation_professionnel": null,
+      "phases": [
+        {
+          "nom": "Programme",
+          "duree_indicative": "12 semaines",
+          "objectifs": [
+            "Charge progressive"
+          ],
+          "exercices": [
+            "flexion-poignet-excentrique",
+            "prono-supination",
+            "serrage-balle"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Fourmillements des 4e et 5e doigts : penser au nerf ulnaire, avis médical."
+      ],
+      "a_eviter": [],
+      "niveau_preuve": "faible",
+      "sources": [
+        "coombes-2015"
+      ]
+    },
+    {
+      "id": "canal-carpien",
+      "nom": "Syndrome du canal carpien",
+      "alias": [],
+      "zone": "poignet",
+      "description": "Compression du nerf médian au poignet.",
+      "signes_typiques": [
+        "Fourmillements du pouce, de l'index et du majeur, souvent la nuit",
+        "Maladresse",
+        "Soulagement en secouant la main"
+      ],
+      "evolution_habituelle": "Formes légères : attelle de nuit + exercices. Formes avec perte de force ou atrophie : chirurgie.",
+      "drapeaux_rouges": [
+        "rf-deficit-neuro-progressif"
+      ],
+      "auto_gestion_possible": "apres-avis",
+      "orientation_professionnel": "Avis médical si faiblesse du pouce ou fourmillements permanents.",
+      "phases": [
+        {
+          "nom": "Programme",
+          "duree_indicative": "6 à 12 semaines",
+          "objectifs": [
+            "Mobiliser tendons et nerf"
+          ],
+          "exercices": [
+            "glissement-tendons-doigts",
+            "glissement-nerf-median"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Attelle de poignet en position neutre la nuit.",
+        "Diagnostic confirmé par électromyogramme si besoin."
+      ],
+      "a_eviter": [
+        "Positions prolongées poignet très fléchi"
+      ],
+      "niveau_preuve": "faible",
+      "sources": [
+        "has-canal-carpien"
+      ]
+    },
+    {
+      "id": "de-quervain",
+      "nom": "Ténosynovite de De Quervain",
+      "alias": [],
+      "zone": "poignet",
+      "description": "Inflammation des tendons du pouce au bord du poignet.",
+      "signes_typiques": [
+        "Douleur au bord du poignet côté pouce",
+        "Fréquente chez les jeunes parents (porter le bébé)"
+      ],
+      "evolution_habituelle": "Attelle + adaptation des gestes ; infiltration efficace si échec.",
+      "drapeaux_rouges": [
+        "rf-traumatisme-fracture",
+        "rf-rupture-tendon",
+        "rf-arthrite-septique",
+        "rf-phlebite",
+        "rf-syndrome-loges",
+        "rf-articulation-chaude"
+      ],
+      "auto_gestion_possible": "apres-avis",
+      "orientation_professionnel": null,
+      "phases": [
+        {
+          "nom": "Repos relatif",
+          "duree_indicative": "0 à 3 semaines",
+          "objectifs": [
+            "Attelle"
+          ],
+          "exercices": [
+            "glissement-tendons-doigts"
+          ],
+          "criteres_passage": null
+        },
+        {
+          "nom": "Reprise",
+          "duree_indicative": "3 à 8 semaines",
+          "objectifs": [
+            "Renforcement doux"
+          ],
+          "exercices": [
+            "deviation-ulnaire-pouce",
+            "serrage-balle"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Porter le bébé avec les avant-bras plutôt qu'avec les pouces écartés."
+      ],
+      "a_eviter": [],
+      "niveau_preuve": "faible",
+      "sources": []
+    },
+    {
+      "id": "tendinopathie-fessiers",
+      "nom": "Tendinopathie des moyen et petit fessiers (douleur du grand trochanter)",
+      "alias": [
+        "Bursite trochantérienne",
+        "Syndrome douloureux du grand trochanter"
+      ],
+      "zone": "hanche",
+      "description": "Douleur sur le côté de la hanche, fréquente chez les femmes après 40 ans.",
+      "signes_typiques": [
+        "Douleur couché sur le côté",
+        "Douleur en montant les escaliers, debout sur une jambe",
+        "Douleur au toucher du côté de la hanche"
+      ],
+      "evolution_habituelle": "L'éducation + exercice fait mieux que l'infiltration à 1 an (essai LEAP, Mellor 2018).",
+      "drapeaux_rouges": [
+        "rf-traumatisme-fracture",
+        "rf-rupture-tendon",
+        "rf-arthrite-septique",
+        "rf-phlebite",
+        "rf-syndrome-loges",
+        "rf-articulation-chaude"
+      ],
+      "auto_gestion_possible": "oui",
+      "orientation_professionnel": null,
+      "phases": [
+        {
+          "nom": "Calmer",
+          "duree_indicative": "0 à 2 semaines",
+          "objectifs": [
+            "Réduire la compression du tendon"
+          ],
+          "exercices": [
+            "isometrie-abduction-hanche",
+            "pont-fessier"
+          ],
+          "criteres_passage": null
+        },
+        {
+          "nom": "Renforcer",
+          "duree_indicative": "2 à 12 semaines",
+          "objectifs": [
+            "Force des fessiers en charge"
+          ],
+          "exercices": [
+            "coquillage",
+            "abduction-hanche-allonge",
+            "assis-debout",
+            "montee-marche",
+            "marche-laterale-elastique",
+            "pont-fessier-unipodal"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Éviter de croiser les jambes et de se tenir « hanché » sur une jambe.",
+        "Couché sur le côté : coussin entre les genoux.",
+        "Pas d'étirement de la face externe de la hanche (comprime le tendon)."
+      ],
+      "a_eviter": [
+        "Étirements de la bandelette ilio-tibiale",
+        "Assis jambes croisées"
+      ],
+      "niveau_preuve": "fort",
+      "sources": [
+        "mellor-2018-leap"
+      ]
+    },
+    {
+      "id": "coxarthrose",
+      "nom": "Arthrose de la hanche (coxarthrose)",
+      "alias": [],
+      "zone": "hanche",
+      "description": "Usure du cartilage de la hanche.",
+      "signes_typiques": [
+        "Douleur de l'aine ou de la cuisse à la marche",
+        "Raideur (mettre ses chaussettes)",
+        "Après 50 ans le plus souvent"
+      ],
+      "evolution_habituelle": "Évolution lente ; l'exercice améliore douleur et fonction. Prothèse si handicap important.",
+      "drapeaux_rouges": [
+        "rf-traumatisme-fracture",
+        "rf-rupture-tendon",
+        "rf-arthrite-septique",
+        "rf-phlebite",
+        "rf-syndrome-loges",
+        "rf-articulation-chaude",
+        "rf-osteonecrose"
+      ],
+      "auto_gestion_possible": "oui",
+      "orientation_professionnel": null,
+      "phases": [
+        {
+          "nom": "Programme",
+          "duree_indicative": "12 semaines puis à vie",
+          "objectifs": [
+            "Force",
+            "Mobilité",
+            "Endurance"
+          ],
+          "exercices": [
+            "velo-leger",
+            "marche-progressive",
+            "pont-fessier",
+            "abduction-hanche-allonge",
+            "assis-debout",
+            "montee-marche",
+            "etirement-flechisseurs-hanche",
+            "equilibre-unipodal"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "L'exercice est le traitement de première intention (HAS fiche APS arthrose).",
+        "Perte de poids si surpoids.",
+        "Une canne du côté opposé soulage."
+      ],
+      "a_eviter": [
+        "Inactivité"
+      ],
+      "niveau_preuve": "fort",
+      "sources": [
+        "has-arthrose-aps-2022",
+        "glad-2017"
+      ]
+    },
+    {
+      "id": "douleur-aine-sportif",
+      "nom": "Douleur d'aine du sportif (pubalgie, adducteurs)",
+      "alias": [
+        "Pubalgie"
+      ],
+      "zone": "aine",
+      "description": "Douleurs liées aux adducteurs, au pubis ou au canal inguinal (classification de Doha).",
+      "signes_typiques": [
+        "Douleur à l'intérieur de l'aine en frappant, en changeant de direction",
+        "Sports : football, hockey, rugby"
+      ],
+      "evolution_habituelle": "Bonne réponse au renforcement progressif des adducteurs ; prévention efficace (Copenhagen).",
+      "drapeaux_rouges": [
+        "rf-traumatisme-fracture",
+        "rf-rupture-tendon",
+        "rf-arthrite-septique",
+        "rf-phlebite",
+        "rf-syndrome-loges",
+        "rf-articulation-chaude",
+        "rf-hernie-inguinale"
+      ],
+      "auto_gestion_possible": "apres-avis",
+      "orientation_professionnel": "Avis médical pour éliminer hernie, fracture de fatigue, pathologie de hanche (conflit).",
+      "phases": [
+        {
+          "nom": "Calmer",
+          "duree_indicative": "0 à 2 semaines",
+          "objectifs": [
+            "Charge isométrique"
+          ],
+          "exercices": [
+            "isometrie-adducteurs-ballon",
+            "pont-fessier",
+            "dead-bug"
+          ],
+          "criteres_passage": null
+        },
+        {
+          "nom": "Renforcer",
+          "duree_indicative": "2 à 8 semaines",
+          "objectifs": [
+            "Force des adducteurs et du tronc"
+          ],
+          "exercices": [
+            "adducteurs-copenhague",
+            "gainage-lateral",
+            "fente-avant",
+            "marche-laterale-elastique"
+          ],
+          "criteres_passage": null
+        },
+        {
+          "nom": "Réathlétisation",
+          "duree_indicative": "6 semaines et plus",
+          "objectifs": [
+            "Gestes du sport"
+          ],
+          "exercices": [
+            "course-reprise",
+            "changements-direction"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Prévention : Copenhagen 2 à 3 fois/semaine en présaison, 1 fois en saison."
+      ],
+      "a_eviter": [],
+      "niveau_preuve": "modere",
+      "sources": [
+        "doha-2015",
+        "haroy-2019"
+      ]
+    },
+    {
+      "id": "conflit-femoro-acetabulaire",
+      "nom": "Conflit fémoro-acétabulaire (douleur de hanche du jeune adulte)",
+      "alias": [],
+      "zone": "hanche",
+      "description": "Contact anormal entre la tête du fémur et le cotyle, douleur à la flexion-rotation.",
+      "signes_typiques": [
+        "Douleur au pli de l'aine en position assise prolongée, en flexion profonde",
+        "15 à 45 ans, sportifs"
+      ],
+      "evolution_habituelle": "Kinésithérapie en première intention ; chirurgie arthroscopique dans certains cas.",
+      "drapeaux_rouges": [
+        "rf-traumatisme-fracture",
+        "rf-rupture-tendon",
+        "rf-arthrite-septique",
+        "rf-phlebite",
+        "rf-syndrome-loges",
+        "rf-articulation-chaude"
+      ],
+      "auto_gestion_possible": "apres-avis",
+      "orientation_professionnel": "Diagnostic médical (radiographie).",
+      "phases": [
+        {
+          "nom": "Programme",
+          "duree_indicative": "12 semaines",
+          "objectifs": [
+            "Contrôle et force de hanche et du tronc"
+          ],
+          "exercices": [
+            "pont-fessier",
+            "coquillage",
+            "abduction-hanche-allonge",
+            "dead-bug",
+            "gainage-lateral",
+            "mini-squat",
+            "equilibre-unipodal"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Éviter les flexions profondes douloureuses (squat très bas) pendant la rééducation."
+      ],
+      "a_eviter": [
+        "Étirements forcés en flexion-rotation interne"
+      ],
+      "niveau_preuve": "modere",
+      "sources": [
+        "warwick-2016-fai"
+      ]
+    },
+    {
+      "id": "prothese-hanche",
+      "nom": "Après prothèse totale de hanche",
+      "alias": [
+        "PTH"
+      ],
+      "zone": "hanche",
+      "description": "Rééducation après remplacement articulaire de hanche.",
+      "signes_typiques": [
+        "Lever le jour même ou le lendemain le plus souvent"
+      ],
+      "evolution_habituelle": "Marche sans aide en 4 à 8 semaines, récupération complète en 3 à 6 mois.",
+      "drapeaux_rouges": [
+        "rf-post-op-infection",
+        "rf-phlebite",
+        "rf-embolie",
+        "rf-luxation-deformation"
+      ],
+      "auto_gestion_possible": "non",
+      "orientation_professionnel": "Protocole de l'équipe chirurgicale.",
+      "phases": [
+        {
+          "nom": "Précoce",
+          "duree_indicative": "0 à 6 semaines",
+          "objectifs": [
+            "Marcher",
+            "Activer les muscles"
+          ],
+          "exercices": [
+            "contraction-quadriceps",
+            "pont-fessier",
+            "assis-debout",
+            "marche-progressive"
+          ],
+          "criteres_passage": "Selon équipe"
+        },
+        {
+          "nom": "Renforcement",
+          "duree_indicative": "6 à 12 semaines",
+          "objectifs": [
+            "Force et équilibre"
+          ],
+          "exercices": [
+            "abduction-hanche-allonge",
+            "montee-marche",
+            "mini-squat",
+            "equilibre-unipodal",
+            "velo-leger"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Précautions anti-luxation selon la voie d'abord (postérieure : éviter flexion > 90°, croiser les jambes, rotation interne).",
+        "Bas de contention et anticoagulant selon prescription."
+      ],
+      "a_eviter": [
+        "Flexion + adduction + rotation interne (voie postérieure)"
+      ],
+      "niveau_preuve": "consensus",
+      "sources": [
+        "has-rehab-pth-ptg-2008"
+      ]
+    },
+    {
+      "id": "syndrome-femoro-patellaire",
+      "nom": "Syndrome douloureux fémoro-patellaire (douleur autour de la rotule)",
+      "alias": [
+        "Syndrome rotulien",
+        "Genou du coureur"
+      ],
+      "zone": "genou",
+      "description": "Douleur à l'avant du genou, très fréquente chez les adolescents et coureurs.",
+      "signes_typiques": [
+        "Douleur à l'avant du genou en descendant les escaliers, accroupi, assis longtemps (signe du cinéma)"
+      ],
+      "evolution_habituelle": "Amélioration avec renforcement hanche + genou ; parfois persistante sur des années si non traitée.",
+      "drapeaux_rouges": [
+        "rf-traumatisme-fracture",
+        "rf-rupture-tendon",
+        "rf-arthrite-septique",
+        "rf-phlebite",
+        "rf-syndrome-loges",
+        "rf-articulation-chaude",
+        "rf-enfant-boiterie"
+      ],
+      "auto_gestion_possible": "oui",
+      "orientation_professionnel": null,
+      "phases": [
+        {
+          "nom": "Calmer",
+          "duree_indicative": "0 à 2 semaines",
+          "objectifs": [
+            "Réduire les activités déclenchantes"
+          ],
+          "exercices": [
+            "chaise-murale",
+            "pont-fessier",
+            "coquillage",
+            "contraction-quadriceps"
+          ],
+          "criteres_passage": null
+        },
+        {
+          "nom": "Renforcer",
+          "duree_indicative": "2 à 12 semaines",
+          "objectifs": [
+            "Hanche et genou combinés"
+          ],
+          "exercices": [
+            "abduction-hanche-allonge",
+            "marche-laterale-elastique",
+            "extension-genou-assis",
+            "mini-squat",
+            "montee-marche",
+            "descente-marche",
+            "fente-avant"
+          ],
+          "criteres_passage": null
+        },
+        {
+          "nom": "Retour au sport",
+          "duree_indicative": "8 semaines et plus",
+          "objectifs": [
+            "Course, sauts"
+          ],
+          "exercices": [
+            "course-reprise",
+            "sauts-progressifs"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Le renforcement combiné hanche + genou est recommandé (consensus 2018).",
+        "Les semelles orthopédiques préfabriquées peuvent soulager à court terme.",
+        "Taping rotulien possible à court terme."
+      ],
+      "a_eviter": [
+        "Arrêter totalement le sport si une adaptation suffit"
+      ],
+      "niveau_preuve": "fort",
+      "sources": [
+        "crossley-2018-sfp",
+        "crossley-2016-sfp"
+      ]
+    },
+    {
+      "id": "tendinopathie-rotulienne",
+      "nom": "Tendinopathie rotulienne (« jumper's knee »)",
+      "alias": [
+        "Jumper's knee",
+        "Tendinite rotulienne"
+      ],
+      "zone": "genou",
+      "description": "Tendinopathie du tendon sous la rotule chez les sportifs de saut.",
+      "signes_typiques": [
+        "Douleur localisée juste sous la rotule",
+        "Douleur au début de l'effort, qui peut s'estomper à chaud puis revenir"
+      ],
+      "evolution_habituelle": "Guérison lente (3 à 6 mois ou plus).",
+      "drapeaux_rouges": [
+        "rf-traumatisme-fracture",
+        "rf-rupture-tendon",
+        "rf-arthrite-septique",
+        "rf-phlebite",
+        "rf-syndrome-loges",
+        "rf-articulation-chaude"
+      ],
+      "auto_gestion_possible": "oui",
+      "orientation_professionnel": null,
+      "phases": [
+        {
+          "nom": "Isométrie",
+          "duree_indicative": "0 à 4 semaines",
+          "objectifs": [
+            "Soulager, maintenir la charge"
+          ],
+          "exercices": [
+            "leg-extension-isometrie",
+            "chaise-murale",
+            "squat-espagnol"
+          ],
+          "criteres_passage": "Douleur ≤ 3/10 au squat unipodal"
+        },
+        {
+          "nom": "Renforcement isotonique",
+          "duree_indicative": "4 à 12 semaines",
+          "objectifs": [
+            "Force lourde et lente"
+          ],
+          "exercices": [
+            "presse-heavy-slow",
+            "squat-decline",
+            "fente-bulgare",
+            "extension-genou-assis"
+          ],
+          "criteres_passage": null
+        },
+        {
+          "nom": "Stockage d'énergie",
+          "duree_indicative": "8 semaines et plus",
+          "objectifs": [
+            "Sauts progressifs"
+          ],
+          "exercices": [
+            "sauts-pogo",
+            "sauts-progressifs"
+          ],
+          "criteres_passage": null
+        },
+        {
+          "nom": "Retour au sport",
+          "duree_indicative": "12 semaines et plus",
+          "objectifs": [
+            "Sport spécifique"
+          ],
+          "exercices": [
+            "changements-direction"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Suivre la douleur du lendemain (test du squat unipodal chaque matin).",
+        "Le HSR (lourd et lent) a de meilleurs résultats à 6 mois que l'excentrique seul (Kongsgaard 2009)."
+      ],
+      "a_eviter": [
+        "Repos complet",
+        "Infiltrations de corticoïdes"
+      ],
+      "niveau_preuve": "modere",
+      "sources": [
+        "malliaras-2015",
+        "kongsgaard-2009",
+        "rio-2015"
+      ]
+    },
+    {
+      "id": "gonarthrose",
+      "nom": "Arthrose du genou (gonarthrose)",
+      "alias": [],
+      "zone": "genou",
+      "description": "Usure du cartilage du genou.",
+      "signes_typiques": [
+        "Douleur à la marche, aux escaliers",
+        "Raideur matinale courte (moins de 30 min)",
+        "Après 50 ans le plus souvent"
+      ],
+      "evolution_habituelle": "L'exercice réduit la douleur autant que les anti-inflammatoires, sans effets secondaires (Cochrane).",
+      "drapeaux_rouges": [
+        "rf-traumatisme-fracture",
+        "rf-rupture-tendon",
+        "rf-arthrite-septique",
+        "rf-phlebite",
+        "rf-syndrome-loges",
+        "rf-articulation-chaude"
+      ],
+      "auto_gestion_possible": "oui",
+      "orientation_professionnel": null,
+      "phases": [
+        {
+          "nom": "Programme",
+          "duree_indicative": "12 semaines puis à vie",
+          "objectifs": [
+            "Force du quadriceps",
+            "Endurance",
+            "Équilibre"
+          ],
+          "exercices": [
+            "contraction-quadriceps",
+            "elevation-jambe-tendue",
+            "extension-genou-assis",
+            "assis-debout",
+            "mini-squat",
+            "montee-marche",
+            "velo-leger",
+            "marche-progressive",
+            "equilibre-unipodal"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Toute activité est bénéfique ; douleur jusqu'à 5/10 acceptable si elle revient au niveau habituel en 24 h.",
+        "Perdre 5 à 10 % du poids réduit nettement la douleur en cas de surpoids.",
+        "Le programme GLA:D (éducation + exercice) réduit la douleur d'environ un quart."
+      ],
+      "a_eviter": [
+        "Arthroscopie de « nettoyage » (non recommandée)",
+        "Inactivité"
+      ],
+      "niveau_preuve": "fort",
+      "sources": [
+        "has-arthrose-aps-2022",
+        "cochrane-gonarthrose-2015",
+        "glad-2017"
+      ]
+    },
+    {
+      "id": "rupture-lca",
+      "nom": "Rupture du ligament croisé antérieur (avec ou sans chirurgie)",
+      "alias": [
+        "LCA",
+        "Ligamentoplastie"
+      ],
+      "zone": "genou",
+      "description": "Rupture du LCA, souvent lors d'un pivot ou d'une réception de saut.",
+      "signes_typiques": [
+        "Craquement, gonflement rapide, genou qui « lâche »"
+      ],
+      "evolution_habituelle": "Retour au sport pivot rarement avant 9 mois ; le risque de récidive baisse de 51 % par mois de délai jusqu'à 9 mois (Grindem 2016).",
+      "drapeaux_rouges": [
+        "rf-traumatisme-fracture",
+        "rf-genou-bloque",
+        "rf-phlebite",
+        "rf-post-op-infection"
+      ],
+      "auto_gestion_possible": "non",
+      "orientation_professionnel": "Rééducation encadrée obligatoire.",
+      "phases": [
+        {
+          "nom": "Phase 1 : récupération précoce",
+          "duree_indicative": "0 à 2 semaines (après chirurgie)",
+          "objectifs": [
+            "Extension complète",
+            "Contrôler le gonflement",
+            "Activer le quadriceps"
+          ],
+          "exercices": [
+            "extension-genou-passive",
+            "contraction-quadriceps",
+            "elevation-jambe-tendue",
+            "glissement-talon"
+          ],
+          "criteres_passage": "Extension complète, quadriceps actif sans déficit, marche sans boiterie"
+        },
+        {
+          "nom": "Phase 2 : renforcement",
+          "duree_indicative": "2 à 12 semaines",
+          "objectifs": [
+            "Force",
+            "Proprioception"
+          ],
+          "exercices": [
+            "mini-squat",
+            "extension-terminale-elastique",
+            "pont-fessier",
+            "montee-marche",
+            "equilibre-unipodal",
+            "velo-leger",
+            "extension-genou-assis"
+          ],
+          "criteres_passage": "Force du quadriceps ≥ 70 % du côté sain, pas d'épanchement"
+        },
+        {
+          "nom": "Phase 3 : course et pliométrie",
+          "duree_indicative": "3 à 6 mois",
+          "objectifs": [
+            "Course",
+            "Sauts"
+          ],
+          "exercices": [
+            "squat",
+            "fente-avant",
+            "descente-marche",
+            "equilibre-surface-instable",
+            "star-excursion",
+            "course-reprise",
+            "sauts-progressifs"
+          ],
+          "criteres_passage": "Force ≥ 80 %, sauts symétriques"
+        },
+        {
+          "nom": "Phase 4 : retour au sport",
+          "duree_indicative": "9 mois minimum pour les sports pivots",
+          "objectifs": [
+            "Sport spécifique, prévention"
+          ],
+          "exercices": [
+            "changements-direction",
+            "fente-bulgare",
+            "nordic-ischio"
+          ],
+          "criteres_passage": "Force du quadriceps et ischio-jambiers ≥ 90 % (souvent visé 100 %), hop tests ≥ 90 %, confiance psychologique (ACL-RSI), au moins 9 mois"
+        }
+      ],
+      "conseils": [
+        "Le contenu de chaque phase doit suivre le protocole du chirurgien et du kiné.",
+        "Certaines personnes peu sportives vivent bien sans chirurgie après une rééducation bien menée (KANON).",
+        "Les critères de reprise sont multiples (force, sauts, psychologie, temps) ; aucun test seul ne suffit."
+      ],
+      "a_eviter": [
+        "Reprise des sports pivots avant 9 mois",
+        "Reprise basée seulement sur le temps"
+      ],
+      "niveau_preuve": "fort",
+      "sources": [
+        "has-lca-2008",
+        "kotsifaki-2023-lca",
+        "grindem-2016",
+        "ardern-2016"
+      ]
+    },
+    {
+      "id": "lesion-meniscale",
+      "nom": "Lésion méniscale (dégénérative ou traumatique)",
+      "alias": [],
+      "zone": "genou",
+      "description": "Lésion du ménisque. Les lésions dégénératives (après 40 ans) se traitent d'abord par la rééducation.",
+      "signes_typiques": [
+        "Douleur sur l'interligne du genou",
+        "Gêne accroupi",
+        "Parfois blocage (urgence relative si genou bloqué)"
+      ],
+      "evolution_habituelle": "Pour les lésions dégénératives, l'exercice fait aussi bien que l'arthroscopie (Kise 2016).",
+      "drapeaux_rouges": [
+        "rf-traumatisme-fracture",
+        "rf-rupture-tendon",
+        "rf-arthrite-septique",
+        "rf-phlebite",
+        "rf-syndrome-loges",
+        "rf-articulation-chaude",
+        "rf-genou-bloque"
+      ],
+      "auto_gestion_possible": "apres-avis",
+      "orientation_professionnel": "Avis médical pour les lésions traumatiques du sujet jeune.",
+      "phases": [
+        {
+          "nom": "Programme",
+          "duree_indicative": "12 semaines",
+          "objectifs": [
+            "Force et contrôle"
+          ],
+          "exercices": [
+            "contraction-quadriceps",
+            "extension-genou-assis",
+            "mini-squat",
+            "pont-fessier",
+            "montee-marche",
+            "velo-leger",
+            "equilibre-unipodal"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Un genou bloqué (impossible de tendre) nécessite un avis rapide."
+      ],
+      "a_eviter": [
+        "Accroupissements profonds en charge au début"
+      ],
+      "niveau_preuve": "fort",
+      "sources": [
+        "kise-2016"
+      ]
+    },
+    {
+      "id": "syndrome-bandelette",
+      "nom": "Syndrome de la bandelette ilio-tibiale (« genou du coureur »)",
+      "alias": [
+        "Syndrome de l'essuie-glace"
+      ],
+      "zone": "genou",
+      "description": "Douleur sur le côté extérieur du genou chez le coureur ou le cycliste.",
+      "signes_typiques": [
+        "Douleur extérieur du genou apparaissant toujours après la même distance",
+        "Aggravée en descente"
+      ],
+      "evolution_habituelle": "Bonne réponse à la réduction de charge et au renforcement de hanche.",
+      "drapeaux_rouges": [
+        "rf-traumatisme-fracture",
+        "rf-rupture-tendon",
+        "rf-arthrite-septique",
+        "rf-phlebite",
+        "rf-syndrome-loges",
+        "rf-articulation-chaude"
+      ],
+      "auto_gestion_possible": "oui",
+      "orientation_professionnel": null,
+      "phases": [
+        {
+          "nom": "Réduire la charge",
+          "duree_indicative": "0 à 2 semaines",
+          "objectifs": [
+            "Diminuer distance et descentes"
+          ],
+          "exercices": [
+            "coquillage",
+            "pont-fessier",
+            "rouleau-bandelette"
+          ],
+          "criteres_passage": null
+        },
+        {
+          "nom": "Renforcer et reprendre",
+          "duree_indicative": "2 à 8 semaines",
+          "objectifs": [
+            "Force de hanche, reprise progressive"
+          ],
+          "exercices": [
+            "abduction-hanche-allonge",
+            "marche-laterale-elastique",
+            "pont-fessier-unipodal",
+            "descente-marche",
+            "course-reprise"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Augmenter la cadence de course de 5 à 10 % peut réduire la charge."
+      ],
+      "a_eviter": [],
+      "niveau_preuve": "faible",
+      "sources": []
+    },
+    {
+      "id": "prothese-genou",
+      "nom": "Après prothèse totale de genou",
+      "alias": [
+        "PTG"
+      ],
+      "zone": "genou",
+      "description": "Rééducation après remplacement articulaire du genou.",
+      "signes_typiques": [
+        "Gonflement et raideur importants les premières semaines"
+      ],
+      "evolution_habituelle": "Récupération 6 à 12 mois. Objectif flexion ≥ 110°, extension complète.",
+      "drapeaux_rouges": [
+        "rf-post-op-infection",
+        "rf-phlebite",
+        "rf-embolie"
+      ],
+      "auto_gestion_possible": "non",
+      "orientation_professionnel": "Protocole de l'équipe chirurgicale.",
+      "phases": [
+        {
+          "nom": "Précoce",
+          "duree_indicative": "0 à 6 semaines",
+          "objectifs": [
+            "Extension complète",
+            "Flexion progressive",
+            "Marche"
+          ],
+          "exercices": [
+            "extension-genou-passive",
+            "contraction-quadriceps",
+            "elevation-jambe-tendue",
+            "glissement-talon",
+            "assis-debout",
+            "marche-progressive"
+          ],
+          "criteres_passage": "Flexion ≥ 90°"
+        },
+        {
+          "nom": "Renforcement",
+          "duree_indicative": "6 à 12 semaines",
+          "objectifs": [
+            "Force, escaliers"
+          ],
+          "exercices": [
+            "velo-leger",
+            "mini-squat",
+            "montee-marche",
+            "extension-genou-assis",
+            "equilibre-unipodal"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Glaçage et surélévation contre le gonflement.",
+        "L'extension complète précoce est prioritaire."
+      ],
+      "a_eviter": [
+        "Coussin sous le genou au repos"
+      ],
+      "niveau_preuve": "consensus",
+      "sources": [
+        "has-rehab-pth-ptg-2008"
+      ]
+    },
+    {
+      "id": "osgood-schlatter",
+      "nom": "Maladie d'Osgood-Schlatter (adolescent)",
+      "alias": [],
+      "zone": "genou",
+      "description": "Irritation de l'insertion du tendon rotulien sur le tibia en croissance.",
+      "signes_typiques": [
+        "Bosse douloureuse sous le genou chez l'enfant de 10 à 15 ans sportif"
+      ],
+      "evolution_habituelle": "Disparaît en fin de croissance ; gestion de la charge.",
+      "drapeaux_rouges": [
+        "rf-enfant-boiterie",
+        "rf-traumatisme-fracture"
+      ],
+      "auto_gestion_possible": "apres-avis",
+      "orientation_professionnel": "Avis médical chez l'enfant.",
+      "phases": [
+        {
+          "nom": "Gestion de charge",
+          "duree_indicative": "Selon douleur",
+          "objectifs": [
+            "Adapter le sport, garder une activité"
+          ],
+          "exercices": [
+            "chaise-murale",
+            "pont-fessier",
+            "etirement-quadriceps",
+            "coquillage"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Enfant : diagnostic médical d'abord.",
+        "Douleur de genou chez un enfant ou adolescent : penser à la hanche (épiphysiolyse)."
+      ],
+      "a_eviter": [],
+      "niveau_preuve": "faible",
+      "sources": []
+    },
+    {
+      "id": "entorse-cheville",
+      "nom": "Entorse latérale de cheville",
+      "alias": [],
+      "zone": "cheville",
+      "description": "Étirement ou rupture des ligaments externes de la cheville.",
+      "signes_typiques": [
+        "Torsion du pied vers l'intérieur",
+        "Gonflement et hématome sur le côté extérieur"
+      ],
+      "evolution_habituelle": "Reprise des activités en 1 à 6 semaines selon gravité ; jusqu'à 40 % de douleurs ou instabilité résiduelles sans rééducation.",
+      "drapeaux_rouges": [
+        "rf-traumatisme-fracture",
+        "rf-rupture-tendon",
+        "rf-syndrome-loges"
+      ],
+      "auto_gestion_possible": "oui",
+      "orientation_professionnel": null,
+      "phases": [
+        {
+          "nom": "Protection (PEACE)",
+          "duree_indicative": "0 à 3 jours",
+          "objectifs": [
+            "Protéger, surélever, comprimer"
+          ],
+          "exercices": [
+            "alphabet-cheville",
+            "contraction-quadriceps"
+          ],
+          "criteres_passage": "Appui possible"
+        },
+        {
+          "nom": "Mobilité et charge (LOVE)",
+          "duree_indicative": "3 jours à 3 semaines",
+          "objectifs": [
+            "Marche, mobilité, force"
+          ],
+          "exercices": [
+            "flexion-dorsale-genou-mur",
+            "eversion-elastique",
+            "inversion-elastique",
+            "flexion-plantaire-elastique",
+            "montee-pointes-bipodal",
+            "equilibre-unipodal"
+          ],
+          "criteres_passage": "Marche normale"
+        },
+        {
+          "nom": "Proprioception et retour au sport",
+          "duree_indicative": "3 à 12 semaines",
+          "objectifs": [
+            "Prévenir la récidive"
+          ],
+          "exercices": [
+            "equilibre-yeux-fermes",
+            "equilibre-surface-instable",
+            "star-excursion",
+            "montee-pointes-unipodal",
+            "sauts-pogo",
+            "sauts-progressifs",
+            "course-reprise",
+            "changements-direction"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Règles d'Ottawa : radio si impossible de faire 4 pas ou douleur osseuse sur les malléoles ou la base du 5e métatarsien.",
+        "Le travail proprioceptif réduit le risque de récidive d'environ 35 % ; continuer 3 mois.",
+        "Strapping ou chevillère conseillés au retour au sport pendant 6 à 12 mois.",
+        "L'immobilisation stricte est réservée aux entorses graves et de courte durée."
+      ],
+      "a_eviter": [
+        "Immobilisation prolongée",
+        "Reprise du sport sans travail d'équilibre"
+      ],
+      "niveau_preuve": "fort",
+      "sources": [
+        "vuurberg-2018",
+        "jospt-ankle-2021",
+        "peace-love-2020",
+        "ottawa-cheville"
+      ]
+    },
+    {
+      "id": "instabilite-chronique-cheville",
+      "nom": "Instabilité chronique de cheville",
+      "alias": [],
+      "zone": "cheville",
+      "description": "Entorses à répétition ou sensation de cheville qui lâche plus d'un an après une entorse.",
+      "signes_typiques": [
+        "Entorses répétées",
+        "Appréhension sur terrain irrégulier"
+      ],
+      "evolution_habituelle": "La rééducation améliore la stabilité ; chirurgie si échec.",
+      "drapeaux_rouges": [
+        "rf-traumatisme-fracture"
+      ],
+      "auto_gestion_possible": "apres-avis",
+      "orientation_professionnel": null,
+      "phases": [
+        {
+          "nom": "Programme",
+          "duree_indicative": "6 à 12 semaines",
+          "objectifs": [
+            "Force et proprioception"
+          ],
+          "exercices": [
+            "eversion-elastique",
+            "montee-pointes-unipodal",
+            "equilibre-yeux-fermes",
+            "equilibre-surface-instable",
+            "star-excursion",
+            "sauts-pogo",
+            "sauts-progressifs"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [],
+      "a_eviter": [],
+      "niveau_preuve": "modere",
+      "sources": [
+        "jospt-ankle-2021"
+      ]
+    },
+    {
+      "id": "tendinopathie-achille",
+      "nom": "Tendinopathie d'Achille (corps du tendon)",
+      "alias": [
+        "Tendinite d'Achille"
+      ],
+      "zone": "cheville",
+      "description": "Douleur et épaississement du tendon d'Achille 2 à 6 cm au-dessus du talon.",
+      "signes_typiques": [
+        "Raideur matinale du tendon",
+        "Douleur au début de la course",
+        "Fréquent chez les coureurs de plus de 35 ans"
+      ],
+      "evolution_habituelle": "Amélioration en 3 à 6 mois avec un programme de charge ; 1 an parfois.",
+      "drapeaux_rouges": [
+        "rf-rupture-tendon",
+        "rf-phlebite",
+        "rf-rhumatisme-inflammatoire"
+      ],
+      "auto_gestion_possible": "oui",
+      "orientation_professionnel": null,
+      "phases": [
+        {
+          "nom": "Isométrie et réduction de charge",
+          "duree_indicative": "0 à 2 semaines",
+          "objectifs": [
+            "Soulager"
+          ],
+          "exercices": [
+            "montee-pointes-bipodal",
+            "flexion-plantaire-elastique"
+          ],
+          "criteres_passage": null
+        },
+        {
+          "nom": "Renforcement",
+          "duree_indicative": "2 à 12 semaines",
+          "objectifs": [
+            "Charge lourde progressive"
+          ],
+          "exercices": [
+            "montee-pointes-unipodal",
+            "montee-pointes-genou-flechi",
+            "excentrique-achille-marche"
+          ],
+          "criteres_passage": "25 montées unipodales peu douloureuses"
+        },
+        {
+          "nom": "Stockage d'énergie et retour à la course",
+          "duree_indicative": "6 à 12 semaines et plus",
+          "objectifs": [
+            "Pliométrie, course"
+          ],
+          "exercices": [
+            "sauts-pogo",
+            "course-reprise",
+            "sauts-progressifs"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Modèle de suivi de la douleur (Silbernagel) : douleur ≤ 5/10 pendant, revenue le lendemain matin.",
+        "Alfredson, HSR et Silbernagel donnent des résultats comparables : choisir celui qui sera suivi.",
+        "Tendinopathie d'insertion (au talon) : exercices sur sol plat, sans descendre le talon sous l'horizontale.",
+        "Certains antibiotiques (fluoroquinolones) fragilisent le tendon : en parler au médecin."
+      ],
+      "a_eviter": [
+        "Étirements intensifs du mollet en phase douloureuse (insertion)",
+        "Infiltrations de corticoïdes"
+      ],
+      "niveau_preuve": "fort",
+      "sources": [
+        "silbernagel-2007",
+        "alfredson-1998",
+        "beyer-2015",
+        "jospt-achilles-2018"
+      ]
+    },
+    {
+      "id": "fasciopathie-plantaire",
+      "nom": "Fasciopathie plantaire (douleur sous le talon)",
+      "alias": [
+        "Aponévrosite plantaire",
+        "Épine calcanéenne"
+      ],
+      "zone": "pied",
+      "description": "Douleur sous le talon, très fréquente entre 40 et 60 ans et chez les coureurs.",
+      "signes_typiques": [
+        "Douleur vive aux premiers pas du matin ou après être resté assis",
+        "Douleur sous l'avant du talon"
+      ],
+      "evolution_habituelle": "80 à 90 % d'amélioration en 12 mois avec traitement conservateur.",
+      "drapeaux_rouges": [
+        "rf-traumatisme-fracture",
+        "rf-rhumatisme-inflammatoire"
+      ],
+      "auto_gestion_possible": "oui",
+      "orientation_professionnel": null,
+      "phases": [
+        {
+          "nom": "Programme",
+          "duree_indicative": "12 semaines",
+          "objectifs": [
+            "Soulager",
+            "Renforcer"
+          ],
+          "exercices": [
+            "etirement-fascia-plantaire",
+            "etirement-mollet-gastrocnemien",
+            "etirement-soleaire",
+            "roulement-balle-plante",
+            "montee-pointes-serviette",
+            "short-foot"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Chaussures amortissantes, éviter de marcher pieds nus sur sol dur au début.",
+        "Orthèses ou talonnettes possibles à court terme.",
+        "Ondes de choc si échec après 3 mois.",
+        "Perte de poids si surpoids."
+      ],
+      "a_eviter": [
+        "Infiltrations répétées (risque de rupture du fascia)"
+      ],
+      "niveau_preuve": "modere",
+      "sources": [
+        "jospt-heel-2023",
+        "rathleff-2015",
+        "digiovanni-2006"
+      ]
+    },
+    {
+      "id": "periostite-tibiale",
+      "nom": "Syndrome de stress tibial médial (« périostite »)",
+      "alias": [
+        "MTSS",
+        "Shin splints"
+      ],
+      "zone": "jambe",
+      "description": "Douleur le long du bord interne du tibia chez le coureur.",
+      "signes_typiques": [
+        "Douleur diffuse sur plusieurs cm du bord interne du tibia, à l'effort"
+      ],
+      "evolution_habituelle": "Réduction de charge 2 à 6 semaines puis reprise progressive.",
+      "drapeaux_rouges": [
+        "rf-fracture-fatigue",
+        "rf-syndrome-loges"
+      ],
+      "auto_gestion_possible": "apres-avis",
+      "orientation_professionnel": null,
+      "phases": [
+        {
+          "nom": "Réduire la charge",
+          "duree_indicative": "2 à 6 semaines",
+          "objectifs": [
+            "Activités sans impact"
+          ],
+          "exercices": [
+            "velo-leger",
+            "montee-pointes-bipodal",
+            "montee-pointes-genou-flechi",
+            "short-foot"
+          ],
+          "criteres_passage": null
+        },
+        {
+          "nom": "Reprise",
+          "duree_indicative": "6 semaines et plus",
+          "objectifs": [
+            "Course progressive"
+          ],
+          "exercices": [
+            "montee-pointes-unipodal",
+            "sauts-pogo",
+            "course-reprise"
+          ],
+          "criteres_passage": "Pas de douleur osseuse ponctuelle au saut"
+        }
+      ],
+      "conseils": [
+        "Douleur localisée sur un point précis de l'os et au saut : penser fracture de fatigue (avis médical, imagerie)."
+      ],
+      "a_eviter": [],
+      "niveau_preuve": "faible",
+      "sources": []
+    },
+    {
+      "id": "lesion-mollet",
+      "nom": "Lésion musculaire du mollet (« coup de fouet »)",
+      "alias": [
+        "Tennis leg"
+      ],
+      "zone": "mollet",
+      "description": "Déchirure de fibres musculaires du mollet, souvent le jumeau interne.",
+      "signes_typiques": [
+        "Douleur brutale à l'arrière de la jambe lors d'une accélération",
+        "Hématome"
+      ],
+      "evolution_habituelle": "Retour au sport en 2 à 8 semaines selon gravité.",
+      "drapeaux_rouges": [
+        "rf-rupture-tendon",
+        "rf-phlebite"
+      ],
+      "auto_gestion_possible": "apres-avis",
+      "orientation_professionnel": null,
+      "phases": [
+        {
+          "nom": "Protection",
+          "duree_indicative": "0 à 5 jours",
+          "objectifs": [
+            "PEACE"
+          ],
+          "exercices": [
+            "flexion-plantaire-elastique"
+          ],
+          "criteres_passage": "Marche sans boiterie"
+        },
+        {
+          "nom": "Renforcement",
+          "duree_indicative": "1 à 4 semaines",
+          "objectifs": [
+            "Charge progressive"
+          ],
+          "exercices": [
+            "montee-pointes-bipodal",
+            "montee-pointes-unipodal",
+            "montee-pointes-genou-flechi",
+            "etirement-soleaire"
+          ],
+          "criteres_passage": "Montée unipodale complète sans douleur"
+        },
+        {
+          "nom": "Retour au sport",
+          "duree_indicative": "3 à 8 semaines",
+          "objectifs": [
+            "Course, sauts"
+          ],
+          "exercices": [
+            "sauts-pogo",
+            "course-reprise",
+            "sauts-progressifs"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Différencier d'une phlébite (douleur sans traumatisme, mollet chaud et gonflé) et d'une rupture du tendon d'Achille (test de Thompson)."
+      ],
+      "a_eviter": [
+        "Massage profond et chaleur les premiers jours"
+      ],
+      "niveau_preuve": "faible",
+      "sources": [
+        "peace-love-2020"
+      ]
+    },
+    {
+      "id": "lesion-ischio-jambiers",
+      "nom": "Lésion des ischio-jambiers (claquage)",
+      "alias": [
+        "Claquage",
+        "Déchirure"
+      ],
+      "zone": "ischio-jambiers",
+      "description": "Déchirure musculaire à l'arrière de la cuisse, fréquente en sprint.",
+      "signes_typiques": [
+        "Douleur brutale à l'arrière de la cuisse en sprint ou en grand écart",
+        "Parfois hématome"
+      ],
+      "evolution_habituelle": "Retour au sport de 2 à 12 semaines selon la gravité ; récidive fréquente (12 à 30 %).",
+      "drapeaux_rouges": [
+        "rf-rupture-tendon",
+        "rf-phlebite"
+      ],
+      "auto_gestion_possible": "apres-avis",
+      "orientation_professionnel": "Avis médical si douleur près de la fesse avec gros hématome (arrachement du tendon : chirurgie parfois urgente).",
+      "phases": [
+        {
+          "nom": "Protection",
+          "duree_indicative": "0 à 5 jours",
+          "objectifs": [
+            "Charge sans douleur"
+          ],
+          "exercices": [
+            "isometrie-ischio",
+            "marche-progressive",
+            "pont-fessier"
+          ],
+          "criteres_passage": "Marche normale, lever de jambe tendue peu douloureux"
+        },
+        {
+          "nom": "Renforcement",
+          "duree_indicative": "1 à 4 semaines",
+          "objectifs": [
+            "Force excentrique en allongement"
+          ],
+          "exercices": [
+            "extender-askling",
+            "pont-ischio-talon",
+            "glissement-ischio",
+            "souleve-de-terre-roumain"
+          ],
+          "criteres_passage": "Force ≥ 80 %"
+        },
+        {
+          "nom": "Réathlétisation",
+          "duree_indicative": "2 à 8 semaines",
+          "objectifs": [
+            "Course jusqu'au sprint"
+          ],
+          "exercices": [
+            "course-reprise",
+            "nordic-ischio",
+            "sauts-progressifs",
+            "changements-direction"
+          ],
+          "criteres_passage": "Sprint à vitesse maximale sans appréhension, force ≥ 90 %"
+        }
+      ],
+      "conseils": [
+        "Le protocole L d'Askling (exercices en allongement) réduit le délai de retour par rapport au protocole classique.",
+        "Prévention : Nordic hamstring en programme régulier."
+      ],
+      "a_eviter": [
+        "Étirements forcés et massages profonds les premiers jours"
+      ],
+      "niveau_preuve": "modere",
+      "sources": [
+        "askling-2013",
+        "van-der-horst-2015",
+        "vandyk-2019"
+      ]
+    },
+    {
+      "id": "courbatures",
+      "nom": "Courbatures (douleurs musculaires d'apparition retardée)",
+      "alias": [
+        "DOMS"
+      ],
+      "zone": "general",
+      "description": "Douleurs musculaires 24 à 72 h après un effort inhabituel, surtout excentrique.",
+      "signes_typiques": [
+        "Muscles raides et sensibles au toucher, pic à 24-48 h"
+      ],
+      "evolution_habituelle": "Disparaissent en 3 à 7 jours.",
+      "drapeaux_rouges": [
+        "rf-rhabdomyolyse"
+      ],
+      "auto_gestion_possible": "oui",
+      "orientation_professionnel": null,
+      "phases": [
+        {
+          "nom": "Récupération",
+          "duree_indicative": "2 à 5 jours",
+          "objectifs": [
+            "Récupération active"
+          ],
+          "exercices": [
+            "marche-progressive",
+            "velo-leger",
+            "rouleau-quadriceps",
+            "rouleau-mollet",
+            "rouleau-ischio"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Le massage est la méthode la mieux démontrée contre les courbatures (Dupuy 2018) ; les étirements n'ont pas d'effet notable (Cochrane).",
+        "Prévention : augmenter progressivement les nouveaux exercices (effet de répétition)."
+      ],
+      "a_eviter": [],
+      "niveau_preuve": "modere",
+      "sources": [
+        "dupuy-2018",
+        "herbert-2011-cochrane"
+      ]
+    },
+    {
+      "id": "prevention-chutes-senior",
+      "nom": "Prévention des chutes (personnes âgées)",
+      "alias": [],
+      "zone": "general",
+      "description": "Programmes d'équilibre et de force pour réduire les chutes.",
+      "signes_typiques": [
+        "Peur de tomber",
+        "Chute dans l'année",
+        "Lenteur au lever"
+      ],
+      "evolution_habituelle": "L'exercice réduit les chutes d'environ 23 % (Cochrane 2019).",
+      "drapeaux_rouges": [
+        "rf-chute-malaise"
+      ],
+      "auto_gestion_possible": "apres-avis",
+      "orientation_professionnel": "Bilan médical recommandé en cas de chutes répétées.",
+      "phases": [
+        {
+          "nom": "Programme",
+          "duree_indicative": "Au moins 3 heures/semaine cumulées, durablement",
+          "objectifs": [
+            "Équilibre",
+            "Force des jambes"
+          ],
+          "exercices": [
+            "assis-debout",
+            "equilibre-unipodal",
+            "montee-marche",
+            "mini-squat",
+            "montee-pointes-bipodal",
+            "marche-progressive"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Toujours près d'un appui stable.",
+        "Programmes reconnus : Otago, tai-chi.",
+        "Bilan médical si chutes répétées (médicaments, vue, tension)."
+      ],
+      "a_eviter": [],
+      "niveau_preuve": "fort",
+      "sources": [
+        "sherrington-2019",
+        "oms-activite-2020"
+      ]
+    },
+    {
+      "id": "osteoporose",
+      "nom": "Ostéoporose (précautions d'exercice)",
+      "alias": [],
+      "zone": "general",
+      "description": "Fragilité osseuse ; l'exercice en charge et le renforcement sont recommandés, avec précautions.",
+      "signes_typiques": [
+        "Souvent silencieuse jusqu'à la fracture"
+      ],
+      "evolution_habituelle": "Le renforcement et l'équilibre réduisent les chutes et peuvent ralentir la perte osseuse.",
+      "drapeaux_rouges": [
+        "rf-osteoporose-fracture"
+      ],
+      "auto_gestion_possible": "apres-avis",
+      "orientation_professionnel": "Programme validé par un professionnel.",
+      "phases": [
+        {
+          "nom": "Programme",
+          "duree_indicative": "2 à 3 fois/semaine",
+          "objectifs": [
+            "Force",
+            "Équilibre",
+            "Posture"
+          ],
+          "exercices": [
+            "assis-debout",
+            "pont-fessier",
+            "rowing-elastique",
+            "retraction-scapulaire",
+            "equilibre-unipodal",
+            "montee-marche",
+            "marche-progressive"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Éviter les flexions du tronc chargées et répétées (abdominaux crunch, toucher les orteils) et les torsions forcées."
+      ],
+      "a_eviter": [
+        "Flexion du tronc chargée",
+        "Rouleau sur le dos",
+        "Torsions forcées"
+      ],
+      "niveau_preuve": "modere",
+      "sources": [
+        "giangregorio-2014"
+      ]
+    },
+    {
+      "id": "grossesse-post-partum",
+      "nom": "Grossesse et post-partum (précautions)",
+      "alias": [],
+      "zone": "general",
+      "description": "L'activité physique est recommandée pendant la grossesse sans complication ; la reprise post-partum se fait après bilan.",
+      "signes_typiques": [],
+      "evolution_habituelle": "",
+      "drapeaux_rouges": [
+        "rf-grossesse"
+      ],
+      "auto_gestion_possible": "apres-avis",
+      "orientation_professionnel": "Avis de la sage-femme ou du médecin.",
+      "phases": [
+        {
+          "nom": "Grossesse sans complication",
+          "duree_indicative": "150 min/semaine d'activité modérée",
+          "objectifs": [
+            "Rester actif"
+          ],
+          "exercices": [
+            "marche-progressive",
+            "velo-leger",
+            "respiration-diaphragmatique",
+            "pont-fessier",
+            "chat-vache"
+          ],
+          "criteres_passage": null
+        },
+        {
+          "nom": "Post-partum",
+          "duree_indicative": "Après la visite post-natale",
+          "objectifs": [
+            "Rééducation périnéale puis abdominale"
+          ],
+          "exercices": [
+            "respiration-diaphragmatique",
+            "bascule-bassin",
+            "dead-bug"
+          ],
+          "criteres_passage": null
+        }
+      ],
+      "conseils": [
+        "Rééducation du périnée avant la reprise des sports à impact (sage-femme ou kiné).",
+        "Diastasis : exercices adaptés avec un professionnel."
+      ],
+      "a_eviter": [
+        "Sports de contact ou à risque de chute",
+        "Course avant rééducation périnéale"
+      ],
+      "niveau_preuve": "fort",
+      "sources": [
+        "oms-activite-2020",
+        "acog-2020"
+      ]
+    }
+  ]
+}

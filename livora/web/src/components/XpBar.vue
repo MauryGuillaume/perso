@@ -24,19 +24,19 @@ const pct = computed(() => props.progress.isMaxLevel ? 100 : Math.min(100, (prop
 <style scoped>
 .xp-header { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 6px; }
 .xp-level {
-  font-family: var(--font-display); font-weight: 400; letter-spacing: 0.02em; text-transform: uppercase;
+  font-family: var(--font-display); font-weight: 800; font-style: italic; letter-spacing: 0.02em; text-transform: uppercase;
   color: var(--color-ink); font-size: var(--text-sm);
 }
 .xp-count { font-size: var(--text-xs); color: var(--color-ink-faint); font-variant-numeric: tabular-nums; font-weight: 700; }
 .xp-track {
   height: 12px; border-radius: var(--radius-pill);
   background: var(--color-surface-sunken);
-  border: 2px solid var(--color-ink);
+  border: 1.5px solid var(--color-border);
   overflow: hidden;
 }
 .xp-fill {
   height: 100%;
-  background: repeating-linear-gradient(115deg, var(--color-accent) 0 8px, var(--color-accent-strong) 8px 16px);
+  background: var(--gradient-accent);
   transition: width 700ms var(--transition-bounce, 600ms ease);
 }
 

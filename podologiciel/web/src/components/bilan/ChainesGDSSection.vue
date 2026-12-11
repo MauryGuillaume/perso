@@ -145,9 +145,9 @@ const selectedChains = computed(() =>
 }
 .chain-card:hover { transform: translateY(-1px); box-shadow: var(--shadow-md); }
 .chain-card--selected { border-width: 2px; }
-.chain-card--red.chain-card--selected { border-color: #ef4444; background: #fff0f0; }
-.chain-card--blue.chain-card--selected { border-color: #3b82f6; background: #eff6ff; }
-.chain-card--green.chain-card--selected { border-color: #22c55e; background: #f0fdf4; }
+.chain-card--red.chain-card--selected { border-color: var(--color-error); background: var(--color-error-light); }
+.chain-card--blue.chain-card--selected { border-color: #3b82f6; background: var(--color-primary-light); }
+.chain-card--green.chain-card--selected { border-color: var(--color-success); background: var(--color-success-light); }
 .chain-card--orange.chain-card--selected { border-color: #f97316; background: #fff7ed; }
 .chain-card--purple.chain-card--selected { border-color: #a855f7; background: #faf5ff; }
 .chain-card--pink.chain-card--selected { border-color: #ec4899; background: #fdf2f8; }

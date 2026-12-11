@@ -7,7 +7,7 @@ comprises) et les **bons ou certificats de garantie**. Chaque utilisateur ajoute
 (PDF, JPEG, PNG), saisit la date d'achat et les durées de garantie ; l'app calcule la fin de garantie et envoie un rappel
 par e-mail 1 mois avant. Depuis chaque fiche, le fichier se télécharge ou s'envoie par e-mail (SAV, assurance, soi-même).
 
-Version 1.0.1 : app web installable (PWA), gratuite, sans publicité ni paiement. Construite sur le kit « App complète » 1.1
+Version 1.2.0 (nouveau logo, couleurs vertes reprises du logo) : app web installable (PWA), gratuite, sans publicité ni paiement. Construite sur le kit « App complète » 1.1
 de l'Atelier de Blocs (`serveur.js`, `noyau/`, `public/noyau.js` et `public/socle.css` sont ceux du kit, non modifiés).
 
 ## Démarrer sur ta machine

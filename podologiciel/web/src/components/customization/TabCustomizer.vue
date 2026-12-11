@@ -205,7 +205,7 @@ function save() {
 }
 .tc-field-label   { font-size: var(--text-sm); font-weight: 500; color: var(--color-text); }
 .tc-field-ph      { font-size: 11px; color: var(--color-text-light); font-style: italic; }
-.tc-field-required { font-size: 10px; color: #ef4444; font-weight: 600; flex-shrink: 0; }
+.tc-field-required { font-size: 10px; color: var(--color-error); font-weight: 600; flex-shrink: 0; }
 .tc-field-actions { display: flex; gap: 2px; flex-shrink: 0; }
 .btn-xs { padding: 4px 8px; font-size: 13px; }
 

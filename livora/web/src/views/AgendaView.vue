@@ -80,12 +80,12 @@ async function onStatus(itemId, status) {
 .page-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: var(--space-lg); }
 .page-header h1 { font-size: var(--text-2xl); }
 
-.view-toggle { display: flex; background: var(--color-surface-sunken); border: 2px solid var(--color-ink); border-radius: var(--radius-md); padding: 3px; }
+.view-toggle { display: flex; background: var(--color-surface-sunken); border: 1.5px solid var(--color-border); border-radius: var(--radius-md); padding: 3px; }
 .toggle-btn {
   padding: 7px 16px;
   border: none; background: transparent;
   border-radius: var(--radius-sm);
-  font-family: var(--font-display); font-weight: 400; letter-spacing: 0.02em; text-transform: uppercase;
+  font-family: var(--font-display); font-weight: 800; font-style: italic; letter-spacing: 0.02em; text-transform: uppercase;
   font-size: 0.72rem;
   color: var(--color-ink-soft);
   cursor: pointer;

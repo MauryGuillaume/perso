@@ -206,12 +206,12 @@ async function confirmDisable() {
 <style scoped>
 .tfa-page {
   min-height: 100dvh; display: flex; align-items: center; justify-content: center;
-  background: linear-gradient(135deg, var(--color-primary-light) 0%, #f0fdf4 100%);
+  background: linear-gradient(135deg, var(--color-primary-light) 0%, var(--color-success-light) 100%);
   padding: var(--space-xl) var(--space-md);
 }
 
 .tfa-card {
-  background: var(--color-surface); border: 1px solid var(--color-border);
+  background: var(--color-surface); border: none; box-shadow: var(--shadow-sm);
   border-radius: var(--radius-xl); padding: 40px;
   width: 100%; max-width: 420px;
   box-shadow: var(--shadow-xl);
@@ -222,8 +222,8 @@ async function confirmDisable() {
 .tfa-title { font-size: var(--text-xl); font-weight: 700; color: var(--color-text); margin: 0; text-align: center; }
 .tfa-desc  { font-size: var(--text-sm); color: var(--color-text-muted); text-align: center; line-height: 1.6; margin: 0; }
 
-.tfa-error   { background: #fef2f2; border: 1px solid #fca5a5; color: #dc2626; border-radius: var(--radius-md); padding: 10px 14px; font-size: var(--text-sm); width: 100%; text-align: center; }
-.tfa-success { background: #f0fdf4; border: 1px solid #86efac; color: #16a34a; border-radius: var(--radius-md); padding: 10px 14px; font-size: var(--text-sm); width: 100%; text-align: center; }
+.tfa-error   { background: var(--color-error-light); border: 1px solid var(--color-error-border); color: var(--color-error); border-radius: var(--radius-md); padding: 10px 14px; font-size: var(--text-sm); width: 100%; text-align: center; }
+.tfa-success { background: var(--color-success-light); border: 1px solid var(--color-success-border); color: var(--color-success); border-radius: var(--radius-md); padding: 10px 14px; font-size: var(--text-sm); width: 100%; text-align: center; }
 
 .tfa-otp-row   { display: flex; gap: 10px; width: 100%; }
 .tfa-otp-input {
@@ -243,10 +243,10 @@ async function confirmDisable() {
 .link-btn:hover { color: var(--color-primary); text-decoration: underline; }
 
 .btn-danger {
-  background: #dc2626; color: #fff; border: none; border-radius: var(--radius-md);
+  background: var(--color-error); color: #fff; border: none; border-radius: var(--radius-md);
   padding: 10px 18px; font-size: var(--text-sm); font-weight: 600; cursor: pointer;
   transition: background var(--transition-fast);
 }
-.btn-danger:hover:not(:disabled) { background: #b91c1c; }
+.btn-danger:hover:not(:disabled) { background: var(--color-error); }
 .btn-danger:disabled { opacity: 0.5; cursor: not-allowed; }
 </style>

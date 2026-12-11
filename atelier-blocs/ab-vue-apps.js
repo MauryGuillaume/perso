@@ -160,7 +160,20 @@
         : `<div class="empty"><span class="mdi mdi-cellphone-off"></span>Aucune app ici.</div>`;
       root.querySelectorAll('[data-f]').forEach(b => b.onclick = () => { filtre = b.dataset.f; draw(); });
       root.querySelectorAll('[data-app]').forEach(c => c.onclick = () => AB.app.go('apps/' + c.dataset.app));
+      root.querySelectorAll('[data-idmod]').forEach(b => b.onclick = async ev => {
+        ev.stopPropagation();
+        const app = await M.get(b.dataset.idmod);
+        if (app) AB.identite.dialogueModifier(app, draw);
+      });
+      // Logo et accroche des apps importées : repris de l'identité choisie ou de leur code (une recherche par version)
+      if (!logosCherches) {
+        logosCherches = true;
+        let trouves = 0;
+        for (const a of apps) if (a.code) { try { if (await AB.identite.logoDepuisCode(a)) trouves++; } catch (e) { /* on garde l'icône */ } }
+        if (trouves) draw();
+      }
     };
+    let logosCherches = false;
     root.querySelector('#apNew').onclick = M.dialogueNouvelle;
     root.querySelector('#apZip').onclick = () => AB.code.dialogueImport(null);
     root.querySelector('#apImport').onclick = async () => {
@@ -187,10 +200,14 @@
     const info = a.origine === 'plateforme'
       ? `${(a.blocs || []).length} bloc(s) · version ${a.versionCourante || 1}`
       : esc(a.stack || '') + (a.code && a.code.courante ? ` · code v${a.code.courante}` : '');
+    const logo = a.identite && a.identite.svg;
+    const accroche = String((a.identite && a.identite.accroche) || '').replace(/[«»]/g, '').trim();
     return `<div class="app-card" data-app="${esc(a.id)}">
-      <div class="app-card-head"><span class="app-card-icon">${AB.identite.pastille(a)}</span>
-        <div style="min-width:0"><div class="app-card-name">${esc(a.nom)}</div><div class="small muted">${info}</div></div></div>
-      <p>${esc(a.description || '')}</p>
+      <div class="app-card-head"><span class="app-card-icon ${logo ? 'avec-logo' : ''}" title="${logo ? (a.identite.depuisCode ? 'Logo repris du code de l’app' : 'Logo choisi dans l’Atelier') : 'Pas encore de logo'}">${AB.identite.pastille(a)}</span>
+        <div style="min-width:0;flex:1"><div class="app-card-name">${esc(a.nom)}</div><div class="small muted">${info}</div></div>
+        <button class="btn btn-ghost btn-xs" data-idmod="${esc(a.id)}" title="Changer le nom et le logo : descriptif, 10 propositions, prompt pour une IA, ton logo"><span class="mdi mdi-palette-swatch-outline"></span>Nom et logo</button></div>
+      ${logo ? '' : '<div class="small" style="color:var(--color-warning, #b45309)"><span class="mdi mdi-image-off-outline"></span> Pas encore de logo</div>'}
+      ${accroche ? `<p class="app-card-accroche" title="${esc(a.description || '')}">${esc(accroche)}</p>` : `<p>${esc(a.description || '')}</p>`}
       <div class="row">${M.chipStatut(a.statut)}
         <span class="chip ${a.origine === 'plateforme' ? 'chip-accent' : a.creeAvec === 'claude' ? 'chip-info' : ''}">${a.origine === 'plateforme' ? 'Blocs' : a.creeAvec === 'claude' ? 'Claude' : 'Existante'}</span>
         ${(a.bases || []).some(b => b.tables.length) ? '<span class="chip"><span class="mdi mdi-database-outline"></span>Base</span>' : ''}
@@ -238,8 +255,10 @@
       const blocsConnus = new Set(AB.blocs.derniers().map(b => b.id));
       root.innerHTML = `<div class="page">
       <div class="page-head"><div><div class="section-tag">${app.creeAvec === 'claude' ? 'App créée avec Claude' : 'App existante'}</div><h2 class="section-title">${AB.identite.pastille(app)} ${esc(app.nom)}</h2>
+        ${app.identite && app.identite.accroche ? `<p class="section-desc app-accroche">${esc(String(app.identite.accroche).replace(/[«»]/g, '').trim())}</p>` : ''}
         <p class="section-desc">${esc(app.description)}</p></div>
         <div class="row"><button class="btn btn-danger-text" id="fxDel"><span class="mdi mdi-delete-outline"></span>Supprimer la fiche</button>
+        <button class="btn btn-outline" id="fxIdentite"><span class="mdi mdi-palette-swatch-outline"></span>Nom et logo</button>
         <a class="btn btn-outline" href="#/audit/app/${esc(app.id)}"><span class="mdi mdi-shield-search"></span>Audit sécurité</a>
         <button class="btn btn-outline" id="fxVoir"><span class="mdi mdi-eye-outline"></span>Voir l’app</button>
         <a class="btn btn-outline" href="#/mobile/app/${esc(app.id)}"><span class="mdi mdi-cellphone-arrow-down"></span>App mobile</a>
@@ -327,6 +346,7 @@
         await M.enregistrer(app);
         draw();
       });
+      root.querySelector('#fxIdentite').onclick = () => AB.identite.dialogueModifier(app, () => { AB.app.setCrumbs(['Apps', app.nom]); draw(); });
       root.querySelector('#fxSave').onclick = async () => {
         lireForm();
         app.journal.push({ date: U.now(), texte: 'Fiche modifiée' });

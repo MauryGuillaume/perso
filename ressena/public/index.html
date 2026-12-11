@@ -8,6 +8,7 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <link rel="icon" href="/icone.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/icone-180.png">
+  <link rel="stylesheet" href="/univers.css">
   <link rel="stylesheet" href="/charte.css">
   <link rel="stylesheet" href="/socle.css">
   <!-- Kit « App complète » : aucun style ni script en ligne (CSP stricte). Les écrans de l'app sont dans app-ecrans.js. -->
@@ -16,7 +17,7 @@
   <script src="/app-ecrans.js" defer></script>
 </head>
 <body>
-  <header class="barre"><span class="barre-titre" id="titre-app">…</span><button class="barre-compte" id="bouton-compte" hidden>Compte</button></header>
+  <header class="barre"><span class="barre-logo"><img src="/icone.svg" alt=""></span><span class="barre-titre" id="titre-app">Ressena</span><button class="barre-compte" id="bouton-compte" hidden aria-label="Mon compte">…</button></header>
   <main id="vue" class="vue" tabindex="-1"><p class="vide">Chargement…</p></main>
   <nav class="onglets" id="onglets" aria-label="Navigation" hidden></nav>
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
