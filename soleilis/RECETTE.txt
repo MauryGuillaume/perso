@@ -1,0 +1,49 @@
+Recette de Soleilis 1.0.0 — 27/11/2026
+
+1. Outil du kit : node outils/verifier-pwa.js .
+
+Recette PWA — /home/user/soleilis
+
+  ✓ 01 index.html à la racine
+  ✓ 02 Langue française (<html lang="fr">)
+  ✓ 03 Balise viewport pour mobile
+  ✓ 04 Titre et description
+  ✓ 05 Couleur du thème (theme-color)
+  ✓ 06 Manifeste lié et valide
+  ✓ 07 Manifeste : name, short_name, start_url, display standalone
+  ✓ 08 Icônes 192 et 512 (ou SVG « any »)
+  ✓ 09 Les fichiers d’icônes existent
+  ✓ 10 Manifeste en français (lang)
+  ✓ 11 Service worker enregistré
+  ✓ 12 Le fichier du service worker existe
+  ✓ 13 Service worker versionné (cache nommé avec une version)
+  ✓ 14 Le service worker ne met pas l’API en cache
+  ✓ 15 Tous les fichiers liés existent
+  ✓ 16 Vanilla : pas de framework ni de build
+  ✓ 17 Pas de gestionnaire d’événement dans le HTML (onclick=…), compatible CSP
+  ✓ 18 CSP déclarée (meta ou en-têtes de l’hébergeur)
+  ✓ 19 Chemins d’API relatifs (/api/…), pas d’adresse de serveur en dur
+  ✓ 20 Valeurs échappées avant innerHTML (fonction esc)
+  ✓ 21 Scripts externes en version fixe
+
+Conforme (teste ensuite sur téléphone, hors ligne et dans la console : KIT.md § 7).
+
+2. Tests à la main (KIT.md § 7.2), faits dans Chrome (moteur de Chrome Android) à 390 × 844, écran tactile, Europe/Paris :
+  ✓ Aujourd'hui : bulle selon Photo / Randonnée / Ciel de nuit, jour précédent et suivant, autre date (#/aujourdhui/2026-12-21)
+  ✓ Boussole : cadran, soleil, lune, directions des levers et couchers, curseur d'heure ; sans capteur : « nord en haut »
+  ✓ Calendrier : mois, phases, jour → Aujourd'hui à cette date
+  ✓ Lieux : recherche « chamonix » et « 74400 » parmi 34 890 communes, coordonnées collées en degrés-minutes (Reykjavik,
+    fuseau Atlantic/Reykjavik : heures affichées à l'heure du lieu), choix du lieu actif, suppression puis « Annuler »
+  ✓ Réglages : prénom, rappel du soir, fichier agenda (30 heures dorées, alarme −30 min, vérifié dans le fichier .ics)
+  ✓ Hors ligne après une première visite : l'app se rouvre ; la recherche de communes marche hors ligne après une première recherche
+  ✓ Nouvelle livraison : VERSION = soleilis-v1.0.0 dans sw.js (anciens caches supprimés à l'activation)
+  ✓ Console sans erreur sur tous les écrans ; pas de défilement horizontal à 390 px
+  ✓ Calculs comparés aux éphémérides : pleine lune 24/11/2026 14:53 UTC et 24/12/2026 01:28 UTC, nouvelle lune 09/12/2026 00:52 UTC
+    (à la minute) ; lever et coucher à Annecy le 27/11 : 07:51 et 16:54
+
+3. À faire sur vrais téléphones (impossible ici) :
+  ○ iPhone (Safari) : installation sur l'écran d'accueil, accord de la boussole (bouton « Activer la boussole »),
+    notification du rappel (app installée), ouverture du fichier .ics dans Calendrier
+  ○ Android (Chrome) : installation, boussole qui suit le téléphone et message d'étalonnage près d'un objet métallique,
+    notification du rappel
+  ○ Position réelle dehors et en intérieur (refus, puis autorisation)

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>Qodo</title>
+  <defs>
+    <linearGradient id="fond" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#14B8A6"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#fond)"/>
+  <path d="M256 92 L388 138 V248 C388 330 334 394 256 424 C178 394 124 330 124 248 V138 Z" fill="#FFFFFF"/>
+  <g fill="#0F766E">
+    <path fill-rule="evenodd" d="M178 160h64v64h-64z M190 172v40h40v-40z"/>
+    <rect x="200" y="182" width="20" height="20"/>
+    <path fill-rule="evenodd" d="M270 160h64v64h-64z M282 172v40h40v-40z"/>
+    <rect x="292" y="182" width="20" height="20"/>
+    <path fill-rule="evenodd" d="M178 252h64v64h-64z M190 264v40h40v-40z"/>
+    <rect x="200" y="274" width="20" height="20"/>
+    <rect x="270" y="252" width="18" height="18"/>
+    <rect x="300" y="252" width="18" height="18"/>
+    <rect x="285" y="282" width="18" height="18"/>
+    <rect x="270" y="312" width="18" height="18"/>
+    <rect x="316" y="282" width="16" height="16"/>
+  </g>
+</svg>

@@ -1,0 +1,52 @@
+/* charte-commune.css — charte commune des apps, ambiance « Gestion », couleurs #0F766E et #F59E0B.
+   Généré depuis l'Atelier de Blocs (mêmes calculs qu'univers.css du kit « App complète ») : chargé APRÈS style.css,
+   il ne change que l'apparence (police Inter, grand titre sans barre, cartes sans bordure, ombres diffuses, onglets flottants).
+   Pour changer de couleurs : régénérer ce fichier, ne pas l'éditer à la main. */
+@font-face { font-family: 'Inter'; src: url('polices/inter.woff2') format('woff2'); font-weight: 100 900; font-style: normal; font-display: swap; }
+:root {
+  --primaire: #0F766E; --sur-primaire: #FFFFFF;
+  --fond: #EFF9F8; --carte: #FBFEFE; --texte: #0F1E1C; --doux: #5A6E6B; --bordure: #D2E2E0;
+  --danger: #BD3933; --succes: #187A3B;
+  --champ-fond: #E7F3F1; --teinte: #FFEBD5;
+  --degrade-primaire: linear-gradient(135deg, #0F766E 0%, #107385 100%);
+  --fond-page: #EFF9F8;
+  --ombre: 0 6px 20px -6px rgba(15, 30, 28, 0.12); --ombre-forte: 0 14px 30px -8px rgba(15, 30, 28, 0.18);
+  --btn-ombre: 0 6px 14px -6px color-mix(in srgb, #0F766E 85%, transparent);
+  --rayon: 12px; --rayon-btn: 10px; --rayon-champ: 10px;
+  --duree: 180ms; --courbe: cubic-bezier(.2, .7, .2, 1);
+  --police: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+body { background: var(--fond-page); background-attachment: fixed; }
+/* Grand titre sans barre : l'en-tête se fond dans la page */
+.barre { background: color-mix(in srgb, var(--fond) 78%, transparent); -webkit-backdrop-filter: blur(14px) saturate(1.4); backdrop-filter: blur(14px) saturate(1.4); color: var(--texte); box-shadow: none; border: 0; }
+.barre-titre { font-weight: 700; font-size: 17px; }
+.barre-bouton { color: var(--texte); border-radius: 999px; }
+.barre :focus-visible { outline-color: var(--primaire); }
+.titre { font-size: 26px; line-height: 1.12; margin: 8px 0 16px; font-weight: 700; letter-spacing: -0.02em; }
+.sous-titre { font-weight: 700; letter-spacing: -0.02em; }
+/* Cartes et listes : sans bordure, ombre diffuse */
+.carte, .liste-liens, .liste-exos { background: var(--carte); border: 0; border-radius: var(--rayon); box-shadow: var(--ombre); }
+.carte { margin-bottom: 14px; }
+.liste-liens li + li, .exo + .exo { border-top-color: color-mix(in srgb, var(--bordure) 60%, transparent); }
+.info { border: 0; border-radius: var(--rayon); }
+.alerte { border-radius: var(--rayon); }
+/* Champs sur fond doux */
+.champ input, .champ textarea, .champ select, .recherche input { background: var(--champ-fond); border: 1.5px solid transparent; border-radius: var(--rayon-champ);
+  transition: border-color var(--duree) var(--courbe), box-shadow var(--duree) var(--courbe), background var(--duree) var(--courbe); }
+.champ input:focus, .champ textarea:focus, .champ select:focus, .recherche input:focus { outline: none; border-color: var(--primaire); background: var(--carte);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--primaire) 16%, transparent); }
+.champ input[type="checkbox"] { background: none; }
+/* Boutons : pleins, nets */
+.btn { border-radius: var(--rayon-btn);  box-shadow: var(--btn-ombre); transition: transform var(--duree) var(--courbe), filter var(--duree) var(--courbe), box-shadow var(--duree) var(--courbe); }
+.btn:hover { filter: brightness(1.06); }
+.btn:active { transform: scale(.97); box-shadow: none; }
+.btn-secondaire, .btn-danger { background: transparent; box-shadow: none; }
+.puce, .puce-n, .btn-rond { border: 0; background: var(--champ-fond); }
+.puce[aria-pressed="true"], .puce[aria-current="true"], .puce-n[aria-pressed="true"] { background: var(--primaire); color: var(--sur-primaire); box-shadow: var(--btn-ombre); }
+/* Onglets : barre translucide, onglet actif en pastille */
+.onglets { background: color-mix(in srgb, var(--carte) 86%, transparent); -webkit-backdrop-filter: blur(16px) saturate(1.4); backdrop-filter: blur(16px) saturate(1.4);
+  border-top: 0; box-shadow: 0 -10px 28px -14px rgba(20, 27, 36, .22); }
+.onglets a svg { padding: 4px 14px; box-sizing: content-box; border-radius: 999px; transition: background var(--duree) var(--courbe); }
+.onglets a[aria-current="page"] { color: var(--primaire); }
+.onglets a[aria-current="page"] svg { background: color-mix(in srgb, var(--primaire) 14%, var(--carte)); }
+.toast { border-radius: var(--rayon); box-shadow: var(--ombre-forte); }

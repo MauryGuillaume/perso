@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="f" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2F7A78"/><stop offset="1" stop-color="#35768A"/></linearGradient>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBFEFE"/><stop offset="1" stop-color="#DAF4FA"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#f)"/>
+  <!-- Croissant de lune -->
+  <path d="M396 70a56 56 0 1 0 46 92a45 45 0 1 1-46-92z" fill="#DEEDFE"/>
+  <!-- Soleil levant -->
+  <g stroke="#FBFEFE" stroke-width="18" stroke-linecap="round" fill="none">
+    <path d="M256 196v-40M170 232l-28-28M342 232l28-28M134 318H96M378 318h38"/>
+  </g>
+  <path d="M146 330a110 110 0 0 1 220 0z" fill="url(#s)"/>
+  <!-- Horizon -->
+  <path d="M96 352h320" stroke="#FBFEFE" stroke-width="18" stroke-linecap="round"/>
+  <path d="M152 398h208" stroke="#D3EFED" stroke-width="14" stroke-linecap="round" opacity=".8"/>
+</svg>

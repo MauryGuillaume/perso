@@ -1,0 +1,381 @@
+{
+  "$kit": "Fiche des stores de l'app (KIT.md § 18). Claude la remplit avec l'app ; tu la relis. « node outils/store-app.js » génère tout le reste du dossier store/ et les pages publiques, « node outils/store-visuels.js postgres://…/postgres » les visuels.",
+  "langue": "fr-FR",
+  "identifiant": "fr.techview.urbanio",
+  "nom": "Urbanio",
+  "sousTitre": "Jeux de piste dans ta ville",
+  "descriptionCourte": "Crée un jeu de piste dans ton quartier en 30 minutes et joue en équipes.",
+  "description": "Urbanio transforme ta ville en terrain d'aventures. Place des étapes sur la carte, écris tes énigmes, ajoute des indices, puis donne un code aux équipes : la partie commence.\n\nCRÉER EN 30 MINUTES\n• Touche la carte pour placer une étape, écris l'énigme et la réponse\n• Ajoute jusqu'à 3 indices par étape, payés en points\n• Choisis ce que voient les joueurs : le point exact, une zone ou seulement la distance\n• Mode anniversaire : 6 étapes prêtes pour les 6–10 ans, un diplôme à imprimer et un lot à réclamer à l'arrivée\n\nJOUER EN ÉQUIPES\n• Chaque équipe rejoint la partie avec un code, sans créer de compte\n• Le téléphone vérifie la position pour valider l'étape (la position n'est jamais gardée)\n• Classement en direct pour l'organisateur et les équipes\n\nPARTAGER\n• Chaque parcours a son code : envoie-le à tes amis, ta classe ou ta famille\n• Crée des cercles (école, famille, office de tourisme) pour préparer les parcours à plusieurs\n• Publie tes plus beaux parcours : les joueurs les notent et peuvent signaler un problème\n\nGRATUIT OU PREMIUM\nL'offre Gratuite permet 3 parcours de 6 étapes et des parties à 2 équipes, avec un bandeau publicitaire discret. Premium (5 € par mois ou 45 € par an) ouvre jusqu'à 40 étapes, 20 équipes, la validation par photo et supprime la publicité.\n\nTES DONNÉES\nTes parcours restent les tiens. Les photos des équipes sont effacées après 30 jours, et tu peux supprimer ton compte et tes données depuis l'app, à tout moment.",
+  "motsCles": [
+    "jeu de piste",
+    "chasse au trésor",
+    "énigmes",
+    "rallye",
+    "anniversaire",
+    "équipe",
+    "balade",
+    "quartier",
+    "enfants"
+  ],
+  "textePromo": "Ton quartier devient un jeu : place tes énigmes sur la carte, donne un code aux équipes, c'est parti !",
+  "nouveautes": "Première version d'Urbanio : éditeur d'étapes sur carte, jeu en équipes, validation GPS, mode anniversaire.",
+  "categorie": "divertissement",
+  "categorie2": "voyage",
+  "appareils": "iphone-ipad",
+  "prix": "gratuit",
+  "editeur": {
+    "nom": "⟦Ton nom ou ta société⟧",
+    "email": "⟦contact@ton-domaine.fr⟧",
+    "site": "",
+    "telephone": "",
+    "adresse": "⟦Adresse postale (obligatoire pour un compte organisation et pour vendre dans l'UE)⟧",
+    "pays": "France"
+  },
+  "copyright": "2026 ⟦Ton nom ou ta société⟧",
+  "urls": {
+    "app": "⟦https://urbanio.ton-domaine.fr⟧",
+    "marketing": ""
+  },
+  "soustraitants": [
+    {
+      "nom": "⟦Hébergeur (Render…)⟧",
+      "role": "hébergement de l'app",
+      "pays": "⟦Union européenne (Francfort)⟧"
+    },
+    {
+      "nom": "⟦Base de données (Neon…)⟧",
+      "role": "hébergement de la base de données",
+      "pays": "⟦Union européenne⟧"
+    },
+    {
+      "nom": "Cloudflare R2",
+      "role": "stockage des photos prises par les équipes (étapes photo)",
+      "pays": "Union européenne (juridiction UE)"
+    },
+    {
+      "nom": "IGN – Géoplateforme",
+      "role": "fonds de carte (tuiles), aucune donnée personnelle transmise en dehors de l'adresse IP",
+      "pays": "France"
+    }
+  ],
+  "public": {
+    "age": "tous",
+    "enfants": false
+  },
+  "contenu": {
+    "violence": false,
+    "peur": false,
+    "sexe": false,
+    "langage": false,
+    "drogues": false,
+    "jeuxArgent": false,
+    "medical": false,
+    "contenusPartages": true,
+    "messagerie": false,
+    "positionPartagee": false,
+    "navigateurWeb": false
+  },
+  "donnees": [
+    {
+      "type": "positionPrecise",
+      "pourquoi": "vérifier que l'équipe est arrivée à l'étape (seule la distance est gardée, jamais la position)",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": false,
+      "conservation": "non conservée"
+    },
+    {
+      "type": "photos",
+      "pourquoi": "les photos prises par les équipes pour valider une étape photo",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": true,
+      "conservation": "30 jours après la partie"
+    },
+    {
+      "type": "contenu",
+      "pourquoi": "les parcours créés (étapes, énigmes, indices) et les parties jouées",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": false,
+      "conservation": "tant que le compte existe ; parties : 12 mois"
+    },
+    {
+      "type": "infosPerso",
+      "pourquoi": "prénom et âge de l'enfant fêté en mode anniversaire, et les cercles dont tu es membre",
+      "finalites": [
+        "fonctionnement"
+      ],
+      "facultatif": true,
+      "conservation": "tant que le compte existe"
+    },
+    {
+      "type": "interactions",
+      "pourquoi": "les notes données aux parcours publics et les signalements envoyés à la modération",
+      "finalites": [
+        "fonctionnement",
+        "securite"
+      ],
+      "facultatif": true,
+      "conservation": "notes : jusqu'à la suppression du compte ; signalements : 3 ans après la décision"
+    }
+  ],
+  "pub": {
+    "admob": false,
+    "personnalisee": false
+  },
+  "revue": {
+    "compteDemo": "demo@urbanio.fr",
+    "notes": "Urbanio permet de créer des jeux de piste sur une carte et d'y jouer en équipes. Connectez-vous avec le compte de démonstration : il contient déjà des parcours et une partie en cours. Pour jouer sans compte : écran d'accueil, « Rejoindre une partie », code affiché dans l'onglet Parties. La validation d'une étape demande la position de l'appareil (seule la distance est conservée). Les parcours publics peuvent être signalés ; un modérateur traite chaque signalement.",
+    "contact": {
+      "prenom": "⟦Prénom⟧",
+      "nom": "⟦Nom⟧",
+      "telephone": "⟦+33 6 00 00 00 00⟧",
+      "email": "⟦contact@ton-domaine.fr⟧"
+    }
+  },
+  "captures": {
+    "$doc": "Compte de démo à l'offre la plus haute (offre), données créées par l'API comme dans l'app ({{garder.chemin}} reprend une réponse, {{jour-3}} une date) ; un écran avec \"compte\": \"gratuit\" est pris avec un compte vide à l'offre gratuite.",
+    "offre": "premium",
+    "donnees": [
+      {
+        "garder": "g1",
+        "methode": "POST",
+        "chemin": "/api/cercles",
+        "corps": {
+          "nom": "CM1 de l'école des Tilleuls"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/cercles",
+        "corps": {
+          "nom": "Famille Martin"
+        }
+      },
+      {
+        "garder": "p1",
+        "methode": "POST",
+        "chemin": "/api/parcours",
+        "corps": {
+          "titre": "Le trésor du vieux port",
+          "mode": "classique",
+          "ville": "Marseille 2e",
+          "description": "Quatre étapes entre les ruelles et le belvédère, pour les familles et les curieux. Environ 1 h.",
+          "duree_min": 60,
+          "groupe_id": "{{g1.cercle.id}}"
+        }
+      },
+      {
+        "garder": "e1",
+        "methode": "POST",
+        "chemin": "/api/parcours/{{p1.parcours.id}}/etapes",
+        "corps": {
+          "titre": "Le départ",
+          "enigme": "Devant la grande horloge, compte les chiffres romains du cadran. Combien y en a-t-il ?",
+          "latitude": 43.2965,
+          "longitude": 5.3698,
+          "rayon_m": 30,
+          "points": 100,
+          "affichage": "point",
+          "reponse": "12"
+        }
+      },
+      {
+        "garder": "e2",
+        "methode": "POST",
+        "chemin": "/api/parcours/{{p1.parcours.id}}/etapes",
+        "corps": {
+          "titre": "La fontaine",
+          "enigme": "Je crache de l'eau depuis plus de cent ans. Quel animal me sert de bouche ?",
+          "latitude": 43.297039,
+          "longitude": 5.371281,
+          "rayon_m": 30,
+          "points": 100,
+          "affichage": "zone",
+          "reponse": "lion"
+        }
+      },
+      {
+        "garder": "e3",
+        "methode": "POST",
+        "chemin": "/api/parcours/{{p1.parcours.id}}/etapes",
+        "corps": {
+          "titre": "Le passage",
+          "enigme": "Trouve la ruelle la plus étroite du quartier et cherche la date gravée au-dessus de la porte bleue.",
+          "latitude": 43.296141,
+          "longitude": 5.372515,
+          "rayon_m": 30,
+          "points": 100,
+          "affichage": "zone",
+          "reponse": "1895"
+        }
+      },
+      {
+        "garder": "e4",
+        "methode": "POST",
+        "chemin": "/api/parcours/{{p1.parcours.id}}/etapes",
+        "corps": {
+          "titre": "Le belvédère",
+          "enigme": "Monte jusqu'au point de vue : quel bateau vois-tu le plus loin ? Prenez-vous en photo devant !",
+          "latitude": 43.295063,
+          "longitude": 5.371775,
+          "rayon_m": 30,
+          "points": 100,
+          "affichage": "zone"
+        }
+      },
+      {
+        "methode": "PUT",
+        "chemin": "/api/etapes/{{e2.etape.id}}/indices",
+        "corps": {
+          "indices": [
+            {
+              "texte": "Elle est sur la place la plus ombragée.",
+              "cout_points": 20
+            },
+            {
+              "texte": "Cherche une crinière.",
+              "cout_points": 40
+            }
+          ]
+        }
+      },
+      {
+        "methode": "PATCH",
+        "chemin": "/api/parcours/{{p1.parcours.id}}",
+        "corps": {
+          "statut": "public"
+        }
+      },
+      {
+        "garder": "p2",
+        "methode": "POST",
+        "chemin": "/api/parcours",
+        "corps": {
+          "titre": "L'anniversaire de Léa",
+          "mode": "anniversaire",
+          "ville": "Lyon 7e",
+          "latitude": 45.7485,
+          "longitude": 4.8467,
+          "age_fete": 8
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/parcours",
+        "corps": {
+          "titre": "Rallye des CM1",
+          "mode": "classique",
+          "ville": "Nantes"
+        }
+      },
+      {
+        "garder": "x1",
+        "methode": "POST",
+        "chemin": "/api/parties",
+        "corps": {
+          "parcours_id": "{{p1.parcours.id}}",
+          "equipes_max": 4
+        }
+      },
+      {
+        "garder": "q1",
+        "methode": "POST",
+        "chemin": "/api/jeu/{{x1.partie.code}}/equipes",
+        "corps": {
+          "nom": "Les Renards rusés",
+          "emoji": "🦊"
+        }
+      },
+      {
+        "garder": "q2",
+        "methode": "POST",
+        "chemin": "/api/jeu/{{x1.partie.code}}/equipes",
+        "corps": {
+          "nom": "Les Hiboux",
+          "emoji": "🦉"
+        }
+      },
+      {
+        "garder": "q3",
+        "methode": "POST",
+        "chemin": "/api/jeu/{{x1.partie.code}}/equipes",
+        "corps": {
+          "nom": "Team Fusée",
+          "emoji": "🚀"
+        }
+      },
+      {
+        "methode": "PATCH",
+        "chemin": "/api/parties/{{x1.partie.id}}",
+        "corps": {
+          "statut": "en_cours"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/jeu/valider",
+        "corps": {
+          "jeton": "{{q1.jeton}}",
+          "latitude": 43.2965,
+          "longitude": 5.3698,
+          "precision": 8,
+          "reponse": "12"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/jeu/valider",
+        "corps": {
+          "jeton": "{{q1.jeton}}",
+          "latitude": 43.297039,
+          "longitude": 5.371281,
+          "precision": 8,
+          "reponse": "Lion"
+        }
+      },
+      {
+        "methode": "POST",
+        "chemin": "/api/jeu/valider",
+        "corps": {
+          "jeton": "{{q2.jeton}}",
+          "latitude": 43.2965,
+          "longitude": 5.3698,
+          "precision": 12,
+          "reponse": "12"
+        }
+      }
+    ],
+    "ecrans": [
+      {
+        "route": "#/accueil",
+        "legende": "Tes parcours et tes parties, au même endroit"
+      },
+      {
+        "route": "#/parcours/{{p1.parcours.id}}",
+        "legende": "Place tes étapes sur la carte en un geste"
+      },
+      {
+        "route": "#/parties/{{x1.partie.id}}",
+        "legende": "Les équipes jouent, tu suis le classement en direct"
+      },
+      {
+        "route": "#/explorer",
+        "legende": "Des parcours publics, notés par les joueurs"
+      },
+      {
+        "route": "#/cercles",
+        "legende": "Prépare tes parcours avec ta classe ou ta famille"
+      },
+      {
+        "route": "#/abonnement",
+        "legende": "Gratuit pour commencer, Premium pour les grands jeux",
+        "compte": "gratuit"
+      }
+    ]
+  }
+}

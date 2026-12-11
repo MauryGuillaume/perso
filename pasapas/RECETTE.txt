@@ -1,0 +1,20 @@
+PasAPas 1.0.0 — recette du 11 décembre 2026
+
+1. Tests de la combinaison : node tests/combiner.test.js → 27 réussis, 0 en échec (détail : tests-resultats.txt)
+   Périostite + épicondylalgie droite, avec et sans routines ; lombalgie + entorse de cheville ; Achille + fémoro-patellaire ;
+   coiffe + cervicalgie ; 3 blessures en même temps ; profil, kiné, blocage ; feu tricolore ; 3 028 paires de blessures sans contre-indication.
+
+2. node outils/verifier-pwa.js . → Conforme (21 contrôles).
+
+3. KIT.md § 7.2, fait automatiquement dans Chrome (390 px, iPhone simulé) :
+   - Parcours de bout en bout : avertissement, ajout de 2 blessures (questionnaire, diagnostic, phase, douleur), Aujourd'hui,
+     lecteur de séance (minuteur, séries, repos, douleur, « J'ai mal » → appeler le 15), questionnaire bloquant, fiche, passage de phase,
+     suivi, tests (indice de symétrie), routines, kiné (imprimable), réglages, profil, adapter, à propos : OK.
+   - Console sans erreur sur tous les écrans ; aucun débordement horizontal à 390 px.
+   - Hors ligne après une première visite : 42 fichiers en cache (pasapas-v1.0.0), l'app s'ouvre en mode avion sans erreur.
+   - Nouvelle version : VERSION de sw.js versionnée (pasapas-v1.0.0), anciens caches supprimés à l'activation.
+
+4. Reste à faire à la main, sur de vrais téléphones :
+   - iOS (Safari) et Android (Chrome) : installation sur l'écran d'accueil, une séance complète d'une main, minuteur écran allumé.
+   - Mode avion après installation, puis livraison d'une version 1.0.1 pour vérifier la mise à jour.
+   - Impression / PDF de « Montrer à mon kiné » depuis le téléphone.

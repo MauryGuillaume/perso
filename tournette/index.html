@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; font-src 'self'; media-src 'self' blob:; base-uri 'self'; form-action 'self'; object-src 'none'">
+  <title>Tournette</title>
+  <meta name="description" content="Lancez la roue, tranchez sans hésiter. Roue personnalisable, pile ou face, dés D4 à D20, tirage de noms sans remise et équipes équilibrées, avec vos listes enregistrées.">
+  <meta name="theme-color" content="#1A247B">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Tournette">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icone.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icone-180.png">
+  <link rel="preload" href="/polices/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="univers.css">
+  <link rel="stylesheet" href="charte.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="barre">
+    <a class="barre-logo" href="#/accueil" aria-label="Tournette, accueil"><img src="icone-192.png" alt=""></a>
+    <span class="barre-titre" id="titre">Tournette</span>
+    <a class="btn-rond barre-reglages" href="#/reglages" id="lien-reglages" aria-label="Réglages"></a>
+  </header>
+  <main id="vue" class="vue" tabindex="-1"></main>
+  <nav class="onglets" id="onglets" aria-label="Navigation principale"></nav>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><p class="vide">Tournette a besoin de JavaScript.</p></noscript>
+  <script src="config.js"></script>
+  <script src="tournette-hasard.js"></script>
+  <script src="tournette-donnees.js"></script>
+  <script src="tournette-effets.js"></script>
+  <script src="ecran-accueil.js"></script>
+  <script src="ecran-roue.js"></script>
+  <script src="ecran-des.js"></script>
+  <script src="ecran-noms.js"></script>
+  <script src="ecran-equipes.js"></script>
+  <script src="ecran-listes.js"></script>
+  <script src="ecran-reglages.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

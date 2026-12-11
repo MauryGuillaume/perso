@@ -1,0 +1,103 @@
+{
+  "nom": "Relevo",
+  "description": "Saisie rapide des relevés de compteurs (ou import du fichier de consommation), graphiques par jour et par mois, comparaison avec l’an dernier corrigée de la météo, simulateur de tarifs (Base, Heures creuses, Tempo) et alertes de surconsommation.",
+  "version": "1.1.0",
+  "kit": "app-complete",
+  "icone": "mdi-gauge",
+  "stack": "HTML, CSS, JavaScript + Node.js + PostgreSQL",
+  "web": "public",
+  "schema": [
+    "noyau/migrations",
+    "db/migrations"
+  ],
+  "admin": {
+    "api": "/api/admin",
+    "cle": "ADMIN_API_KEY"
+  },
+  "env": [
+    {
+      "cle": "DATABASE_URL",
+      "role": "Connexion à la base PostgreSQL",
+      "secret": true
+    },
+    {
+      "cle": "ADMIN_API_KEY",
+      "role": "Clé de gestion depuis l'Atelier (générée par l'Atelier)",
+      "secret": true
+    },
+    {
+      "cle": "APP_URL",
+      "role": "Adresse publique de l'app",
+      "secret": false
+    },
+    {
+      "cle": "APP_ENV",
+      "role": "production en ligne",
+      "secret": false
+    },
+    {
+      "cle": "METEO_ACTIVE",
+      "role": "1 : températures quotidiennes (Open-Meteo) pour la comparaison N-1",
+      "secret": false
+    },
+    {
+      "cle": "TACHE_HEURE",
+      "role": "Heure (Paris) de la tâche quotidienne météo et alertes",
+      "secret": false
+    },
+    {
+      "cle": "IMPORT_MAX_MO",
+      "role": "Taille maximale d’un fichier importé (Mo)",
+      "secret": false
+    },
+    {
+      "cle": "PUB_ACTIVE",
+      "role": "1 : bandeau de pub pour le palier Gratuit (0 par défaut)",
+      "secret": false
+    },
+    {
+      "cle": "PAIEMENT_ACTIF",
+      "role": "1 : abonnement Premium achetable (0 par défaut)",
+      "secret": false
+    }
+  ],
+  "fonctionnalites": [
+    [
+      "Comptes et rôles",
+      "app-complete"
+    ],
+    [
+      "Offre Gratuit / Premium (charte commune)",
+      "app-complete"
+    ],
+    [
+      "Logements et compteurs",
+      ""
+    ],
+    [
+      "Relevés manuels avec rappel",
+      ""
+    ],
+    [
+      "Import CSV (courbe de charge, conso journalière, index)",
+      ""
+    ],
+    [
+      "Graphiques jour / mois",
+      ""
+    ],
+    [
+      "Comparaison N-1 corrigée de la météo (degrés-jours)",
+      ""
+    ],
+    [
+      "Simulateur Base / Heures creuses / Tempo",
+      ""
+    ],
+    [
+      "Alertes surconsommation et fuite d’eau",
+      ""
+    ]
+  ],
+  "notes": "Liste complète des variables : .env.example. Gestion des données, comptes, journal, RGPD et sauvegarde depuis l'Atelier (Gestion de l'app). Rôles admin, vip et utilisateur du socle, aucun rôle métier. Offre commune : Gratuit (pub, 1 logement, 3 compteurs, 12 mois d'historique) / Premium 2,49 €/mois ou 17,99 €/an. Prix des tarifs (table tarifs) à vérifier et tenir à jour depuis l'Atelier."
+}

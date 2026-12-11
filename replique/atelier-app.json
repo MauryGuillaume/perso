@@ -1,0 +1,106 @@
+{
+  "nom": "Réplique (prototype non fonctionnel)",
+  "description": "⚠ PROTOTYPE NON FONCTIONNEL — l'IA n'est pas branchée : réponses, corrections et vocabulaire simulés. Choisir une situation (hôtel, entretien, restaurant…), parler au micro, l'IA répond à l'écrit et à l'oral, puis donne 3 corrections et le vocabulaire utile. Niveau A1 à C1, anglais.",
+  "version": "1.0.0",
+  "kit": "app-complete",
+  "prototype": true,
+  "fonctionnel": false,
+  "icone": "mdi-chat-processing",
+  "stack": "HTML, CSS, JavaScript + Node.js + PostgreSQL (app mobile Capacitor)",
+  "web": "public",
+  "schema": [
+    "noyau/migrations",
+    "db/migrations"
+  ],
+  "admin": {
+    "api": "/api/admin",
+    "cle": "ADMIN_API_KEY"
+  },
+  "env": [
+    {
+      "cle": "DATABASE_URL",
+      "role": "Connexion à la base PostgreSQL",
+      "secret": true
+    },
+    {
+      "cle": "ADMIN_API_KEY",
+      "role": "Clé de gestion depuis l'Atelier (générée par l'Atelier)",
+      "secret": true
+    },
+    {
+      "cle": "APP_URL",
+      "role": "Adresse publique de l'app",
+      "secret": false
+    },
+    {
+      "cle": "APP_ENV",
+      "role": "production en ligne",
+      "secret": false
+    },
+    {
+      "cle": "IA_MODE",
+      "role": "PROTOTYPE : simulation (défaut, aucune IA) ou claude (non testé)",
+      "secret": false
+    },
+    {
+      "cle": "ANTHROPIC_API_KEY",
+      "role": "Clé de l'API Claude (seulement avec IA_MODE=claude)",
+      "secret": true
+    },
+    {
+      "cle": "IA_MODELE",
+      "role": "Modèle Claude, à choisir avant de brancher l'IA",
+      "secret": false
+    },
+    {
+      "cle": "IA_ECHANGES_JOUR_MAX",
+      "role": "Plafond global d'échanges par jour (coût de l'IA)",
+      "secret": false
+    },
+    {
+      "cle": "PUB_ACTIVE",
+      "role": "1 : bandeau de pub pour le palier Gratuit (0 par défaut)",
+      "secret": false
+    },
+    {
+      "cle": "PAIEMENT_ACTIF",
+      "role": "1 : abonnement Premium achetable (0 par défaut)",
+      "secret": false
+    }
+  ],
+  "fonctionnalites": [
+    [
+      "⚠ IA NON BRANCHÉE : réponses et corrections simulées (prototype)",
+      ""
+    ],
+    [
+      "Comptes et rôles",
+      "app-complete"
+    ],
+    [
+      "Offre Gratuit / Premium (charte commune)",
+      "app-complete"
+    ],
+    [
+      "5 situations prêtes + situation libre (Premium)",
+      ""
+    ],
+    [
+      "Conversation : micro (app mobile) ou clavier, réponse lue à voix haute",
+      ""
+    ],
+    [
+      "3 corrections après chaque échange, bilan",
+      ""
+    ],
+    [
+      "Carnet de vocabulaire",
+      ""
+    ],
+    [
+      "Niveau A1 à C1, quota quotidien",
+      ""
+    ]
+  ],
+  "notes": "PROTOTYPE NON FONCTIONNEL (27/11/2026) : aucun modèle d'IA n'est branché (IA_MODE=simulation). Les réponses, corrections et mots viennent d'un simulateur et sont marqués « Simulé » dans l'app, avec un bandeau « Prototype » sur chaque écran. Pour brancher l'IA : README § « Brancher l'IA » (fonction repondre() de app/app.js, IA_MODE=claude, ANTHROPIC_API_KEY, IA_MODELE). Ne pas publier sur les stores en l'état. Rôles du socle seuls ; offre Gratuit (pub, 10 échanges/jour) / Premium 4,99 €/mois."
+}
