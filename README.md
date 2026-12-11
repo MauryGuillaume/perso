@@ -1,4 +1,4 @@
-# PasAPas 1.0.0 — Le chemin guidé vers votre retour au sport
+# PasAPas 1.0.1 — Le chemin guidé vers votre retour au sport
 
 App mobile (PWA) en HTML, CSS et JavaScript vanilla, sur le socle PWA de l'Atelier de Blocs (kit 2.0).
 Une personne blessée déclare **une ou plusieurs blessures** ; l'app propose **une seule séance du jour qui les combine**, puis fait progresser
@@ -39,7 +39,7 @@ Base kiné modifiée (`kine-recherche/data/*.json`) : `node outils-dev/generer-b
 
 | Variable | Défaut | Rôle |
 | --- | --- | --- |
-| `VERSION` | `1.0.0` | Version affichée (À propos). Changer aussi `sw.js`. |
+| `VERSION` | `1.0.1` | Version affichée (À propos). Changer aussi `sw.js`. |
 | `DUREES_SEANCE` | `[15, 25, 40]` | Durées proposées (minutes) |
 | `DUREE_DEFAUT` | `25` | Durée au premier lancement |
 | `SEUILS_DOULEUR` | `[2, 5]` | Feu tricolore : vert ≤ 2, orange ≤ 5, rouge au-delà |
@@ -63,3 +63,8 @@ Base kiné modifiée (`kine-recherche/data/*.json`) : `node outils-dev/generer-b
 | `univers.css` (identité PasAPas, ambiance Sport, mode sombre auto), `charte.css` (commune, non modifiée), `style.css` | Styles, sans couleur en dur |
 
 Sauvegarde : Réglages › Exporter (`pasapas-sauvegarde-AAAA-MM-JJ.json`, contient des données de santé), Importer, Tout effacer (double confirmation).
+
+## Historique
+
+- **1.0.1** (11/12/2026) : le questionnaire de sécurité ne pose plus que les signes d'alerte de la région de la blessure (plus de « mollet gonflé » pour un coude) et les signes généraux ; test `tests/drapeaux.test.js`.
+- **1.0.0** (11/12/2026) : première version.

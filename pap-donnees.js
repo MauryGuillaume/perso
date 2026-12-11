@@ -95,11 +95,28 @@
   const nomZone = b => C.zoneBlessure(b, PA[b.pathologie]);
   /** Drapeaux rouges à demander pour une pathologie : ceux de la fiche et ceux de sa zone, les plus urgents d'abord. */
   const URGENCE = { 'urgence-15': 0, urgences: 1, 'medecin-rapide': 2, medecin: 3 };
+  // Régions du corps : un signal propre à une région (ex. phlébite du mollet) n'est demandé que pour une blessure de cette région.
+  const REGIONS = {
+    'membre-sup': ['epaule', 'coude', 'poignet', 'main', 'rachis-cervical'],
+    'membre-inf': ['hanche', 'aine', 'genou', 'jambe', 'mollet', 'cheville', 'pied', 'ischio-jambiers', 'rachis-lombaire'],
+    tronc: ['rachis-lombaire', 'rachis-thoracique', 'rachis-cervical', 'epaule']
+  };
+  // Signes qui touchent aussi d'autres régions que celles notées dans la base (le syndrome des loges vaut pour la jambe ET l'avant-bras)
+  const ZONES_EN_PLUS = { 'rf-syndrome-loges': ['coude', 'poignet'] };
+  const regionsDe = z => Object.keys(REGIONS).filter(r => REGIONS[r].includes(z));
+  /** Le signal concerne-t-il cette zone ? Oui s'il est général (aucune zone précise), ou si une de ses zones est dans la même région. */
+  function drapeauConcerne(d, zone) {
+    if (zone === 'general') return true;
+    const zones = d.zones.concat(ZONES_EN_PLUS[d.id] || []).filter(z => z !== 'general');
+    if (!zones.length || zones.includes(zone)) return true;
+    const mes = regionsDe(zone);
+    return zones.some(z => regionsDe(z).some(r => mes.includes(r)));
+  }
   function drapeauxPour(pathoId) {
     const p = PA[pathoId];
     const ids = new Set(p.drapeaux_rouges || []);
-    B.drapeaux.forEach(d => { if (d.zones.includes(p.zone)) ids.add(d.id); });
-    return [...ids].map(id => DR[id]).filter(Boolean).sort((a, b) => URGENCE[a.niveau_urgence] - URGENCE[b.niveau_urgence]);
+    if (p.zone !== 'general') B.drapeaux.forEach(d => { if (d.zones.includes(p.zone)) ids.add(d.id); });
+    return [...ids].map(id => DR[id]).filter(d => d && drapeauConcerne(d, p.zone)).sort((a, b) => URGENCE[a.niveau_urgence] - URGENCE[b.niveau_urgence]);
   }
   /** Phase proposée d'après le temps écoulé depuis le début (pathologies « oui » et « après avis » ; jamais pour « non »). */
   function phaseProposee(pathoId, debut) {
@@ -278,7 +295,7 @@
   window.pap = {
     B, EX, PA, DR, TE, PR, SO, C, P, CONF,
     demarrer, recharger, accepte, profil: () => cache.profil, enregistrerProfil,
-    blessures, blessure, actives, enregistrerBlessure, supprimerBlessure, nomZone, drapeauxPour, phaseProposee, URGENCE,
+    blessures, blessure, actives, enregistrerBlessure, supprimerBlessure, nomZone, drapeauxPour, drapeauConcerne, phaseProposee, URGENCE,
     prefs, enregistrerPrefs, routinesDuJour, choisirRoutines,
     seanceDuJour, semaine, seances, enregistrerSeance, terminerSeance, annulerSubstitution,
     douleurs, ajouterDouleur, courbe, historique, questionsLendemain, repondreLendemain,
